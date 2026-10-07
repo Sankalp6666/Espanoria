@@ -1,7 +1,8 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { site } from "@/content/site";
+import { brand, site } from "@/content/site";
+import { plainText } from "./text";
 
 /**
  * Branded share images (Open Graph) for WhatsApp, LinkedIn, Facebook, X etc.
@@ -16,11 +17,13 @@ const fonts = Promise.all([
   readFile(join(fontDirectory, "Fraunces-Italic.ttf")),
   readFile(join(fontDirectory, "SourceSans3-SemiBold.ttf")),
 ]);
+const logo = readFile(join(process.cwd(), "public", brand.logo.src)).then(
+  (file) => `data:image/png;base64,${file.toString("base64")}`,
+);
 
 const colors = {
   navy: "#13213f",
   navyDeep: "#0a1429",
-  terracotta: "#a84b2a",
   gold: "#d8b65e",
   cream: "#fbf7ef",
   mist: "#c9d2e3",
@@ -32,7 +35,7 @@ type OgImageInput = {
 };
 
 export async function renderOgImage({ title, subtitle }: OgImageInput) {
-  const [serif, serifItalic, sans] = await fonts;
+  const [[serif, serifItalic, sans], logoSrc] = await Promise.all([fonts, logo]);
 
   return new ImageResponse(
     (
@@ -61,27 +64,16 @@ export async function renderOgImage({ title, subtitle }: OgImageInput) {
             display: "flex",
           }}
         />
-        <svg width="230" height="230" viewBox="0 0 64 64" style={{ flexShrink: 0 }}>
-          <circle cx="32" cy="32" r="32" fill={colors.terracotta} />
-          <circle cx="32" cy="32" r="27.5" fill={colors.navy} />
-          <circle cx="32" cy="32" r="24" fill="none" stroke={colors.gold} strokeWidth="0.9" />
-          <path
-            d="M32 15l4.98 4.98h7.04v7.04L49 32l-4.98 4.98v7.04h-7.04L32 49l-4.98-4.98h-7.04v-7.04L15 32l4.98-4.98v-7.04h7.04Z"
-            fill="none"
-            stroke={colors.gold}
-            strokeWidth="1.6"
-            strokeLinejoin="round"
-          />
-          <circle cx="32" cy="32" r="4.2" fill={colors.gold} />
-        </svg>
+        {/* eslint-disable-next-line @next/next/no-img-element -- share images are drawn by next/og, not the browser */}
+        <img src={logoSrc} width={250} height={250} alt="" style={{ flexShrink: 0 }} />
 
         <div style={{ display: "flex", flexDirection: "column", marginLeft: 64, flex: 1 }}>
           <div style={{ display: "flex", alignItems: "baseline" }}>
             <span style={{ fontFamily: "Fraunces", fontWeight: 600, fontSize: 64, letterSpacing: 7, color: colors.cream }}>
-              {site.wordmark}
+              {brand.wordmark}
             </span>
             <span style={{ marginLeft: 18, fontSize: 22, letterSpacing: 8, color: colors.gold, textTransform: "uppercase" }}>
-              {site.wordmarkSub}
+              {brand.wordmarkSub}
             </span>
           </div>
           <div style={{ display: "flex", width: 120, height: 3, background: colors.gold, margin: "26px 0" }} />
@@ -90,7 +82,7 @@ export async function renderOgImage({ title, subtitle }: OgImageInput) {
           </span>
           <span style={{ marginTop: 18, fontSize: 28, lineHeight: 1.35, color: colors.mist }}>{subtitle}</span>
           <span style={{ marginTop: 30, fontFamily: "Fraunces", fontStyle: "italic", fontSize: 30, color: colors.gold }}>
-            {site.tagline}
+            {plainText(site.tagline)}
           </span>
         </div>
       </div>

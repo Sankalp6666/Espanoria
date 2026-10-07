@@ -11,12 +11,13 @@ type CtaBannerProps = {
   eyebrow: string;
   title: string;
   text: string;
+  /** Link to the enquiry page, already in the page's language. */
   primary: { label: string; href: Route };
-  whatsappLabel?: string;
+  labels: { whatsapp: string; newTab: string };
 };
 
 /** A navy call-to-action band with an enquiry button and a WhatsApp option. */
-export function CtaBanner({ id, eyebrow, title, text, primary, whatsappLabel = "WhatsApp us" }: CtaBannerProps) {
+export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBannerProps) {
   return (
     <section aria-labelledby={id} className="theme-dark bg-navy-900 bg-azulejo">
       <Container className="py-16 text-center sm:py-20">
@@ -33,12 +34,12 @@ export function CtaBanner({ id, eyebrow, title, text, primary, whatsappLabel = "
         <div className="mt-9 flex flex-col items-stretch justify-center gap-3 xs:flex-row xs:items-center">
           <ButtonLink href={primary.href} variant="gold">
             {primary.label}
-            <IconArrowRight className="size-5" />
+            <IconArrowRight className="size-5 rtl:-scale-x-100" />
           </ButtonLink>
           <ButtonAnchor href={contact.whatsapp.href} variant="outline-light" newTab>
             <IconWhatsApp className="size-5" />
-            {whatsappLabel}
-            <span className="sr-only">(opens in a new tab)</span>
+            {labels.whatsapp}
+            <span className="sr-only">{labels.newTab}</span>
           </ButtonAnchor>
         </div>
       </Container>

@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { programmes, type Programme } from "@/content/programmes";
+import type { Programme } from "@/content/programmes";
+import type { SiteContent } from "@/i18n/content";
+import { localizeHref, type Locale } from "@/i18n/locales";
 import { IconArrowRight, IconLaptop, IconSnowflake, IconSun } from "@/components/ui/icons";
 import { RichText } from "@/components/ui/rich-text";
 
@@ -9,8 +11,14 @@ const programmeIcons: Record<Programme["id"], typeof IconSun> = {
   "online-classes": IconLaptop,
 };
 
+type ProgramCardsProps = {
+  locale: Locale;
+  programmes: SiteContent["programmes"];
+  exclude?: Programme["id"];
+};
+
 /** The three programme cards. The whole card is clickable. */
-export function ProgramCards({ exclude }: { exclude?: Programme["id"] }) {
+export function ProgramCards({ locale, programmes, exclude }: ProgramCardsProps) {
   const items = programmes.filter((programme) => programme.id !== exclude);
 
   return (
@@ -20,7 +28,7 @@ export function ProgramCards({ exclude }: { exclude?: Programme["id"] }) {
         return (
           <li
             key={programme.id}
-            className="reveal group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-cream-200 bg-white shadow-card transition-shadow duration-300 hover:shadow-lift has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-terracotta-600"
+            className="reveal group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-line bg-card shadow-card transition-shadow duration-300 hover:shadow-lift has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-focus"
           >
             <div className="flex items-center justify-between bg-navy-900 bg-azulejo px-6 py-5 text-gold-400">
               <span className="font-serif text-lg text-cream-50 italic" lang="es">
@@ -30,7 +38,10 @@ export function ProgramCards({ exclude }: { exclude?: Programme["id"] }) {
             </div>
             <div className="flex flex-1 flex-col p-6">
               <h3 className="text-2xl font-semibold">
-                <Link href={programme.href} className="after:absolute after:inset-0 focus-visible:outline-none">
+                <Link
+                  href={localizeHref(locale, programme.href)}
+                  className="after:absolute after:inset-0 focus-visible:outline-none"
+                >
                   {programme.name}
                 </Link>
               </h3>
@@ -40,9 +51,9 @@ export function ProgramCards({ exclude }: { exclude?: Programme["id"] }) {
               <p className="mt-4 text-sm font-semibold text-ink-muted">
                 <RichText text={programme.details} />
               </p>
-              <span className="mt-auto inline-flex items-center gap-2 pt-6 font-semibold text-terracotta-700 group-hover:underline group-hover:underline-offset-4">
+              <span className="mt-auto inline-flex items-center gap-2 pt-6 font-semibold text-accent group-hover:underline group-hover:underline-offset-4">
                 {programme.linkLabel}
-                <IconArrowRight className="size-5 transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none" />
+                <IconArrowRight className="size-5 transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
               </span>
             </div>
           </li>

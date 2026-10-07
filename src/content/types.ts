@@ -5,6 +5,13 @@
  *   [LIKE THIS]   → shown as a highlighted placeholder you still need to fill in
  *   _¡Hola!_      → Spanish words, shown in italics and read aloud in Spanish
  *   **important** → bold emphasis
+ *   ~नमस्ते~      → Hindi words, read aloud in Hindi
+ *   {summerCamp.fees} → a detail from facts.ts, filled in for every language
+ *   {count}, {link} → filled in by the website itself; keep these as they are
+ *
+ * Translations: every sentence here is the key for its translation in
+ * src/i18n/translations/. If you change an English sentence, the other
+ * languages show the new English sentence until its translation is updated.
  */
 import type { Route } from "next";
 
@@ -14,6 +21,12 @@ export type SeoContent = {
   /** Search-result summary (keep under ~160 characters). */
   description: string;
   keywords: readonly string[];
+  /**
+   * The picture shown when the page is shared on WhatsApp, LinkedIn etc., and
+   * its description for people who cannot see it. Share pictures are always in
+   * English (the image renderer cannot draw Indian scripts).
+   */
+  shareImage: { title: string; subtitle: string; alt: string };
 };
 
 export type LinkContent = {

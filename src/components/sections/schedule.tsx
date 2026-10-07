@@ -4,12 +4,12 @@ import { RichText } from "@/components/ui/rich-text";
 /** A sample day, shown as a vertical timeline (designed for navy sections). */
 export function Schedule({ slots }: { slots: readonly ScheduleSlot[] }) {
   return (
-    <ol className="relative grid gap-6 border-l-2 border-gold-400/60 pl-6 sm:pl-8">
+    <ol className="relative grid gap-6 border-s-2 border-gold-400/60 ps-6 sm:ps-8">
       {slots.map((slot, index) => (
         <li key={`${slot.title}-${index}`} className="relative">
           <span
             aria-hidden="true"
-            className="absolute top-1.5 -left-[2.05rem] size-4 rounded-full border-2 border-gold-400 bg-navy-900 sm:-left-[2.55rem]"
+            className="absolute -start-[2.05rem] top-1.5 size-4 rounded-full border-2 border-gold-400 bg-navy-900 sm:-start-[2.55rem]"
           />
           <p className="text-sm font-semibold tracking-[0.12em] text-gold-400 uppercase">
             <RichText text={slot.time} />

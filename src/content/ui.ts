@@ -1,0 +1,70 @@
+/**
+ * Short pieces of wording used by the site's building blocks: the header,
+ * footer, menus, buttons and labels that screen readers announce.
+ * Words in {curly brackets} are filled in automatically; keep them as they are.
+ */
+export const ui = {
+  skipLink: "Skip to main content",
+  /** Read by screen readers after the logo, e.g. "Españoria Learning, home page". */
+  homeLinkSuffix: ", home page",
+  mainNavLabel: "Main",
+  openMenu: "Open menu",
+  closeMenu: "Close menu",
+  menuLabel: "Menu",
+  breadcrumbLabel: "Breadcrumb",
+  home: "Home",
+  /** Read by screen readers after links that open in a new tab. */
+  newTab: "(opens in a new tab)",
+  whatsappUs: "WhatsApp us",
+  chatWithUs: "Chat with us",
+  chatOnWhatsapp: "Chat with us on WhatsApp",
+  quickContact: "Quick contact",
+  source: "Source:",
+  sources: "Sources:",
+  logoAlt: "Espanoria Learning logo",
+  faqTitle: "Frequently asked questions",
+  theme: {
+    /** The light/dark switch. Screen readers also announce whether it is on. */
+    darkMode: "Dark mode",
+  },
+  language: {
+    label: "Language",
+    menuTitle: "Read this website in",
+    /** Shown at the top of every page that is not in English. */
+    translatedNotice:
+      "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.",
+    readInEnglish: "Read in English",
+  },
+  footer: {
+    blurb: "Spanish summer camps, winter camps and live online classes for school students.",
+    explore: "Explore",
+    contact: "Contact",
+    comingSoon: "Coming soon",
+    languages: "Languages",
+    /** {year} is replaced with the current year. */
+    copyright: "© {year} Espanoria Learning. All rights reserved.",
+  },
+  portrait: {
+    placeholder: "Photo of Astha Sachdeva goes here",
+    alt: "Astha Sachdeva, founder and Spanish teacher at Espanoria Learning",
+  },
+  /** Labels on the Summer Camp and Winter Camp pages. */
+  camp: {
+    detailsButton: "Dates, timings & fees",
+    detailsEyebrow: "_De un vistazo_ · At a glance",
+    detailsTitle: "Camp details",
+    activitiesEyebrow: "_Actividades_",
+    scheduleEyebrow: "_El día_ · The day",
+    faqEyebrow: "_Preguntas frecuentes_",
+    moreEyebrow: "_Más opciones_",
+    moreTitle: "Explore our other programmes",
+  },
+  notFound: {
+    title: "Page not found",
+    eyebrow: "_Error 404 · Página no encontrada_",
+    heading: "_¡Ups!_ We couldn't find that page.",
+    text: "The page may have moved, or the address may be mistyped. Let's get you back on track: _¡vamos!_",
+    homeLink: "Back to the home page",
+    popularPages: "Popular pages",
+  },
+} as const;

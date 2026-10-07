@@ -3,10 +3,25 @@
 /* `on-dark:` styles apply inside navy sections (elements with .theme-dark). */
 @custom-variant on-dark (&:where(.theme-dark, .theme-dark *));
 
+/* `dark:` styles apply in dark mode (device setting, or chosen with the switch). */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]), :root:not([data-theme="light"]) *) {
+      @slot;
+    }
+  }
+}
+
 /*
  * ESPAÑORIA design tokens.
- * Change a hex value here and the whole site follows.
- * Text/background pairs used on the site meet WCAG AA contrast.
+ * The brand palette (navy, terracotta, gold, cream…) never changes. The
+ * "semantic" colours below it (paper, card, heading, ink, accent…) are what
+ * page surfaces and text use, and they switch between light and dark mode.
+ * Text/background pairs meet WCAG AA contrast in both modes.
  */
 @theme {
   --color-*: initial;
@@ -39,23 +54,35 @@
   --color-gold-300: #e6ce8e;
   --color-gold-100: #f7efd7;
 
-  /* Pergamino — warm paper backgrounds */
+  /* Pergamino — warm paper */
   --color-cream-50: #fbf7ef;
   --color-cream-100: #f4ebdb;
   --color-cream-200: #eadcc3;
   --color-cream-300: #dcc9a8;
 
-  /* Text */
-  --color-ink: #3a4560;
-  --color-ink-muted: #5b6480;
-
-  /* Olivo — success; brick — errors */
+  /* Olivo — success */
   --color-olive-700: #4f5a2e;
-  --color-olive-100: #eaeddc;
-  --color-error: #a3271c;
 
   /* WhatsApp's dark teal (white text on it passes AA) */
   --color-whatsapp: #075e54;
+
+  /* Semantic colours (light mode values; dark mode values are further down). */
+  --color-paper: #fbf7ef;
+  --color-paper-alt: #f4ebdb;
+  --color-card: #ffffff;
+  --color-line: #eadcc3;
+  --color-line-strong: #dcc9a8;
+  --color-field: #9c8a6a;
+  --color-heading: #13213f;
+  --color-ink: #3a4560;
+  --color-ink-muted: #5b6480;
+  --color-accent: #8f3f20;
+  --color-accent-strong: #7e3519;
+  --color-accent-soft: #f8e8de;
+  --color-focus: #a84b2a;
+  --color-success-soft: #eaeddc;
+  --color-error: #a3271c;
+  --color-error-soft: #fff8f6;
 
   --shadow-card: 0 1px 2px rgb(19 33 63 / 0.06), 0 8px 24px -12px rgb(19 33 63 / 0.18);
   --shadow-lift: 0 2px 4px rgb(19 33 63 / 0.08), 0 18px 40px -16px rgb(19 33 63 / 0.28);
@@ -64,19 +91,88 @@
 }
 
 @theme inline {
-  --font-serif: var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+  /* --font-script is the current language's own script (Devanagari, Tamil…), if any. */
+  --font-serif: var(--font-fraunces), var(--font-script, Georgia), ui-serif, Georgia, serif;
   --font-sans:
-    var(--font-source-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-    sans-serif;
+    var(--font-source-sans), var(--font-script, system-ui), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+/*
+ * Dark mode. It follows the device setting unless the visitor picks light or
+ * dark with the switch in the header (stored as data-theme on <html>).
+ */
+@layer theme {
+  :root {
+    color-scheme: light dark;
+    --azulejo-light-stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%2313213F' stroke-opacity='.06' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  :root[data-theme="light"] {
+    color-scheme: light;
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --color-paper: #0d1528;
+      --color-paper-alt: #121c33;
+      --color-card: #17223d;
+      --color-line: #26334f;
+      --color-line-strong: #3a4a72;
+      --color-field: #6a7aa3;
+      --color-heading: #f4ebdb;
+      --color-ink: #cfd6e4;
+      --color-ink-muted: #a6b0c6;
+      --color-accent: #eda483;
+      --color-accent-strong: #f5c9b1;
+      --color-accent-soft: #3a2830;
+      --color-focus: #e08a63;
+      --color-success-soft: #1c2416;
+      --color-error: #ff9b8c;
+      --color-error-soft: #3a1d22;
+      --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
+      --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -16px rgb(0 0 0 / 0.6);
+      --azulejo-light-stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+    }
+  }
+
+  /* The same dark values, when the visitor chose dark mode with the switch. */
+  :root[data-theme="dark"] {
+    --color-paper: #0d1528;
+    --color-paper-alt: #121c33;
+    --color-card: #17223d;
+    --color-line: #26334f;
+    --color-line-strong: #3a4a72;
+    --color-field: #6a7aa3;
+    --color-heading: #f4ebdb;
+    --color-ink: #cfd6e4;
+    --color-ink-muted: #a6b0c6;
+    --color-accent: #eda483;
+    --color-accent-strong: #f5c9b1;
+    --color-accent-soft: #3a2830;
+    --color-focus: #e08a63;
+    --color-success-soft: #1c2416;
+    --color-error: #ff9b8c;
+    --color-error-soft: #3a1d22;
+    --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
+    --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -16px rgb(0 0 0 / 0.6);
+    --azulejo-light-stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+  }
 }
 
 @layer base {
   html {
-    background-color: var(--color-cream-50);
+    background-color: var(--color-paper);
     color: var(--color-ink);
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     scroll-padding-top: 6rem;
+    /* Never fake italics: Indian scripts stay upright inside italic text. */
+    font-synthesis-style: none;
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -100,7 +196,7 @@
   h3,
   h4 {
     font-family: var(--font-serif);
-    color: var(--color-navy-900);
+    color: var(--color-heading);
     line-height: 1.15;
     text-wrap: balance;
     font-optical-sizing: auto;
@@ -118,7 +214,7 @@
   }
 
   :focus-visible {
-    outline: 3px solid var(--color-terracotta-600);
+    outline: 3px solid var(--color-focus);
     outline-offset: 3px;
     border-radius: 2px;
   }
@@ -142,6 +238,51 @@
     background-color: var(--color-gold-400);
     color: var(--color-navy-950);
   }
+
+  /*
+   * Indian scripts: letter-spacing breaks the joined letters of Devanagari,
+   * Bengali, Gurmukhi, Urdu and others, and their tall vowel signs need more
+   * line height than Latin text.
+   */
+  :is(
+      :lang(hi),
+      :lang(bn),
+      :lang(mr),
+      :lang(te),
+      :lang(ta),
+      :lang(gu),
+      :lang(kn),
+      :lang(ml),
+      :lang(pa),
+      :lang(or),
+      :lang(as),
+      :lang(ur)
+    ) {
+    letter-spacing: normal !important;
+  }
+
+  html:not(:lang(en)) h1,
+  html:not(:lang(en)) h2,
+  html:not(:lang(en)) h3,
+  html:not(:lang(en)) h4 {
+    line-height: 1.4;
+  }
+
+  html:not(:lang(en)) body {
+    line-height: 1.8;
+  }
+
+  /* Nastaliq (Urdu) is especially tall. */
+  html:lang(ur) body {
+    line-height: 2.2;
+  }
+
+  html:lang(ur) h1,
+  html:lang(ur) h2,
+  html:lang(ur) h3,
+  html:lang(ur) h4 {
+    line-height: 1.9;
+  }
 }
 
 @layer components {
@@ -152,7 +293,7 @@
     font-weight: 600;
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: var(--color-terracotta-700);
+    color: var(--color-accent);
   }
 
   .eyebrow em {
@@ -169,8 +310,8 @@
     padding: 0.05em 0.35em;
     border: 1px dashed var(--color-terracotta-500);
     border-radius: 0.3em;
-    background-color: var(--color-terracotta-100);
-    color: var(--color-terracotta-800);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent-strong);
     font-family: var(--font-sans);
     font-weight: 600;
     font-size: 0.92em;
@@ -181,7 +322,7 @@
 
   .rich-strong {
     font-weight: 600;
-    color: var(--color-navy-900);
+    color: var(--color-heading);
   }
 
   .theme-dark .rich-strong {
@@ -209,9 +350,9 @@
     background-size: 56px 56px;
   }
 
-  /* The same pattern, barely visible, for light paper sections. */
+  /* The same pattern, barely visible, for paper sections (gold in dark mode). */
   .bg-azulejo-light {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%2313213F' stroke-opacity='.06' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+    background-image: var(--azulejo-light-stroke);
     background-size: 56px 56px;
   }
 }

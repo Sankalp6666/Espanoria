@@ -36,6 +36,10 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   typedRoutes: true,
+  experimental: {
+    // One 404 page for every language (the site has two root layouts: English and translated).
+    globalNotFound: true,
+  },
   images: {
     formats: ["image/avif", "image/webp"],
   },

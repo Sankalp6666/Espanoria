@@ -11,8 +11,7 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary: "bg-terracotta-600 text-white shadow-card hover:bg-terracotta-700",
-  secondary:
-    "border border-navy-900/20 bg-white/70 text-navy-900 hover:border-navy-900/45 hover:bg-white",
+  secondary: "border border-heading/20 bg-card/70 text-heading hover:border-heading/45 hover:bg-card",
   gold: "bg-gold-400 text-navy-950 shadow-card hover:bg-gold-300",
   "outline-light": "border border-cream-50/35 text-cream-50 hover:border-cream-50/70 hover:bg-white/10",
   whatsapp: "bg-whatsapp text-white shadow-card hover:brightness-110",

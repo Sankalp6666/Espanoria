@@ -6,7 +6,7 @@ export function Steps({ steps }: { steps: readonly CardContent[] }) {
   return (
     <ol className="grid gap-5 md:grid-cols-3">
       {steps.map((step, index) => (
-        <li key={step.title} className="reveal relative rounded-2xl border border-cream-200 bg-white/80 p-6 shadow-card sm:p-7">
+        <li key={step.title} className="reveal relative rounded-2xl border border-line bg-card/80 p-6 shadow-card sm:p-7">
           <span
             aria-hidden="true"
             className="inline-flex size-11 items-center justify-center rounded-full bg-navy-900 font-serif text-xl text-gold-400"

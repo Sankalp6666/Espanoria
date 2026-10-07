@@ -10,7 +10,7 @@ export type Programme = {
   /** Spanish name, shown above the title. */
   spanishName: string;
   summary: string;
-  /** Short facts line; replace the placeholders when you have the details. */
+  /** Short facts line; the {details} come from facts.ts. */
   details: string;
   href: Route;
   linkLabel: string;
@@ -23,7 +23,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Campamento de verano",
     summary:
       "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.",
-    details: "[AGE GROUP] · [CAMP DATES]",
+    details: "Ages {summerCamp.ages} · {summerCamp.dates}",
     href: "/spanish-summer-camp",
     linkLabel: "Explore the Summer Camp",
   },
@@ -33,7 +33,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Campamento de invierno",
     summary:
       "Spanish winter traditions, from _Navidad_ to _los Reyes Magos_, explored through stories, songs and games.",
-    details: "[AGE GROUP] · [CAMP DATES]",
+    details: "Ages {winterCamp.ages} · {winterCamp.dates}",
     href: "/spanish-winter-camp",
     linkLabel: "Explore the Winter Camp",
   },
@@ -43,7 +43,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Clases en línea",
     summary:
       "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.",
-    details: "Group & 1-on-1 · [CLASS TIMINGS]",
+    details: "Group & 1-on-1 · {onlineClasses.classTimings}",
     href: "/online-spanish-classes",
     linkLabel: "Explore Online Classes",
   },

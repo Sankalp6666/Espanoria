@@ -13,7 +13,7 @@ export type UpcomingChannel = {
   summary: string;
 };
 
-export const upcomingChannels: readonly UpcomingChannel[] = [
+const upcomingChannels: readonly UpcomingChannel[] = [
   {
     id: "books",
     name: "Spanish textbooks",
@@ -38,8 +38,17 @@ export const upcomingChannels: readonly UpcomingChannel[] = [
   },
 ];
 
-export const comingSoonSection = {
-  eyebrow: "Próximamente",
+const comingSoonSection = {
+  eyebrow: "_Próximamente_",
   title: "More ways to learn are on the way",
   text: "We are preparing more ways to keep Spanish part of everyday life. Want to hear when they launch? _¡Escríbenos!_ Send us a message and we will let you know.",
+} as const;
+
+export const comingSoon = {
+  section: comingSoonSection,
+  channels: upcomingChannels,
+  /** Badge on channels that have not launched yet. */
+  badge: "Coming soon",
+  /** {name} is replaced with the channel's name. */
+  visit: "Visit {name}",
 } as const;

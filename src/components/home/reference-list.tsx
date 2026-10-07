@@ -6,10 +6,11 @@ type ReferenceListProps = {
   ids: readonly ReferenceId[];
   title: string;
   intro: string;
+  newTab: string;
 };
 
-/** The full list of sources cited on the page; "Source:" links jump here. */
-export function ReferenceList({ ids, title, intro }: ReferenceListProps) {
+/** The full list of sources cited on the page; "Source:" links jump here. Citations stay in their original language. */
+export function ReferenceList({ ids, title, intro, newTab }: ReferenceListProps) {
   return (
     <Section tone="sand" labelledBy="references-title" className="py-14 sm:py-16 lg:py-16">
       <Container>
@@ -17,12 +18,15 @@ export function ReferenceList({ ids, title, intro }: ReferenceListProps) {
           {title}
         </h2>
         <p className="mt-3 max-w-3xl text-ink-muted">{intro}</p>
-        <ol className="mt-8 grid list-decimal gap-x-10 gap-y-3 pl-5 text-sm text-ink marker:text-ink-muted md:grid-cols-2">
+        <ol
+          dir="ltr"
+          className="mt-8 grid list-decimal gap-x-10 gap-y-3 ps-5 text-start text-sm text-ink marker:text-ink-muted md:grid-cols-2"
+        >
           {ids.map((id) => {
             const reference = references[id];
             return (
-              <li key={id} id={`ref-${id}`} className="scroll-mt-28 pl-1">
-                {reference.citation}
+              <li key={id} id={`ref-${id}`} className="scroll-mt-28 ps-1">
+                <span lang="en">{reference.citation}</span>
                 {"url" in reference && reference.url ? (
                   <>
                     {" "}
@@ -30,10 +34,10 @@ export function ReferenceList({ ids, title, intro }: ReferenceListProps) {
                       href={reference.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="break-all text-terracotta-700 underline underline-offset-2"
+                      className="break-all text-accent underline underline-offset-2"
                     >
-                      {reference.url.replace(/^https?:\/\//, "")}
-                      <span className="sr-only"> (opens in a new tab)</span>
+                      <span lang="en">{reference.url.replace(/^https?:\/\//, "")}</span>
+                      <span className="sr-only"> {newTab}</span>
                     </a>
                   </>
                 ) : null}

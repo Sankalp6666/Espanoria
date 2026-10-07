@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 import type { Route } from "next";
+import { locales, localizeHref } from "@/i18n/locales";
+import { languageAlternates } from "@/lib/seo";
 import { absoluteUrl, allowIndexing } from "@/lib/site-config";
 
 type SitemapPage = {
@@ -18,12 +20,21 @@ const pages: readonly SitemapPage[] = [
   { path: "/privacy", changeFrequency: "yearly", priority: 0.2 },
 ];
 
-/** Lists every page for search engines — only once indexing is switched on. */
+/**
+ * Lists every page in every language for search engines, each with links to
+ * its other language versions — only once indexing is switched on.
+ */
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!allowIndexing) return [];
-  return pages.map((page) => ({
-    url: absoluteUrl(page.path),
-    changeFrequency: page.changeFrequency,
-    priority: page.priority,
-  }));
+  return pages.flatMap((page) => {
+    const languages = Object.fromEntries(
+      Object.entries(languageAlternates(page.path)).map(([language, href]) => [language, absoluteUrl(href)]),
+    );
+    return locales.map((locale) => ({
+      url: absoluteUrl(localizeHref(locale, page.path)),
+      changeFrequency: page.changeFrequency,
+      priority: page.priority,
+      alternates: { languages },
+    }));
+  });
 }

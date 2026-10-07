@@ -11,7 +11,8 @@ export type ImageAsset = {
   height: number;
 };
 
-export const site = {
+/** Names and images that stay the same in every language. */
+export const brand = {
   name: "Espanoria Learning",
   /** How the name is written in the logo and headings. */
   wordmark: "ESPAÑORIA",
@@ -20,15 +21,10 @@ export const site = {
   wordmarkSub: "Learning",
   /** The name with its tilde, in normal capitalisation (used for screen readers). */
   displayName: "Españoria Learning",
-  tagline: "Español that stays in your memoria.",
-  /** Default description for search engines and social sharing. */
-  description:
-    "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.",
-  locale: "en_IN",
-  language: "en-IN",
+  /** The logo, in /public/brand/. Replace the file (same name) to update it everywhere. */
+  logo: { src: "/brand/espanoria-logo.png", width: 640, height: 640 } satisfies ImageAsset,
   founder: {
     name: "Astha Sachdeva",
-    role: "Founder & Spanish teacher",
     /**
      * Your photo. While this is null a labelled placeholder is shown.
      * To add it: put the file in /public/images/ and fill this in, e.g.
@@ -36,12 +32,6 @@ export const site = {
      */
     photo: null as ImageAsset | null,
   },
-  /**
-   * The logo. While this is null a placeholder emblem is shown.
-   * To add your logo: put the file in /public/brand/ and fill this in, e.g.
-   *   logo: { src: "/brand/espanoria-logo.png", width: 1024, height: 1024 },
-   */
-  logo: null as ImageAsset | null,
 } as const;
 
 export const contact = {
@@ -54,25 +44,11 @@ export const contact = {
   },
   whatsapp: {
     href: "https://wa.me/919643527842",
-    label: "Chat with us on WhatsApp",
   },
   linkedin: {
     href: "https://www.linkedin.com/in/astha-sachdeva-04201b1ab/",
   },
 } as const;
-
-/** Main navigation, in order. */
-export const primaryNav: readonly LinkContent[] = [
-  { label: "Summer Camp", href: "/spanish-summer-camp" },
-  { label: "Winter Camp", href: "/spanish-winter-camp" },
-  { label: "Online Classes", href: "/online-spanish-classes" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
-];
-
-export const enquireLink: LinkContent = { label: "Enquire now", href: "/contact" };
-
-export const privacyLink: LinkContent = { label: "Privacy", href: "/privacy" };
 
 /** The curricula the classes are planned around (plain text only, no logos). */
 export const curricula: readonly string[] = [
@@ -83,6 +59,28 @@ export const curricula: readonly string[] = [
   "ICSE",
 ];
 
-/** Shown in the footer so no one mistakes Espanoria for an official provider. */
-export const independenceNote =
-  "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.";
+/** Wording about the business, used across the site and by search engines. */
+export const site = {
+  /** Shown with _Spanish_ words in italics; see types.ts for the conventions. */
+  tagline: "_Español_ that stays in your _memoria_.",
+  /** Default description for search engines and social sharing. */
+  description:
+    "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.",
+  founderRole: "Founder & Spanish teacher",
+  /** Shown in the footer so no one mistakes Espanoria for an official provider. */
+  independenceNote:
+    "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.",
+} as const;
+
+/** Main navigation, in order. */
+export const navigation = {
+  primary: [
+    { label: "Summer Camp", href: "/spanish-summer-camp" },
+    { label: "Winter Camp", href: "/spanish-winter-camp" },
+    { label: "Online Classes", href: "/online-spanish-classes" },
+    { label: "About", href: "/about" },
+    { label: "Contact", href: "/contact" },
+  ] satisfies readonly LinkContent[],
+  enquire: { label: "Enquire now", href: "/contact" } satisfies LinkContent,
+  privacy: { label: "Privacy", href: "/privacy" } satisfies LinkContent,
+} as const;

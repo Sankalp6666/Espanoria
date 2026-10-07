@@ -1,14 +1,15 @@
 /**
  * Online Classes page wording.
- * Replace every [PLACEHOLDER] with real details, and adjust the levels and
- * class formats to match what you offer.
+ * Timings, fees and other details are filled in once in facts.ts. Replace the
+ * remaining [PLACEHOLDERS] here with your own wording, and adjust the levels
+ * and class formats to match what you offer.
  */
 import type { Route } from "next";
 import type { CardContent, FaqItem, SeoContent } from "./types";
 
-export const onlineClassesPath: Route = "/online-spanish-classes";
+const onlineClassesPath: Route = "/online-spanish-classes";
 
-export const onlineSeo: SeoContent = {
+const onlineSeo: SeoContent = {
   title: "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE",
   description:
     "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. Small groups or one-to-one.",
@@ -26,15 +27,21 @@ export const onlineSeo: SeoContent = {
     "ICSE Spanish tuition",
     "Spanish classes for kids online",
   ],
+  shareImage: {
+    title: "Live Online Spanish Classes",
+    subtitle: "IB MYP & DP · Cambridge IGCSE · OxfordAQA · ICSE",
+    alt: "Live online Spanish classes by Espanoria Learning",
+  },
 };
 
-export const onlineHero = {
+const onlineHero = {
   eyebrow: "_Clases en línea_",
+  detailsButton: "Timings & fees",
   title: "Live Online Spanish Classes",
   lead: "Live, interactive Spanish lessons for school students, matched to your child's curriculum and level, and taught for real understanding — from anywhere in India.",
 } as const;
 
-export const onlineOverview = {
+const onlineOverview = {
   title: "Real Spanish, live, from home",
   paragraphs: [
     "Every class is taught live, so students speak, ask questions and get feedback in the moment. Lessons follow the same principles as everything we do: understand the pattern, practise it until it sticks, and come back to it over time so it lasts.",
@@ -42,7 +49,7 @@ export const onlineOverview = {
   ],
 } as const;
 
-export const levels = {
+const levels = {
   title: "Levels we teach",
   intro:
     "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We find the right starting point together. [CONFIRM LEVELS OFFERED]",
@@ -70,7 +77,7 @@ export const levels = {
   ] satisfies readonly CardContent[],
 } as const;
 
-export const curriculaSupported = {
+const curriculaSupported = {
   title: "Curricula we support",
   intro: "Lessons are matched to what each board assesses. We never use or predict real exam material, and nobody can honestly guarantee a grade — but we can make sure students practise the right skills.",
   items: [
@@ -109,13 +116,13 @@ export const curriculaSupported = {
     "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.",
 } as const;
 
-export const formats = {
+const formats = {
   title: "Class formats",
   items: [
     {
       eyebrow: "_En grupo_",
       title: "Small-group classes",
-      text: "Learn with peers at a similar level, with plenty of pair and group speaking. Group size: [GROUP SIZE].",
+      text: "Learn with peers at a similar level, with plenty of pair and group speaking. Group size: {onlineClasses.groupSize}.",
     },
     {
       eyebrow: "_Individual_",
@@ -125,19 +132,19 @@ export const formats = {
   ] satisfies readonly CardContent[],
 } as const;
 
-export const practicalities = {
+const practicalities = {
   title: "Timings and fees",
   facts: [
-    { label: "Class days & times", value: "[CLASS TIMINGS] (India time)" },
-    { label: "Session length", value: "[SESSION LENGTH]" },
-    { label: "Platform", value: "[PLATFORM]" },
-    { label: "Group class fees", value: "[GROUP CLASS FEES]" },
-    { label: "1-on-1 fees", value: "[1-ON-1 FEES]" },
+    { label: "Class days & times", value: "{onlineClasses.classTimings} (India time)" },
+    { label: "Session length", value: "{onlineClasses.sessionLength}" },
+    { label: "Platform", value: "{onlineClasses.platform}" },
+    { label: "Group class fees", value: "{onlineClasses.groupFees}" },
+    { label: "1-on-1 fees", value: "{onlineClasses.oneToOneFees}" },
     { label: "Trial class", value: "[TRIAL CLASS POLICY]" },
   ],
 } as const;
 
-export const howItWorks = {
+const howItWorks = {
   title: "How to start",
   steps: [
     {
@@ -155,10 +162,10 @@ export const howItWorks = {
   ] satisfies readonly CardContent[],
 } as const;
 
-export const onlineFaq: readonly FaqItem[] = [
+const onlineFaq: readonly FaqItem[] = [
   {
     question: "Which platform do you use?",
-    answer: "[PLATFORM]. You will receive a link before each class.",
+    answer: "{onlineClasses.platform}. You will receive a link before each class.",
   },
   {
     question: "What do we need at home?",
@@ -193,9 +200,38 @@ export const onlineFaq: readonly FaqItem[] = [
   },
 ];
 
-export const onlineCta = {
+const onlineCta = {
   eyebrow: "_¡Empecemos!_",
   title: "Find the right class for your child",
   text: "Tell us about your child's curriculum and level, and we will suggest the best way to start.",
   primary: { label: "Enquire about Online Classes", href: "/contact?interest=online-classes" as Route },
+} as const;
+
+/** Small labels around the page's sections. */
+const onlineLabels = {
+  levelsEyebrow: "_Niveles_",
+  curriculaEyebrow: "_Currículos_",
+  formatsEyebrow: "_Formatos_",
+  practicalitiesEyebrow: "_Horarios y precios_",
+  howEyebrow: "_Cómo empezar_",
+  faqEyebrow: "_Preguntas frecuentes_",
+  faqTitle: "Frequently asked questions",
+  moreEyebrow: "_Más opciones_",
+  moreTitle: "Holiday camps",
+  breadcrumb: "Online Classes",
+} as const;
+
+export const onlineClasses = {
+  path: onlineClassesPath,
+  seo: onlineSeo,
+  hero: onlineHero,
+  overview: onlineOverview,
+  levels,
+  curricula: curriculaSupported,
+  formats,
+  practicalities,
+  howItWorks,
+  faq: onlineFaq,
+  cta: onlineCta,
+  labels: onlineLabels,
 } as const;

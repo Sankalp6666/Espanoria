@@ -80,6 +80,18 @@ export const IconClose = strokeIcon(
 
 export const IconCheck = strokeIcon(<path d="m5 12.5 4.2 4.2L19 7" />);
 
+export const IconGlobe = strokeIcon(
+  <>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M3 12h18" />
+    <path d="M12 3c2.5 2.6 3.75 5.6 3.75 9S14.5 18.4 12 21c-2.5-2.6-3.75-5.6-3.75-9S9.5 5.6 12 3Z" />
+  </>,
+);
+
+export const IconMoon = strokeIcon(<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />);
+
+export const IconChevronDown = strokeIcon(<path d="m6 9 6 6 6-6" />);
+
 export const IconSun = strokeIcon(
   <>
     <circle cx="12" cy="12" r="4" />

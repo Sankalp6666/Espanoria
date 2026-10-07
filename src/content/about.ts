@@ -1,13 +1,14 @@
 /**
  * About page wording. The story is a placeholder: replace each [PLACEHOLDER]
- * with your own words, and keep it honest and specific.
+ * with your own words, and keep it honest and specific. Years of experience
+ * and qualifications are filled in once in facts.ts.
  */
 import type { Route } from "next";
 import type { CardContent, SeoContent } from "./types";
 
-export const aboutPath: Route = "/about";
+const aboutPath: Route = "/about";
 
-export const aboutSeo: SeoContent = {
+const aboutSeo: SeoContent = {
   title: "About Astha Sachdeva & Espanoria Learning",
   description:
     "Meet Astha Sachdeva, an experienced Spanish teacher of IB, Cambridge, OxfordAQA and ICSE curricula, and discover the meaning and teaching approach behind Espanoria Learning.",
@@ -19,18 +20,23 @@ export const aboutSeo: SeoContent = {
     "Spanish teacher for international curricula",
     "about Espanoria Learning",
   ],
+  shareImage: {
+    title: "Meet Astha Sachdeva",
+    subtitle: "An experienced Spanish teacher of international curricula",
+    alt: "About Astha Sachdeva, founder of Espanoria Learning",
+  },
 };
 
-export const aboutHero = {
+const aboutHero = {
   eyebrow: "_Sobre nosotros_",
   title: "_¡Hola!_ I'm Astha.",
   lead: "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.",
 } as const;
 
-export const story = {
+const story = {
   title: "My story",
   paragraphs: [
-    "I am an experienced Spanish teacher who teaches international curricula: IB, Cambridge, OxfordAQA and ICSE. I have [YEARS OF EXPERIENCE] years of classroom experience. [QUALIFICATIONS]",
+    "I am an experienced Spanish teacher who teaches international curricula: IB, Cambridge, OxfordAQA and ICSE. I have {teacher.yearsOfExperience} years of classroom experience. {teacher.qualifications}",
     "[YOUR STORY — for example, how you came to love Spanish, where you learned it, and what you enjoy most about teaching it.]",
     "[WHY YOU STARTED ESPANORIA — for example, what you have seen help students learn Spanish that lasts, and what you want families to experience.]",
   ],
@@ -39,7 +45,7 @@ export const story = {
     "Astha Sachdeva is an experienced Spanish teacher of international curricula (IB, Cambridge, OxfordAQA and ICSE) and the founder of Espanoria Learning.",
 } as const;
 
-export const credentials = {
+const credentials = {
   title: "Curricula I teach",
   items: [
     "IB Middle Years Programme (Language acquisition)",
@@ -49,12 +55,12 @@ export const credentials = {
     "ICSE Spanish",
   ],
   qualificationsLabel: "Qualifications",
-  qualifications: "[QUALIFICATIONS]",
+  qualifications: "{teacher.qualifications}",
   experienceLabel: "Experience",
-  experience: "[YEARS OF EXPERIENCE] years teaching Spanish",
+  experience: "{teacher.yearsOfExperience} years teaching Spanish",
 } as const;
 
-export const meaning = {
+const meaning = {
   eyebrow: "_Español + Memoria_",
   title: "What ESPAÑORIA means",
   paragraphs: [
@@ -63,7 +69,7 @@ export const meaning = {
   ],
 } as const;
 
-export const approach = {
+const approach = {
   eyebrow: "_Mi método_",
   title: "How I teach",
   intro:
@@ -97,7 +103,7 @@ export const approach = {
   linkLabel: "See the research behind the method",
 } as const;
 
-export const promises = {
+const promises = {
   eyebrow: "_Mi compromiso_",
   title: "My promise to families",
   items: [
@@ -108,9 +114,27 @@ export const promises = {
   ],
 } as const;
 
-export const aboutCta = {
+const aboutCta = {
   eyebrow: "_¡Hablemos!_",
   title: "Let's talk about your child's Spanish",
   text: "Tell me a little about your child and what you are looking for. I will reply with honest advice on the best place to start.",
   primary: { label: "Send an enquiry", href: "/contact" as Route },
+} as const;
+
+/** Small labels around the page's sections. */
+const aboutLabels = {
+  breadcrumb: "About",
+} as const;
+
+export const about = {
+  path: aboutPath,
+  seo: aboutSeo,
+  hero: aboutHero,
+  story,
+  credentials,
+  meaning,
+  approach,
+  promises,
+  cta: aboutCta,
+  labels: aboutLabels,
 } as const;
