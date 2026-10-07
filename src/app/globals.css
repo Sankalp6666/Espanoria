@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+/* `on-dark:` styles apply inside navy sections (elements with .theme-dark). */
+@custom-variant on-dark (&:where(.theme-dark, .theme-dark *));
+
+/*
+ * ESPAÑORIA design tokens.
+ * Change a hex value here and the whole site follows.
+ * Text/background pairs used on the site meet WCAG AA contrast.
+ */
+@theme {
+  --color-*: initial;
+
+  --color-white: #ffffff;
+
+  /* Azul noche — the logo's deep navy */
+  --color-navy-950: #0a1429;
+  --color-navy-900: #13213f;
+  --color-navy-800: #1c2f57;
+  --color-navy-700: #2a4272;
+  --color-navy-600: #3d5789;
+  --color-navy-200: #c9d2e3;
+  --color-navy-100: #e6eaf2;
+
+  /* Barro — terracotta, used for actions */
+  --color-terracotta-800: #7e3519;
+  --color-terracotta-700: #8f3f20;
+  --color-terracotta-600: #a84b2a;
+  --color-terracotta-500: #c2623d;
+  --color-terracotta-400: #d88360;
+  --color-terracotta-200: #efc9b6;
+  --color-terracotta-100: #f8e8de;
+
+  /* Oro — antique gold linework */
+  --color-gold-700: #86671f;
+  --color-gold-600: #a8842f;
+  --color-gold-500: #c49e45;
+  --color-gold-400: #d8b65e;
+  --color-gold-300: #e6ce8e;
+  --color-gold-100: #f7efd7;
+
+  /* Pergamino — warm paper backgrounds */
+  --color-cream-50: #fbf7ef;
+  --color-cream-100: #f4ebdb;
+  --color-cream-200: #eadcc3;
+  --color-cream-300: #dcc9a8;
+
+  /* Text */
+  --color-ink: #3a4560;
+  --color-ink-muted: #5b6480;
+
+  /* Olivo — success; brick — errors */
+  --color-olive-700: #4f5a2e;
+  --color-olive-100: #eaeddc;
+  --color-error: #a3271c;
+
+  /* WhatsApp's dark teal (white text on it passes AA) */
+  --color-whatsapp: #075e54;
+
+  --shadow-card: 0 1px 2px rgb(19 33 63 / 0.06), 0 8px 24px -12px rgb(19 33 63 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(19 33 63 / 0.08), 0 18px 40px -16px rgb(19 33 63 / 0.28);
+
+  --breakpoint-xs: 23rem;
+}
+
+@theme inline {
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+  --font-sans:
+    var(--font-source-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream-50);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    color: var(--color-navy-900);
+    line-height: 1.15;
+    text-wrap: balance;
+    font-optical-sizing: auto;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-terracotta-200);
+    color: var(--color-navy-900);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-terracotta-600);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .theme-dark {
+    color: var(--color-navy-200);
+  }
+
+  .theme-dark h1,
+  .theme-dark h2,
+  .theme-dark h3,
+  .theme-dark h4 {
+    color: var(--color-cream-50);
+  }
+
+  .theme-dark :focus-visible {
+    outline-color: var(--color-gold-400);
+  }
+
+  .theme-dark ::selection {
+    background-color: var(--color-gold-400);
+    color: var(--color-navy-950);
+  }
+}
+
+@layer components {
+  /* Small label above headings, often a Spanish word or phrase. */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-terracotta-700);
+  }
+
+  .eyebrow em {
+    font-style: normal;
+  }
+
+  .theme-dark .eyebrow {
+    color: var(--color-gold-400);
+  }
+
+  /* A visible marker for text you still need to fill in, e.g. [CAMP DATES]. */
+  .placeholder-token {
+    display: inline;
+    padding: 0.05em 0.35em;
+    border: 1px dashed var(--color-terracotta-500);
+    border-radius: 0.3em;
+    background-color: var(--color-terracotta-100);
+    color: var(--color-terracotta-800);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 0.92em;
+    letter-spacing: 0.01em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .rich-strong {
+    font-weight: 600;
+    color: var(--color-navy-900);
+  }
+
+  .theme-dark .rich-strong {
+    color: var(--color-cream-50);
+  }
+
+  .theme-dark .placeholder-token {
+    border-color: var(--color-gold-400);
+    background-color: rgb(216 182 94 / 0.14);
+    color: var(--color-gold-300);
+  }
+
+  /* Enquiry form: the "Which board?" box appears only when "Other" is chosen (works without JavaScript). */
+  .curriculum-other {
+    display: none;
+  }
+
+  .curriculum-group:has(input[value="other"]:checked) .curriculum-other {
+    display: block;
+  }
+
+  /* Azulejo-inspired tile pattern for navy sections. */
+  .bg-azulejo {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 56px 56px;
+  }
+
+  /* The same pattern, barely visible, for light paper sections. */
+  .bg-azulejo-light {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%2313213F' stroke-opacity='.06' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 56px 56px;
+  }
+}
+
+/* Gentle reveal as sections scroll into view (only where the browser
+   supports scroll-driven animations and the visitor allows motion). */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0.2;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Keep the page still while the mobile menu is open. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .reveal {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,47 @@
+import type { Route } from "next";
+import { contact } from "@/content/site";
+import { ButtonAnchor, ButtonLink } from "@/components/ui/button-link";
+import { Container } from "@/components/ui/container";
+import { IconArrowRight, IconWhatsApp } from "@/components/ui/icons";
+import { Ornament } from "@/components/ui/ornament";
+import { RichText } from "@/components/ui/rich-text";
+
+type CtaBannerProps = {
+  id: string;
+  eyebrow: string;
+  title: string;
+  text: string;
+  primary: { label: string; href: Route };
+  whatsappLabel?: string;
+};
+
+/** A navy call-to-action band with an enquiry button and a WhatsApp option. */
+export function CtaBanner({ id, eyebrow, title, text, primary, whatsappLabel = "WhatsApp us" }: CtaBannerProps) {
+  return (
+    <section aria-labelledby={id} className="theme-dark bg-navy-900 bg-azulejo">
+      <Container className="py-16 text-center sm:py-20">
+        <p className="eyebrow">
+          <RichText text={eyebrow} />
+        </p>
+        <h2 id={id} className="mx-auto mt-3 max-w-3xl text-3xl font-semibold sm:text-4xl lg:text-5xl">
+          <RichText text={title} />
+        </h2>
+        <Ornament className="mt-6 justify-center" />
+        <p className="mx-auto mt-6 max-w-2xl text-lg">
+          <RichText text={text} />
+        </p>
+        <div className="mt-9 flex flex-col items-stretch justify-center gap-3 xs:flex-row xs:items-center">
+          <ButtonLink href={primary.href} variant="gold">
+            {primary.label}
+            <IconArrowRight className="size-5" />
+          </ButtonLink>
+          <ButtonAnchor href={contact.whatsapp.href} variant="outline-light" newTab>
+            <IconWhatsApp className="size-5" />
+            {whatsappLabel}
+            <span className="sr-only">(opens in a new tab)</span>
+          </ButtonAnchor>
+        </div>
+      </Container>
+    </section>
+  );
+}

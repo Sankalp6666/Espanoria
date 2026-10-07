@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug logs
+npm-debug.log*
+
+# local environment files (never commit secrets) — .env.example is committed
+.env*
+!.env.example
+
+# hosting
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

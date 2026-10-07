@@ -1,0 +1,61 @@
+import Link from "next/link";
+import type { Route } from "next";
+import type { ReactNode } from "react";
+import { Container } from "@/components/ui/container";
+import { Ornament } from "@/components/ui/ornament";
+import { RichText } from "@/components/ui/rich-text";
+
+type Crumb = { name: string; path: Route };
+
+type PageHeroProps = {
+  eyebrow: string;
+  title: string;
+  lead: string;
+  /** Breadcrumb trail, ending with the current page. */
+  breadcrumbs: readonly Crumb[];
+  children?: ReactNode;
+};
+
+/** The top band of every inner page. */
+export function PageHero({ eyebrow, title, lead, breadcrumbs, children }: PageHeroProps) {
+  const current = breadcrumbs.at(-1);
+
+  return (
+    <section aria-labelledby="page-title" className="bg-azulejo-light relative overflow-hidden border-b border-cream-200 bg-cream-100">
+      <Container className="py-14 sm:py-20">
+        <nav aria-label="Breadcrumb">
+          <ol className="flex flex-wrap items-center gap-2 text-sm text-ink-muted">
+            {breadcrumbs.map((crumb) => (
+              <li key={crumb.path} className="flex items-center gap-2">
+                {crumb === current ? (
+                  <span aria-current="page" className="font-semibold text-navy-900">
+                    {crumb.name}
+                  </span>
+                ) : (
+                  <>
+                    <Link href={crumb.path} className="underline decoration-gold-500/60 underline-offset-4 hover:text-terracotta-700">
+                      {crumb.name}
+                    </Link>
+                    <span aria-hidden="true">/</span>
+                  </>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        <p className="eyebrow mt-8">
+          <RichText text={eyebrow} />
+        </p>
+        <h1 id="page-title" className="mt-3 max-w-3xl text-4xl font-semibold sm:text-5xl lg:text-[3.6rem]">
+          <RichText text={title} />
+        </h1>
+        <Ornament className="mt-6" />
+        <p className="mt-6 max-w-2xl text-lg text-ink sm:text-xl">
+          <RichText text={lead} />
+        </p>
+        {children ? <div className="mt-8 flex flex-wrap gap-3">{children}</div> : null}
+      </Container>
+    </section>
+  );
+}
