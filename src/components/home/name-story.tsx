@@ -16,6 +16,7 @@ export function NameStory({ content, sourceLabels }: NameStoryProps) {
         <div
           aria-hidden="true"
           lang="es"
+          dir="ltr"
           className="reveal min-w-0 rounded-[2rem] border border-line bg-paper px-5 py-8 text-center shadow-card xs:px-8 sm:p-12"
         >
           <p className="font-serif text-[1.7rem] text-heading xs:text-3xl sm:text-4xl">Español</p>

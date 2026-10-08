@@ -272,17 +272,20 @@
     line-height: 1.8;
   }
 
-  /* Nastaliq (Urdu) is especially tall. */
-  html:lang(ur) body {
-    line-height: 2.2;
-  }
+}
 
-  html:lang(ur) h1,
-  html:lang(ur) h2,
-  html:lang(ur) h3,
-  html:lang(ur) h4 {
-    line-height: 1.9;
-  }
+/*
+ * Nastaliq (Urdu) letters are much taller than Latin ones, so Urdu text needs
+ * more line height than the text-size utilities give. Kept outside any layer
+ * so it wins over those utilities; Latin and Spanish text on Urdu pages
+ * (marked with their own lang) is not affected.
+ */
+:is(p, li, dd, dt, summary, label, legend, td, th, span, a, button):lang(ur) {
+  line-height: 2.1;
+}
+
+:is(h1, h2, h3, h4):lang(ur) {
+  line-height: 1.8;
 }
 
 @layer components {

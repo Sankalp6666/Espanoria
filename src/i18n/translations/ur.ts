@@ -151,7 +151,7 @@ const dictionary: Dictionary = {
   "Copy out verb tables":
     "فعل کی گردانیں نقل کرنا",
   "Understand the pattern (stem + ending), then use it with verbs you have never seen":
-    "پیٹرن (جڑ + اختتامیہ) کو سمجھنا، پھر اسے اُن فعلوں کے ساتھ استعمال کرنا جو پہلے کبھی نہیں دیکھے",
+    "پیٹرن (جڑ + لاحقہ) کو سمجھنا، پھر اسے اُن فعلوں کے ساتھ استعمال کرنا جو پہلے کبھی نہیں دیکھے",
   "Reread notes and highlight":
     "نوٹس دوبارہ پڑھنا اور ہائی لائٹ کرنا",
   "Recall from memory in quick, no-pressure quizzes, then check":
@@ -185,11 +185,11 @@ const dictionary: Dictionary = {
   "Spreading practice over days and weeks builds longer-lasting memory than squeezing the same practice into one sitting — one of the most consistently replicated findings in memory research.":
     "مشق کو دنوں اور ہفتوں پر پھیلانے سے، وہی مشق ایک ہی نشست میں ٹھونسنے کے مقابلے میں زیادہ دیرپا یادداشت بنتی ہے — یہ یادداشت پر تحقیق کے اُن نتائج میں سے ایک ہے جن کی سب سے زیادہ تسلسل سے بار بار تصدیق ہوئی ہے۔",
   "Retrieval practice":
-    "یاد سے دہرانے کی مشق",
+    "ذہن سے یاد کرنے کی مشق",
   "Remembering strengthens memory":
-    "یاد تازہ کرنے سے یادداشت مضبوط ہوتی ہے",
+    "ذہن پر زور دے کر یاد کرنے سے یادداشت مضبوط ہوتی ہے",
   "Pulling an answer out of memory strengthens it more than reading it again, especially for remembering days or weeks later. That is why our quizzes are practice, not exams.":
-    "کسی جواب کو یادداشت سے نکالنا اسے دوبارہ پڑھنے کے مقابلے میں زیادہ مضبوط کرتا ہے، خاص طور پر دنوں یا ہفتوں بعد یاد رکھنے کے لیے۔ اسی لیے ہمارے کوئز مشق ہیں، امتحان نہیں۔",
+    "دوبارہ پڑھنے کے مقابلے میں، کسی جواب کو ذہن پر زور دے کر یاد کرنا اسے یادداشت میں زیادہ مضبوط کرتا ہے، خاص طور پر دنوں یا ہفتوں بعد تک یاد رکھنے کے لیے۔ اسی لیے ہمارے کوئز مشق ہیں، امتحان نہیں۔",
   "Learning through meaning":
     "معنی کے ذریعے سیکھنا",
   "Understanding gives memory something to hold":
@@ -213,7 +213,7 @@ const dictionary: Dictionary = {
   "Mistakes are part of learning":
     "غلطیاں سیکھنے کا حصہ ہیں",
   "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
-    "ایسا فیڈبیک جو طلبہ کو خود اپنی غلطی درست کرنے کی طرف لے جائے، دیرپا اثر رکھتا ہے، اور گھبراہٹ کا تعلق کم کارکردگی سے ہے۔ اس لیے تصحیح واضح اور نرمی سے کی جاتی ہے، اور کسی کو اچانک سب کے سامنے جواب دینے پر مجبور نہیں کیا جاتا۔",
+    "ایسا فیڈبیک جو طلبہ کو خود اپنی غلطی درست کرنے کی طرف لے جائے، دیرپا اثر رکھتا ہے، اور گھبراہٹ کا تعلق کم کارکردگی سے ہے۔ اس لیے تصحیح مخصوص نکات پر اور نرمی سے کی جاتی ہے، اور کسی کو اچانک سب کے سامنے جواب دینے پر مجبور نہیں کیا جاتا۔",
   "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
     "تحقیق یہ بتاتی ہے کہ زیادہ تر سیکھنے والوں کے لیے عموماً کیا مددگار ہوتا ہے؛ یہ کسی ایک بچے کے لیے نتائج کی ضمانت نہیں دے سکتی، اور کوئی بھی دیانتدار ٹیچر اس کا وعدہ نہیں کرے گا۔ البتہ یہ ہمیں یہ ضرور بتاتی ہے کہ کون سی عادتیں سیکھنے کو دیرپا بناتی ہیں — اور ہم ہر سبق انہی کے گرد تیار کرتے ہیں۔",
   "_Así funciona_ · See it work":
@@ -243,7 +243,7 @@ const dictionary: Dictionary = {
   "Meaning":
     "معنی",
   "The same endings work for…":
-    "یہی اختتامیے اِن کے ساتھ بھی کام کرتے ہیں…",
+    "یہی لاحقے اِن فعلوں کے ساتھ بھی کام کرتے ہیں…",
   "_bailar_ (to dance)":
     "_bailar_ (ناچنا)",
   "_cantar_ (to sing)":
@@ -279,7 +279,7 @@ const dictionary: Dictionary = {
   "IB Diploma Programme":
     "IB Diploma Programme",
   "Spanish B and Spanish ab initio":
-    "Spanish B اور ہسپانوی ab initio",
+    "Spanish B اور Spanish ab initio",
   "Half the grade comes from understanding unseen audio and texts, and a quarter from an individual oral based on a stimulus students do not know in advance. The IB’s guide says the oral ‘must not be rehearsed’, and that pre-learned presentations which do not focus on the stimulus ‘will not score high marks’.":
     "گریڈ کا نصف حصہ اَن دیکھے آڈیو اور تحریروں کو سمجھنے سے آتا ہے، اور ایک چوتھائی ایک انفرادی زبانی امتحان سے، جو ایسے محرک مواد پر مبنی ہوتا ہے جو طلبہ کو پہلے سے معلوم نہیں ہوتا۔ IB کی گائیڈ کہتی ہے کہ زبانی امتحان کی ‘پہلے سے ریہرسل نہیں ہونی چاہیے’، اور یہ کہ پہلے سے یاد کی گئی پریزنٹیشنز جو محرک مواد پر توجہ نہیں دیتیں ‘زیادہ نمبر حاصل نہیں کریں گی’۔",
   "IB Middle Years Programme":
@@ -293,7 +293,7 @@ const dictionary: Dictionary = {
   "IGCSE Spanish (0530)":
     "IGCSE ہسپانوی (0530)",
   "Four papers, worth 25% each. In the speaking test, role-play cards are seen only minutes beforehand and conversation topics are allocated at random.":
-    "چار پرچے، ہر ایک کا وزن 25%۔ اسپیکنگ ٹیسٹ میں رول پلے کارڈز صرف چند منٹ پہلے دکھائے جاتے ہیں اور گفتگو کے موضوعات بے ترتیب (رینڈم) طور پر دیے جاتے ہیں۔",
+    "چار پرچے، ہر ایک کا وزن 25%۔ اسپیکنگ ٹیسٹ میں رول پلے کارڈز صرف چند منٹ پہلے دکھائے جاتے ہیں اور گفتگو کے موضوعات اتفاقی (رینڈم) طور پر طے کیے جاتے ہیں۔",
   "OxfordAQA":
     "OxfordAQA",
   "International GCSE Spanish (9269)":
@@ -325,7 +325,7 @@ const dictionary: Dictionary = {
   "India’s National Education Policy 2020 names Spanish among the foreign languages to be offered at secondary level, so students can learn about the cultures of the world.":
     "ہندوستان کی قومی تعلیمی پالیسی 2020 میں ہسپانوی کو اُن غیر ملکی زبانوں میں شامل کیا گیا ہے جو سیکنڈری سطح پر پیش کی جانی ہیں، تاکہ طلبہ دنیا کی ثقافتوں کے بارے میں جان سکیں۔",
   "A head start for multilingual children":
-    "کثیر لسانی بچوں کے لیے ایک قدم آگے سے آغاز",
+    "کثیر لسانی بچوں کے لیے ابتدائی سبقت",
   "Your child already uses more than one language every day. Research reviews find that people who know several languages tend to pick up new ones more readily.":
     "آپ کا بچہ پہلے ہی روزانہ ایک سے زیادہ زبانیں استعمال کرتا ہے۔ تحقیقی جائزوں سے معلوم ہوتا ہے کہ کئی زبانیں جاننے والے لوگ عموماً نئی زبانیں زیادہ آسانی سے سیکھ لیتے ہیں۔",
   "A sharper sense of how language works":
@@ -359,7 +359,7 @@ const dictionary: Dictionary = {
   "One of the world’s top three mother tongues":
     "دنیا کی تین سب سے بڑی مادری زبانوں میں سے ایک",
   "By the Instituto Cervantes count, only Mandarin and Hindi have more native speakers. If your child speaks Hindi, they already know one global giant — Spanish adds another.":
-    "Instituto Cervantes کے شمار کے مطابق، صرف مینڈرن اور ہندی کو مادری زبان کے طور پر بولنے والوں کی تعداد اس سے زیادہ ہے۔ اگر آپ کا بچہ ہندی بولتا ہے تو وہ پہلے ہی ایک عالمی سطح کی بڑی زبان جانتا ہے — ہسپانوی ایک اور کا اضافہ کرتی ہے۔",
+    "Instituto Cervantes کے شمار کے مطابق، صرف مینڈرن اور ہندی ہی ایسی زبانیں ہیں جنہیں مادری زبان کے طور پر بولنے والے ہسپانوی سے زیادہ ہیں۔ اگر آپ کا بچہ ہندی بولتا ہے تو وہ پہلے ہی ایک عالمی سطح کی بڑی زبان جانتا ہے — ہسپانوی ایک اور کا اضافہ کرتی ہے۔",
   "Among the most approachable languages for English speakers":
     "انگریزی بولنے والوں کے لیے سب سے زیادہ قابلِ رسائی زبانوں میں سے ایک",
   "The US Foreign Service Institute places Spanish in its first category, the languages closest to English, alongside French, Italian and Portuguese.":
@@ -375,17 +375,17 @@ const dictionary: Dictionary = {
   "Many words your child can already guess":
     "بہت سے الفاظ جن کا آپ کا بچہ پہلے ہی اندازہ لگا سکتا ہے",
   "English and Spanish share a large Latin-based vocabulary, and many look-alike words follow regular patterns: information becomes _información_, university becomes _universidad_. A study of common and academic English word lists found a substantial number of these cognates.":
-    "انگریزی اور ہسپانوی میں لاطینی بنیاد والے الفاظ کا ایک بڑا مشترکہ ذخیرہ ہے، اور ملتے جلتے بہت سے الفاظ باقاعدہ پیٹرن پر چلتے ہیں: information سے _información_ بنتا ہے، اور university سے _universidad_۔ انگریزی کے عام اور تعلیمی الفاظ کی فہرستوں پر کی گئی ایک تحقیق میں ایسے ہم ماخذ الفاظ کی خاصی بڑی تعداد ملی۔",
+    "انگریزی اور ہسپانوی میں لاطینی بنیاد والے الفاظ کا ایک بڑا مشترکہ ذخیرہ ہے، اور ملتے جلتے بہت سے الفاظ باقاعدہ پیٹرن پر چلتے ہیں: information سے _información_ بنتا ہے، اور university سے _universidad_۔ انگریزی کے عام اور تعلیمی الفاظ کی فہرستوں پر کی گئی ایک تحقیق میں ایسے ہم ماخذ الفاظ کی خاصی تعداد ملی۔",
   "Strong ties with India":
     "ہندوستان کے ساتھ مضبوط رشتے",
   "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
     "2026 ثقافت، سیاحت اور AI کے لیے ہندوستان–اسپین دوہرا سال ہے، جو دونوں ملکوں کے سفارتی تعلقات کے 70 سال کی یادگار ہے، اور 2024 میں ہندوستان–اسپین تجارت 11 بلین امریکی ڈالر سے تجاوز کر گئی۔",
   "And the culture: Gabriela Mistral, Pablo Neruda and Gabriel García Márquez in the original; flamenco, tango and _Día de Muertos_, all recognised by UNESCO as living heritage of humanity. Spanish skills can also be certified internationally through the Instituto Cervantes DELE diplomas, which never expire.":
-    "اور ثقافت: اصل زبان میں Gabriela Mistral، Pablo Neruda اور Gabriel García Márquez؛ flamenco، tango اور _Día de Muertos_، جنہیں UNESCO نے انسانیت کے زندہ ورثے کے طور پر تسلیم کیا ہے۔ ہسپانوی مہارتوں کی بین الاقوامی سند Instituto Cervantes کے DELE ڈپلوموں کے ذریعے بھی حاصل کی جا سکتی ہے، جن کی میعاد کبھی ختم نہیں ہوتی۔",
+    "اور ثقافت: اصل زبان میں Gabriela Mistral، Pablo Neruda اور Gabriel García Márquez؛ flamenco، tango اور _Día de Muertos_ — ان سب کو UNESCO نے انسانیت کے زندہ ورثے کے طور پر تسلیم کیا ہے۔ ہسپانوی مہارتوں کی بین الاقوامی سند Instituto Cervantes کے DELE ڈپلوموں کے ذریعے بھی حاصل کی جا سکتی ہے، جن کی میعاد کبھی ختم نہیں ہوتی۔",
   "Choose how your child learns":
     "منتخب کریں کہ آپ کا بچہ کیسے سیکھے",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
-    "خوشگوار پیش قدمی کے لیے چھٹیوں کے کیمپ، اور پورے سال مسلسل ترقی کے لیے لائیو آن لائن کلاسز۔",
+    "خوشگوار انداز میں ایک قدم آگے بڑھنے کے لیے چھٹیوں کے کیمپ، اور پورے سال مسلسل ترقی کے لیے لائیو آن لائن کلاسز۔",
   "Meet your teacher":
     "اپنی ٹیچر سے ملیے",
   "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
@@ -409,9 +409,9 @@ const dictionary: Dictionary = {
   "My child gets nervous about speaking. Will that be a problem?":
     "میرا بچہ بولنے سے گھبراتا ہے۔ کیا یہ کوئی مسئلہ ہوگا؟",
   "Not at all. Speaking nerves are common and well documented in language learners (Horwitz et al., 1986). Students practise in pairs and small groups first, mistakes are treated as part of learning, and speaking builds up step by step.":
-    "بالکل نہیں۔ زبان سیکھنے والوں میں بولنے کی گھبراہٹ عام ہے اور اس پر اچھی طرح تحقیق ہو چکی ہے (Horwitz et al., 1986)۔ طلبہ پہلے جوڑیوں اور چھوٹے گروپوں میں مشق کرتے ہیں، غلطیوں کو سیکھنے کا حصہ سمجھا جاتا ہے، اور بولنے کی صلاحیت قدم بہ قدم بڑھتی ہے۔",
+    "بالکل نہیں۔ زبان سیکھنے والوں میں بولنے کی گھبراہٹ عام ہے اور اس پر اچھی طرح تحقیق ہو چکی ہے (Horwitz et al., 1986)۔ طلبہ پہلے جوڑیوں اور چھوٹے گروپوں میں مشق کرتے ہیں، غلطیوں کو سیکھنے کا حصہ سمجھا جاتا ہے، اور بولنے کی مشق قدم بہ قدم بڑھائی جاتی ہے۔",
   "Is online learning worth the screen time?":
-    "کیا آن لائن پڑھائی اسکرین ٹائم کے لائق ہے؟",
+    "کیا آن لائن پڑھائی پر اسکرین ٹائم لگانا فائدہ مند ہے؟",
   "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last {onlineClasses.sessionLength}, with short practice tasks to do away from the screen.":
     "ہماری آن لائن کلاسز لائیو اور انٹرایکٹو ہیں: طلبہ خاموشی سے صرف دیکھنے کے بجائے بولتے ہیں، جواب دیتے ہیں اور دوسروں کے ساتھ مل کر کام کرتے ہیں۔ ہر سیشن {onlineClasses.sessionLength} کا ہوتا ہے، اور اسکرین سے ہٹ کر کرنے کے لیے مختصر مشقی کام دیے جاتے ہیں۔",
   "Is my child too young — or too old — to start?":
@@ -429,7 +429,7 @@ const dictionary: Dictionary = {
   "Let’s find the right start for your child":
     "آئیے، آپ کے بچے کے لیے صحیح آغاز تلاش کریں",
   "Tell us a little about your child and we will suggest the right camp or class. No pressure, no obligation — just a friendly conversation about Spanish.":
-    "ہمیں اپنے بچے کے بارے میں تھوڑا سا بتائیں، اور ہم صحیح کیمپ یا کلاس تجویز کریں گے۔ نہ کوئی دباؤ، نہ کوئی پابندی — بس ہسپانوی کے بارے میں ایک دوستانہ گفتگو۔",
+    "ہمیں اپنے بچے کے بارے میں تھوڑا سا بتائیں، اور ہم صحیح کیمپ یا کلاس تجویز کریں گے۔ نہ کوئی دباؤ، نہ کوئی مجبوری — بس ہسپانوی کے بارے میں ایک دوستانہ گفتگو۔",
   "Send an enquiry":
     "انکوائری بھیجیں",
   "Spanish Summer Camp for School Students":
@@ -443,7 +443,7 @@ const dictionary: Dictionary = {
   "A summer camp that builds real Spanish":
     "ایک سمر کیمپ جو حقیقی ہسپانوی سکھاتا ہے",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "ہمارا ہسپانوی سمر کیمپ لمبی چھٹیوں کو ایک خوشگوار پیش قدمی میں بدل دیتا ہے۔ طلبہ کھیل، گفتگو اور تخلیقی پروجیکٹس کے ذریعے سیکھتے ہیں، اور ہر سرگرمی اس بات کو سامنے رکھ کر بنائی گئی ہے کہ یادداشت کیسے کام کرتی ہے: جو کچھ وہ سیکھتے ہیں اسے روز بہ روز دہرایا اور آگے بڑھایا جاتا ہے، تاکہ اس کے کیمپ کے بعد بھی دیر تک قائم رہنے کا بہترین امکان ہو۔",
+    "ہمارا ہسپانوی سمر کیمپ لمبی چھٹیوں کو خوشی خوشی ایک قدم آگے بڑھنے کا موقع بنا دیتا ہے۔ طلبہ کھیل، گفتگو اور تخلیقی پروجیکٹس کے ذریعے سیکھتے ہیں، اور ہر سرگرمی اس بات کو سامنے رکھ کر بنائی گئی ہے کہ یادداشت کیسے کام کرتی ہے: جو کچھ وہ سیکھتے ہیں اسے روز بہ روز دہرایا اور آگے بڑھایا جاتا ہے، تاکہ اس بات کا بہترین امکان رہے کہ وہ کیمپ کے بعد بھی دیر تک یاد رہے۔",
   "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
     "بالکل ابتدائی طلبہ اور وہ طلبہ جو اسکول میں پہلے سے ہسپانوی پڑھ رہے ہیں، دونوں کا خیر مقدم ہے۔ گروپس اس طرح بنائے جاتے ہیں کہ ہر کوئی اعتماد کے ساتھ حصہ لے سکے: [GROUPING DETAILS]۔",
   "Ages":
@@ -561,11 +561,11 @@ const dictionary: Dictionary = {
   "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
     "گروپ کا سائز: {summerCamp.groupSize}۔ چھوٹے گروپس کا مطلب ہے کہ ہر بچے کو بولنے کے بھرپور مواقع ملتے ہیں۔",
   "How do I register?":
-    "رجسٹریشن کیسے کروں؟",
+    "رجسٹریشن کیسے کرواؤں؟",
   "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.":
     "فارم کے ذریعے ہمیں انکوائری بھیجیں، یا WhatsApp پر پیغام بھیجیں۔ ہم دستیابی کی تصدیق کریں گے اور اگلے مراحل بتائیں گے۔",
   "What if my child misses a day?":
-    "اگر میرا بچہ کسی دن نہ آ سکے تو؟",
+    "اگر میرے بچے کا کوئی دن چھوٹ جائے تو؟",
   "What is the cancellation and refund policy?":
     "منسوخی اور رقم کی واپسی کی پالیسی کیا ہے؟",
   "Save a place at the Summer Camp":
@@ -583,7 +583,7 @@ const dictionary: Dictionary = {
   "Spend the winter break with Spanish: festive traditions, stories, songs and games, with real learning built into every day. _¡Felices fiestas!_":
     "سردیوں کی چھٹیاں ہسپانوی کے ساتھ گزاریں: تہواروں کی روایات، کہانیاں، گانے اور کھیل، اور ہر دن کے منصوبے میں حقیقی سیکھنے کا عمل شامل۔ _¡Felices fiestas!_",
   "A festive way to keep Spanish alive":
-    "ہسپانوی کو زندہ رکھنے کا ایک تہواری انداز",
+    "تہواروں کے رنگ میں ہسپانوی کو زندہ رکھنے کا ایک انداز",
   "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
     "سردیوں کی چھٹیاں یہ جاننے کا بہترین موقع ہیں کہ ہسپانوی بولنے والی دنیا کیسے جشن مناتی ہے۔ ہمارا ونٹر کیمپ کہانیوں، گانوں، کھیلوں اور تخلیقی پروجیکٹس کے ذریعے _Navidad_، _Nochevieja_ اور _el Día de Reyes_ کی روایات سے متعارف کراتا ہے۔",
   "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
@@ -713,7 +713,7 @@ const dictionary: Dictionary = {
   "Unseen listening and reading, writing for different text types and audiences, and practice for the individual oral.":
     "اَن دیکھے مواد پر سننا اور پڑھنا، مختلف اقسام کی تحریروں اور مختلف قارئین کے لیے لکھنا، اور انفرادی زبانی امتحان کی مشق۔",
   "DP Spanish ab initio":
-    "DP ہسپانوی ab initio",
+    "DP Spanish ab initio",
   "Strong foundations from the very first lesson for students new to Spanish.":
     "ہسپانوی میں نئے طلبہ کے لیے بالکل پہلے سبق سے مضبوط بنیاد۔",
   "All four papers: listening, reading, speaking (role plays and conversation) and writing.":
@@ -811,7 +811,7 @@ const dictionary: Dictionary = {
   "IB Middle Years Programme (Language acquisition)":
     "IB Middle Years Programme (زبان کا حصول)",
   "IB Diploma Programme (Spanish B and Spanish ab initio)":
-    "IB Diploma Programme (Spanish B اور ہسپانوی ab initio)",
+    "IB Diploma Programme (Spanish B اور Spanish ab initio)",
   "Cambridge IGCSE Spanish":
     "Cambridge IGCSE ہسپانوی",
   "OxfordAQA International GCSE Spanish":
@@ -824,8 +824,6 @@ const dictionary: Dictionary = {
     "ہسپانوی پڑھانے کا {teacher.yearsOfExperience} سال کا تجربہ",
   "What ESPAÑORIA means":
     "ESPAÑORIA کا مطلب کیا ہے",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.":
-    "ESPAÑORIA دو ہسپانوی الفاظ کا ملاپ ہے: _español_ یعنی ہسپانوی زبان، اور _memoria_ یعنی یادداشت۔ ہماری ٹیگ لائن، _Español that stays in your memoria_، وہ معیار ہے جس پر میں ہر سبق کو پرکھتی ہوں۔",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "بہت سی ہسپانوی صرف ایک ٹیسٹ کے لیے سیکھی جاتی ہے اور جلد ہی بھلا دی جاتی ہے۔ میں چاہتی ہوں کہ طلبہ سمجھیں کہ زبان کیسے کام کرتی ہے، تاکہ وہ جو کچھ سیکھیں اسے تھامنے کے لیے کوئی سہارا ہو، اور وہ امتحان کے بہت بعد تک اسے استعمال کرتے رہیں۔",
   "How I teach":
@@ -873,7 +871,7 @@ const dictionary: Dictionary = {
   "Tell me a little about your child and what you are looking for. I will reply with honest advice on the best place to start.":
     "مجھے اپنے بچے کے بارے میں اور آپ کیا چاہتے ہیں، اس کے بارے میں تھوڑا سا بتائیں۔ میں جواب میں آپ کو دیانتدارانہ مشورہ دوں گی کہ شروعات کہاں سے کرنا بہتر ہوگا۔",
   "Contact Us — Spanish Classes & Camps Enquiry":
-    "ہم سے رابطہ کریں — ہسپانوی کلاسز اور کیمپس کے بارے میں انکوائری",
+    "ہم سے رابطہ کریں — ہسپانوی کلاسز اور کیمپ کے بارے میں انکوائری",
   "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning, or send the enquiry form.":
     "ہسپانوی سمر کیمپ، ونٹر کیمپ اور لائیو آن لائن ہسپانوی کلاسز کے بارے میں انکوائری کریں۔ Espanoria Learning کو ای میل، کال یا WhatsApp کریں، یا انکوائری فارم بھیجیں۔",
   "Let's talk Spanish":
@@ -901,7 +899,7 @@ const dictionary: Dictionary = {
   "We reply by email or phone to understand your child's level, curriculum and goals.":
     "ہم ای میل یا فون کے ذریعے جواب دیتے ہیں تاکہ آپ کے بچے کی سطح، نصاب اور اہداف کو سمجھ سکیں۔",
   "We suggest the camp or class that fits best. There is no obligation.":
-    "ہم وہ کیمپ یا کلاس تجویز کرتے ہیں جو سب سے زیادہ موزوں ہو۔ آپ پر کوئی پابندی نہیں ہے۔",
+    "ہم وہ کیمپ یا کلاس تجویز کرتے ہیں جو سب سے زیادہ موزوں ہو۔ اسے لینا آپ کے لیے لازمی نہیں۔",
   "All fields are required unless marked optional.":
     "جب تک ‘اختیاری’ نہ لکھا ہو، تمام خانے بھرنا ضروری ہے۔",
   "(optional)":
@@ -923,7 +921,7 @@ const dictionary: Dictionary = {
   "e.g. CBSE, IB PYP, state board":
     "مثلاً CBSE، IB PYP، اسٹیٹ بورڈ",
   "Interested in":
-    "دلچسپی",
+    "کس میں دلچسپی ہے",
   "(choose one or more)":
     "(ایک یا زیادہ منتخب کریں)",
   "Message":
@@ -931,7 +929,7 @@ const dictionary: Dictionary = {
   "Tell us about the student, their level of Spanish and what you are looking for.":
     "ہمیں طالب علم کے بارے میں، ہسپانوی میں اس کی سطح اور آپ کیا چاہتے ہیں، اس کے بارے میں بتائیں۔",
   "I am a parent or guardian (or a student aged 18 or over), and I agree that Espanoria Learning may use these details to reply to this enquiry, as described in the {link}.":
-    "میں والد/والدہ یا سرپرست ہوں (یا 18 سال یا اس سے زیادہ عمر کا طالب علم ہوں)، اور میں اس بات سے متفق ہوں کہ Espanoria Learning ان تفصیلات کو اس انکوائری کا جواب دینے کے لیے استعمال کر سکتا ہے، جیسا کہ {link} میں بیان کیا گیا ہے۔",
+    "میں والد/والدہ یا سرپرست ہوں (یا 18 سال یا اس سے زیادہ عمر کا طالب علم ہوں)، اور میں اس بات سے متفق ہوں کہ Espanoria Learning ان تفصیلات کو اس انکوائری کا جواب دینے کے لیے استعمال کر سکتا ہے، جیسا کہ {link} بیان کرتا ہے۔",
   "privacy notice":
     "رازداری کا نوٹس",
   "Leave this field empty":
@@ -987,7 +985,7 @@ const dictionary: Dictionary = {
   "Please keep the name under 80 characters.":
     "براہِ کرم نام 80 حروف سے کم رکھیں۔",
   "Please use letters only for the name (no numbers or links).":
-    "براہِ کرم نام کے لیے صرف حروف استعمال کریں (نمبر یا لنک نہیں)۔",
+    "براہِ کرم نام کے لیے صرف حروف استعمال کریں (نمبر یا لنک کے بغیر)۔",
   "Please enter a valid email address, e.g. name@example.com.":
     "براہِ کرم درست ای میل پتہ درج کریں، مثلاً name@example.com",
   "Please check the email address.":
@@ -1033,7 +1031,7 @@ const dictionary: Dictionary = {
   "Privacy notice":
     "رازداری کا نوٹس",
   "We collect as little information as possible, and use it only to reply to you and to provide the classes or camps you ask about.":
-    "ہم کم سے کم معلومات جمع کرتے ہیں، اور انہیں صرف آپ کو جواب دینے اور آپ کی پوچھی گئی کلاسز یا کیمپس فراہم کرنے کے لیے استعمال کرتے ہیں۔",
+    "ہم کم سے کم معلومات جمع کرتے ہیں، اور انہیں صرف آپ کو جواب دینے اور آپ کی پوچھی گئی کلاسز یا کیمپ فراہم کرنے کے لیے استعمال کرتے ہیں۔",
   "Last updated: {date}":
     "آخری بار اپ ڈیٹ: {date}",
   "Questions about your data? Email {email} or call {phone}.":
@@ -1057,7 +1055,7 @@ const dictionary: Dictionary = {
   "Children":
     "بچے",
   "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":
-    "ہماری کلاسز اور کیمپس اسکول کے طلبہ کے لیے ہیں، اس لیے 18 سال سے کم عمر کسی بھی فرد کے لیے ہم والدین یا سرپرست سے انکوائری بھیجنے کو کہتے ہیں۔",
+    "ہماری کلاسز اور کیمپ اسکول کے طلبہ کے لیے ہیں، اس لیے 18 سال سے کم عمر کسی بھی فرد کے لیے ہم والدین یا سرپرست سے انکوائری بھیجنے کو کہتے ہیں۔",
   "How long we keep it":
     "ہم انہیں کب تک رکھتے ہیں",
   "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.":
@@ -1085,7 +1083,7 @@ const dictionary: Dictionary = {
   "Visit {name}":
     "{name} پر جائیں",
   "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
-    "گرمیوں میں ایک خوشگوار پیش قدمی: کھیل، گانے، کہانیاں اور ثقافت، اور ہر دن کے منصوبے میں حقیقی پیش رفت شامل۔",
+    "گرمیوں میں خوشی خوشی ایک قدم آگے: کھیل، گانے، کہانیاں اور ثقافت، اور ہر دن کے منصوبے میں حقیقی پیش رفت شامل۔",
   "Ages {summerCamp.ages} · {summerCamp.dates}":
     "عمر {summerCamp.ages} · {summerCamp.dates}",
   "Explore the Summer Camp":

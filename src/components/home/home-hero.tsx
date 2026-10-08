@@ -63,12 +63,12 @@ export function HomeHero({ hero, tagline, logoAlt, enquireHref }: HomeHeroProps)
             <div className="w-[68%] max-w-[15rem]">
               <Logo size={240} fluid priority alt={logoAlt} className="drop-shadow-[0_10px_24px_rgb(0_0_0/0.35)]" />
             </div>
-            <p lang="es" className="mt-6 font-serif text-xl text-cream-50 sm:text-2xl">
+            <p lang="es" dir="ltr" className="mt-6 font-serif text-xl text-cream-50 sm:text-2xl">
               Español
               <span className="mx-2 text-gold-400">+</span>
               Memoria
             </p>
-            <p lang="es" className="mt-1 font-serif text-lg tracking-[0.18em] text-gold-400 uppercase">
+            <p lang="es" dir="ltr" className="mt-1 font-serif text-lg tracking-[0.18em] text-gold-400 uppercase">
               = {brand.shortName}
             </p>
           </div>

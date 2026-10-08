@@ -108,7 +108,12 @@ export async function sendEnquiryEmail(enquiry: Enquiry, locale: Locale): Promis
     ["School curriculum", curriculum],
     ["Interested in", interests],
     ["Message", enquiry.message || "(no message)"],
-    ["Website language", `${language.englishName} (${language.nativeName})`],
+    [
+      "Website language",
+      language.nativeName === language.englishName
+        ? language.englishName
+        : `${language.englishName} (${language.nativeName})`,
+    ],
     ["Received", `${receivedAt} (India time)`],
   ];
 

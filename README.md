@@ -6,6 +6,8 @@ The website for Espanoria Learning: Spanish summer camps, winter camps and live 
 
 - **Framework:** Next.js 16 (App Router) with React 19, TypeScript (strict), Tailwind CSS 4
 - **Pages:** Home, Summer Camp, Winter Camp, Online Classes, About, Contact, Privacy, custom 404
+- **13 languages:** English (the original) plus Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese and Urdu (right-to-left), each at its own address (`/hi`, `/ta/about`, …) with a language menu on every page — see §3
+- **Light and dark mode:** follows the visitor's device setting, with a switch in the header; no flash of the wrong colours on load
 - **Enquiries:** form validated in the browser and on the server (zod), sent by email through a Next.js Server Action (SMTP via Nodemailer)
 - **SEO:** per-page metadata and keywords, canonical URLs, Open Graph/Twitter cards with generated share images, JSON-LD structured data, `sitemap.xml`, `robots.txt`, web manifest, favicons — all driven by two environment variables
 - **No JavaScript source files:** every source and config file is `.ts`/`.tsx`. Tailwind runs through its Turbopack loader configured in `next.config.ts`, so no PostCSS config file is needed, and ESLint uses `eslint.config.ts`.
@@ -30,8 +32,9 @@ Other commands:
 | `npm start` | Runs the production build (run `npm run build` first) |
 | `npm run lint` | ESLint (Next.js core-web-vitals + TypeScript rules) |
 | `npm run typecheck` | Generates route types and runs `tsc --noEmit` |
+| `npm run translations:check` | Lists sentences that are missing or out of date in each language, and fails if a translation damaged a placeholder or Spanish word (§3) |
 
-The enquiry form needs the `SMTP_*` variables (see §5) to actually send email. Without them the form still validates, and shows visitors a friendly message with your email and WhatsApp instead.
+The enquiry form needs the `SMTP_*` variables (see §6) to actually send email. Without them the form still validates, and shows visitors a friendly message with your email and WhatsApp instead.
 
 ---
 
@@ -41,15 +44,17 @@ All text lives in **`src/content/`** — you never need to touch the components 
 
 | File | What it controls |
 | --- | --- |
-| `site.ts` | Brand name, tagline, contact details, navigation, logo and photo |
+| `facts.ts` | **Dates, fees, timings, ages, group sizes, years of experience, qualifications** — filled in once for every language (§4) |
+| `site.ts` | Brand name, logo and photo, tagline, contact details, navigation |
+| `ui.ts` | Small interface wording: menu labels, buttons, footer, screen-reader text, 404 page |
 | `home.ts` | Every section of the home page |
 | `summer-camp.ts`, `winter-camp.ts` | The two camp pages (they share one layout) |
 | `online-classes.ts` | Online Classes page |
 | `about.ts` | About page (your story) |
-| `contact.ts` | Contact page wording |
+| `contact.ts` | Contact page wording and everything the enquiry form says (labels, options, error messages) |
 | `privacy.ts` | Privacy notice |
 | `programmes.ts` | The three programme cards used across the site |
-| `coming-soon.ts` | Books, YouTube and Instagram (see §8) |
+| `coming-soon.ts` | Books, YouTube and Instagram (see §10) |
 | `references.ts` | Research sources cited on the home page |
 
 **Writing conventions inside any text:**
@@ -60,23 +65,65 @@ All text lives in **`src/content/`** — you never need to touch the components 
 | `_¡Hola!_` | Spanish in italics, read aloud in Spanish by screen readers |
 | `**important**` | Bold |
 | `~तुम~` | Hindi, read aloud in Hindi by screen readers |
+| `{summerCamp.fees}` | A detail from `facts.ts`, filled in automatically |
+| `{count}`, `{link}`, `{year}` | Filled in by the website itself — leave these as they are |
 
-Enquiry-form options (grades, curricula, programmes) are in `src/lib/enquiry-schema.ts`.
+The form's rules (which grades, curricula and programmes exist) are in `src/lib/enquiry-schema.ts`; their wording is in `contact.ts`.
 
 ---
 
-## 3. Placeholders to fill in
+## 3. Languages
+
+The site is published in 13 languages. English pages keep their usual addresses (`/about`); each other language has a prefix:
+
+| Language | Address | | Language | Address |
+| --- | --- | --- | --- | --- |
+| Hindi (हिन्दी) | `/hi` | | Kannada (ಕನ್ನಡ) | `/kn` |
+| Bengali (বাংলা) | `/bn` | | Malayalam (മലയാളം) | `/ml` |
+| Marathi (मराठी) | `/mr` | | Punjabi (ਪੰਜਾਬੀ) | `/pa` |
+| Telugu (తెలుగు) | `/te` | | Odia (ଓଡ଼ିଆ) | `/or` |
+| Tamil (தமிழ்) | `/ta` | | Assamese (অসমীয়া) | `/as` |
+| Gujarati (ગુજરાતી) | `/gu` | | Urdu (اردو, right-to-left) | `/ur` |
+
+**How it works.** The English wording in `src/content/` is the original. Each language has one file in `src/i18n/translations/` (e.g. `hi.ts`) that maps every English sentence to its translation. Spanish words (`_…_`), placeholders (`[…]`), details from `facts.ts` (`{…}`), brand, exam-board and curriculum names stay exactly as they are in every language, as do the research citations. Each translated page shows a short note that it is a translation, with a link to the English page, and says which language lessons are taught in (`facts.ts` → `teacher.teachingLanguages`).
+
+**When you change English wording**, that sentence shows in English on the other language pages until its translation is updated — nothing breaks. Run `npm run translations:check` to see which sentences need a new translation in each language, then add them to each language file (keep the English sentence as the key, exactly as written).
+
+**Please have the translations checked by native speakers** before you rely on them, especially the privacy notice. They were machine-translated and reviewed against the English with strict rules (no added or stronger claims, all hedges kept, numbers unchanged), but a fluent human reader will always catch things a machine misses.
+
+To add another language: add its code to `src/i18n/locales.ts`, a translation file in `src/i18n/translations/`, its loader in `src/i18n/content.ts` and the checker in `scripts/check-translations.ts`, and (for a new script) a font in `src/lib/fonts.ts`.
+
+**Share images** (the picture shown when a page is shared on WhatsApp or LinkedIn) are always in English: the image generator cannot draw Indian scripts correctly.
+
+---
+
+## 4. Placeholders to fill in
 
 Every placeholder is highlighted on the page in a dashed terracotta box until you replace it.
 
-**About you** (`src/content/about.ts`, `src/content/home.ts`)
-- `[YEARS OF EXPERIENCE]` — years teaching Spanish (home page teaser + About page)
-- `[QUALIFICATIONS]` — your degrees/certifications (home page teaser + About page)
+### Filled in once, for every language — `src/content/facts.ts`
+
+These details appear in several places and in all 13 languages. Replace the bracketed text with the real value and every page in every language updates. Write values that read well in any language (e.g. `8–14`, `1–12 June 2027`, `₹12,000`, `9:30 am – 12:30 pm`).
+
+| In `facts.ts` | What to write |
+| --- | --- |
+| `teacher.yearsOfExperience` | Years teaching Spanish, e.g. `12` |
+| `teacher.qualifications` | Your degrees and certifications |
+| `teacher.teachingLanguages` | The languages lessons are taught in, e.g. `Spanish and English` (shown on translated pages) |
+| `summerCamp.ages`, `.dates`, `.duration`, `.dailyTimings`, `.location`, `.groupSize`, `.fees` | Summer Camp details (`ages` as a range, e.g. `8–14`) |
+| `winterCamp.…` | The same for the Winter Camp |
+| `onlineClasses.classTimings`, `.sessionLength`, `.platform`, `.groupSize`, `.groupFees`, `.oneToOneFees` | Online class details |
+| `privacy.retentionPeriod` | How long you keep enquiry emails, e.g. `12 months` |
+
+If a value contains English words (e.g. `10 days`), you can add its translation to each language file like any other sentence; otherwise it shows as written.
+
+### Written in the wording files (translate them too once written)
+
+**About you** (`about.ts`)
 - `[YOUR STORY — …]` and `[WHY YOU STARTED ESPANORIA — …]` — your own words for the About page
-- `[YOUR PHOTO]` — add your photo (see §4)
+- `[YOUR PHOTO]` — add your photo (see §5)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
-- `[AGE GROUP]`, `[CAMP DATES]`, `[DURATION]`, `[DAILY TIMINGS]`, `[LOCATION / MODE]`, `[BATCH SIZE]`, `[FEES]`
 - `[WHAT THE FEE INCLUDES]`, `[GROUPING DETAILS]` (how students are grouped, e.g. by age and level)
 - `[TIME]` — the times in the sample day schedule
 - `[MISSED DAY POLICY]`, `[REFUND POLICY]`
@@ -84,50 +131,35 @@ Every placeholder is highlighted on the page in a dashed terracotta box until yo
 
 **Online Classes** (`online-classes.ts`)
 - `[CONFIRM LEVELS OFFERED]` — check the A1–B2 level cards and remove this note
-- `[GROUP SIZE]`, `[1-ON-1 DETAILS]`, `[CLASS TIMINGS]`, `[SESSION LENGTH]`, `[PLATFORM]`
-- `[GROUP CLASS FEES]`, `[1-ON-1 FEES]`, `[TRIAL CLASS POLICY]`
-- `[NEXT STEPS]`, `[MISSED CLASS POLICY]`, `[PROGRESS UPDATES]`, `[REFUND POLICY]`
-
-**Home page** (`home.ts`, `programmes.ts`)
-- `[GROUP SIZE]` and `[SESSION LENGTH]` in "Questions parents ask"
-- `[AGE GROUP]`, `[CAMP DATES]`, `[CLASS TIMINGS]` on the programme cards
-
-**Privacy** (`privacy.ts`)
-- `[RETENTION PERIOD]` — how long you keep enquiry emails (e.g. "12 months")
+- `[1-ON-1 DETAILS]`, `[TRIAL CLASS POLICY]`, `[NEXT STEPS]`, `[MISSED CLASS POLICY]`, `[PROGRESS UPDATES]`, `[REFUND POLICY]`
 
 **Fees tip:** show the full price including all taxes and mandatory charges, and publish your refund policy — Indian advertising rules treat hidden or "from" pricing as misleading.
 
 ---
 
-## 4. Adding your logo and photo
+## 5. Your logo and photo
 
-**Logo** (shown in the header, footer, home page hero, and used for icons):
+**Logo.** Your round ESPAÑORIA logo is in place: header, footer, home page, 404 page, share images, browser tab icon and phone home-screen icons. The files are:
 
-1. Put the file in `public/brand/` (a square PNG or SVG, at least 1024 × 1024 px, ideally with a transparent background), e.g. `public/brand/espanoria-logo.png`.
-2. In `src/content/site.ts`, set:
-   ```ts
-   logo: { src: "/brand/espanoria-logo.png", width: 1024, height: 1024 },
-   ```
-3. Replace the placeholder icons with versions of your logo (same file names, same sizes):
-   - `src/app/icon.svg` (or replace it with `src/app/icon.png`, 512 × 512)
-   - `src/app/favicon.ico` (16, 32 and 48 px)
-   - `src/app/apple-icon.png` (180 × 180, solid background)
-   - `public/icons/icon-192.png`, `public/icons/icon-512.png`, `public/icons/icon-maskable-512.png` (logo inside the central 80%, solid background)
-4. The share images (`src/lib/og-image.tsx`) draw a placeholder emblem; swap the `<svg>` there for your logo, or ask your developer to.
+- `public/brand/espanoria-logo.png` (640 × 640, transparent background) — the logo used on the pages and share images
+- `src/app/icon.png` (192 × 192), `src/app/favicon.ico` (16, 32, 48 px), `src/app/apple-icon.png` (180 × 180)
+- `public/icons/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` (home-screen icons)
 
-**Photo:** put it in `public/images/` (portrait, ideally 4:5, at least 1200 × 1500 px) and set `founder.photo` in `src/content/site.ts`, e.g. `photo: { src: "/images/astha-sachdeva.jpg", width: 1200, height: 1500 }`.
+They were cut from the image you supplied as a circle, so its background (including the small mark in the corner) is not shown. To update the logo later, replace these files with new versions of the same names and sizes; if the logo's size changes, update `brand.logo` in `src/content/site.ts`.
+
+**Photo:** put it in `public/images/` (portrait, ideally 4:5, at least 1200 × 1500 px) and set `brand.founder.photo` in `src/content/site.ts`, e.g. `photo: { src: "/images/astha-sachdeva.jpg", width: 1200, height: 1500 }`.
 
 ---
 
-## 5. Enquiry emails (Gmail App Password)
+## 6. Enquiry emails (Gmail App Password)
 
-Enquiries are emailed to `ENQUIRY_TO_EMAIL` (asthaesp@gmail.com). Replying to the email answers the parent directly, and each email includes a one-click WhatsApp link to their number.
+Enquiries are emailed to `ENQUIRY_TO_EMAIL` (asthaesp@gmail.com), always in English, whichever language the parent used — each email says which language version of the site they wrote from, so you can reply in a language they are comfortable with. Replying to the email answers the parent directly, and each email includes a one-click WhatsApp link to their number.
 
 To send from Gmail:
 
 1. Go to your Google Account → **Security** → turn on **2-Step Verification**.
 2. Open <https://myaccount.google.com/apppasswords>, create an App Password named e.g. "Espanoria website", and copy the 16-character password.
-3. Set these environment variables (locally in `.env.local`, and on your host — see §6):
+3. Set these environment variables (locally in `.env.local`, and on your host — see §7):
    ```
    SMTP_HOST=smtp.gmail.com
    SMTP_PORT=465
@@ -143,7 +175,7 @@ Any other SMTP provider (Zoho Mail, Google Workspace on your domain, Brevo, Rese
 
 ---
 
-## 6. Deploying to Vercel (Phase 1)
+## 7. Deploying to Vercel (Phase 1)
 
 1. Push this repository to GitHub (already done if you are reading this on GitHub).
 2. Sign in at <https://vercel.com> with GitHub → **Add New… → Project** → import the repository.
@@ -171,7 +203,7 @@ Any other SMTP provider (Zoho Mail, Google Workspace on your domain, Brevo, Rese
 
 ---
 
-## 7. Moving to espanoria.com (Phase 2)
+## 8. Moving to espanoria.com (Phase 2)
 
 No code changes are needed.
 
@@ -181,7 +213,7 @@ No code changes are needed.
    - `NEXT_PUBLIC_SITE_URL` → `https://espanoria.com`
    - `NEXT_PUBLIC_ALLOW_INDEXING` → `true` (once all placeholders are filled in)
 4. **Redeploy** the latest production deployment.
-5. Verify `https://espanoria.com/robots.txt` now shows `Allow: /` and a `Sitemap:` line, and `https://espanoria.com/sitemap.xml` lists all pages.
+5. Verify `https://espanoria.com/robots.txt` now shows `Allow: /` and a `Sitemap:` line, and `https://espanoria.com/sitemap.xml` lists all pages in all 13 languages.
 6. Recommended: in Vercel → Domains, redirect the old `<your-project>.vercel.app` address to `espanoria.com` (or leave it — every page's canonical URL already points to espanoria.com).
 7. Register the site in **Google Search Console** (Domain property for `espanoria.com`, verified by DNS) and submit `https://espanoria.com/sitemap.xml`. Optionally do the same in **Bing Webmaster Tools**. If you verify with an HTML meta tag instead, paste the code into `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` and redeploy.
 
@@ -189,10 +221,11 @@ No code changes are needed.
 
 ---
 
-## 8. SEO: how the site is set up, and what helps it grow
+## 9. SEO: how the site is set up, and what helps it grow
 
 Built in:
-- Unique title, description and keywords for every page; canonical URLs; `lang="en-IN"`
+- Unique title, description and keywords for every page in every language; canonical URLs; correct `lang`/`dir` on each language version
+- `hreflang` links between the 13 language versions of each page (in the page head and in the sitemap), with English as the default
 - Open Graph and Twitter cards with a branded share image for each page
 - JSON-LD structured data: EducationalOrganization, WebSite, Person (About), Course (camps and classes), FAQPage and BreadcrumbList
 - `sitemap.xml`, `robots.txt` and a web manifest, all driven by the two environment variables
@@ -210,16 +243,16 @@ Google ignores the `keywords` meta tag; it is included as requested, but the poi
 
 ---
 
-## 9. Launching Books, YouTube and Instagram later
+## 10. Launching Books, YouTube and Instagram later
 
 They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on the home page and in the footer. When one launches:
 
 1. Change its `status` to `"live"` and add its `href` (e.g. your YouTube channel URL) — the footer and home page will turn it into a link automatically.
-2. For Books, you will likely want a full page: add `src/app/spanish-textbooks/page.tsx` plus a content file, add it to `primaryNav` in `site.ts`, and to `src/app/sitemap.ts`.
+2. For Books, you will likely want a full page: add a content file and a page component (like `src/components/pages/about-page.tsx`), route files in both `src/app/(en)/spanish-textbooks/` and `src/app/[locale]/spanish-textbooks/` (copy the About ones), add it to `navigation.primary` in `site.ts` and to `src/app/sitemap.ts`, then translate the new wording.
 
 ---
 
-## 10. Content, research and compliance notes
+## 11. Content, research and compliance notes
 
 - **Research claims on the home page** come with visible sources (`src/content/references.ts`), as the ASCI Code requires for research-based claims. Every source was checked against its publisher's record (DOI/abstract or official page) in October 2026. Wording deliberately avoids over-claiming (no guaranteed grades, no "scientifically proven", no "best in India").
 - **Bilingual "brain benefits"**: the home page explains honestly that current research does not support claims that bilingualism makes children smarter or prevents dementia. If you want to change this section, keep to verified wording — such claims are health claims under advertising rules.
@@ -230,34 +263,42 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
 
 ---
 
-## 11. Project structure
+## 12. Project structure
 
 ```
 ├── .env.example            # every environment variable, documented
-├── next.config.ts          # security headers, Tailwind loader, typed routes
+├── next.config.ts          # security headers, Tailwind loader, typed routes, global 404
 ├── eslint.config.ts
 ├── tsconfig.json           # strict TypeScript
-├── public/icons/           # app icons (replace with your logo)
+├── scripts/check-translations.ts   # npm run translations:check
+├── public/brand/, public/icons/    # logo and home-screen icons
 └── src/
-    ├── app/                # pages, layout, sitemap, robots, manifest, icons, share images
-    │   ├── contact/actions.ts   # the enquiry Server Action
-    │   └── …/page.tsx
+    ├── app/
+    │   ├── (en)/           # English pages (no address prefix) + their share images
+    │   ├── [locale]/       # the same pages for the 12 other languages (/hi, /ta …)
+    │   ├── global-not-found.tsx    # one 404 page for every language
+    │   └── sitemap, robots, manifest, icons, globals.css
     ├── assets/fonts/       # fonts for share images (SIL Open Font License)
     ├── components/
-    │   ├── brand/          # Logo (placeholder ⇄ real logo), Wordmark, Portrait
+    │   ├── brand/          # Logo, Wordmark, Portrait
     │   ├── forms/          # EnquiryForm (client component)
     │   ├── home/           # home-page sections
-    │   ├── layout/         # Header, MobileMenu, NavLinks, Footer, WhatsApp button, SkipLink
+    │   ├── layout/         # page shell, Header, menus, language list, theme switch, Footer…
+    │   ├── pages/          # one component per page, shared by every language
     │   ├── sections/       # shared sections (cards, FAQ, CTA, facts, schedule…)
     │   ├── seo/            # JSON-LD
     │   ├── templates/      # CampPage (shared by both camps)
     │   └── ui/             # buttons, icons, containers, headings, rich text
-    ├── content/            # ALL editable wording (see §2)
-    └── lib/                # site config (env vars), SEO, structured data, form schema, mailer, rate limit
+    ├── content/            # ALL editable wording, in English (see §2)
+    ├── i18n/               # languages, translation files, translation lookup
+    └── lib/                # site config (env vars), SEO, structured data, form schema,
+                            # enquiry Server Action, mailer, rate limit, fonts
 ```
 
 ### Technical notes
-- **Design tokens** (colours, fonts) are in `src/app/globals.css` under `@theme`; change a hex value there and the whole site follows.
+- **Design tokens** are in `src/app/globals.css`. The brand palette (navy, terracotta, gold, cream) never changes; the semantic colours (`paper`, `card`, `heading`, `ink`, `accent`, …) have a light and a dark value, which is how dark mode works. Text/background pairs meet WCAG AA contrast in both modes.
+- **Dark mode** follows the device setting. The header switch stores the visitor's choice in their browser (`localStorage`, key `espanoria-theme`); a tiny inline script applies it before the page paints.
+- **Languages**: two root layouts — `(en)` for English and `[locale]` for the rest (all pre-built; unknown prefixes return 404). Each Indian script has its own Noto font from Google Fonts, served from this website and downloaded only on pages in that script.
 - **ESLint 9** is used because the plugins bundled with `eslint-config-next` 16.4 support ESLint up to 9.
 - `npm audit` reports advisories only in development tooling (the `braces` package inside the Next.js ESLint plugin, for which no fixed version exists yet). It is not part of the website that visitors load; production dependencies report **0 vulnerabilities** (`npm audit --omit=dev`).
 - `next build` uses Turbopack (the Next.js 16 default). Building with `--webpack` would need a PostCSS config for Tailwind.

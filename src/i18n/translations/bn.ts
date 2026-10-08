@@ -43,7 +43,7 @@ const dictionary: Dictionary = {
   "Menu":
     "মেনু",
   "Breadcrumb":
-    "ব্রেডক্রাম্ব",
+    "পেজের পথ",
   "Home":
     "হোম",
   "(opens in a new tab)":
@@ -115,7 +115,7 @@ const dictionary: Dictionary = {
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
     "স্কুলের ছাত্রছাত্রীদের জন্য লাইভ অনলাইন স্প্যানিশ ক্লাস ও ছুটির ক্যাম্প। আমরা শেখাই স্প্যানিশ আসলে কীভাবে কাজ করে — এর ধ্বনি, প্যাটার্ন ও গঠন — একটাই লক্ষ্য নিয়ে: এমন স্প্যানিশ, যা আপনার সন্তান বোঝে, আত্মবিশ্বাসের সঙ্গে বলে এবং পরীক্ষার অনেক পরেও মনে রাখে।",
   "Explore programmes":
-    "প্রোগ্রামগুলি সম্পর্কে জানুন",
+    "প্রোগ্রামগুলি দেখুন",
   "Taught by Astha Sachdeva, an experienced Spanish teacher of international curricula.":
     "পড়ান আস্থা সচদেবা, আন্তর্জাতিক কারিকুলামের একজন অভিজ্ঞ স্প্যানিশ শিক্ষিকা।",
   "Spanish for students of":
@@ -143,9 +143,9 @@ const dictionary: Dictionary = {
   "We teach how Spanish works, not just what to memorise":
     "আমরা শেখাই স্প্যানিশ কীভাবে কাজ করে, শুধু কী মুখস্থ করতে হবে তা নয়",
   "Rote learning asks students to store Spanish. We help them understand it, then practise it in the ways memory research shows make learning last.":
-    "না-বুঝে মুখস্থ করার পদ্ধতিতে ছাত্রছাত্রীদের শুধু স্প্যানিশ জমিয়ে রাখতে বলা হয়। আমরা তাদের স্প্যানিশ বুঝতে সাহায্য করি, তারপর সেইসব উপায়ে অনুশীলন করাই, যেগুলি স্মৃতি-গবেষণা অনুযায়ী শেখাকে দীর্ঘস্থায়ী করে।",
+    "না-বুঝে মুখস্থ করার পদ্ধতিতে ছাত্রছাত্রীদের স্প্যানিশ জমিয়ে রাখতে বলা হয়। আমরা তাদের স্প্যানিশ বুঝতে সাহায্য করি, তারপর সেইসব উপায়ে অনুশীলন করাই, যেগুলি স্মৃতি-গবেষণা অনুযায়ী শেখাকে দীর্ঘস্থায়ী করে।",
   "The rote route":
-    "মুখস্থের পথ",
+    "না-বুঝে মুখস্থের পথ",
   "The ESPAÑORIA way":
     "ESPAÑORIA-র পথ",
   "Copy out verb tables":
@@ -181,7 +181,7 @@ const dictionary: Dictionary = {
   "Spaced practice":
     "ব্যবধান রেখে অনুশীলন",
   "Little and often beats cramming":
-    "একবারে ঠেসে পড়ার চেয়ে অল্প অল্প করে বারবার ভালো",
+    "তাড়াহুড়ো করে মুখস্থের চেয়ে অল্প অল্প করে বারবার শেখা ভালো",
   "Spreading practice over days and weeks builds longer-lasting memory than squeezing the same practice into one sitting — one of the most consistently replicated findings in memory research.":
     "একই অনুশীলন এক বসায় সেরে ফেলার চেয়ে দিন ও সপ্তাহ জুড়ে ছড়িয়ে অনুশীলন করলে স্মৃতি বেশি দিন টেকে — স্মৃতি-গবেষণায় সবচেয়ে ধারাবাহিকভাবে বারবার পাওয়া ফলাফলগুলির একটি।",
   "Retrieval practice":
@@ -279,7 +279,7 @@ const dictionary: Dictionary = {
   "IB Diploma Programme":
     "IB Diploma Programme",
   "Spanish B and Spanish ab initio":
-    "Spanish B ও স্প্যানিশ ab initio",
+    "Spanish B ও Spanish ab initio",
   "Half the grade comes from understanding unseen audio and texts, and a quarter from an individual oral based on a stimulus students do not know in advance. The IB’s guide says the oral ‘must not be rehearsed’, and that pre-learned presentations which do not focus on the stimulus ‘will not score high marks’.":
     "মোট গ্রেডের অর্ধেক আসে আগে না-শোনা অডিও ও আগে না-দেখা লেখা বোঝা থেকে, আর এক-চতুর্থাংশ আসে একক মৌখিক পরীক্ষা থেকে, যা এমন একটি স্টিমুলাসের ওপর ভিত্তি করে, যেটি ছাত্রছাত্রীরা আগে থেকে জানে না। IB-র নির্দেশিকায় বলা হয়েছে, মৌখিক পরীক্ষাটি ‘আগে থেকে রিহার্সাল করা চলবে না’, এবং আগে থেকে শিখে রাখা যে উপস্থাপনা স্টিমুলাসের ওপর মনোযোগ দেয় না, তা ‘বেশি নম্বর পাবে না’।",
   "IB Middle Years Programme":
@@ -387,7 +387,7 @@ const dictionary: Dictionary = {
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
     "আনন্দের সঙ্গে এক ধাপ এগিয়ে থাকার জন্য ছুটির ক্যাম্প, আর সারা বছর ধারাবাহিক অগ্রগতির জন্য লাইভ অনলাইন ক্লাস।",
   "Meet your teacher":
-    "শিক্ষিকার সঙ্গে পরিচয় করুন",
+    "শিক্ষিকার সঙ্গে পরিচিত হোন",
   "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
     "আস্থা একজন অভিজ্ঞ স্প্যানিশ শিক্ষিকা, যিনি আন্তর্জাতিক কারিকুলাম — IB, Cambridge, OxfordAQA ও ICSE — পড়ান; ক্লাসরুমে তাঁর অভিজ্ঞতা {teacher.yearsOfExperience} বছরের। {teacher.qualifications}। স্প্যানিশ যেভাবে শেখা উচিত, সেভাবে শেখানোর জন্যই তিনি Espanoria Learning প্রতিষ্ঠা করেছেন: বুঝে, ব্যবহার করে এবং মনে রেখে।",
   "Read Astha’s story":
@@ -713,7 +713,7 @@ const dictionary: Dictionary = {
   "Unseen listening and reading, writing for different text types and audiences, and practice for the individual oral.":
     "আগে না-শোনা অডিও ও আগে না-দেখা লেখা বোঝা, বিভিন্ন ধরনের টেক্সট ও পাঠকের কথা মাথায় রেখে লেখা, এবং একক মৌখিক পরীক্ষার অনুশীলন।",
   "DP Spanish ab initio":
-    "DP স্প্যানিশ ab initio",
+    "DP Spanish ab initio",
   "Strong foundations from the very first lesson for students new to Spanish.":
     "যারা স্প্যানিশে একেবারে নতুন, তাদের জন্য প্রথম ক্লাস থেকেই মজবুত ভিত।",
   "All four papers: listening, reading, speaking (role plays and conversation) and writing.":
@@ -721,9 +721,9 @@ const dictionary: Dictionary = {
   "Photo-card and conversation practice, unexpected questions, and translation in both directions.":
     "ফটো-কার্ড ও কথোপকথনের অনুশীলন, অপ্রত্যাশিত প্রশ্ন, এবং দুই দিকেই অনুবাদ।",
   "Composition, letter writing, unseen comprehension and grammar in context.":
-    "রচনা, চিঠি লেখা, আগে না-দেখা কম্প্রিহেনশন এবং প্রসঙ্গের মধ্যে ব্যাকরণ।",
+    "রচনা, চিঠি লেখা, আগে না-দেখা কম্প্রিহেনশন এবং প্রসঙ্গের মধ্যে ব্যাকরণের প্রয়োগ।",
   "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.":
-    "অন্য কোনো বোর্ডের সিলেবাস, নাকি বেড়ানো, পড়াশোনা বা নিছক আনন্দের জন্য স্প্যানিশ? আপনার কী প্রয়োজন, এনকোয়ারিতে আমাদের জানান।",
+    "অন্য কোনো বোর্ডের সিলেবাস অনুসরণ করছেন, নাকি বেড়ানো, পড়াশোনা বা নিছক আনন্দের জন্য স্প্যানিশ শিখতে চান? আপনার কী প্রয়োজন, এনকোয়ারিতে আমাদের জানান।",
   "Class formats":
     "ক্লাসের ধরন",
   "Small-group classes":
@@ -747,7 +747,7 @@ const dictionary: Dictionary = {
   "Group class fees":
     "গ্রুপ ক্লাসের ফি",
   "1-on-1 fees":
-    "1-on-1 ক্লাসের ফি",
+    "1-অন-1 ক্লাসের ফি",
   "Trial class":
     "ট্রায়াল ক্লাস",
   "How to start":
@@ -811,7 +811,7 @@ const dictionary: Dictionary = {
   "IB Middle Years Programme (Language acquisition)":
     "IB Middle Years Programme (ভাষা অর্জন)",
   "IB Diploma Programme (Spanish B and Spanish ab initio)":
-    "IB Diploma Programme (Spanish B ও স্প্যানিশ ab initio)",
+    "IB Diploma Programme (Spanish B ও Spanish ab initio)",
   "Cambridge IGCSE Spanish":
     "Cambridge IGCSE স্প্যানিশ",
   "OxfordAQA International GCSE Spanish":
@@ -824,8 +824,6 @@ const dictionary: Dictionary = {
     "স্প্যানিশ পড়ানোর {teacher.yearsOfExperience} বছরের অভিজ্ঞতা",
   "What ESPAÑORIA means":
     "ESPAÑORIA-র অর্থ",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.":
-    "ESPAÑORIA দুটি স্প্যানিশ শব্দকে মিলিয়েছে: _español_, অর্থাৎ ভাষাটি, আর _memoria_, অর্থাৎ স্মৃতি। আমাদের ট্যাগলাইন _Español that stays in your memoria_ — প্রতিটি ক্লাসকে আমি এই মাপকাঠিতেই যাচাই করি।",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "অনেক স্প্যানিশই শেখা হয় একটা পরীক্ষার জন্য, আর তার কিছুদিন পরেই তা ভুলে যাওয়া হয়। আমি চাই ছাত্রছাত্রীরা বুঝুক ভাষাটা কীভাবে কাজ করে, যাতে তারা যা শেখে তা আঁকড়ে থাকার মতো একটা ভিত পায়, আর পরীক্ষার অনেক পরেও তারা ভাষাটা ব্যবহার করে যায়।",
   "How I teach":
@@ -839,7 +837,7 @@ const dictionary: Dictionary = {
   "Little and often":
     "অল্প অল্প করে, বারবার",
   "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.":
-    "নতুন শেখা বিষয় নির্দিষ্ট ব্যবধানে বারবার ফিরে আসে — ঝটপট, কম চাপের এমন সব মনে করার অ্যাক্টিভিটিতে, যা স্মৃতিকে মজবুত করে।",
+    "নতুন শেখা বিষয় ব্যবধান রেখে বারবার ফিরে আসে — ঝটপট, কম চাপের এমন সব মনে করার অ্যাক্টিভিটিতে, যা স্মৃতিকে মজবুত করে।",
   "Speaking from day one":
     "প্রথম দিন থেকেই কথা বলা",
   "Students talk in pairs, small groups and real conversations, not just in prepared speeches.":
@@ -923,7 +921,7 @@ const dictionary: Dictionary = {
   "e.g. CBSE, IB PYP, state board":
     "যেমন CBSE, IB PYP, রাজ্য বোর্ড",
   "Interested in":
-    "কোনটিতে আগ্রহী",
+    "আগ্রহের প্রোগ্রাম",
   "(choose one or more)":
     "(এক বা একাধিক বেছে নিন)",
   "Message":
@@ -1099,7 +1097,7 @@ const dictionary: Dictionary = {
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
     "IB, Cambridge IGCSE, OxfordAQA ও ICSE স্প্যানিশের সঙ্গে মিলিয়ে লাইভ, ইন্টারঅ্যাক্টিভ ক্লাস — ছোট গ্রুপে বা ওয়ান-টু-ওয়ান।",
   "Group & 1-on-1 · {onlineClasses.classTimings}":
-    "গ্রুপ ও 1-on-1 · {onlineClasses.classTimings}",
+    "গ্রুপ ও 1-অন-1 · {onlineClasses.classTimings}",
   "Explore Online Classes":
     "অনলাইন ক্লাস সম্পর্কে জানুন",
 };

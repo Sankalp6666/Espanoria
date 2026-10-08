@@ -69,7 +69,7 @@ const dictionary: Dictionary = {
   "Read this website in":
     "ఈ వెబ్‌సైట్‌ను ఈ భాషల్లో చదవండి",
   "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.":
-    "ఈ పేజీ మా ఇంగ్లీష్ వెబ్‌సైట్ నుంచి అనువదించినది. క్లాసుల బోధనా మాధ్యమం: {teacher.teachingLanguages}.",
+    "ఈ పేజీని మా ఇంగ్లీష్ వెబ్‌సైట్ నుంచి అనువదించాం. క్లాసుల బోధనా మాధ్యమం: {teacher.teachingLanguages}.",
   "Read in English":
     "ఇంగ్లీష్‌లో చదవండి",
   "Spanish summer camps, winter camps and live online classes for school students.":
@@ -201,7 +201,7 @@ const dictionary: Dictionary = {
   "Clear patterns, then real use":
     "ముందు స్పష్టమైన ప్యాటర్న్‌లు, తర్వాత నిజమైన వాడకం",
   "When a teacher explains how a part of the grammar works and students then practise it, they tend to learn it better than when the pattern is left unexplained — and the gains held up on later tests.":
-    "వ్యాకరణంలో ఒక భాగం ఎలా పనిచేస్తుందో టీచర్ వివరించి, ఆ తర్వాత విద్యార్థులు దాన్ని సాధన చేసినప్పుడు, ఆ ప్యాటర్న్‌ను వివరించకుండా వదిలేసినప్పటి కంటే వారు దాన్ని మెరుగ్గా నేర్చుకునే ధోరణి కనిపిస్తుంది — ఆ మెరుగుదల తర్వాతి పరీక్షల్లో కూడా నిలిచింది.",
+    "వ్యాకరణంలో ఒక భాగం ఎలా పనిచేస్తుందో టీచర్ వివరించి, ఆ తర్వాత విద్యార్థులు దాన్ని సాధన చేసినప్పుడు, ఆ ప్యాటర్న్‌ను వివరించకుండా వదిలేసినప్పటి కంటే వారిలో దాన్ని మెరుగ్గా నేర్చుకునే ధోరణి కనిపిస్తుంది — ఆ మెరుగుదల తర్వాతి పరీక్షల్లో కూడా నిలిచింది.",
   "Speaking and interaction":
     "మాట్లాడటం, పరస్పర సంభాషణ",
   "Students learn to speak by speaking":
@@ -327,7 +327,7 @@ const dictionary: Dictionary = {
   "A head start for multilingual children":
     "బహుభాషా పిల్లలకు ఒక ముందడుగు",
   "Your child already uses more than one language every day. Research reviews find that people who know several languages tend to pick up new ones more readily.":
-    "మీ పిల్లలు ఇప్పటికే ప్రతిరోజూ ఒకటి కంటే ఎక్కువ భాషలు వాడుతున్నారు. అనేక భాషలు తెలిసినవారు కొత్త భాషలను మరింత సులువుగా నేర్చుకునే ధోరణి ఉంటుందని పరిశోధనా సమీక్షలు కనుగొన్నాయి.",
+    "మీ పిల్లలు ఇప్పటికే ప్రతిరోజూ ఒకటి కంటే ఎక్కువ భాషలు వాడుతున్నారు. అనేక భాషలు తెలిసినవారిలో కొత్త భాషలను మరింత సులువుగా నేర్చుకునే ధోరణి ఉంటుందని పరిశోధనా సమీక్షలు కనుగొన్నాయి.",
   "A sharper sense of how language works":
     "భాష ఎలా పనిచేస్తుందో మరింత పదునైన అవగాహన",
   "Studies of bilingual children link knowing two languages well with a stronger awareness of how language itself works — the very understanding our teaching sets out to build.":
@@ -365,7 +365,7 @@ const dictionary: Dictionary = {
   "The US Foreign Service Institute places Spanish in its first category, the languages closest to English, alongside French, Italian and Portuguese.":
     "US ఫారిన్ సర్వీస్ ఇన్‌స్టిట్యూట్ స్పానిష్‌ను ఫ్రెంచ్, ఇటాలియన్, పోర్చుగీస్‌లతో పాటు తన మొదటి కేటగిరీలో — అంటే ఇంగ్లీష్‌కు అత్యంత దగ్గరగా ఉండే భాషల కేటగిరీలో — చేర్చింది.",
   "Read it as it is written":
-    "రాసినట్టే చదవొచ్చు",
+    "రాసినట్టే చదవవచ్చు",
   "Spanish spelling is far more regular than English, so learners can soon read new words aloud with confidence.":
     "ఇంగ్లీష్ కంటే స్పానిష్ స్పెల్లింగ్ చాలా ఎక్కువ క్రమబద్ధంగా ఉంటుంది, కాబట్టి నేర్చుకునేవారు త్వరలోనే కొత్త పదాలను ఆత్మవిశ్వాసంతో బిగ్గరగా చదవగలరు.",
   "Sounds many Indian learners already know":
@@ -381,7 +381,7 @@ const dictionary: Dictionary = {
   "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
     "2026 సంస్కృతి, పర్యాటకం, AI రంగాల భారత్–స్పెయిన్ ద్వంద్వ సంవత్సరం; ఇది రెండు దేశాల దౌత్య సంబంధాలకు 70 ఏళ్లు పూర్తయిన సందర్భం. 2024లో భారత్–స్పెయిన్ వాణిజ్యం US$11 బిలియన్ దాటింది.",
   "And the culture: Gabriela Mistral, Pablo Neruda and Gabriel García Márquez in the original; flamenco, tango and _Día de Muertos_, all recognised by UNESCO as living heritage of humanity. Spanish skills can also be certified internationally through the Instituto Cervantes DELE diplomas, which never expire.":
-    "ఇక సంస్కృతి: Gabriela Mistral, Pablo Neruda, Gabriel García Márquez రచనలను మూల భాషలోనే చదవొచ్చు; flamenco, tango, _Día de Muertos_ — వీటన్నిటినీ UNESCO మానవాళి సజీవ వారసత్వంగా గుర్తించింది. Instituto Cervantes అందించే DELE డిప్లొమాల ద్వారా స్పానిష్ నైపుణ్యాలకు అంతర్జాతీయ సర్టిఫికేషన్ కూడా పొందవచ్చు; ఈ డిప్లొమాలకు గడువు ఎప్పటికీ ముగియదు.",
+    "ఇక సంస్కృతి: Gabriela Mistral, Pablo Neruda, Gabriel García Márquez రచనలను మూల భాషలోనే చదవవచ్చు; flamenco, tango, _Día de Muertos_ — వీటన్నిటినీ UNESCO మానవాళి సజీవ వారసత్వంగా గుర్తించింది. Instituto Cervantes అందించే DELE డిప్లొమాల ద్వారా స్పానిష్ నైపుణ్యాలకు అంతర్జాతీయ సర్టిఫికేషన్ కూడా పొందవచ్చు; ఈ డిప్లొమాలకు గడువు ఎప్పటికీ ముగియదు.",
   "Choose how your child learns":
     "మీ పిల్లలు ఎలా నేర్చుకోవాలో ఎంచుకోండి",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
@@ -535,7 +535,7 @@ const dictionary: Dictionary = {
   "Speaking challenge":
     "స్పీకింగ్ ఛాలెంజ్",
   "Role-plays and partner tasks that use the new language for real.":
-    "కొత్త భాషను నిజంగా వాడే రోల్-ప్లేలు, జంటగా చేసే టాస్క్‌లు.",
+    "కొత్తగా నేర్చుకున్న మాటలను నిజంగా వాడే రోల్-ప్లేలు, జంటగా చేసే టాస్క్‌లు.",
   "Culture and project time":
     "సంస్కృతి, ప్రాజెక్ట్ సమయం",
   "Explore a festival, a story or a place, or work on the camp project.":
@@ -637,7 +637,7 @@ const dictionary: Dictionary = {
   "Discover a winter celebration from the Spanish-speaking world.":
     "స్పానిష్ మాట్లాడే ప్రపంచంలోని ఒక శీతాకాల వేడుక గురించి తెలుసుకోవడం.",
   "Role-plays and partner tasks using the new language.":
-    "కొత్త భాషను వాడుతూ రోల్-ప్లేలు, జంటగా చేసే టాస్క్‌లు.",
+    "కొత్తగా నేర్చుకున్న మాటలను వాడుతూ రోల్-ప్లేలు, జంటగా చేసే టాస్క్‌లు.",
   "Project time":
     "ప్రాజెక్ట్ సమయం",
   "Work on the camp project, in Spanish.":
@@ -781,7 +781,7 @@ const dictionary: Dictionary = {
   "What if we miss a class?":
     "మేము ఏదైనా క్లాస్ మిస్ అయితే ఎలా?",
   "How will I know how my child is doing?":
-    "మా పిల్లలు ఎలా నేర్చుకుంటున్నారో నాకు ఎలా తెలుస్తుంది?",
+    "మా పిల్లల పురోగతి గురించి నాకు ఎలా తెలుస్తుంది?",
   "Is there a trial class?":
     "ట్రయల్ క్లాస్ ఉందా?",
   "Find the right class for your child":
@@ -824,8 +824,6 @@ const dictionary: Dictionary = {
     "స్పానిష్ బోధనలో {teacher.yearsOfExperience} సంవత్సరాల అనుభవం",
   "What ESPAÑORIA means":
     "ESPAÑORIA అంటే ఏమిటి",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.":
-    "ESPAÑORIA రెండు స్పానిష్ పదాల కలయిక: _español_ (స్పానిష్ భాష), _memoria_ (జ్ఞాపకశక్తి). మా ట్యాగ్‌లైన్ _Español that stays in your memoria_ (మీ జ్ఞాపకశక్తిలో నిలిచిపోయే స్పానిష్) — ప్రతి పాఠానికీ నేను పెట్టుకునే ప్రమాణం ఇదే.",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "చాలాసార్లు స్పానిష్‌ను ఒక్క పరీక్ష కోసం నేర్చుకుని, ఆ తర్వాత కొద్ది కాలానికే మర్చిపోతుంటారు. విద్యార్థులు భాష ఎలా పనిచేస్తుందో అర్థం చేసుకోవాలని నేను కోరుకుంటాను — అలా వారు నేర్చుకున్నదానికి ఒక ఆధారం దొరుకుతుంది; పరీక్ష అయిపోయిన చాలా కాలం తర్వాత కూడా వారు దాన్ని వాడుతూనే ఉండాలని కోరుకుంటాను.",
   "How I teach":
@@ -971,7 +969,7 @@ const dictionary: Dictionary = {
   "ICSE / ISC":
     "ICSE / ISC",
   "Other":
-    "ఇతర",
+    "ఇతర బోర్డు",
   "Send enquiry":
     "ఎంక్వైరీ పంపండి",
   "Sending…":

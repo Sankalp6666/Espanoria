@@ -64,7 +64,7 @@ const meaning = {
   eyebrow: "_Español + Memoria_",
   title: "What ESPAÑORIA means",
   paragraphs: [
-    "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.",
+    "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.",
     "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.",
   ],
 } as const;

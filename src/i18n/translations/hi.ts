@@ -135,7 +135,7 @@ const dictionary: Dictionary = {
   "A memorised paragraph that falls apart when the examiner asks one unexpected question.":
     "रटा हुआ पैराग्राफ़, जो परीक्षक के एक अनपेक्षित सवाल पर ही बिखर जाता है।",
   "Pages of vocabulary lists, but not the confidence to say a simple sentence.":
-    "शब्दावली की पन्नों भर सूचियाँ, फिर भी एक आसान-सा वाक्य बोलने का आत्मविश्वास नहीं।",
+    "शब्दावली की सूचियों से भरे पन्ने के पन्ने, फिर भी एक आसान-सा वाक्य बोलने का आत्मविश्वास नहीं।",
   "Nerves before every speaking test, even when the grammar is ‘learned’.":
     "हर स्पीकिंग टेस्ट से पहले घबराहट, भले ही व्याकरण ‘सीख लिया’ गया हो।",
   "None of this means a child is ‘bad at languages’. It usually means Spanish was memorised instead of understood. Understanding gives memory something to hold on to — and that is where we start.":
@@ -143,7 +143,7 @@ const dictionary: Dictionary = {
   "We teach how Spanish works, not just what to memorise":
     "हम सिखाते हैं कि स्पैनिश कैसे काम करती है, सिर्फ़ यह नहीं कि क्या रटना है",
   "Rote learning asks students to store Spanish. We help them understand it, then practise it in the ways memory research shows make learning last.":
-    "रटकर सीखने में छात्रों से बस इतना चाहा जाता है कि वे स्पैनिश को दिमाग़ में जमा कर लें। हम उन्हें इसे समझने में मदद करते हैं, और फिर उन तरीकों से अभ्यास करवाते हैं जिनके बारे में याददाश्त पर हुआ शोध दिखाता है कि उनसे सीखा हुआ लंबे समय तक टिकता है।",
+    "रटकर सीखने में छात्रों से बस इतना चाहा जाता है कि वे स्पैनिश को दिमाग में जमा कर लें। हम उन्हें इसे समझने में मदद करते हैं, और फिर उन तरीकों से अभ्यास करवाते हैं जिनके बारे में याददाश्त पर हुआ शोध दिखाता है कि उनसे सीखा हुआ लंबे समय तक टिकता है।",
   "The rote route":
     "रटने का रास्ता",
   "The ESPAÑORIA way":
@@ -157,7 +157,7 @@ const dictionary: Dictionary = {
   "Recall from memory in quick, no-pressure quizzes, then check":
     "झटपट, बिना दबाव वाली क्विज़ में याद से जवाब देना, फिर जाँचना",
   "Cram the night before":
-    "आख़िरी रात रटना",
+    "टेस्ट से पहले वाली रात रटना",
   "Come back to Spanish in short, regular sessions spaced over weeks":
     "हफ़्तों तक छोटे-छोटे, नियमित सेशन में बार-बार स्पैनिश पर लौटना",
   "Memorise a speech for the oral":
@@ -181,15 +181,15 @@ const dictionary: Dictionary = {
   "Spaced practice":
     "अंतराल पर अभ्यास",
   "Little and often beats cramming":
-    "थोड़ा-थोड़ा और बार-बार, रटने से बेहतर",
+    "थोड़ा-थोड़ा, बार-बार — एक साथ रटने से बेहतर",
   "Spreading practice over days and weeks builds longer-lasting memory than squeezing the same practice into one sitting — one of the most consistently replicated findings in memory research.":
     "अभ्यास को दिनों और हफ़्तों में फैलाने से याददाश्त, उसी अभ्यास को एक ही बैठक में ठूँस देने की तुलना में ज़्यादा लंबे समय तक टिकती है — यह याददाश्त पर हुए शोध के उन निष्कर्षों में से एक है, जिनकी बार-बार हुए अध्ययनों में सबसे लगातार पुष्टि हुई है।",
   "Retrieval practice":
-    "रिट्रीवल प्रैक्टिस",
+    "याद से जवाब देने का अभ्यास",
   "Remembering strengthens memory":
-    "याद करने से याददाश्त मज़बूत होती है",
+    "याद करके देखने से याददाश्त मज़बूत होती है",
   "Pulling an answer out of memory strengthens it more than reading it again, especially for remembering days or weeks later. That is why our quizzes are practice, not exams.":
-    "किसी जवाब को दोबारा पढ़ने के बजाय उसे याद से निकालने पर वह याददाश्त में ज़्यादा पक्का होता है, ख़ासकर तब, जब उसे दिनों या हफ़्तों बाद याद रखना हो। इसीलिए हमारी क्विज़ अभ्यास हैं, परीक्षा नहीं।",
+    "किसी जवाब को दोबारा पढ़ने के बजाय उसे अपनी याददाश्त से खोज निकालने पर वह ज़्यादा पक्का होता है, खासकर तब, जब उसे दिनों या हफ़्तों बाद याद रखना हो। इसीलिए हमारी क्विज़ अभ्यास हैं, परीक्षा नहीं।",
   "Learning through meaning":
     "अर्थ के ज़रिए सीखना",
   "Understanding gives memory something to hold":
@@ -213,7 +213,7 @@ const dictionary: Dictionary = {
   "Mistakes are part of learning":
     "गलतियाँ सीखने का हिस्सा हैं",
   "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
-    "जो फ़ीडबैक छात्रों को खुद सुधार करने के लिए प्रेरित करता है, उसका असर लंबे समय तक रहता है, और घबराहट को कम उपलब्धि से जुड़ा पाया गया है। इसलिए सुधार सटीक और नरमी से किए जाते हैं, और किसी को भी अचानक सबके सामने असहज स्थिति में नहीं डाला जाता।",
+    "जो फ़ीडबैक छात्रों को खुद सुधार करने के लिए प्रेरित करता है, उसका असर लंबे समय तक रहता है, और घबराहट को कम उपलब्धि से जुड़ा पाया गया है। इसलिए गलतियाँ सटीक ढंग से और नरमी से सुधारी जाती हैं, और किसी को भी अचानक सबके सामने असहज स्थिति में नहीं डाला जाता।",
   "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
     "शोध बताता है कि ज़्यादातर सीखने वालों को आम तौर पर किन चीज़ों से मदद मिलती है; यह किसी एक बच्चे के लिए नतीजों की गारंटी नहीं दे सकता, और कोई भी ईमानदार शिक्षक ऐसा वादा नहीं करेगा। हाँ, यह हमें यह ज़रूर बताता है कि कौन-सी आदतें सीखे हुए को टिकाऊ बनाती हैं — और हम हर क्लास इन्हीं आदतों के इर्द-गिर्द तैयार करते हैं।",
   "_Así funciona_ · See it work":
@@ -311,13 +311,13 @@ const dictionary: Dictionary = {
   "Why learn a second — or third — language?":
     "दूसरी — या तीसरी — भाषा क्यों सीखें?",
   "A new language is one of the few school subjects that keeps paying off for life: in the classroom, at university and in every conversation it makes possible.":
-    "नई भाषा उन गिने-चुने स्कूली विषयों में से है, जिनका फ़ायदा ज़िंदगी भर मिलता रहता है: क्लासरूम में, यूनिवर्सिटी में और उन सभी बातचीतों में, जिन्हें यह संभव बनाती है।",
+    "नई भाषा उन गिने-चुने स्कूली विषयों में से है, जिनका फ़ायदा ज़िंदगी भर मिलता रहता है: क्लासरूम में, यूनिवर्सिटी में और हर उस बातचीत में, जिसे यह संभव बनाती है।",
   "A core part of an international education":
     "अंतरराष्ट्रीय शिक्षा का एक अहम हिस्सा",
   "Every IB Diploma student studies two languages, and the IB Middle Years Programme requires the study of at least two languages.":
     "IB Diploma का हर छात्र दो भाषाएँ पढ़ता है, और IB Middle Years Programme में कम से कम दो भाषाओं की पढ़ाई ज़रूरी है।",
   "Valued by universities abroad":
-    "विदेशी यूनिवर्सिटीज़ में इसकी कद्र",
+    "विदेशी यूनिवर्सिटीज़ इसे महत्व देती हैं",
   "Harvard, Princeton and Stanford recommend three to four years of one language at school, and the University of California requires at least two.":
     "हार्वर्ड, प्रिंसटन और स्टैनफ़ोर्ड स्कूल में एक ही भाषा को तीन से चार साल तक पढ़ने की सलाह देते हैं, और यूनिवर्सिटी ऑफ़ कैलिफ़ोर्निया में कम से कम दो साल ज़रूरी हैं।",
   "Part of India’s vision for education":
@@ -337,7 +337,7 @@ const dictionary: Dictionary = {
   "Most of all, a language lets your child talk with people they could never otherwise understand, and see the world through someone else’s words.":
     "सबसे बढ़कर, एक भाषा आपके बच्चे को उन लोगों से बात करने का मौका देती है जिन्हें वह वरना कभी समझ नहीं पाता, और दुनिया को किसी और के शब्दों के ज़रिए देखने का भी।",
   "What about ‘brain benefits’?":
-    "‘दिमाग़ी फ़ायदों’ के बारे में क्या?",
+    "‘दिमागी फ़ायदों’ के बारे में क्या?",
   "You may have read that being bilingual makes children smarter or prevents dementia. The strongest current research does not support those claims: large, careful studies find no general boost to attention or problem-solving, and studies that follow people over time find bilingualism does not prevent dementia. We would rather be honest with you. The real rewards are the language itself, the people it connects your child with, and the confidence that comes with it.":
     "आपने शायद पढ़ा हो कि द्विभाषी होने से बच्चे ज़्यादा होशियार बनते हैं या डिमेंशिया से बचाव होता है। सबसे मज़बूत मौजूदा शोध इन दावों का समर्थन नहीं करता: बड़े और सावधानी से किए गए अध्ययनों में ध्यान या समस्या-समाधान की क्षमता में कोई सामान्य बढ़त नहीं मिली, और जो अध्ययन लोगों पर लंबे समय तक नज़र रखते हैं, उनमें पाया गया कि द्विभाषिकता डिमेंशिया को नहीं रोकती। हम आपके साथ ईमानदार रहना बेहतर समझते हैं। असली फ़ायदे हैं — खुद भाषा, वे लोग जिनसे यह आपके बच्चे को जोड़ती है, और इसके साथ आने वाला आत्मविश्वास।",
   "Why Spanish? Because it opens up a whole world":
@@ -345,7 +345,7 @@ const dictionary: Dictionary = {
   "520 million":
     "520 मिलियन",
   "native speakers worldwide":
-    "दुनिया भर में मातृभाषा के रूप में बोलने वाले",
+    "दुनिया भर में मातृभाषी",
   "630 million+":
     "630 मिलियन+",
   "people who speak or are learning Spanish":
@@ -367,7 +367,7 @@ const dictionary: Dictionary = {
   "Read it as it is written":
     "जैसा लिखा है, वैसा पढ़ें",
   "Spanish spelling is far more regular than English, so learners can soon read new words aloud with confidence.":
-    "स्पैनिश की वर्तनी अंग्रेज़ी से कहीं ज़्यादा नियमित है, इसलिए सीखने वाले जल्द ही नए शब्दों को आत्मविश्वास से ज़ोर से पढ़ सकते हैं।",
+    "स्पैनिश की वर्तनी अंग्रेज़ी से कहीं ज़्यादा नियमित है, इसलिए सीखने वाले जल्द ही नए शब्दों को आत्मविश्वास से बोलकर पढ़ सकते हैं।",
   "Sounds many Indian learners already know":
     "ऐसी ध्वनियाँ, जिन्हें कई भारतीय विद्यार्थी पहले से जानते हैं",
   "Spanish ‘t’ and ‘d’ are made with the tongue against the teeth, close to ~त~ in ~तुम~ and ~द~ in ~दो~, and the Spanish single ‘r’ is a light tap. We use these familiar sounds as anchors for pronunciation.":
@@ -375,17 +375,17 @@ const dictionary: Dictionary = {
   "Many words your child can already guess":
     "कई शब्द, जिनका अंदाज़ा आपका बच्चा पहले से लगा सकता है",
   "English and Spanish share a large Latin-based vocabulary, and many look-alike words follow regular patterns: information becomes _información_, university becomes _universidad_. A study of common and academic English word lists found a substantial number of these cognates.":
-    "अंग्रेज़ी और स्पैनिश की शब्दावली का एक बड़ा हिस्सा साझा है, जो लैटिन से आया है, और कई मिलते-जुलते शब्द नियमित पैटर्न पर चलते हैं: information बन जाता है _información_, university बन जाता है _universidad_। आम और अकादमिक अंग्रेज़ी शब्द-सूचियों पर हुए एक अध्ययन में ऐसे मिलते-जुलते शब्द (कॉग्नेट) काफ़ी बड़ी संख्या में मिले।",
+    "अंग्रेज़ी और स्पैनिश की शब्दावली का एक बड़ा हिस्सा साझा है, जो लैटिन से आया है, और कई मिलते-जुलते शब्द नियमित पैटर्न पर चलते हैं: information बन जाता है _información_, university बन जाता है _universidad_। आम और अकादमिक अंग्रेज़ी शब्द-सूचियों पर हुए एक अध्ययन में ऐसे मिलते-जुलते शब्द (कॉग्नेट) अच्छी-खासी संख्या में मिले।",
   "Strong ties with India":
     "भारत से मज़बूत रिश्ते",
   "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
     "2026 संस्कृति, पर्यटन और AI का भारत–स्पेन दोहरा वर्ष है, जो दोनों देशों के राजनयिक संबंधों के 70 साल पूरे होने का प्रतीक है, और 2024 में भारत–स्पेन व्यापार US$11 बिलियन के पार पहुँच गया।",
   "And the culture: Gabriela Mistral, Pablo Neruda and Gabriel García Márquez in the original; flamenco, tango and _Día de Muertos_, all recognised by UNESCO as living heritage of humanity. Spanish skills can also be certified internationally through the Instituto Cervantes DELE diplomas, which never expire.":
-    "और संस्कृति: Gabriela Mistral, Pablo Neruda और Gabriel García Márquez को मूल भाषा में पढ़ना; flamenco, tango और _Día de Muertos_, इन सभी को UNESCO ने मानवता की जीवित विरासत के रूप में मान्यता दी है। स्पैनिश कौशल को Instituto Cervantes के DELE डिप्लोमा के ज़रिए अंतरराष्ट्रीय स्तर पर प्रमाणित भी कराया जा सकता है, जिनकी वैधता कभी ख़त्म नहीं होती।",
+    "और संस्कृति: Gabriela Mistral, Pablo Neruda और Gabriel García Márquez को मूल भाषा में पढ़ना; flamenco, tango और _Día de Muertos_, इन सभी को UNESCO ने मानवता की जीवित विरासत के रूप में मान्यता दी है। स्पैनिश कौशल को Instituto Cervantes के DELE डिप्लोमा के ज़रिए अंतरराष्ट्रीय स्तर पर प्रमाणित भी कराया जा सकता है, जिनकी वैधता कभी खत्म नहीं होती।",
   "Choose how your child learns":
     "चुनें कि आपका बच्चा कैसे सीखे",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
-    "आनंदभरी शुरुआती बढ़त के लिए छुट्टियों के कैंप, और पूरे साल लगातार प्रगति के लिए लाइव ऑनलाइन क्लासेज़।",
+    "खुशियों भरी शुरुआती बढ़त के लिए छुट्टियों के कैंप, और पूरे साल लगातार प्रगति के लिए लाइव ऑनलाइन क्लासेज़।",
   "Meet your teacher":
     "अपनी शिक्षिका से मिलिए",
   "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
@@ -443,7 +443,7 @@ const dictionary: Dictionary = {
   "A summer camp that builds real Spanish":
     "ऐसा समर कैंप, जो असली स्पैनिश सिखाए",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "हमारा स्पैनिश समर कैंप लंबी छुट्टियों को एक आनंदभरी शुरुआती बढ़त में बदल देता है। छात्र खेल, बातचीत और रचनात्मक प्रोजेक्ट्स के ज़रिए सीखते हैं, और हर गतिविधि इस आधार पर तैयार की जाती है कि याददाश्त कैसे काम करती है: वे जो सीखते हैं, उसे दिन-ब-दिन दोहराया और आगे बढ़ाया जाता है, ताकि उसके कैंप के बाद भी लंबे समय तक टिके रहने की सबसे अच्छी संभावना हो।",
+    "हमारा स्पैनिश समर कैंप लंबी छुट्टियों को एक खुशियों भरी शुरुआती बढ़त में बदल देता है। छात्र खेल, बातचीत और रचनात्मक प्रोजेक्ट्स के ज़रिए सीखते हैं, और हर गतिविधि इस आधार पर तैयार की जाती है कि याददाश्त कैसे काम करती है: वे जो सीखते हैं, उसे दिन-ब-दिन दोहराया और आगे बढ़ाया जाता है, ताकि उसके कैंप के बाद भी लंबे समय तक टिके रहने की सबसे अच्छी संभावना हो।",
   "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
     "बिल्कुल शुरुआत से सीखने वाले छात्रों और स्कूल में पहले से स्पैनिश पढ़ रहे छात्रों, दोनों का स्वागत है। ग्रुप इस तरह बनाए जाते हैं कि हर कोई आत्मविश्वास से हिस्सा ले सके: [GROUPING DETAILS]।",
   "Ages":
@@ -455,7 +455,7 @@ const dictionary: Dictionary = {
   "Daily timings":
     "रोज़ का समय",
   "Location / mode":
-    "स्थान / माध्यम",
+    "स्थान / मोड",
   "Group size":
     "ग्रुप का आकार",
   "Fees":
@@ -479,7 +479,7 @@ const dictionary: Dictionary = {
   "Language games":
     "भाषा के खेल",
   "Fast, fun games that bring back yesterday's words and patterns: the kind of no-pressure recall that strengthens memory.":
-    "तेज़ और मज़ेदार खेल, जो कल के शब्द और पैटर्न फिर से याद दिलाते हैं: बिना दबाव के याद करने का वही तरीका, जो याददाश्त को मज़बूत करता है।",
+    "तेज़ और मज़ेदार खेल, जो कल के शब्द और पैटर्न फिर से याद दिलाते हैं: बिना दबाव के याद करके देखने का वही तरीका, जो याददाश्त को मज़बूत करता है।",
   "Songs and stories":
     "गाने और कहानियाँ",
   "Songs, rhymes and short stories that make new language easy to remember and fun to repeat.":
@@ -511,7 +511,7 @@ const dictionary: Dictionary = {
   "A first taste of the culture of the Spanish-speaking world":
     "स्पैनिश-भाषी दुनिया की संस्कृति की पहली झलक",
   "A simple plan to keep practising after the camp ends":
-    "कैंप ख़त्म होने के बाद भी अभ्यास जारी रखने की एक आसान योजना",
+    "कैंप खत्म होने के बाद भी अभ्यास जारी रखने की एक आसान योजना",
   "A day at camp":
     "कैंप में एक दिन",
   "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
@@ -551,7 +551,7 @@ const dictionary: Dictionary = {
   "When and where is the camp?":
     "कैंप कब और कहाँ है?",
   "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
-    "कैंप की तारीखें: {summerCamp.dates}। स्थान / माध्यम: {summerCamp.location}। रोज़ का समय: {summerCamp.dailyTimings}।",
+    "कैंप की तारीखें: {summerCamp.dates}। स्थान / मोड: {summerCamp.location}। रोज़ का समय: {summerCamp.dailyTimings}।",
   "How much does it cost?":
     "इसकी फ़ीस कितनी है?",
   "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
@@ -609,7 +609,7 @@ const dictionary: Dictionary = {
   "Seasonal songs and short stories that make new words and phrases easy to remember.":
     "मौसम के गाने और छोटी कहानियाँ, जिनसे नए शब्द और वाक्यांश याद रखना आसान हो जाता है।",
   "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.":
-    "झटपट याद करने वाले खेल, जो पहले सीखे शब्दों और पैटर्न को फिर से याद दिलाते हैं, ताकि वे लंबे समय की याददाश्त में बने रहें।",
+    "याद करके बताने वाले झटपट खेल, जो पहले सीखे शब्दों और पैटर्न को फिर से याद दिलाते हैं, ताकि वे लंबे समय की याददाश्त में बने रहें।",
   "Role-plays and partner tasks, such as planning a celebration, describing gifts or talking about the holidays.":
     "रोल-प्ले और जोड़ी में किए जाने वाले काम, जैसे किसी उत्सव की योजना बनाना, तोहफ़ों का वर्णन करना या छुट्टियों के बारे में बात करना।",
   "One clear pattern at a time, with plenty of practice, so students understand what they are saying.":
@@ -631,7 +631,7 @@ const dictionary: Dictionary = {
   "_¡Buenos días!_ Welcome circle":
     "_¡Buenos días!_ स्वागत सर्कल",
   "Greetings, the plan for the day and a quick recall game from yesterday.":
-    "अभिवादन, दिन की योजना और कल की सीख याद करने का एक छोटा-सा खेल।",
+    "अभिवादन, दिन की योजना और कल की सीख को याद करके बताने का एक झटपट खेल।",
   "Traditions and stories":
     "परंपराएँ और कहानियाँ",
   "Discover a winter celebration from the Spanish-speaking world.":
@@ -647,7 +647,7 @@ const dictionary: Dictionary = {
   "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).":
     "नहीं। शुरुआत करने वालों का दिल से स्वागत है, और गतिविधियाँ इस तरह बनाई जाती हैं कि पहले से स्पैनिश पढ़ रहे छात्र भी सही स्तर पर काम करें ([GROUPING DETAILS])।",
   "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.":
-    "कैंप की तारीखें: {winterCamp.dates}। स्थान / माध्यम: {winterCamp.location}। रोज़ का समय: {winterCamp.dailyTimings}।",
+    "कैंप की तारीखें: {winterCamp.dates}। स्थान / मोड: {winterCamp.location}। रोज़ का समय: {winterCamp.dailyTimings}।",
   "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
     "फ़ीस {winterCamp.fees} है। [WHAT THE FEE INCLUDES]।",
   "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
@@ -824,8 +824,6 @@ const dictionary: Dictionary = {
     "स्पैनिश पढ़ाने का {teacher.yearsOfExperience} साल का अनुभव",
   "What ESPAÑORIA means":
     "ESPAÑORIA का अर्थ",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.":
-    "ESPAÑORIA दो स्पैनिश शब्दों को जोड़ता है: _español_, यानी स्पैनिश भाषा, और _memoria_, यानी याददाश्त। हमारी टैगलाइन _Español that stays in your memoria_ (ऐसी स्पैनिश, जो आपकी याददाश्त में बनी रहे) वह कसौटी है, जिस पर मैं हर क्लास को परखती हूँ।",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "बहुत-सी स्पैनिश सिर्फ़ एक टेस्ट के लिए सीखी जाती है और जल्द ही भुला दी जाती है। मैं चाहती हूँ कि छात्र समझें कि भाषा कैसे काम करती है, ताकि वे जो सीखें, उसे टिकने का आधार मिले, और वे परीक्षा के बहुत बाद तक उसका इस्तेमाल करते रहें।",
   "How I teach":
@@ -839,7 +837,7 @@ const dictionary: Dictionary = {
   "Little and often":
     "थोड़ा-थोड़ा, बार-बार",
   "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.":
-    "नई सामग्री कुछ-कुछ अंतराल पर फिर से सामने आती है, छोटी और कम दबाव वाली याद करने की गतिविधियों में, जो याददाश्त को मज़बूत करती हैं।",
+    "नई सामग्री कुछ-कुछ अंतराल पर फिर से सामने आती है — झटपट और कम दबाव वाली ऐसी गतिविधियों में, जिनमें याद करके जवाब देना होता है और जो याददाश्त को मज़बूत करती हैं।",
   "Speaking from day one":
     "पहले दिन से बोलना",
   "Students talk in pairs, small groups and real conversations, not just in prepared speeches.":
@@ -931,7 +929,7 @@ const dictionary: Dictionary = {
   "Tell us about the student, their level of Spanish and what you are looking for.":
     "हमें छात्र के बारे में, उसकी स्पैनिश के स्तर के बारे में और आप क्या ढूँढ रहे हैं, यह बताइए।",
   "I am a parent or guardian (or a student aged 18 or over), and I agree that Espanoria Learning may use these details to reply to this enquiry, as described in the {link}.":
-    "मैं माता-पिता या अभिभावक हूँ (या ऐसा विद्यार्थी हूँ जिसकी उम्र 18 साल या उससे ज़्यादा है), और मेरी सहमति है कि Espanoria Learning इस पूछताछ का जवाब देने के लिए इन जानकारियों का उपयोग कर सकता है, जैसा कि {link} में बताया गया है।",
+    "मैं माता-पिता या अभिभावक हूँ (या ऐसा विद्यार्थी हूँ जिसकी उम्र 18 साल या उससे ज़्यादा है), और मेरी सहमति है कि Espanoria Learning इस पूछताछ का जवाब देने के लिए इस जानकारी का उपयोग कर सकता है, जैसा कि {link} में बताया गया है।",
   "privacy notice":
     "गोपनीयता सूचना",
   "Leave this field empty":
@@ -1053,7 +1051,7 @@ const dictionary: Dictionary = {
   "Where it goes":
     "यह कहाँ जाती है",
   "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.":
-    "पूछताछ ईमेल के ज़रिए हमारे इनबॉक्स में भेजी जाती हैं। इन्हें इस वेबसाइट पर किसी डेटाबेस में स्टोर नहीं किया जाता। हमारा ईमेल प्रोवाइडर और हमारी वेबसाइट होस्ट यह जानकारी हमारी ओर से प्रोसेस करते हैं, सिर्फ़ ईमेल पहुँचाने और साइट चलाने के लिए।",
+    "पूछताछ ईमेल के ज़रिए हमारे इनबॉक्स में भेजी जाती हैं। इन्हें इस वेबसाइट पर किसी डेटाबेस में स्टोर नहीं किया जाता। हमारा ईमेल प्रोवाइडर और हमारा वेबसाइट होस्ट यह जानकारी हमारी ओर से प्रोसेस करते हैं, सिर्फ़ ईमेल पहुँचाने और साइट चलाने के लिए।",
   "Children":
     "बच्चे",
   "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":
@@ -1085,7 +1083,7 @@ const dictionary: Dictionary = {
   "Visit {name}":
     "{name} पर जाएँ",
   "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
-    "गर्मियों में आनंदभरी शुरुआती बढ़त: खेल, गाने, कहानियाँ और संस्कृति, और हर दिन में असली प्रगति।",
+    "गर्मियों में खुशियों भरी शुरुआती बढ़त: खेल, गाने, कहानियाँ और संस्कृति, और हर दिन में असली प्रगति।",
   "Ages {summerCamp.ages} · {summerCamp.dates}":
     "उम्र {summerCamp.ages} · {summerCamp.dates}",
   "Explore the Summer Camp":

@@ -9,7 +9,7 @@ import type { Dictionary } from "../types";
 
 const dictionary: Dictionary = {
   "_Español_ that stays in your _memoria_.":
-    "तुमच्या _memoria_ मध्ये कायम टिकणारी _Español_.",
+    "तुमच्या _memoria_ मध्ये टिकून राहणारी _Español_.",
   "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.":
     "भारतातील IB, Cambridge IGCSE, OxfordAQA आणि ICSE शाळांच्या विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि स्पॅनिश समर व विंटर कॅम्प. येथे घोकंपट्टीऐवजी खऱ्या समजुतीसाठी शिकवले जाते.",
   "Founder & Spanish teacher":
@@ -163,7 +163,7 @@ const dictionary: Dictionary = {
   "Memorise a speech for the oral":
     "तोंडी परीक्षेसाठी भाषण पाठ करणे",
   "Practise real, unscripted conversation with follow-up questions":
-    "पाठोपाठ येणाऱ्या प्रश्नांसह खऱ्या, आधी न लिहून ठेवलेल्या संभाषणाचा सराव करणे",
+    "उपप्रश्नांसह खऱ्या, उत्स्फूर्त संभाषणाचा सराव करणे",
   "Red-pen corrections":
     "लाल पेनाने केलेल्या दुरुस्त्या",
   "Feedback that names the pattern and helps students fix it themselves":
@@ -281,13 +281,13 @@ const dictionary: Dictionary = {
   "Spanish B and Spanish ab initio":
     "Spanish B आणि Spanish ab initio",
   "Half the grade comes from understanding unseen audio and texts, and a quarter from an individual oral based on a stimulus students do not know in advance. The IB’s guide says the oral ‘must not be rehearsed’, and that pre-learned presentations which do not focus on the stimulus ‘will not score high marks’.":
-    "एकूण गुणांपैकी निम्मे गुण अपरिचित ऑडिओ आणि अपठित मजकूर समजण्यावर असतात, आणि एक चतुर्थांश गुण वैयक्तिक तोंडी परीक्षेवर, जी विद्यार्थ्यांना आधी माहीत नसलेल्या, परीक्षेत दिलेल्या साहित्यावर आधारित असते. IB च्या मार्गदर्शिकेनुसार तोंडी परीक्षा ‘आधी तालीम करून दिलेली असता कामा नये’, आणि दिलेल्या साहित्यावर लक्ष केंद्रित न करणाऱ्या, आधीच पाठ केलेल्या सादरीकरणांना ‘जास्त गुण मिळणार नाहीत’.",
+    "एकूण गुणांपैकी निम्मे गुण अपरिचित ऑडिओ आणि अपठित मजकूर समजण्यावर असतात, आणि एक चतुर्थांश गुण वैयक्तिक तोंडी परीक्षेवर, जी विद्यार्थ्यांना आधी माहीत नसलेल्या, परीक्षेत दिलेल्या साहित्यावर आधारित असते. IB च्या मार्गदर्शिकेत म्हटले आहे की तोंडी परीक्षेची ‘आधी तालीम केलेली असू नये’, आणि दिलेल्या साहित्यावर लक्ष केंद्रित न करणाऱ्या, आधीच पाठ केलेल्या सादरीकरणांना ‘जास्त गुण मिळणार नाहीत’.",
   "IB Middle Years Programme":
     "IB Middle Years Programme",
   "Language acquisition":
     "भाषा आत्मसात करणे (Language acquisition)",
   "Four equally weighted criteria: listening, reading, speaking and writing. Spanish is assessed as a living language, skill by skill.":
-    "समान गुणभार असलेले चार निकष: ऐकणे, वाचणे, बोलणे आणि लिहिणे. स्पॅनिशचे मूल्यमापन एक जिवंत भाषा म्हणून, प्रत्येक कौशल्यानुसार केले जाते.",
+    "समान गुणभार असलेले चार निकष: ऐकणे, वाचणे, बोलणे आणि लिहिणे. स्पॅनिशचे मूल्यमापन एक जिवंत भाषा म्हणून, कौशल्यनिहाय केले जाते.",
   "Cambridge":
     "Cambridge",
   "IGCSE Spanish (0530)":
@@ -317,7 +317,7 @@ const dictionary: Dictionary = {
   "Every IB Diploma student studies two languages, and the IB Middle Years Programme requires the study of at least two languages.":
     "IB Diploma चा प्रत्येक विद्यार्थी दोन भाषा शिकतो, आणि IB Middle Years Programme मध्ये किमान दोन भाषांचा अभ्यास करणे आवश्यक आहे.",
   "Valued by universities abroad":
-    "परदेशातील विद्यापीठांकडून महत्त्व",
+    "परदेशातील विद्यापीठे याला महत्त्व देतात",
   "Harvard, Princeton and Stanford recommend three to four years of one language at school, and the University of California requires at least two.":
     "हार्वर्ड, प्रिन्स्टन आणि स्टॅनफर्ड शाळेत एकाच भाषेचा तीन ते चार वर्षे अभ्यास करण्याची शिफारस करतात, आणि युनिव्हर्सिटी ऑफ कॅलिफोर्निया किमान दोन वर्षांचा अभ्यास आवश्यक मानते.",
   "Part of India’s vision for education":
@@ -331,7 +331,7 @@ const dictionary: Dictionary = {
   "A sharper sense of how language works":
     "भाषा कशी चालते याची अधिक नेमकी जाण",
   "Studies of bilingual children link knowing two languages well with a stronger awareness of how language itself works — the very understanding our teaching sets out to build.":
-    "द्विभाषिक मुलांवरील अभ्यास दोन भाषा चांगल्या येण्याचा संबंध भाषा स्वतः कशी चालते याच्या अधिक प्रबळ जाणिवेशी जोडतात — आणि आमचे शिकवणे नेमकी हीच समज निर्माण करण्याचा प्रयत्न करते.",
+    "द्विभाषिक मुलांवरील अभ्यास दोन भाषा चांगल्या येण्याचा संबंध भाषा स्वतः कशी चालते याच्या अधिक प्रबळ जाणिवेशी जोडतात — आणि नेमकी हीच समज निर्माण करणे हा आमच्या शिकवण्याचा उद्देश आहे.",
   "People, places and new perspectives":
     "माणसे, ठिकाणे आणि नवे दृष्टिकोन",
   "Most of all, a language lets your child talk with people they could never otherwise understand, and see the world through someone else’s words.":
@@ -443,7 +443,7 @@ const dictionary: Dictionary = {
   "A summer camp that builds real Spanish":
     "खरी स्पॅनिश घडवणारा समर कॅम्प",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "आमचा स्पॅनिश समर कॅम्प उन्हाळ्याच्या मोठ्या सुट्टीत आनंदाने एक पाऊल पुढे जाण्याची संधी देतो. विद्यार्थी खेळ, संभाषण आणि सर्जनशील प्रोजेक्ट्समधून शिकतात, आणि प्रत्येक उपक्रम स्मृती कशी काम करते यानुसार आखलेला असतो: ते जे शिकतात त्याची दिवसेंदिवस उजळणी होते आणि त्यावरच पुढचे शिक्षण उभे राहते, जेणेकरून ते कॅम्प संपल्यानंतरही दीर्घकाळ टिकून राहण्याची सर्वोत्तम शक्यता निर्माण होते.",
+    "आमचा स्पॅनिश समर कॅम्प उन्हाळ्याच्या मोठ्या सुट्टीत आनंदाने एक पाऊल पुढे जाण्याची संधी देतो. विद्यार्थी खेळ, संभाषण आणि सर्जनशील प्रोजेक्ट्समधून शिकतात, आणि प्रत्येक उपक्रम स्मृती कशी काम करते यानुसार आखलेला असतो: ते जे शिकतात त्याची दिवसेंदिवस उजळणी होते आणि त्यावरच पुढचे शिक्षण उभे राहते, त्यामुळे ते कॅम्प संपल्यानंतरही दीर्घकाळ टिकून राहण्याची सर्वोत्तम शक्यता असते.",
   "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
     "अगदी नवशिके आणि शाळेत आधीपासून स्पॅनिश शिकणारे विद्यार्थी, दोघांचेही स्वागत आहे. प्रत्येकाला आत्मविश्वासाने सहभागी होता यावे अशा प्रकारे गट आखले जातात: [GROUPING DETAILS].",
   "Ages":
@@ -491,7 +491,7 @@ const dictionary: Dictionary = {
   "How Spanish works":
     "स्पॅनिश कशी चालते",
   "Short, clear explanations of one pattern at a time, so students understand what they are saying, not just repeat it.":
-    "एका वेळी एकाच पॅटर्नचे छोटे, स्पष्ट स्पष्टीकरण, जेणेकरून विद्यार्थी फक्त ते पुन्हा म्हणत नाहीत, तर आपण काय बोलत आहोत हे त्यांना समजते.",
+    "एका वेळी एकाच पॅटर्नचे छोटे, स्पष्ट स्पष्टीकरण, जेणेकरून विद्यार्थी फक्त ते पुन्हा म्हणणार नाहीत, तर आपण काय बोलत आहोत हे त्यांना समजेल.",
   "The Spanish-speaking world":
     "स्पॅनिश भाषिक जग",
   "Summer festivals, music, art and food from Spain and Latin America, explored in Spanish.":
@@ -503,7 +503,7 @@ const dictionary: Dictionary = {
   "What students work towards":
     "विद्यार्थी कशाच्या दिशेने प्रयत्न करतात",
   "Everyday words and phrases to talk about themselves, family, food, hobbies and summer":
-    "स्वतःबद्दल, कुटुंब, खाद्यपदार्थ, छंद आणि उन्हाळ्याबद्दल बोलण्यासाठी रोजचे शब्द आणि वाक्प्रयोग",
+    "स्वतःबद्दल, कुटुंब, खाद्यपदार्थ, छंद आणि उन्हाळ्याबद्दल बोलण्यासाठी रोजच्या वापरातील शब्द आणि वाक्यांश",
   "The confidence to hold short conversations in Spanish":
     "स्पॅनिशमध्ये छोटी संभाषणे करण्याचा आत्मविश्वास",
   "A clear understanding of key patterns, such as how verbs change and how adjectives agree":
@@ -517,7 +517,7 @@ const dictionary: Dictionary = {
   "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
     "कॅम्पमधील दिवस कसा आखलेला असतो याचे एक उदाहरण. नेमक्या वेळा ({summerCamp.dailyTimings}) कॅम्पच्या तारखांसोबत निश्चित केल्या जातात.",
   "_¡Hola!_ Welcome circle":
-    "_¡Hola!_ स्वागत वर्तुळ",
+    "_¡Hola!_ स्वागत सत्र",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
     "अभिवादन, दिवसाची योजना आणि कालची स्पॅनिश पुन्हा आठवायला लावणारा एक झटपट खेळ.",
   "Pattern of the day":
@@ -587,7 +587,7 @@ const dictionary: Dictionary = {
   "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
     "स्पॅनिश भाषिक जग सण कसे साजरे करते हे जाणून घेण्यासाठी हिवाळ्याची सुट्टी ही अगदी योग्य वेळ आहे. आमच्या विंटर कॅम्पमध्ये गोष्टी, गाणी, खेळ आणि सर्जनशील प्रोजेक्ट्सच्या माध्यमातून _Navidad_, _Nochevieja_ आणि _el Día de Reyes_ या परंपरांचा परिचय करून दिला जातो.",
   "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
-    "या मजेमागे एक स्पष्ट योजना आहे: प्रत्येक दिवशी आधी शिकलेल्याची उजळणी होते आणि त्यावरच पुढचे शिक्षण उभे राहते, जेणेकरून सुट्टीत तुमचे मूल जी स्पॅनिश शिकेल, ती शाळा पुन्हा सुरू झाल्यावरही लक्षात असण्याची सर्वोत्तम शक्यता निर्माण होते. नवशिके आणि आधीपासून स्पॅनिश शिकणारे विद्यार्थी, दोघांचेही स्वागत आहे: [GROUPING DETAILS].",
+    "या मजेमागे एक स्पष्ट योजना आहे: प्रत्येक दिवशी आधी शिकलेल्याची उजळणी होते आणि त्यावरच पुढचे शिक्षण उभे राहते, त्यामुळे सुट्टीत तुमचे मूल जी स्पॅनिश शिकेल, ती शाळा पुन्हा सुरू झाल्यावरही लक्षात असण्याची सर्वोत्तम शक्यता असते. नवशिके आणि आधीपासून स्पॅनिश शिकणारे विद्यार्थी, दोघांचेही स्वागत आहे: [GROUPING DETAILS].",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "हा कॅम्प {winterCamp.ages} वयोगटातील शालेय विद्यार्थ्यांसाठी आखलेला आहे. तो यांच्यासाठी योग्य आहे:",
   "Beginners who want a friendly first taste of Spanish":
@@ -607,17 +607,17 @@ const dictionary: Dictionary = {
   "Carols and stories":
     "कॅरल्स आणि गोष्टी",
   "Seasonal songs and short stories that make new words and phrases easy to remember.":
-    "नवे शब्द आणि वाक्प्रयोग लक्षात ठेवायला सोपे करणारी या मोसमातील गाणी आणि छोट्या गोष्टी.",
+    "नवे शब्द आणि वाक्यांश लक्षात ठेवायला सोपे करणारी या मोसमातील गाणी आणि छोट्या गोष्टी.",
   "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.":
     "आधी शिकलेले शब्द आणि पॅटर्न पुन्हा आठवायला लावणारे झटपट खेळ, जेणेकरून ते दीर्घकालीन स्मृतीत टिकून राहतील.",
   "Role-plays and partner tasks, such as planning a celebration, describing gifts or talking about the holidays.":
     "रोल-प्ले आणि जोडीने करायची कामे, जसे की एखाद्या समारंभाचे नियोजन करणे, भेटवस्तूंचे वर्णन करणे किंवा सुट्ट्यांबद्दल बोलणे.",
   "One clear pattern at a time, with plenty of practice, so students understand what they are saying.":
-    "एका वेळी एकच स्पष्ट पॅटर्न, भरपूर सरावासह, जेणेकरून विद्यार्थ्यांना आपण काय बोलत आहोत ते समजते.",
+    "एका वेळी एकच स्पष्ट पॅटर्न, भरपूर सरावासह, जेणेकरून विद्यार्थ्यांना आपण काय बोलत आहोत ते समजेल.",
   "Students make something to share, such as a greetings card, a festive recipe card or a short presentation.":
     "विद्यार्थी इतरांना दाखवण्यासाठी काहीतरी तयार करतात, जसे की शुभेच्छापत्र, सणासुदीच्या पदार्थाचे रेसिपी कार्ड किंवा छोटे सादरीकरण.",
   "Words and phrases for celebrations, family, food, weather and the holidays":
-    "उत्सव, कुटुंब, खाद्यपदार्थ, हवामान आणि सुट्ट्यांबद्दलचे शब्द आणि वाक्प्रयोग",
+    "उत्सव, कुटुंब, खाद्यपदार्थ, हवामान आणि सुट्ट्यांबद्दलचे शब्द आणि वाक्यांश",
   "The confidence to take part in short conversations in Spanish":
     "स्पॅनिशमधील छोट्या संभाषणांत सहभागी होण्याचा आत्मविश्वास",
   "A clear understanding of key patterns, building on what they already know":
@@ -629,7 +629,7 @@ const dictionary: Dictionary = {
   "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.":
     "कॅम्पमधील दिवस कसा आखलेला असतो याचे एक उदाहरण. नेमक्या वेळा ({winterCamp.dailyTimings}) कॅम्पच्या तारखांसोबत निश्चित केल्या जातात.",
   "_¡Buenos días!_ Welcome circle":
-    "_¡Buenos días!_ स्वागत वर्तुळ",
+    "_¡Buenos días!_ स्वागत सत्र",
   "Greetings, the plan for the day and a quick recall game from yesterday.":
     "अभिवादन, दिवसाची योजना आणि कालचे शिकलेले आठवण्यासाठी एक झटपट खेळ.",
   "Traditions and stories":
@@ -701,7 +701,7 @@ const dictionary: Dictionary = {
   "Nuanced discussion, complex grammar and wide-ranging texts, for confident students and those following IB DP Spanish B.":
     "बारकाव्यांसह चर्चा, गुंतागुंतीचे व्याकरण आणि विविध प्रकारचे मजकूर — आत्मविश्वास असलेल्या विद्यार्थ्यांसाठी आणि IB DP Spanish B शिकणाऱ्यांसाठी.",
   "Curricula we support":
-    "आम्ही सहाय्य करत असलेले अभ्यासक्रम",
+    "आम्ही साहाय्य करत असलेले अभ्यासक्रम",
   "Lessons are matched to what each board assesses. We never use or predict real exam material, and nobody can honestly guarantee a grade — but we can make sure students practise the right skills.":
     "प्रत्येक बोर्ड ज्याचे मूल्यमापन करते, त्यानुसार धडे आखले जातात. आम्ही खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही, आणि कोणीही प्रामाणिकपणे ग्रेडची हमी देऊ शकत नाही — पण विद्यार्थी योग्य कौशल्यांचा सराव करतील, याची खात्री आम्ही करू शकतो.",
   "MYP Spanish (Language acquisition)":
@@ -824,8 +824,6 @@ const dictionary: Dictionary = {
     "स्पॅनिश शिकवण्याचा {teacher.yearsOfExperience} वर्षांचा अनुभव",
   "What ESPAÑORIA means":
     "ESPAÑORIA म्हणजे काय",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.":
-    "ESPAÑORIA मध्ये दोन स्पॅनिश शब्द एकत्र येतात: _español_, म्हणजे ही भाषा, आणि _memoria_, म्हणजे स्मृती. आमची टॅगलाइन, _Español that stays in your memoria_, हीच ती कसोटी आहे जिच्यावर मी प्रत्येक धडा पारखते.",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "बरीचशी स्पॅनिश एखाद्या परीक्षेसाठी शिकली जाते आणि लवकरच विसरली जाते. विद्यार्थ्यांनी ही भाषा कशी चालते हे समजून घ्यावे, जेणेकरून त्यांनी जे शिकले त्याला धरून ठेवायला आधार मिळेल, आणि परीक्षेनंतरही दीर्घकाळ त्यांनी ती वापरत राहावी, अशी माझी इच्छा आहे.",
   "How I teach":
@@ -839,7 +837,7 @@ const dictionary: Dictionary = {
   "Little and often":
     "थोडे-थोडे आणि वारंवार",
   "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.":
-    "नवीन शिकलेले ठरावीक अंतराने पुन्हा समोर येते — स्मृती बळकट करणाऱ्या, कमी दडपणाच्या, झटपट आठवण्याच्या उपक्रमांमधून.",
+    "नवीन शिकलेले काही काळाच्या अंतराने पुन्हा पुन्हा समोर येते — स्मृती बळकट करणाऱ्या, कमी दडपणाच्या, झटपट आठवण्याच्या उपक्रमांमधून.",
   "Speaking from day one":
     "पहिल्या दिवसापासून बोलणे",
   "Students talk in pairs, small groups and real conversations, not just in prepared speeches.":
@@ -1017,7 +1015,7 @@ const dictionary: Dictionary = {
   "Sorry, your enquiry could not be sent just now. Please try again in a few minutes, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
     "क्षमस्व, तुमची चौकशी आत्ता पाठवता आली नाही. कृपया काही मिनिटांनी पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) थेट आमच्याशी संपर्क साधा.",
   "Too many enquiries have been sent in a short time. Please wait a few minutes and try again, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
-    "थोड्या वेळात खूप जास्त चौकशा पाठवल्या गेल्या आहेत. कृपया काही मिनिटे थांबून पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) थेट आमच्याशी संपर्क साधा.",
+    "थोड्या वेळात खूप जास्त चौकश्या पाठवल्या गेल्या आहेत. कृपया काही मिनिटे थांबून पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) थेट आमच्याशी संपर्क साधा.",
   "We couldn't reach the server. Please check your connection and try again, or contact us at {contact.email} or on WhatsApp ({contact.phone}).":
     "सर्व्हरशी संपर्क होऊ शकला नाही. कृपया तुमचे कनेक्शन तपासून पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) आमच्याशी संपर्क साधा.",
   "_¡Gracias!_ Your enquiry has been sent.":
@@ -1053,7 +1051,7 @@ const dictionary: Dictionary = {
   "Where it goes":
     "ती कुठे जाते",
   "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.":
-    "चौकशा ईमेलद्वारे आमच्या इनबॉक्समध्ये पाठवल्या जातात. त्या या वेबसाइटवरील कोणत्याही डेटाबेसमध्ये साठवल्या जात नाहीत. आमचा ईमेल सेवा पुरवठादार आणि आमचा वेबसाइट होस्ट ही माहिती आमच्या वतीने, फक्त ईमेल पोहोचवण्यासाठी आणि साइट चालवण्यासाठी हाताळतात.",
+    "चौकश्या ईमेलद्वारे आमच्या इनबॉक्समध्ये पाठवल्या जातात. त्या या वेबसाइटवरील कोणत्याही डेटाबेसमध्ये साठवल्या जात नाहीत. आमचा ईमेल सेवा पुरवठादार आणि आमचा वेबसाइट होस्ट ही माहिती आमच्या वतीने, फक्त ईमेल पोहोचवण्यासाठी आणि साइट चालवण्यासाठी हाताळतात.",
   "Children":
     "मुले",
   "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":

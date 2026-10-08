@@ -143,7 +143,7 @@ const dictionary: Dictionary = {
   "We teach how Spanish works, not just what to memorise":
     "અમે શીખવીએ છીએ કે સ્પેનિશ કેવી રીતે કામ કરે છે, ફક્ત શું ગોખવું તે નહીં",
   "Rote learning asks students to store Spanish. We help them understand it, then practise it in the ways memory research shows make learning last.":
-    "ગોખણપટ્ટીમાં વિદ્યાર્થીઓ પાસે સ્પેનિશને યાદમાં ભરી રાખવાની અપેક્ષા હોય છે. અમે તેમને તે સમજવામાં મદદ કરીએ છીએ, અને પછી એ રીતે તેની પ્રેક્ટિસ કરાવીએ છીએ, જે રીતોથી શીખેલું ટકી રહે છે એવું યાદશક્તિ પરનું સંશોધન બતાવે છે.",
+    "ગોખણપટ્ટીમાં વિદ્યાર્થીઓ પાસે સ્પેનિશને યાદમાં ભરી રાખવાની અપેક્ષા હોય છે. અમે તેમને તે સમજવામાં મદદ કરીએ છીએ, અને પછી યાદશક્તિ પરનું સંશોધન જે રીતોથી શીખેલું ટકી રહે છે એવું બતાવે છે, એ રીતે તેની પ્રેક્ટિસ કરાવીએ છીએ.",
   "The rote route":
     "ગોખણપટ્ટીનો રસ્તો",
   "The ESPAÑORIA way":
@@ -195,7 +195,7 @@ const dictionary: Dictionary = {
   "Understanding gives memory something to hold":
     "સમજ યાદશક્તિને આધાર આપે છે",
   "Words processed for their meaning are generally remembered better than words processed only for how they look or sound. Students use new Spanish to say things they actually mean, not just to fill in blanks.":
-    "જે શબ્દો પર તેમના અર્થની દૃષ્ટિએ વિચાર કરવામાં આવે છે, તે સામાન્ય રીતે ફક્ત તેમના દેખાવ કે અવાજ પર ધ્યાન અપાયેલા શબ્દો કરતાં વધુ સારી રીતે યાદ રહે છે. વિદ્યાર્થીઓ નવું સ્પેનિશ ફક્ત ખાલી જગ્યા પૂરવા માટે નહીં, પણ પોતે ખરેખર જે કહેવા માગે છે તે કહેવા માટે વાપરે છે.",
+    "જે શબ્દો પર તેમના અર્થની દૃષ્ટિએ વિચાર કરવામાં આવે છે, તે સામાન્ય રીતે ફક્ત તેમના દેખાવ કે ધ્વનિ પર ધ્યાન અપાયેલા શબ્દો કરતાં વધુ સારી રીતે યાદ રહે છે. વિદ્યાર્થીઓ નવું સ્પેનિશ ફક્ત ખાલી જગ્યા પૂરવા માટે નહીં, પણ પોતે ખરેખર જે કહેવા માગે છે તે કહેવા માટે વાપરે છે.",
   "Grammar as a system":
     "વ્યવસ્થા તરીકે વ્યાકરણ",
   "Clear patterns, then real use":
@@ -255,7 +255,7 @@ const dictionary: Dictionary = {
   "_cocinar_ (to cook)":
     "_cocinar_ (રાંધવું)",
   "Frequent irregular verbs such as _ser_, _ir_ and _tener_ are taught as clear exceptions. Knowing the rule is what makes the exceptions easy to spot.":
-    "_ser_, _ir_ અને _tener_ જેવાં વારંવાર વપરાતાં અનિયમિત ક્રિયાપદો સ્પષ્ટ અપવાદ તરીકે શીખવવામાં આવે છે. નિયમ ખબર હોય તો જ અપવાદ સહેલાઈથી ઓળખાય છે.",
+    "_ser_, _ir_ અને _tener_ જેવાં વારંવાર વપરાતાં અનિયમિત ક્રિયાપદો સ્પષ્ટ અપવાદ તરીકે શીખવવામાં આવે છે. નિયમ ખબર હોવાથી જ અપવાદ સહેલાઈથી ઓળખાઈ જાય છે.",
   "Something your child already knows":
     "કંઈક એવું, જે આપનું બાળક પહેલેથી જાણે છે",
   "In Spanish, words like ‘the’ and adjectives change to match the noun. Many Hindi adjectives do something similar, and we use that familiar idea to make the Spanish pattern click.":
@@ -279,9 +279,9 @@ const dictionary: Dictionary = {
   "IB Diploma Programme":
     "IB Diploma Programme",
   "Spanish B and Spanish ab initio":
-    "Spanish B અને સ્પેનિશ ab initio",
+    "Spanish B અને Spanish ab initio",
   "Half the grade comes from understanding unseen audio and texts, and a quarter from an individual oral based on a stimulus students do not know in advance. The IB’s guide says the oral ‘must not be rehearsed’, and that pre-learned presentations which do not focus on the stimulus ‘will not score high marks’.":
-    "અડધો ગ્રેડ અગાઉ ન જોયેલાં ઑડિયો અને લખાણો સમજવા પરથી આવે છે, અને ચોથો ભાગ એવી વ્યક્તિગત મૌખિક પરીક્ષા પરથી, જે વિદ્યાર્થીઓને અગાઉથી ખબર ન હોય તેવા સ્ટિમ્યુલસ (આધાર-સામગ્રી) પર આધારિત હોય છે. IB ની માર્ગદર્શિકા કહે છે કે મૌખિક પરીક્ષાનું ‘રિહર્સલ ન કરવું જોઈએ’, અને સ્ટિમ્યુલસ પર ધ્યાન ન આપતાં, પહેલેથી શીખી રાખેલાં પ્રેઝન્ટેશન ‘ઊંચા ગુણ નહીં મેળવે’.",
+    "ગ્રેડનો અડધો ભાગ અગાઉ ન જોયેલાં ઑડિયો અને લખાણો સમજવા પરથી આવે છે, અને ચોથો ભાગ એવી વ્યક્તિગત મૌખિક પરીક્ષા પરથી, જે વિદ્યાર્થીઓને અગાઉથી ખબર ન હોય તેવા સ્ટિમ્યુલસ (આધાર-સામગ્રી) પર આધારિત હોય છે. IB ની માર્ગદર્શિકા કહે છે કે મૌખિક પરીક્ષાનું ‘રિહર્સલ ન કરવું જોઈએ’, અને સ્ટિમ્યુલસ પર ધ્યાન ન આપતાં, પહેલેથી શીખી રાખેલાં પ્રેઝન્ટેશન ‘ઊંચા ગુણ નહીં મેળવે’.",
   "IB Middle Years Programme":
     "IB Middle Years Programme",
   "Language acquisition":
@@ -385,7 +385,7 @@ const dictionary: Dictionary = {
   "Choose how your child learns":
     "આપનું બાળક કેવી રીતે શીખશે, તે પસંદ કરો",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
-    "આનંદભરી, આગળ વધારતી શરૂઆત માટે વેકેશન કેમ્પ, અને આખું વર્ષ સતત પ્રગતિ માટે લાઇવ ઑનલાઇન ક્લાસ.",
+    "આનંદ સાથે એક ડગલું આગળ રહેવા માટે વેકેશન કેમ્પ, અને આખું વર્ષ સતત પ્રગતિ માટે લાઇવ ઑનલાઇન ક્લાસ.",
   "Meet your teacher":
     "આપનાં શિક્ષિકાને મળો",
   "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
@@ -443,7 +443,7 @@ const dictionary: Dictionary = {
   "A summer camp that builds real Spanish":
     "એવો સમર કેમ્પ, જે સાચું સ્પેનિશ વિકસાવે",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "અમારો સ્પેનિશ સમર કેમ્પ લાંબા વેકેશનને આનંદભરી, આગળ વધારતી શરૂઆતમાં ફેરવી દે છે. વિદ્યાર્થીઓ રમત, વાતચીત અને સર્જનાત્મક પ્રોજેક્ટ દ્વારા શીખે છે, અને દરેક પ્રવૃત્તિ યાદશક્તિ કેવી રીતે કામ કરે છે તે ધ્યાનમાં રાખીને ગોઠવવામાં આવી છે: તેઓ જે શીખે છે તેનું દિવસે-દિવસે પુનરાવર્તન થાય છે અને તેના પર આગળ નિર્માણ થાય છે, જેથી તે કેમ્પ પછી પણ લાંબો સમય ટકી રહે તેની શ્રેષ્ઠ તક રહે.",
+    "અમારો સ્પેનિશ સમર કેમ્પ લાંબા વેકેશનને આનંદ સાથે એક ડગલું આગળ રહેવાની તકમાં ફેરવી દે છે. વિદ્યાર્થીઓ રમત, વાતચીત અને સર્જનાત્મક પ્રોજેક્ટ દ્વારા શીખે છે, અને દરેક પ્રવૃત્તિ યાદશક્તિ કેવી રીતે કામ કરે છે તે ધ્યાનમાં રાખીને ગોઠવવામાં આવી છે: તેઓ જે શીખે છે તેનું દિવસે-દિવસે પુનરાવર્તન થાય છે અને તેના પર આગળ નિર્માણ થાય છે, જેથી તે કેમ્પ પછી પણ લાંબો સમય ટકી રહે તેની શ્રેષ્ઠ તક રહે.",
   "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
     "બિલકુલ નવા શીખનારા અને શાળામાં પહેલેથી સ્પેનિશ શીખતા વિદ્યાર્થીઓ — બંનેનું સ્વાગત છે. ગ્રુપ એવી રીતે ગોઠવવામાં આવે છે કે દરેક જણ આત્મવિશ્વાસથી ભાગ લઈ શકે: [GROUPING DETAILS].",
   "Ages":
@@ -455,7 +455,7 @@ const dictionary: Dictionary = {
   "Daily timings":
     "દૈનિક સમય",
   "Location / mode":
-    "સ્થળ / માધ્યમ",
+    "સ્થળ / મોડ",
   "Group size":
     "ગ્રુપનું કદ",
   "Fees":
@@ -543,7 +543,7 @@ const dictionary: Dictionary = {
   "A quick recap from memory, and one thing to tell the family at home.":
     "યાદ કરીને ઝડપી પુનરાવર્તન, અને ઘરે પરિવારને કહેવા માટે એક વાત.",
   "This sample day is a guide; the final schedule will be shared before the camp starts.":
-    "આ નમૂનાનો દિવસ ફક્ત અંદાજ માટે છે; અંતિમ સમયપત્રક કેમ્પ શરૂ થાય તે પહેલાં જણાવવામાં આવશે.",
+    "આ નમૂનારૂપ દિવસ ફક્ત માર્ગદર્શન માટે છે; અંતિમ સમયપત્રક કેમ્પ શરૂ થાય તે પહેલાં જણાવવામાં આવશે.",
   "Does my child need to know any Spanish already?":
     "શું મારા બાળકને પહેલેથી થોડું સ્પેનિશ આવડવું જરૂરી છે?",
   "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish at school also work at the right level ([GROUPING DETAILS]).":
@@ -551,7 +551,7 @@ const dictionary: Dictionary = {
   "When and where is the camp?":
     "કેમ્પ ક્યારે અને ક્યાં છે?",
   "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
-    "કેમ્પની તારીખો: {summerCamp.dates}. સ્થળ / માધ્યમ: {summerCamp.location}. દૈનિક સમય: {summerCamp.dailyTimings}.",
+    "કેમ્પની તારીખો: {summerCamp.dates}. સ્થળ / મોડ: {summerCamp.location}. દૈનિક સમય: {summerCamp.dailyTimings}.",
   "How much does it cost?":
     "તેની ફી કેટલી છે?",
   "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
@@ -603,7 +603,7 @@ const dictionary: Dictionary = {
   "Winter traditions":
     "શિયાળુ પરંપરાઓ",
   "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.":
-    "સ્પેન અને લેટિન અમેરિકા આ ઋતુની ઉજવણી કેવી રીતે કરે છે — નવા વર્ષની આગલી રાતે મધરાતે _las doce uvas_ થી લઈને 6 જાન્યુઆરીના _los Reyes Magos_ સુધી.",
+    "સ્પેન અને લેટિન અમેરિકા આ ઋતુની ઉજવણી કેવી રીતે કરે છે — નવા વર્ષની પૂર્વસંધ્યાએ મધરાતે _las doce uvas_ થી લઈને 6 જાન્યુઆરીના _los Reyes Magos_ સુધી.",
   "Carols and stories":
     "કેરોલ ગીતો અને વાર્તાઓ",
   "Seasonal songs and short stories that make new words and phrases easy to remember.":
@@ -647,7 +647,7 @@ const dictionary: Dictionary = {
   "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).":
     "ના. નવા શીખનારાઓનું ખૂબ સ્વાગત છે, અને પ્રવૃત્તિઓ એવી રીતે ગોઠવવામાં આવે છે કે પહેલેથી સ્પેનિશ શીખતા વિદ્યાર્થીઓ પણ યોગ્ય સ્તરે કામ કરે ([GROUPING DETAILS]).",
   "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.":
-    "કેમ્પની તારીખો: {winterCamp.dates}. સ્થળ / માધ્યમ: {winterCamp.location}. દૈનિક સમય: {winterCamp.dailyTimings}.",
+    "કેમ્પની તારીખો: {winterCamp.dates}. સ્થળ / મોડ: {winterCamp.location}. દૈનિક સમય: {winterCamp.dailyTimings}.",
   "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
     "ફી {winterCamp.fees} છે. [WHAT THE FEE INCLUDES].",
   "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
@@ -679,7 +679,7 @@ const dictionary: Dictionary = {
   "A1":
     "A1",
   "Beginner":
-    "શરૂઆતી",
+    "પ્રારંભિક",
   "First steps: sounds, greetings, everyday words and the basic patterns of Spanish. Ideal for complete beginners and IB ab initio starters.":
     "પહેલાં પગલાં: ધ્વનિ, અભિવાદન, રોજબરોજના શબ્દો અને સ્પેનિશની મૂળભૂત પેટર્ન. બિલકુલ નવા શીખનારા અને IB ab initio શરૂ કરનારા વિદ્યાર્થીઓ માટે આદર્શ.",
   "A2":
@@ -713,7 +713,7 @@ const dictionary: Dictionary = {
   "Unseen listening and reading, writing for different text types and audiences, and practice for the individual oral.":
     "અગાઉ ન જોયેલી સામગ્રી સાથે સાંભળવાની અને વાંચવાની પ્રેક્ટિસ, જુદા જુદા પ્રકારનાં લખાણો અને વાચકો માટે લેખન, અને વ્યક્તિગત મૌખિક પરીક્ષાની પ્રેક્ટિસ.",
   "DP Spanish ab initio":
-    "DP સ્પેનિશ ab initio",
+    "DP Spanish ab initio",
   "Strong foundations from the very first lesson for students new to Spanish.":
     "સ્પેનિશમાં નવા વિદ્યાર્થીઓ માટે પહેલા જ પાઠથી મજબૂત પાયો.",
   "All four papers: listening, reading, speaking (role plays and conversation) and writing.":
@@ -783,7 +783,7 @@ const dictionary: Dictionary = {
   "How will I know how my child is doing?":
     "મારું બાળક કેવી પ્રગતિ કરી રહ્યું છે, તે મને કેવી રીતે ખબર પડશે?",
   "Is there a trial class?":
-    "શું ટ્રાયલ ક્લાસ છે?",
+    "શું ટ્રાયલ ક્લાસ ઉપલબ્ધ છે?",
   "Find the right class for your child":
     "આપના બાળક માટે યોગ્ય ક્લાસ શોધો",
   "Tell us about your child's curriculum and level, and we will suggest the best way to start.":
@@ -811,7 +811,7 @@ const dictionary: Dictionary = {
   "IB Middle Years Programme (Language acquisition)":
     "IB Middle Years Programme (ભાષા પ્રાપ્તિ)",
   "IB Diploma Programme (Spanish B and Spanish ab initio)":
-    "IB Diploma Programme (Spanish B અને સ્પેનિશ ab initio)",
+    "IB Diploma Programme (Spanish B અને Spanish ab initio)",
   "Cambridge IGCSE Spanish":
     "Cambridge IGCSE સ્પેનિશ",
   "OxfordAQA International GCSE Spanish":
@@ -824,8 +824,6 @@ const dictionary: Dictionary = {
     "સ્પેનિશ શીખવવાનો {teacher.yearsOfExperience} વર્ષનો અનુભવ",
   "What ESPAÑORIA means":
     "ESPAÑORIA નો અર્થ",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, _Español that stays in your memoria_, is the standard I hold every lesson to.":
-    "ESPAÑORIA બે સ્પેનિશ શબ્દોને સાથે લાવે છે: _español_, એટલે કે સ્પેનિશ ભાષા, અને _memoria_, એટલે કે યાદશક્તિ. અમારી ટેગલાઇન, _Español that stays in your memoria_, એ માપદંડ છે, જેના પર હું દરેક પાઠને ચકાસું છું.",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "ઘણું સ્પેનિશ ફક્ત એક ટેસ્ટ માટે શીખાય છે અને થોડા જ સમયમાં ભુલાઈ જાય છે. હું ઇચ્છું છું કે વિદ્યાર્થીઓ સમજે કે ભાષા કેવી રીતે કામ કરે છે, જેથી તેઓ જે શીખે તેને પકડી રાખવા માટે આધાર મળે, અને તેઓ પરીક્ષા પછી પણ લાંબા સમય સુધી તેનો ઉપયોગ કરતા રહે.",
   "How I teach":
@@ -1011,7 +1009,7 @@ const dictionary: Dictionary = {
   "Your message contains invalid characters.":
     "આપના સંદેશમાં અમાન્ય અક્ષરો છે.",
   "Please confirm you are a parent or guardian, or a student aged 18 or over.":
-    "કૃપા કરીને ખાતરી કરો કે આપ માતા-પિતા અથવા વાલી છો, અથવા 18 વર્ષ કે તેથી વધુ ઉંમરના વિદ્યાર્થી છો.",
+    "કૃપા કરીને પુષ્ટિ કરો કે આપ માતા-પિતા અથવા વાલી છો, અથવા 18 વર્ષ કે તેથી વધુ ઉંમરના વિદ્યાર્થી છો.",
   "Please check this answer.":
     "કૃપા કરીને આ જવાબ તપાસો.",
   "Sorry, your enquiry could not be sent just now. Please try again in a few minutes, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
@@ -1035,7 +1033,7 @@ const dictionary: Dictionary = {
   "We collect as little information as possible, and use it only to reply to you and to provide the classes or camps you ask about.":
     "અમે શક્ય તેટલી ઓછી માહિતી એકત્ર કરીએ છીએ, અને તેનો ઉપયોગ ફક્ત આપને જવાબ આપવા અને આપ જે ક્લાસ કે કેમ્પ વિશે પૂછો છો તે પૂરા પાડવા માટે જ કરીએ છીએ.",
   "Last updated: {date}":
-    "છેલ્લે અપડેટ: {date}",
+    "છેલ્લું અપડેટ: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "આપના ડેટા વિશે પ્રશ્નો છે? {email} પર ઇમેઇલ કરો અથવા {phone} પર કોલ કરો.",
   "7 October 2026":
@@ -1053,7 +1051,7 @@ const dictionary: Dictionary = {
   "Where it goes":
     "માહિતી ક્યાં જાય છે",
   "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.":
-    "પૂછપરછ ઇમેઇલ દ્વારા અમારા ઇનબોક્સમાં મોકલવામાં આવે છે. તેને આ વેબસાઇટ પરના કોઈ ડેટાબેઝમાં સંગ્રહવામાં આવતી નથી. અમારા ઇમેઇલ પ્રોવાઇડર અને અમારા વેબસાઇટ હોસ્ટ અમારા વતી આ માહિતી પર પ્રક્રિયા કરે છે, ફક્ત ઇમેઇલ પહોંચાડવા અને સાઇટ ચલાવવા માટે.",
+    "પૂછપરછ ઇમેઇલ દ્વારા અમારા ઇનબોક્સમાં મોકલવામાં આવે છે. તે આ વેબસાઇટ પરના કોઈ ડેટાબેઝમાં સંગ્રહિત કરવામાં આવતી નથી. અમારા ઇમેઇલ પ્રોવાઇડર અને અમારા વેબસાઇટ હોસ્ટ અમારા વતી આ માહિતી પર પ્રક્રિયા કરે છે, ફક્ત ઇમેઇલ પહોંચાડવા અને સાઇટ ચલાવવા માટે.",
   "Children":
     "બાળકો",
   "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":
@@ -1085,13 +1083,13 @@ const dictionary: Dictionary = {
   "Visit {name}":
     "{name} પર જાઓ",
   "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
-    "ઉનાળામાં આનંદભરી, આગળ વધારતી શરૂઆત: રમતો, ગીતો, વાર્તાઓ અને સંસ્કૃતિ, અને દરેક દિવસના આયોજનમાં સાચી પ્રગતિ.",
+    "ઉનાળામાં આનંદ સાથે એક ડગલું આગળ: રમતો, ગીતો, વાર્તાઓ અને સંસ્કૃતિ, અને દરેક દિવસના આયોજનમાં સાચી પ્રગતિ.",
   "Ages {summerCamp.ages} · {summerCamp.dates}":
     "ઉંમર {summerCamp.ages} · {summerCamp.dates}",
   "Explore the Summer Camp":
     "સમર કેમ્પ વિશે જાણો",
   "Spanish winter traditions, from _Navidad_ to _los Reyes Magos_, explored through stories, songs and games.":
-    "વાર્તાઓ, ગીતો અને રમતો દ્વારા માણવામાં આવતી, _Navidad_ થી _los Reyes Magos_ સુધીની સ્પેનિશ શિયાળુ પરંપરાઓ.",
+    "_Navidad_ થી _los Reyes Magos_ સુધીની સ્પેનિશ શિયાળુ પરંપરાઓ, જેનો પરિચય વાર્તાઓ, ગીતો અને રમતો દ્વારા થાય છે.",
   "Ages {winterCamp.ages} · {winterCamp.dates}":
     "ઉંમર {winterCamp.ages} · {winterCamp.dates}",
   "Explore the Winter Camp":
