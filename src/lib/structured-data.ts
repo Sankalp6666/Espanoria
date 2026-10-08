@@ -4,29 +4,30 @@
  * are included — no invented prices, dates or ratings.
  */
 import type { Route } from "next";
-import { contact, site } from "@/content/site";
+import { brand, contact } from "@/content/site";
 import type { FaqItem } from "@/content/types";
+import type { SiteContent } from "@/i18n/content";
+import { localeInfo, localizeHref, type Locale } from "@/i18n/locales";
 import { plainText } from "./text";
 import { absoluteUrl } from "./site-config";
 
 export type JsonLdNode = Record<string, unknown>;
 
 const organizationId = absoluteUrl("/#organization");
-const websiteId = absoluteUrl("/#website");
 const founderId = absoluteUrl("/about#founder");
 
-export function organizationJsonLd(): JsonLdNode {
+export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): JsonLdNode {
   return {
     "@type": "EducationalOrganization",
     "@id": organizationId,
-    name: site.name,
-    alternateName: site.displayName,
-    url: absoluteUrl("/"),
+    name: brand.name,
+    alternateName: brand.displayName,
+    url: absoluteUrl(localizeHref(locale, "/")),
     description: site.description,
-    slogan: site.tagline,
+    slogan: plainText(site.tagline),
     email: contact.email,
     telephone: contact.phone.international,
-    ...(site.logo ? { logo: absoluteUrl(site.logo.src) } : {}),
+    logo: absoluteUrl(brand.logo.src),
     founder: { "@id": founderId },
     areaServed: { "@type": "Country", name: "India" },
     knowsLanguage: ["en", "es"],
@@ -40,26 +41,29 @@ export function organizationJsonLd(): JsonLdNode {
   };
 }
 
-export function websiteJsonLd(): JsonLdNode {
+export function websiteJsonLd(locale: Locale): JsonLdNode {
+  const home = absoluteUrl(localizeHref(locale, "/"));
   return {
     "@type": "WebSite",
-    "@id": websiteId,
-    name: site.name,
-    alternateName: site.displayName,
-    url: absoluteUrl("/"),
-    inLanguage: site.language,
+    "@id": `${home}#website`,
+    name: brand.name,
+    alternateName: brand.displayName,
+    url: home,
+    inLanguage: localeInfo[locale].htmlLang,
     publisher: { "@id": organizationId },
   };
 }
 
-export function founderJsonLd(description: string): JsonLdNode {
+type FounderInput = { locale: Locale; description: string; jobTitle: string };
+
+export function founderJsonLd({ locale, description, jobTitle }: FounderInput): JsonLdNode {
   return {
     "@type": "Person",
     "@id": founderId,
-    name: site.founder.name,
-    jobTitle: site.founder.role,
+    name: brand.founder.name,
+    jobTitle,
     description: plainText(description),
-    url: absoluteUrl("/about"),
+    url: absoluteUrl(localizeHref(locale, "/about")),
     worksFor: { "@id": organizationId },
     knowsLanguage: ["es", "en"],
     sameAs: [contact.linkedin.href],
@@ -67,24 +71,24 @@ export function founderJsonLd(description: string): JsonLdNode {
 }
 
 type CourseInput = {
+  locale: Locale;
   name: string;
   description: string;
   path: Route;
-  educationalLevel?: string;
   courseMode?: "online" | "onsite" | "blended";
 };
 
-export function courseJsonLd({ name, description, path, educationalLevel, courseMode }: CourseInput): JsonLdNode {
+export function courseJsonLd({ locale, name, description, path, courseMode }: CourseInput): JsonLdNode {
+  const url = absoluteUrl(localizeHref(locale, path));
   return {
     "@type": "Course",
-    "@id": absoluteUrl(`${path}#course`),
-    name,
+    "@id": `${url}#course`,
+    name: plainText(name),
     description: plainText(description),
-    url: absoluteUrl(path),
+    url,
     provider: { "@id": organizationId },
     inLanguage: ["en", "es"],
     teaches: "Spanish language",
-    ...(educationalLevel ? { educationalLevel } : {}),
     ...(courseMode ? { courseMode } : {}),
   };
 }
@@ -100,13 +104,16 @@ export function faqJsonLd(items: readonly FaqItem[]): JsonLdNode {
   };
 }
 
-export function breadcrumbJsonLd(trail: ReadonlyArray<{ name: string; path: Route }>): JsonLdNode {
+export type Crumb = { name: string; path: Route };
+
+/** Breadcrumb trail; `path`s are already in the page's language. */
+export function breadcrumbJsonLd(trail: readonly Crumb[]): JsonLdNode {
   return {
     "@type": "BreadcrumbList",
     itemListElement: trail.map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: crumb.name,
+      name: plainText(crumb.name),
       item: absoluteUrl(crumb.path),
     })),
   };

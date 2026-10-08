@@ -5,23 +5,37 @@
 import type { Route } from "next";
 import type { SeoContent } from "./types";
 
-export const privacyPath: Route = "/privacy";
+const privacyPath: Route = "/privacy";
 
-export const privacySeo: SeoContent = {
+const privacySeo: SeoContent = {
   title: "Privacy Notice",
   description: "How Espanoria Learning uses the details you share through the enquiry form, and your choices.",
   keywords: ["Espanoria Learning privacy"],
+  shareImage: {
+    title: "Privacy notice",
+    subtitle: "How we use the details you share with us",
+    alt: "Espanoria Learning privacy notice",
+  },
 };
 
-export const privacyHero = {
+const privacyHero = {
   eyebrow: "_Privacidad_",
   title: "Privacy notice",
   lead: "We collect as little information as possible, and use it only to reply to you and to provide the classes or camps you ask about.",
 } as const;
 
-export const lastUpdated = "7 October 2026";
+const privacyLabels = {
+  breadcrumb: "Privacy",
+  /** {date} is replaced with the date below. */
+  lastUpdated: "Last updated: {date}",
+  contactTitle: "Contact",
+  /** {email} and {phone} become links to the email address and phone number. */
+  contactText: "Questions about your data? Email {email} or call {phone}.",
+} as const;
 
-export const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly string[] }> = [
+const lastUpdated = "7 October 2026";
+
+const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly string[] }> = [
   {
     title: "What we collect",
     paragraphs: [
@@ -50,7 +64,7 @@ export const privacySections: ReadonlyArray<{ title: string; paragraphs: readonl
   {
     title: "How long we keep it",
     paragraphs: [
-      "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: [RETENTION PERIOD].",
+      "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.",
     ],
   },
   {
@@ -60,3 +74,12 @@ export const privacySections: ReadonlyArray<{ title: string; paragraphs: readonl
     ],
   },
 ];
+
+export const privacy = {
+  path: privacyPath,
+  seo: privacySeo,
+  hero: privacyHero,
+  labels: privacyLabels,
+  lastUpdated,
+  sections: privacySections,
+} as const;

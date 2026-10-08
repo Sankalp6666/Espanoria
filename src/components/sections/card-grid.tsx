@@ -1,7 +1,7 @@
 import type { ReferenceId } from "@/content/references";
 import { RichText } from "@/components/ui/rich-text";
 import { cn } from "@/lib/cn";
-import { SourceLinks } from "./source-links";
+import { SourceLinks, type SourceLabels } from "./source-links";
 
 export type GridCard = {
   title: string;
@@ -15,10 +15,12 @@ type CardGridProps = {
   columns?: 2 | 3 | 4;
   /** "light" cards on paper/sand backgrounds, "dark" inside navy sections. */
   variant?: "light" | "dark";
+  /** Needed when cards cite sources. */
+  sourceLabels?: SourceLabels;
   className?: string;
 };
 
-export function CardGrid({ items, columns = 3, variant = "light", className }: CardGridProps) {
+export function CardGrid({ items, columns = 3, variant = "light", sourceLabels, className }: CardGridProps) {
   return (
     <ul
       className={cn(
@@ -34,7 +36,7 @@ export function CardGrid({ items, columns = 3, variant = "light", className }: C
           className={cn(
             "reveal flex flex-col rounded-2xl p-6 sm:p-7",
             variant === "light"
-              ? "border border-cream-200 bg-white/80 shadow-card"
+              ? "border border-line bg-card/80 shadow-card"
               : "border border-white/10 bg-white/5",
           )}
         >
@@ -49,7 +51,9 @@ export function CardGrid({ items, columns = 3, variant = "light", className }: C
           <p className="mt-3 text-ink on-dark:text-navy-200">
             <RichText text={item.text} />
           </p>
-          {item.sources ? <SourceLinks ids={item.sources} className="mt-auto pt-4" /> : null}
+          {item.sources && sourceLabels ? (
+            <SourceLinks ids={item.sources} labels={sourceLabels} className="mt-auto pt-4" />
+          ) : null}
         </li>
       ))}
     </ul>

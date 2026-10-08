@@ -7,7 +7,7 @@ export function CheckList({ items, className }: { items: readonly string[]; clas
     <ul className={cn("grid gap-4", className)}>
       {items.map((item) => (
         <li key={item} className="flex items-start gap-3">
-          <span className="mt-0.5 inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-terracotta-100 text-terracotta-700 on-dark:bg-white/10 on-dark:text-gold-400">
+          <span className="mt-0.5 inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent on-dark:bg-white/10 on-dark:text-gold-400">
             <IconCheck className="size-4" />
           </span>
           <span className="text-ink on-dark:text-navy-200">

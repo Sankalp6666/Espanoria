@@ -1,7 +1,8 @@
 /**
  * Summer Camp page wording.
- * Replace every [PLACEHOLDER] with real details. The activity, schedule and
- * outcome lists are draft suggestions — edit them to match your plan.
+ * Dates, fees and other details are filled in once in facts.ts. Replace the
+ * remaining [PLACEHOLDERS] here with your own wording. The activity, schedule
+ * and outcome lists are draft suggestions — edit them to match your plan.
  */
 import type { CampPageContent } from "./types";
 
@@ -21,6 +22,11 @@ export const summerCamp: CampPageContent = {
       "learn Spanish this summer",
       "Spanish camp for IB students",
     ],
+    shareImage: {
+      title: "Spanish Summer Camp",
+      subtitle: "Games, songs, stories and culture, taught for real understanding",
+      alt: "Spanish Summer Camp by Espanoria Learning",
+    },
   },
   hero: {
     eyebrow: "_Campamento de verano_",
@@ -35,17 +41,17 @@ export const summerCamp: CampPageContent = {
     ],
   },
   facts: [
-    { label: "Age group", value: "[AGE GROUP]" },
-    { label: "Dates", value: "[CAMP DATES]" },
-    { label: "Duration", value: "[DURATION]" },
-    { label: "Daily timings", value: "[DAILY TIMINGS]" },
-    { label: "Location / mode", value: "[LOCATION / MODE]" },
-    { label: "Group size", value: "[BATCH SIZE]" },
-    { label: "Fees", value: "[FEES]" },
+    { label: "Ages", value: "{summerCamp.ages}" },
+    { label: "Dates", value: "{summerCamp.dates}" },
+    { label: "Duration", value: "{summerCamp.duration}" },
+    { label: "Daily timings", value: "{summerCamp.dailyTimings}" },
+    { label: "Location / mode", value: "{summerCamp.location}" },
+    { label: "Group size", value: "{summerCamp.groupSize}" },
+    { label: "Fees", value: "{summerCamp.fees}" },
   ],
   audience: {
     title: "Who it is for",
-    intro: "The camp is designed for school students [AGE GROUP]. It suits:",
+    intro: "The camp is designed for school students aged {summerCamp.ages}. It suits:",
     points: [
       "Complete beginners who are curious about Spanish",
       "Students who learn Spanish at school (IB, Cambridge, OxfordAQA, ICSE or another board) and want to stay sharp over the holidays",
@@ -101,7 +107,7 @@ export const summerCamp: CampPageContent = {
   },
   schedule: {
     title: "A day at camp",
-    intro: "An example of how a camp day is structured. Exact timings ([DAILY TIMINGS]) are confirmed with the camp dates.",
+    intro: "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.",
     slots: [
       {
         time: "[TIME]",
@@ -145,15 +151,15 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs [CAMP DATES] at [LOCATION / MODE]. Daily timings: [DAILY TIMINGS].",
+      answer: "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.",
     },
     {
       question: "How much does it cost?",
-      answer: "The fee is [FEES]. [WHAT THE FEE INCLUDES].",
+      answer: "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].",
     },
     {
       question: "How many students are in each group?",
-      answer: "[BATCH SIZE]. Small groups mean every child gets plenty of chances to speak.",
+      answer: "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.",
     },
     {
       question: "How do I register?",

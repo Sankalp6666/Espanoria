@@ -1,7 +1,8 @@
 /**
  * Winter Camp page wording.
- * Replace every [PLACEHOLDER] with real details. The activity, schedule and
- * outcome lists are draft suggestions — edit them to match your plan.
+ * Dates, fees and other details are filled in once in facts.ts. Replace the
+ * remaining [PLACEHOLDERS] here with your own wording. The activity, schedule
+ * and outcome lists are draft suggestions — edit them to match your plan.
  */
 import type { CampPageContent } from "./types";
 
@@ -21,6 +22,11 @@ export const winterCamp: CampPageContent = {
       "learn Spanish in the winter holidays",
       "Spanish camp for IB students",
     ],
+    shareImage: {
+      title: "Spanish Winter Camp",
+      subtitle: "Festive traditions, stories, songs and games in Spanish",
+      alt: "Spanish Winter Camp by Espanoria Learning",
+    },
   },
   hero: {
     eyebrow: "_Campamento de invierno_",
@@ -35,17 +41,17 @@ export const winterCamp: CampPageContent = {
     ],
   },
   facts: [
-    { label: "Age group", value: "[AGE GROUP]" },
-    { label: "Dates", value: "[CAMP DATES]" },
-    { label: "Duration", value: "[DURATION]" },
-    { label: "Daily timings", value: "[DAILY TIMINGS]" },
-    { label: "Location / mode", value: "[LOCATION / MODE]" },
-    { label: "Group size", value: "[BATCH SIZE]" },
-    { label: "Fees", value: "[FEES]" },
+    { label: "Ages", value: "{winterCamp.ages}" },
+    { label: "Dates", value: "{winterCamp.dates}" },
+    { label: "Duration", value: "{winterCamp.duration}" },
+    { label: "Daily timings", value: "{winterCamp.dailyTimings}" },
+    { label: "Location / mode", value: "{winterCamp.location}" },
+    { label: "Group size", value: "{winterCamp.groupSize}" },
+    { label: "Fees", value: "{winterCamp.fees}" },
   ],
   audience: {
     title: "Who it is for",
-    intro: "The camp is designed for school students [AGE GROUP]. It suits:",
+    intro: "The camp is designed for school students aged {winterCamp.ages}. It suits:",
     points: [
       "Beginners who want a friendly first taste of Spanish",
       "Students who learn Spanish at school and want to keep it fresh over the break",
@@ -101,7 +107,7 @@ export const winterCamp: CampPageContent = {
   },
   schedule: {
     title: "A day at camp",
-    intro: "An example of how a camp day is structured. Exact timings ([DAILY TIMINGS]) are confirmed with the camp dates.",
+    intro: "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.",
     slots: [
       {
         time: "[TIME]",
@@ -145,15 +151,15 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs [CAMP DATES] at [LOCATION / MODE]. Daily timings: [DAILY TIMINGS].",
+      answer: "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.",
     },
     {
       question: "How much does it cost?",
-      answer: "The fee is [FEES]. [WHAT THE FEE INCLUDES].",
+      answer: "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].",
     },
     {
       question: "How many students are in each group?",
-      answer: "[BATCH SIZE]. Small groups mean every child gets plenty of chances to speak.",
+      answer: "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.",
     },
     {
       question: "How do I register?",

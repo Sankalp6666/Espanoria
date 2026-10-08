@@ -1,7 +1,9 @@
 import "server-only";
 import nodemailer, { type Transporter } from "nodemailer";
-import { contact, site } from "@/content/site";
-import { curriculumLabel, interestLabel, type Enquiry } from "./enquiry-schema";
+import { enquiryForm } from "@/content/contact";
+import { brand, contact } from "@/content/site";
+import { localeInfo, type Locale } from "@/i18n/locales";
+import type { Enquiry } from "./enquiry-schema";
 
 /**
  * Sends enquiry emails over SMTP. Works with Gmail (App Password) and any
@@ -75,18 +77,20 @@ function escapeHtml(value: string): string {
     .replace(/'/g, "&#39;");
 }
 
+// The email is always in English, whichever language the visitor used.
 function describeCurriculum(enquiry: Enquiry): string {
   return enquiry.curriculum === "other"
     ? `Other: ${enquiry.curriculumOther}`
-    : curriculumLabel(enquiry.curriculum);
+    : enquiryForm.curriculumLabels[enquiry.curriculum];
 }
 
 /** Sends one enquiry to the inbox. Replying to the email answers the enquirer directly. */
-export async function sendEnquiryEmail(enquiry: Enquiry): Promise<void> {
+export async function sendEnquiryEmail(enquiry: Enquiry, locale: Locale): Promise<void> {
   const config = readMailConfig();
   if (!config) throw new MailNotConfiguredError();
 
-  const interests = enquiry.interests.map(interestLabel).join(", ");
+  const interests = enquiry.interests.map((interest) => enquiryForm.interestLabels[interest]).join(", ");
+  const language = localeInfo[locale];
   const curriculum = describeCurriculum(enquiry);
   const phoneDigits = enquiry.phone.replace(/\D/g, "");
   const whatsappLink = `https://wa.me/${phoneDigits}`;
@@ -104,11 +108,17 @@ export async function sendEnquiryEmail(enquiry: Enquiry): Promise<void> {
     ["School curriculum", curriculum],
     ["Interested in", interests],
     ["Message", enquiry.message || "(no message)"],
+    [
+      "Website language",
+      language.nativeName === language.englishName
+        ? language.englishName
+        : `${language.englishName} (${language.nativeName})`,
+    ],
     ["Received", `${receivedAt} (India time)`],
   ];
 
   const text = [
-    `New enquiry from the ${site.name} website`,
+    `New enquiry from the ${brand.name} website`,
     "",
     ...rows.map(([label, value]) => `${label}: ${value}`),
     "",
@@ -121,7 +131,7 @@ export async function sendEnquiryEmail(enquiry: Enquiry): Promise<void> {
   <body style="margin:0;padding:24px;background:#fbf7ef;font-family:Arial,Helvetica,sans-serif;color:#3a4560;">
     <div style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #eadcc3;border-radius:12px;overflow:hidden;">
       <div style="background:#13213f;padding:20px 24px;color:#fbf7ef;">
-        <div style="font-family:Georgia,serif;font-size:20px;letter-spacing:2px;">${escapeHtml(site.wordmark)}</div>
+        <div style="font-family:Georgia,serif;font-size:20px;letter-spacing:2px;">${escapeHtml(brand.wordmark)}</div>
         <div style="color:#d8b65e;font-size:14px;margin-top:4px;">New website enquiry</div>
       </div>
       <table role="presentation" style="width:100%;border-collapse:collapse;font-size:15px;">
@@ -143,7 +153,7 @@ export async function sendEnquiryEmail(enquiry: Enquiry): Promise<void> {
 </html>`;
 
   await getTransporter(config).sendMail({
-    from: { name: `${site.name} website`, address: config.from },
+    from: { name: `${brand.name} website`, address: config.from },
     to: config.to,
     replyTo: { name: enquiry.name, address: enquiry.email },
     subject: `New enquiry: ${interests} — ${enquiry.name}`,

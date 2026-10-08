@@ -1,4 +1,4 @@
-import { comparison } from "@/content/home";
+import type { SiteContent } from "@/i18n/content";
 import { Container } from "@/components/ui/container";
 import { IconCheck } from "@/components/ui/icons";
 import { RichText } from "@/components/ui/rich-text";
@@ -6,31 +6,26 @@ import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 /** "The rote route" vs "The ESPAÑORIA way", row by row. */
-export function Comparison() {
+export function Comparison({ content }: { content: SiteContent["home"]["comparison"] }) {
   return (
     <Section id="method" tone="navy" labelledBy="comparison-title">
       <Container>
-        <SectionHeading
-          id="comparison-title"
-          eyebrow={comparison.eyebrow}
-          title={comparison.title}
-          intro={comparison.intro}
-        />
+        <SectionHeading id="comparison-title" eyebrow={content.eyebrow} title={content.title} intro={content.intro} />
 
         <div aria-hidden="true" className="mt-12 hidden grid-cols-2 gap-6 px-6 md:grid">
-          <p className="text-sm font-semibold tracking-[0.16em] text-navy-200 uppercase">{comparison.roteLabel}</p>
-          <p className="text-sm font-semibold tracking-[0.16em] text-gold-400 uppercase">{comparison.ourLabel}</p>
+          <p className="text-sm font-semibold tracking-[0.16em] text-navy-200 uppercase">{content.roteLabel}</p>
+          <p className="text-sm font-semibold tracking-[0.16em] text-gold-400 uppercase">{content.ourLabel}</p>
         </div>
 
         <ol className="mt-6 grid gap-3 md:mt-3">
-          {comparison.rows.map((row) => (
+          {content.rows.map((row) => (
             <li
               key={row.rote}
               className="reveal grid gap-3 rounded-2xl border border-white/10 bg-white/5 p-5 md:grid-cols-2 md:gap-6 md:p-6"
             >
               <p className="text-navy-200">
                 <span className="mb-1 block text-xs font-semibold tracking-[0.14em] uppercase md:sr-only">
-                  {comparison.roteLabel}
+                  {content.roteLabel}
                 </span>
                 <span className="line-through decoration-terracotta-400/70 decoration-1">
                   <RichText text={row.rote} />
@@ -40,7 +35,7 @@ export function Comparison() {
                 <IconCheck className="mt-0.5 size-5 shrink-0 text-gold-400" />
                 <span>
                   <span className="mb-1 block text-xs font-semibold tracking-[0.14em] text-gold-400 uppercase md:sr-only">
-                    {comparison.ourLabel}
+                    {content.ourLabel}
                   </span>
                   <RichText text={row.ours} />
                 </span>

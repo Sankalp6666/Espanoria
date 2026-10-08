@@ -1,11 +1,9 @@
 import Link from "next/link";
-import type { Route } from "next";
 import type { ReactNode } from "react";
 import { Container } from "@/components/ui/container";
 import { Ornament } from "@/components/ui/ornament";
 import { RichText } from "@/components/ui/rich-text";
-
-type Crumb = { name: string; path: Route };
+import type { Crumb } from "@/lib/structured-data";
 
 type PageHeroProps = {
   eyebrow: string;
@@ -13,27 +11,28 @@ type PageHeroProps = {
   lead: string;
   /** Breadcrumb trail, ending with the current page. */
   breadcrumbs: readonly Crumb[];
+  breadcrumbLabel: string;
   children?: ReactNode;
 };
 
 /** The top band of every inner page. */
-export function PageHero({ eyebrow, title, lead, breadcrumbs, children }: PageHeroProps) {
+export function PageHero({ eyebrow, title, lead, breadcrumbs, breadcrumbLabel, children }: PageHeroProps) {
   const current = breadcrumbs.at(-1);
 
   return (
-    <section aria-labelledby="page-title" className="bg-azulejo-light relative overflow-hidden border-b border-cream-200 bg-cream-100">
+    <section aria-labelledby="page-title" className="bg-azulejo-light relative overflow-hidden border-b border-line bg-paper-alt">
       <Container className="py-14 sm:py-20">
-        <nav aria-label="Breadcrumb">
+        <nav aria-label={breadcrumbLabel}>
           <ol className="flex flex-wrap items-center gap-2 text-sm text-ink-muted">
             {breadcrumbs.map((crumb) => (
               <li key={crumb.path} className="flex items-center gap-2">
                 {crumb === current ? (
-                  <span aria-current="page" className="font-semibold text-navy-900">
+                  <span aria-current="page" className="font-semibold text-heading">
                     {crumb.name}
                   </span>
                 ) : (
                   <>
-                    <Link href={crumb.path} className="underline decoration-gold-500/60 underline-offset-4 hover:text-terracotta-700">
+                    <Link href={crumb.path} className="underline decoration-gold-500/60 underline-offset-4 hover:text-accent">
                       {crumb.name}
                     </Link>
                     <span aria-hidden="true">/</span>

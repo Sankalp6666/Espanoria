@@ -6,6 +6,8 @@ import type { ReactNode } from "react";
  *   _¡Hola!_      → Spanish, in italics, announced in Spanish by screen readers
  *   **important** → bold
  *   ~नमस्ते~      → Hindi (Devanagari), announced in Hindi by screen readers
+ * Spanish, Hindi and placeholders keep their own reading direction on
+ * right-to-left (Urdu) pages.
  */
 const INLINE_TOKENS =
   /(\[(?=[^\]]*[A-Z])[A-Z0-9][A-Z0-9 ,.&/+'’()–-]*(?: — [^\]\n]+)?\])|_([^_\n]+)_|\*\*([^*\n]+)\*\*|~([^~\n]+)~/g;
@@ -21,13 +23,13 @@ function renderInline(text: string): ReactNode[] {
 
     if (placeholder) {
       nodes.push(
-        <mark key={start} className="placeholder-token">
+        <mark key={start} lang="en" dir="ltr" className="placeholder-token">
           {placeholder}
         </mark>,
       );
     } else if (spanish) {
       nodes.push(
-        <em key={start} lang="es">
+        <em key={start} lang="es" dir="ltr">
           {spanish}
         </em>,
       );
@@ -39,7 +41,7 @@ function renderInline(text: string): ReactNode[] {
       );
     } else if (hindi) {
       nodes.push(
-        <span key={start} lang="hi">
+        <span key={start} lang="hi" dir="ltr">
           {hindi}
         </span>,
       );

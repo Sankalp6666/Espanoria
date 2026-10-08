@@ -1,23 +1,30 @@
 "use client";
 
 import Link from "next/link";
+import type { Route } from "next";
 import { useActionState, useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { submitEnquiry } from "@/app/contact/actions";
-import { contact, privacyLink } from "@/content/site";
+import { contact } from "@/content/site";
+import type { SiteContent } from "@/i18n/content";
+import type { Locale } from "@/i18n/locales";
+import { submitEnquiry } from "@/lib/enquiry-action";
 import {
   curriculumOptions,
   gradeOptions,
   initialEnquiryState,
   interestOptions,
+  isInterestValue,
   readEnquiryValues,
   validateEnquiry,
+  type EnquiryErrorCode,
   type EnquiryField,
   type EnquiryFieldErrors,
   type EnquiryState,
-  type InterestValue,
 } from "@/lib/enquiry-schema";
+import { useSearch } from "@/components/layout/use-search";
 import { buttonClasses } from "@/components/ui/button-link";
-import { IconCheck, IconWhatsApp } from "@/components/ui/icons";
+import { fillTemplate } from "@/components/ui/fill-template";
+import { IconCheck, IconChevronDown, IconWhatsApp } from "@/components/ui/icons";
+import { RichText } from "@/components/ui/rich-text";
 import { cn } from "@/lib/cn";
 
 const FIELD_ORDER: readonly EnquiryField[] = [
@@ -32,10 +39,18 @@ const FIELD_ORDER: readonly EnquiryField[] = [
   "consent",
 ];
 
-const networkErrorMessage = `We couldn't reach the server. Please check your connection and try again, or contact us at ${contact.email} or on WhatsApp (${contact.phone.display}).`;
-
 const inputClass =
-  "block w-full rounded-xl border border-cream-300 bg-white px-4 py-3 text-base text-navy-900 shadow-sm transition-colors placeholder:text-ink-muted/70 hover:border-navy-600/40 aria-[invalid=true]:border-error aria-[invalid=true]:bg-[#fff8f6]";
+  "block w-full rounded-xl border border-field bg-card px-4 py-3 text-base text-heading shadow-sm transition-colors placeholder:text-ink-muted hover:border-heading/60 aria-[invalid=true]:border-error aria-[invalid=true]:bg-error-soft";
+
+type EnquiryFormProps = {
+  locale: Locale;
+  /** All of the form's wording, in the page's language. */
+  text: SiteContent["enquiryForm"];
+  /** Read by screen readers after links that open in a new tab. */
+  newTab: string;
+  /** The privacy notice, in the page's language. */
+  privacyHref: Route;
+};
 
 function focusFirstInvalid(form: HTMLFormElement, errors: EnquiryFieldErrors) {
   const first = FIELD_ORDER.find((field) => errors[field]);
@@ -43,7 +58,11 @@ function focusFirstInvalid(form: HTMLFormElement, errors: EnquiryFieldErrors) {
   form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
 }
 
-export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestValue }) {
+export function EnquiryForm({ locale, text, newTab, privacyHref }: EnquiryFormProps) {
+  // Links such as /contact?interest=summer-camp pre-tick that programme. The
+  // address is read in the browser so the page itself can be pre-built.
+  const requestedInterest = new URLSearchParams(useSearch()).get("interest");
+  const defaultInterest = isInterestValue(requestedInterest) ? requestedInterest : undefined;
   const [serverState, formAction, isActionPending] = useActionState(submitEnquiry, initialEnquiryState);
   // When JavaScript is running we submit ourselves (to keep typed answers and
   // handle network errors); without JavaScript the form posts to `formAction`.
@@ -59,6 +78,7 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
     clientErrors ?? (serverState.status === "invalid" && !clientState ? serverState.fieldErrors : {});
   const errorCount = Object.keys(errors).length;
   const isPending = isSending || isActionPending;
+  const errorText = (code: EnquiryErrorCode | undefined) => (code ? text.errors[code] : undefined);
 
   useEffect(() => {
     if (state.status === "success") successHeadingRef.current?.focus();
@@ -93,7 +113,7 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
         focusFirstInvalid(form, response.fieldErrors);
       }
     } catch {
-      setClientState({ status: "error", message: networkErrorMessage, values: readEnquiryValues(formData) });
+      setClientState({ status: "error", reason: "network", values: readEnquiryValues(formData) });
     } finally {
       setIsSending(false);
     }
@@ -107,17 +127,14 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
 
   if (state.status === "success") {
     return (
-      <div className="rounded-3xl border border-olive-700/25 bg-olive-100 p-6 sm:p-10">
+      <div className="rounded-3xl border border-olive-700/25 bg-success-soft p-6 sm:p-10">
         <span className="inline-flex size-12 items-center justify-center rounded-full bg-olive-700 text-white">
           <IconCheck className="size-6" />
         </span>
         <h2 ref={successHeadingRef} tabIndex={-1} className="mt-5 text-3xl font-semibold focus:outline-none">
-          <span lang="es">¡Gracias!</span> Your enquiry has been sent.
+          <RichText text={text.success.title} />
         </h2>
-        <p className="mt-3 text-lg text-ink">
-          Thank you for getting in touch. We will reply by email or phone soon. If your question is urgent,
-          message us on WhatsApp.
-        </p>
+        <p className="mt-3 text-lg text-ink">{text.success.text}</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <a
             href={contact.whatsapp.href}
@@ -126,11 +143,11 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
             className={buttonClasses("whatsapp")}
           >
             <IconWhatsApp className="size-5" />
-            WhatsApp us
-            <span className="sr-only">(opens in a new tab)</span>
+            {text.success.whatsapp}
+            <span className="sr-only"> {newTab}</span>
           </a>
           <button type="button" onClick={startOver} className={buttonClasses("secondary")}>
-            Send another enquiry
+            {text.success.again}
           </button>
         </div>
       </div>
@@ -149,26 +166,29 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
       aria-describedby="enquiry-form-note"
       className="grid gap-6"
     >
+      <input type="hidden" name="locale" value={locale} />
       <p id="enquiry-form-note" className="text-[0.95rem] text-ink-muted">
-        All fields are required unless marked optional.
+        {text.requiredNote}
       </p>
 
       <div role="status" aria-live="polite" className="empty:hidden">
         {errorCount > 0 ? (
-          <p className="rounded-xl border border-error/30 bg-[#fff8f6] px-4 py-3 font-semibold text-error">
-            Please check {errorCount === 1 ? "the highlighted field" : `the ${errorCount} highlighted fields`}.
+          <p className="rounded-xl border border-error/30 bg-error-soft px-4 py-3 font-semibold text-error">
+            {errorCount === 1
+              ? text.errorSummaryOne
+              : fillTemplate(text.errorSummaryMany, { count: String(errorCount) })}
           </p>
         ) : null}
       </div>
 
       {state.status === "error" ? (
-        <div role="alert" className="rounded-xl border border-error/30 bg-[#fff8f6] px-4 py-3 text-error">
-          {state.message}
+        <div role="alert" className="rounded-xl border border-error/30 bg-error-soft px-4 py-3 text-error">
+          {text.failures[state.reason]}
         </div>
       ) : null}
 
       <div className="grid gap-6 sm:grid-cols-2">
-        <Field id="enquiry-name" label="Parent or student name" error={errors.name}>
+        <Field id="enquiry-name" label={text.name.label} optionalLabel={text.optional} error={errorText(errors.name)}>
           <input
             id="enquiry-name"
             name="name"
@@ -182,7 +202,7 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
           />
         </Field>
 
-        <Field id="enquiry-email" label="Email" error={errors.email}>
+        <Field id="enquiry-email" label={text.email.label} optionalLabel={text.optional} error={errorText(errors.email)}>
           <input
             id="enquiry-email"
             name="email"
@@ -197,7 +217,13 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
           />
         </Field>
 
-        <Field id="enquiry-phone" label="Mobile number" hint="Indian mobile, e.g. +91 98765 43210" error={errors.phone}>
+        <Field
+          id="enquiry-phone"
+          label={text.phone.label}
+          hint={text.phone.hint}
+          optionalLabel={text.optional}
+          error={errorText(errors.phone)}
+        >
           <input
             id="enquiry-phone"
             name="phone"
@@ -206,6 +232,7 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
             autoComplete="tel"
             maxLength={20}
             placeholder="+91 98765 43210"
+            dir="ltr"
             defaultValue={values?.phone}
             aria-invalid={errors.phone ? true : undefined}
             aria-describedby={cn("enquiry-phone-hint", errors.phone && "enquiry-phone-error")}
@@ -213,59 +240,63 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
           />
         </Field>
 
-        <Field id="enquiry-grade" label="Student's grade" error={errors.grade}>
-          <select
-            id="enquiry-grade"
-            name="grade"
-            defaultValue={values?.grade ?? ""}
-            aria-invalid={errors.grade ? true : undefined}
-            aria-describedby={errors.grade ? "enquiry-grade-error" : undefined}
-            className={cn(inputClass, "appearance-none bg-[length:1.1rem] bg-[right_1rem_center] bg-no-repeat pr-10")}
-            style={{
-              backgroundImage:
-                "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2313213F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E\")",
-            }}
-          >
-            <option value="" disabled>
-              Choose a grade
-            </option>
-            {gradeOptions.map((grade) => (
-              <option key={grade} value={grade}>
-                {grade}
+        <Field id="enquiry-grade" label={text.grade.label} optionalLabel={text.optional} error={errorText(errors.grade)}>
+          <div className="relative">
+            <select
+              id="enquiry-grade"
+              name="grade"
+              defaultValue={values?.grade ?? ""}
+              aria-invalid={errors.grade ? true : undefined}
+              aria-describedby={errors.grade ? "enquiry-grade-error" : undefined}
+              className={cn(inputClass, "appearance-none pe-11")}
+            >
+              <option value="" disabled>
+                {text.grade.choose}
               </option>
-            ))}
-          </select>
+              {gradeOptions.map((grade) => (
+                <option key={grade} value={grade}>
+                  {text.gradeLabels[grade]}
+                </option>
+              ))}
+            </select>
+            <IconChevronDown className="pointer-events-none absolute end-4 top-1/2 size-5 -translate-y-1/2 text-heading" />
+          </div>
         </Field>
       </div>
 
       <fieldset
-        className="curriculum-group"
+        className="curriculum-group min-w-0"
         aria-describedby={errors.curriculum ? "enquiry-curriculum-error" : undefined}
       >
-        <legend className="font-semibold text-navy-900">School curriculum</legend>
+        <legend className="font-semibold text-heading">{text.curriculum.legend}</legend>
         <div className="mt-3 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
           {curriculumOptions.map((option) => (
             <Choice
-              key={option.value}
+              key={option}
               type="radio"
               name="curriculum"
-              value={option.value}
-              label={option.label}
-              defaultChecked={values?.curriculum === option.value}
+              value={option}
+              label={text.curriculumLabels[option]}
+              defaultChecked={values?.curriculum === option}
               invalid={Boolean(errors.curriculum)}
             />
           ))}
         </div>
-        <ErrorText id="enquiry-curriculum-error" message={errors.curriculum} />
+        <ErrorText id="enquiry-curriculum-error" message={errorText(errors.curriculum)} />
 
         <div className="curriculum-other mt-4 max-w-md">
-          <Field id="enquiry-curriculum-other" label="Which education board?" error={errors.curriculumOther}>
+          <Field
+            id="enquiry-curriculum-other"
+            label={text.curriculumOther.label}
+            optionalLabel={text.optional}
+            error={errorText(errors.curriculumOther)}
+          >
             <input
               id="enquiry-curriculum-other"
               name="curriculumOther"
               type="text"
               maxLength={80}
-              placeholder="e.g. CBSE, IB PYP, state board"
+              placeholder={text.curriculumOther.placeholder}
               defaultValue={values?.curriculumOther}
               aria-invalid={errors.curriculumOther ? true : undefined}
               aria-describedby={errors.curriculumOther ? "enquiry-curriculum-other-error" : undefined}
@@ -275,33 +306,41 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
         </div>
       </fieldset>
 
-      <fieldset aria-describedby={errors.interests ? "enquiry-interests-error" : undefined}>
-        <legend className="font-semibold text-navy-900">
-          Interested in <span className="font-normal text-ink-muted">(choose one or more)</span>
+      <fieldset className="min-w-0" aria-describedby={errors.interests ? "enquiry-interests-error" : undefined}>
+        <legend className="font-semibold text-heading">
+          {text.interests.legend} <span className="font-normal text-ink-muted">{text.interests.hint}</span>
         </legend>
         <div className="mt-3 grid gap-2 sm:grid-cols-3">
           {interestOptions.map((option) => (
             <Choice
-              key={option.value}
+              // A new key once ?interest= has been read: React does not re-tick
+              // a checkbox that has already appeared on the page.
+              key={`${option}:${defaultInterest ?? ""}`}
               type="checkbox"
               name="interests"
-              value={option.value}
-              label={option.label}
-              defaultChecked={defaultInterests.includes(option.value)}
+              value={option}
+              label={text.interestLabels[option]}
+              defaultChecked={defaultInterests.includes(option)}
               invalid={Boolean(errors.interests)}
             />
           ))}
         </div>
-        <ErrorText id="enquiry-interests-error" message={errors.interests} />
+        <ErrorText id="enquiry-interests-error" message={errorText(errors.interests)} />
       </fieldset>
 
-      <Field id="enquiry-message" label="Message" optional error={errors.message}>
+      <Field
+        id="enquiry-message"
+        label={text.message.label}
+        optional
+        optionalLabel={text.optional}
+        error={errorText(errors.message)}
+      >
         <textarea
           id="enquiry-message"
           name="message"
           rows={5}
           maxLength={1500}
-          placeholder="Tell us about the student, their level of Spanish and what you are looking for."
+          placeholder={text.message.placeholder}
           defaultValue={values?.message}
           aria-invalid={errors.message ? true : undefined}
           aria-describedby={errors.message ? "enquiry-message-error" : undefined}
@@ -310,8 +349,8 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
       </Field>
 
       {/* Honeypot for spam bots: hidden from people and assistive technology. */}
-      <div aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">
-        <label htmlFor="enquiry-website">Leave this field empty</label>
+      <div aria-hidden="true" className="absolute -start-[10000px] h-px w-px overflow-hidden">
+        <label htmlFor="enquiry-website">{text.honeypotLabel}</label>
         <input id="enquiry-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
 
@@ -327,27 +366,24 @@ export function EnquiryForm({ defaultInterest }: { defaultInterest?: InterestVal
             className="mt-1 size-5 shrink-0 accent-terracotta-600"
           />
           <span>
-            I am a parent or guardian (or a student aged 18 or over), and I agree that Espanoria Learning may use these
-            details to reply to this enquiry, as described in the{" "}
-            <Link
-              href={privacyLink.href}
-              target="_blank"
-              className="font-semibold text-terracotta-700 underline underline-offset-4"
-            >
-              privacy notice
-              <span className="sr-only"> (opens in a new tab)</span>
-            </Link>
-            .
+            {fillTemplate(text.consent.label, {
+              link: (
+                <Link href={privacyHref} target="_blank" className="font-semibold text-accent underline underline-offset-4">
+                  {text.consent.linkText}
+                  <span className="sr-only"> {newTab}</span>
+                </Link>
+              ),
+            })}
           </span>
         </label>
-        <ErrorText id="enquiry-consent-error" message={errors.consent} />
+        <ErrorText id="enquiry-consent-error" message={errorText(errors.consent)} />
       </div>
 
       <div className="flex flex-wrap items-center gap-4">
         <button type="submit" aria-disabled={isPending} className={buttonClasses("primary", "md", "min-w-48")}>
-          {isPending ? "Sending…" : "Send enquiry"}
+          {isPending ? text.sending : text.submit}
         </button>
-        <p className="text-[0.95rem] text-ink-muted">We usually reply by email or phone.</p>
+        <p className="text-[0.95rem] text-ink-muted">{text.replyNote}</p>
       </div>
     </form>
   );
@@ -358,6 +394,7 @@ function Field({
   label,
   hint,
   optional = false,
+  optionalLabel,
   error,
   children,
 }: {
@@ -365,14 +402,15 @@ function Field({
   label: string;
   hint?: string;
   optional?: boolean;
+  optionalLabel: string;
   error?: string;
   children: ReactNode;
 }) {
   return (
-    <div>
-      <label htmlFor={id} className="block font-semibold text-navy-900">
+    <div className="min-w-0">
+      <label htmlFor={id} className="block font-semibold text-heading">
         {label}
-        {optional ? <span className="font-normal text-ink-muted"> (optional)</span> : null}
+        {optional ? <span className="font-normal text-ink-muted"> {optionalLabel}</span> : null}
       </label>
       {hint ? (
         <p id={`${id}-hint`} className="mt-1 text-sm text-ink-muted">
@@ -412,8 +450,8 @@ function Choice({
   return (
     <label
       className={cn(
-        "flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border bg-white px-4 py-2.5 text-[0.98rem] text-navy-900 transition-colors has-[:checked]:border-terracotta-600 has-[:checked]:bg-terracotta-100",
-        invalid ? "border-error" : "border-cream-300 hover:border-navy-600/40",
+        "flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border bg-card px-4 py-2.5 text-[0.98rem] text-heading transition-colors has-[:checked]:border-terracotta-600 has-[:checked]:bg-accent-soft",
+        invalid ? "border-error" : "border-field hover:border-heading/60",
       )}
     >
       <input

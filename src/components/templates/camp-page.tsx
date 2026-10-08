@@ -1,5 +1,7 @@
+import type { Metadata } from "next";
 import type { Programme } from "@/content/programmes";
-import type { CampPageContent } from "@/content/types";
+import { getContent } from "@/i18n/content";
+import { localizeHref, type Locale } from "@/i18n/locales";
 import { CardGrid } from "@/components/sections/card-grid";
 import { CheckList } from "@/components/sections/check-list";
 import { CtaBanner } from "@/components/sections/cta-banner";
@@ -14,19 +16,31 @@ import { Container } from "@/components/ui/container";
 import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { pageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, courseJsonLd, faqJsonLd } from "@/lib/structured-data";
 
-type CampPageProps = {
-  content: CampPageContent;
-  programmeId: Programme["id"];
+export type CampKey = "summerCamp" | "winterCamp";
+
+const programmeIds: Record<CampKey, Programme["id"]> = {
+  summerCamp: "summer-camp",
+  winterCamp: "winter-camp",
 };
 
+export async function campMetadata(locale: Locale, camp: CampKey): Promise<Metadata> {
+  const content = (await getContent(locale))[camp];
+  return pageMetadata({ locale, path: content.path, seo: content.seo });
+}
+
 /** Shared layout for the Summer Camp and Winter Camp pages. */
-export function CampPage({ content, programmeId }: CampPageProps) {
+export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey }) {
+  const t = await getContent(locale);
+  const content = t[camp];
+  const labels = t.ui.camp;
   const breadcrumbs = [
-    { name: "Home", path: "/" as const },
-    { name: content.shortName, path: content.path },
+    { name: t.ui.home, path: localizeHref(locale, "/") },
+    { name: content.shortName, path: localizeHref(locale, content.path) },
   ];
+  const cta = { label: content.cta.primary.label, href: localizeHref(locale, content.cta.primary.href) };
 
   return (
     <>
@@ -35,10 +49,11 @@ export function CampPage({ content, programmeId }: CampPageProps) {
         title={content.hero.title}
         lead={content.hero.lead}
         breadcrumbs={breadcrumbs}
+        breadcrumbLabel={t.ui.breadcrumbLabel}
       >
-        <ButtonLink href={content.cta.primary.href}>{content.cta.primary.label}</ButtonLink>
+        <ButtonLink href={cta.href}>{cta.label}</ButtonLink>
         <ButtonAnchor href="#camp-details" variant="secondary">
-          Dates, timings &amp; fees
+          {labels.detailsButton}
         </ButtonAnchor>
       </PageHero>
 
@@ -54,7 +69,7 @@ export function CampPage({ content, programmeId }: CampPageProps) {
               </p>
             ))}
           </div>
-          <div className="rounded-[1.75rem] border border-cream-200 bg-cream-100 p-6 sm:p-8">
+          <div className="rounded-[1.75rem] border border-line bg-paper-alt p-6 sm:p-8">
             <h3 className="text-2xl font-semibold">{content.audience.title}</h3>
             <p className="mt-3 text-ink">
               <RichText text={content.audience.intro} />
@@ -66,7 +81,7 @@ export function CampPage({ content, programmeId }: CampPageProps) {
 
       <Section id="camp-details" tone="sand" labelledBy="details-title">
         <Container>
-          <SectionHeading id="details-title" eyebrow="_De un vistazo_ · At a glance" title="Camp details" />
+          <SectionHeading id="details-title" eyebrow={labels.detailsEyebrow} title={labels.detailsTitle} />
           <div className="mt-10">
             <FactsGrid facts={content.facts} />
           </div>
@@ -77,7 +92,7 @@ export function CampPage({ content, programmeId }: CampPageProps) {
         <Container>
           <SectionHeading
             id="activities-title"
-            eyebrow="_Actividades_"
+            eyebrow={labels.activitiesEyebrow}
             title={content.activities.title}
             intro={content.activities.intro}
           />
@@ -90,7 +105,7 @@ export function CampPage({ content, programmeId }: CampPageProps) {
           <div>
             <SectionHeading
               id="schedule-title"
-              eyebrow="_El día_ · The day"
+              eyebrow={labels.scheduleEyebrow}
               title={content.schedule.title}
               intro={content.schedule.intro}
             />
@@ -110,7 +125,7 @@ export function CampPage({ content, programmeId }: CampPageProps) {
 
       <Section tone="sand" labelledBy="faq-title">
         <Container size="narrow">
-          <SectionHeading id="faq-title" eyebrow="_Preguntas frecuentes_" title="Frequently asked questions" />
+          <SectionHeading id="faq-title" eyebrow={labels.faqEyebrow} title={t.ui.faqTitle} />
           <div className="mt-10">
             <FaqList items={content.faq} />
           </div>
@@ -122,25 +137,22 @@ export function CampPage({ content, programmeId }: CampPageProps) {
         eyebrow={content.cta.eyebrow}
         title={content.cta.title}
         text={content.cta.text}
-        primary={content.cta.primary}
+        primary={cta}
+        labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
       />
 
       <Section labelledBy="more-programmes-title">
         <Container>
-          <SectionHeading id="more-programmes-title" eyebrow="_Más opciones_" title="Explore our other programmes" />
+          <SectionHeading id="more-programmes-title" eyebrow={labels.moreEyebrow} title={labels.moreTitle} />
           <div className="mt-10">
-            <ProgramCards exclude={programmeId} />
+            <ProgramCards locale={locale} programmes={t.programmes} exclude={programmeIds[camp]} />
           </div>
         </Container>
       </Section>
 
       <JsonLd
         data={[
-          courseJsonLd({
-            name: content.hero.title,
-            description: content.seo.description,
-            path: content.path,
-          }),
+          courseJsonLd({ locale, name: content.hero.title, description: content.seo.description, path: content.path }),
           faqJsonLd(content.faq),
           breadcrumbJsonLd(breadcrumbs),
         ]}

@@ -1,0 +1,1109 @@
+/**
+ * Marathi (मराठी) translation of the website.
+ *
+ * Each key is an English sentence exactly as written in src/content, and its
+ * value is the translation. A sentence that is missing here is shown in
+ * English. Run `npm run translations:check` after changing English wording.
+ */
+import type { Dictionary } from "../types";
+
+const dictionary: Dictionary = {
+  "_Español_ that stays in your _memoria_.":
+    "तुमच्या _memoria_ मध्ये टिकून राहणारी _Español_.",
+  "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.":
+    "भारतातील IB, Cambridge IGCSE, OxfordAQA आणि ICSE शाळांच्या विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि स्पॅनिश समर व विंटर कॅम्प. येथे घोकंपट्टीऐवजी खऱ्या समजुतीसाठी शिकवले जाते.",
+  "Founder & Spanish teacher":
+    "संस्थापक आणि स्पॅनिश शिक्षिका",
+  "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.":
+    "Espanoria Learning ही एक स्वतंत्र संस्था आहे. ती International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE किंवा CBSE यांच्याशी संलग्न नाही, आणि त्यांनी तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही. आमचे विद्यार्थी ज्या अभ्यासक्रमांनुसार शिकतात, केवळ त्यांचे वर्णन करण्यासाठी ही नावे वापरली आहेत.",
+  "Summer Camp":
+    "समर कॅम्प",
+  "Winter Camp":
+    "विंटर कॅम्प",
+  "Online Classes":
+    "ऑनलाइन क्लासेस",
+  "About":
+    "आमच्याविषयी",
+  "Contact":
+    "संपर्क",
+  "Enquire now":
+    "आत्ताच चौकशी करा",
+  "Privacy":
+    "गोपनीयता",
+  "Skip to main content":
+    "मुख्य मजकुराकडे जा",
+  ", home page":
+    ", मुख्यपृष्ठ",
+  "Main":
+    "मुख्य",
+  "Open menu":
+    "मेनू उघडा",
+  "Close menu":
+    "मेनू बंद करा",
+  "Menu":
+    "मेनू",
+  "Breadcrumb":
+    "पृष्ठाचा मार्ग",
+  "Home":
+    "मुख्यपृष्ठ",
+  "(opens in a new tab)":
+    "(नवीन टॅबमध्ये उघडते)",
+  "WhatsApp us":
+    "आम्हाला WhatsApp करा",
+  "Chat with us":
+    "आमच्याशी चॅट करा",
+  "Chat with us on WhatsApp":
+    "WhatsApp वर आमच्याशी चॅट करा",
+  "Quick contact":
+    "त्वरित संपर्क",
+  "Source:":
+    "स्रोत:",
+  "Espanoria Learning logo":
+    "Espanoria Learning लोगो",
+  "Frequently asked questions":
+    "वारंवार विचारले जाणारे प्रश्न",
+  "Dark mode":
+    "डार्क मोड",
+  "Language":
+    "भाषा",
+  "Read this website in":
+    "ही वेबसाइट या भाषेत वाचा",
+  "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.":
+    "हे पृष्ठ आमच्या इंग्रजी वेबसाइटवरून अनुवादित केले आहे. धडे {teacher.teachingLanguages} मध्ये शिकवले जातात.",
+  "Read in English":
+    "इंग्रजीत वाचा",
+  "Spanish summer camps, winter camps and live online classes for school students.":
+    "शालेय विद्यार्थ्यांसाठी स्पॅनिश समर कॅम्प, विंटर कॅम्प आणि लाइव्ह ऑनलाइन क्लासेस.",
+  "Explore":
+    "एक्सप्लोर करा",
+  "Coming soon":
+    "लवकरच येत आहे",
+  "Languages":
+    "भाषा",
+  "© {year} Espanoria Learning. All rights reserved.":
+    "© {year} Espanoria Learning. सर्व हक्क राखीव.",
+  "Photo of Astha Sachdeva goes here":
+    "येथे आस्था सचदेवा यांचा फोटो येईल",
+  "Astha Sachdeva, founder and Spanish teacher at Espanoria Learning":
+    "आस्था सचदेवा, Espanoria Learning च्या संस्थापक आणि स्पॅनिश शिक्षिका",
+  "Dates, timings & fees":
+    "तारखा, वेळा आणि फी",
+  "_De un vistazo_ · At a glance":
+    "_De un vistazo_ · थोडक्यात",
+  "Camp details":
+    "कॅम्पचा तपशील",
+  "_El día_ · The day":
+    "_El día_ · दिनक्रम",
+  "Explore our other programmes":
+    "आमचे इतर प्रोग्राम पाहा",
+  "Page not found":
+    "पृष्ठ सापडले नाही",
+  "_¡Ups!_ We couldn't find that page.":
+    "_¡Ups!_ आम्हाला ते पृष्ठ सापडले नाही.",
+  "The page may have moved, or the address may be mistyped. Let's get you back on track: _¡vamos!_":
+    "कदाचित हे पृष्ठ दुसरीकडे हलवले असेल, किंवा पत्ता टाइप करताना चूक झाली असेल. चला, तुम्हाला पुन्हा योग्य मार्गावर आणूया: _¡vamos!_",
+  "Back to the home page":
+    "मुख्यपृष्ठावर परत जा",
+  "Popular pages":
+    "लोकप्रिय पृष्ठे",
+  "Spanish Classes for IB, IGCSE & ICSE Students | Espanoria Learning":
+    "IB, IGCSE आणि ICSE विद्यार्थ्यांसाठी स्पॅनिश क्लासेस | Espanoria Learning",
+  "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India. Spanish taught for understanding, not rote memorisation.":
+    "भारतातील IB, Cambridge IGCSE, OxfordAQA आणि ICSE शाळांच्या विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि स्पॅनिश समर व विंटर कॅम्प. घोकंपट्टीसाठी नव्हे, तर समजून घेण्यासाठी शिकवली जाणारी स्पॅनिश.",
+  "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
+    "_¡Hola!_ IB, IGCSE, OxfordAQA आणि ICSE विद्यार्थ्यांसाठी स्पॅनिश",
+  "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
+    "शालेय विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि सुट्टीतील कॅम्प. स्पॅनिश प्रत्यक्षात कशी चालते — तिचे उच्चार, पॅटर्न आणि रचना — हे आम्ही एकाच ध्येयाने शिकवतो: तुमच्या मुलाला स्पॅनिश समजावी, ती आत्मविश्वासाने बोलता यावी आणि परीक्षेनंतरही दीर्घकाळ लक्षात राहावी.",
+  "Explore programmes":
+    "प्रोग्राम पाहा",
+  "Taught by Astha Sachdeva, an experienced Spanish teacher of international curricula.":
+    "आंतरराष्ट्रीय अभ्यासक्रमांच्या अनुभवी स्पॅनिश शिक्षिका आस्था सचदेवा शिकवतात.",
+  "Spanish for students of":
+    "या अभ्यासक्रमांच्या विद्यार्थ्यांसाठी स्पॅनिश",
+  "A name that says what we care about":
+    "आम्हाला काय महत्त्वाचे वाटते, हे सांगणारे नाव",
+  "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
+    "ESPAÑORIA हे नाव दोन स्पॅनिश शब्द जोडून बनले आहे: _español_, म्हणजे ही भाषा, आणि _memoria_, म्हणजे स्मृती. परीक्षेसाठी स्पॅनिशची घोकंपट्टी कोणीही करू शकते. आम्ही ती अशी शिकवतो की ती टिकून राहते: पुढच्या धड्यात, परीक्षेच्या हॉलमध्ये आणि अनेक वर्षांनंतरही.",
+  "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.":
+    "शाळेत स्पॅनिश शिकलेल्या 733 लोकांच्या एका महत्त्वपूर्ण अभ्यासात, शिकल्यानंतर 50 वर्षांपर्यंतच्या कालावधीत त्यांची चाचणी घेतली गेली. त्यात असे आढळले की जे सखोलपणे शिकले गेले होते, त्यातील बरेचसे सराव नसतानाही अनेक दशकांनंतरही लक्षात होते. सुरुवातीला स्पॅनिश किती चांगल्या प्रकारे शिकली गेली, हेच सर्वात महत्त्वाचे ठरले.",
+  "_¿Te suena?_ Sound familiar?":
+    "_¿Te suena?_ हे ओळखीचे वाटते का?",
+  "When Spanish is memorised but not understood":
+    "जेव्हा स्पॅनिश पाठ केली जाते, पण समजलेली नसते",
+  "Verb tables crammed the night before a test, and gone a week later.":
+    "परीक्षेच्या आदल्या रात्री घोकलेले क्रियापदांचे तक्ते, जे आठवड्याभरात विसरले जातात.",
+  "A memorised paragraph that falls apart when the examiner asks one unexpected question.":
+    "पाठ केलेला परिच्छेद, जो परीक्षकाने एकच अनपेक्षित प्रश्न विचारताच कोलमडतो.",
+  "Pages of vocabulary lists, but not the confidence to say a simple sentence.":
+    "शब्दसंग्रहाच्या याद्यांची पानेच्या पाने, पण एक साधे वाक्य बोलण्याचा आत्मविश्वास नाही.",
+  "Nerves before every speaking test, even when the grammar is ‘learned’.":
+    "व्याकरण ‘शिकलेले’ असूनही प्रत्येक तोंडी परीक्षेपूर्वी येणारे दडपण.",
+  "None of this means a child is ‘bad at languages’. It usually means Spanish was memorised instead of understood. Understanding gives memory something to hold on to — and that is where we start.":
+    "यापैकी कशाचाही अर्थ मूल ‘भाषांमध्ये कच्चे’ आहे असा होत नाही. सहसा याचा अर्थ असा असतो की स्पॅनिश समजून घेण्याऐवजी पाठ केली गेली. समज असेल तर स्मृतीला धरून ठेवायला आधार मिळतो — आणि आम्ही तिथूनच सुरुवात करतो.",
+  "We teach how Spanish works, not just what to memorise":
+    "काय पाठ करायचे एवढेच नव्हे, तर स्पॅनिश कशी चालते हे आम्ही शिकवतो",
+  "Rote learning asks students to store Spanish. We help them understand it, then practise it in the ways memory research shows make learning last.":
+    "घोकंपट्टीत विद्यार्थ्यांनी स्पॅनिश साठवून ठेवणे अपेक्षित असते. आम्ही त्यांना ती समजून घेण्यास मदत करतो, आणि मग स्मृतीवरील संशोधनानुसार शिकलेले टिकवून ठेवणाऱ्या पद्धतींनी तिचा सराव करून घेतो.",
+  "The rote route":
+    "घोकंपट्टीचा मार्ग",
+  "The ESPAÑORIA way":
+    "ESPAÑORIA ची पद्धत",
+  "Copy out verb tables":
+    "क्रियापदांचे तक्ते उतरवून काढणे",
+  "Understand the pattern (stem + ending), then use it with verbs you have never seen":
+    "पॅटर्न समजून घेणे (धातू + प्रत्यय), मग कधीही न पाहिलेल्या क्रियापदांसाठी तो वापरणे",
+  "Reread notes and highlight":
+    "नोट्स पुन्हा वाचणे आणि हायलाइट करणे",
+  "Recall from memory in quick, no-pressure quizzes, then check":
+    "छोट्या, दडपण नसलेल्या क्विझमध्ये आठवणीतून उत्तरे देणे, मग ती तपासणे",
+  "Cram the night before":
+    "आदल्या रात्री घोकंपट्टी करणे",
+  "Come back to Spanish in short, regular sessions spaced over weeks":
+    "आठवड्यांच्या कालावधीत अंतराने घेतलेल्या छोट्या, नियमित सत्रांमध्ये पुन्हा पुन्हा स्पॅनिशकडे वळणे",
+  "Memorise a speech for the oral":
+    "तोंडी परीक्षेसाठी भाषण पाठ करणे",
+  "Practise real, unscripted conversation with follow-up questions":
+    "उपप्रश्नांसह खऱ्या, उत्स्फूर्त संभाषणाचा सराव करणे",
+  "Red-pen corrections":
+    "लाल पेनाने केलेल्या दुरुस्त्या",
+  "Feedback that names the pattern and helps students fix it themselves":
+    "पॅटर्न नेमका दाखवणारा आणि विद्यार्थ्यांना स्वतःच चूक सुधारायला मदत करणारा फीडबॅक",
+  "Stay silent until ‘ready’":
+    "‘तयार’ होईपर्यंत गप्प राहणे",
+  "Speak early, in pairs and small groups, where mistakes are welcome":
+    "सुरुवातीपासूनच जोड्यांमध्ये आणि लहान गटांमध्ये बोलणे, जिथे चुकांचे स्वागत असते",
+  "_La ciencia_ · The research":
+    "_La ciencia_ · संशोधन",
+  "Built on how memory and language learning actually work":
+    "स्मृती आणि भाषा शिकणे प्रत्यक्षात कसे घडते, यावर आधारित",
+  "Every lesson is designed around well-established findings from educational psychology and second-language research. Each claim below links to its source.":
+    "प्रत्येक धडा शैक्षणिक मानसशास्त्र आणि दुसरी भाषा शिकण्यावरील संशोधनातील सुप्रस्थापित निष्कर्षांभोवती आखलेला आहे. खालील प्रत्येक दाव्यासोबत त्याच्या स्रोताची लिंक दिली आहे.",
+  "Spaced practice":
+    "अंतराने केलेला सराव",
+  "Little and often beats cramming":
+    "घोकंपट्टीपेक्षा थोडे-थोडे आणि वारंवार शिकणे सरस",
+  "Spreading practice over days and weeks builds longer-lasting memory than squeezing the same practice into one sitting — one of the most consistently replicated findings in memory research.":
+    "तोच सराव एकाच बैठकीत कोंबण्यापेक्षा तो दिवस आणि आठवड्यांमध्ये विभागल्याने स्मृती अधिक काळ टिकते — स्मृतीवरील संशोधनात सर्वाधिक सातत्याने पुन्हा सिद्ध झालेल्या निष्कर्षांपैकी हा एक आहे.",
+  "Retrieval practice":
+    "आठवण्याचा सराव",
+  "Remembering strengthens memory":
+    "आठवल्याने स्मृती बळकट होते",
+  "Pulling an answer out of memory strengthens it more than reading it again, especially for remembering days or weeks later. That is why our quizzes are practice, not exams.":
+    "उत्तर पुन्हा वाचण्यापेक्षा ते स्मृतीतून आठवून काढल्याने ते अधिक पक्के होते, विशेषतः काही दिवसांनी किंवा आठवड्यांनी आठवण्यासाठी. म्हणूनच आमच्या क्विझ म्हणजे सराव असतात, परीक्षा नव्हे.",
+  "Learning through meaning":
+    "अर्थातून शिकणे",
+  "Understanding gives memory something to hold":
+    "समज स्मृतीला आधार देते",
+  "Words processed for their meaning are generally remembered better than words processed only for how they look or sound. Students use new Spanish to say things they actually mean, not just to fill in blanks.":
+    "जे शब्द फक्त ते कसे दिसतात किंवा ऐकू येतात यावरून लक्षात घेतले जातात, त्यांच्यापेक्षा अर्थ लक्षात घेऊन समजलेले शब्द साधारणपणे अधिक चांगले लक्षात राहतात. विद्यार्थी नवी स्पॅनिश फक्त गाळलेल्या जागा भरण्यासाठी नव्हे, तर त्यांना खरोखर जे म्हणायचे आहे ते सांगण्यासाठी वापरतात.",
+  "Grammar as a system":
+    "व्याकरण एक प्रणाली म्हणून",
+  "Clear patterns, then real use":
+    "आधी स्पष्ट पॅटर्न, मग प्रत्यक्ष वापर",
+  "When a teacher explains how a part of the grammar works and students then practise it, they tend to learn it better than when the pattern is left unexplained — and the gains held up on later tests.":
+    "शिक्षकांनी व्याकरणाचा एखादा भाग कसा चालतो हे समजावून सांगितले आणि त्यानंतर विद्यार्थ्यांनी त्याचा सराव केला, तर पॅटर्न न समजावता सोडल्यापेक्षा ते तो सहसा अधिक चांगला शिकतात — आणि हा फायदा नंतरच्या चाचण्यांमध्येही टिकून राहिला.",
+  "Speaking and interaction":
+    "बोलणे आणि संवाद",
+  "Students learn to speak by speaking":
+    "विद्यार्थी बोलूनच बोलायला शिकतात",
+  "Understanding Spanish is not the same as speaking it. Students improve when they have to say and write things themselves and work out meaning in real conversation.":
+    "स्पॅनिश समजणे म्हणजे ती बोलता येणे नव्हे. जेव्हा विद्यार्थ्यांना स्वतः गोष्टी बोलाव्या आणि लिहाव्या लागतात आणि खऱ्या संभाषणात अर्थ उलगडावा लागतो, तेव्हा त्यांची प्रगती होते.",
+  "Feedback and a calm classroom":
+    "फीडबॅक आणि शांत वर्ग",
+  "Mistakes are part of learning":
+    "चुका हा शिकण्याचाच एक भाग आहे",
+  "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
+    "विद्यार्थ्यांना स्वतःहून चूक सुधारण्यास प्रवृत्त करणाऱ्या फीडबॅकचे परिणाम दीर्घकाळ टिकतात, आणि चिंतेचा संबंध कमी कामगिरीशी जोडलेला आहे. म्हणून आमच्या दुरुस्त्या नेमक्या आणि आपुलकीच्या असतात, आणि कोणालाही अचानक पेचात टाकले जात नाही.",
+  "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
+    "बहुतेक विद्यार्थ्यांना सहसा कशाची मदत होते, हे संशोधन सांगते; ते कोणत्याही एका मुलासाठी निकालांची हमी देऊ शकत नाही, आणि कोणताही प्रामाणिक शिक्षक तसे वचन देणार नाही. पण कोणत्या सवयींमुळे शिकलेले टिकून राहते, हे मात्र ते आम्हाला सांगते — आणि आम्ही प्रत्येक धडा त्याच सवयींभोवती आखतो.",
+  "_Así funciona_ · See it work":
+    "_Así funciona_ · हे कसे चालते ते पाहा",
+  "Understand one pattern, use hundreds of verbs":
+    "एक पॅटर्न समजून घ्या, शेकडो क्रियापदे वापरा",
+  "Spanish verbs follow patterns. A student who understands how one regular -ar verb works can use hundreds of others — even brand-new words like _viralizar_ (to make something go viral) — without memorising each one.":
+    "स्पॅनिश क्रियापदे ठरावीक पॅटर्ननुसार चालतात. एक नियमित -ar क्रियापद कसे चालते हे समजलेला विद्यार्थी इतर शेकडो क्रियापदे वापरू शकतो — अगदी _viralizar_ (एखादी गोष्ट व्हायरल करणे) सारखे नवे शब्दही — तेही प्रत्येक क्रियापद पाठ न करता.",
+  "to speak":
+    "बोलणे",
+  "I speak":
+    "मी बोलतो / बोलते",
+  "you speak":
+    "तू बोलतोस / बोलतेस",
+  "he / she speaks":
+    "तो बोलतो / ती बोलते",
+  "we speak":
+    "आम्ही बोलतो",
+  "you all speak (Spain)":
+    "तुम्ही सर्व बोलता (स्पेन)",
+  "they speak":
+    "ते बोलतात",
+  "present tense":
+    "वर्तमान काळ",
+  "Pronoun":
+    "सर्वनाम",
+  "Spanish":
+    "स्पॅनिश",
+  "Meaning":
+    "अर्थ",
+  "The same endings work for…":
+    "हेच प्रत्यय यांनाही लागू होतात…",
+  "_bailar_ (to dance)":
+    "_bailar_ (नाचणे)",
+  "_cantar_ (to sing)":
+    "_cantar_ (गाणे म्हणणे)",
+  "_estudiar_ (to study)":
+    "_estudiar_ (अभ्यास करणे)",
+  "_viajar_ (to travel)":
+    "_viajar_ (प्रवास करणे)",
+  "_cocinar_ (to cook)":
+    "_cocinar_ (स्वयंपाक करणे)",
+  "Frequent irregular verbs such as _ser_, _ir_ and _tener_ are taught as clear exceptions. Knowing the rule is what makes the exceptions easy to spot.":
+    "_ser_, _ir_ आणि _tener_ यांसारखी वारंवार वापरली जाणारी अनियमित क्रियापदे स्पष्ट अपवाद म्हणून शिकवली जातात. नियम माहीत असल्यामुळेच अपवाद सहज ओळखता येतात.",
+  "Something your child already knows":
+    "तुमच्या मुलाला आधीच माहीत असलेली गोष्ट",
+  "In Spanish, words like ‘the’ and adjectives change to match the noun. Many Hindi adjectives do something similar, and we use that familiar idea to make the Spanish pattern click.":
+    "स्पॅनिशमध्ये ‘the’ सारखे शब्द आणि विशेषणे नामानुसार बदलतात. अनेक हिंदी विशेषणेही असेच काहीसे करतात, आणि स्पॅनिश पॅटर्न चटकन उमगावा म्हणून आम्ही ही ओळखीची कल्पना वापरतो.",
+  "the red book":
+    "लाल पुस्तक",
+  "the red house":
+    "लाल घर",
+  "Hindi":
+    "हिंदी",
+  "good boy":
+    "चांगला मुलगा",
+  "good girl":
+    "चांगली मुलगी",
+  "_Exámenes_ · Curriculum fit":
+    "_Exámenes_ · अभ्यासक्रमाशी सुसंगत",
+  "Every major curriculum rewards understanding, so that is what we teach":
+    "प्रत्येक प्रमुख अभ्यासक्रमात समजुतीला गुण मिळतात, म्हणून आम्ही तेच शिकवतो",
+  "Whatever board your child follows, the Spanish assessments test whether students can understand new material and communicate — not whether they can recite lists.":
+    "तुमचे मूल कोणत्याही बोर्डाचा अभ्यासक्रम शिकत असो, स्पॅनिशच्या मूल्यमापनात विद्यार्थी नवीन मजकूर समजू शकतात का आणि संवाद साधू शकतात का, हे तपासले जाते — याद्या घडाघड म्हणता येतात का, हे नव्हे.",
+  "IB Diploma Programme":
+    "IB Diploma Programme",
+  "Spanish B and Spanish ab initio":
+    "Spanish B आणि Spanish ab initio",
+  "Half the grade comes from understanding unseen audio and texts, and a quarter from an individual oral based on a stimulus students do not know in advance. The IB’s guide says the oral ‘must not be rehearsed’, and that pre-learned presentations which do not focus on the stimulus ‘will not score high marks’.":
+    "एकूण गुणांपैकी निम्मे गुण अपरिचित ऑडिओ आणि अपठित मजकूर समजण्यावर असतात, आणि एक चतुर्थांश गुण वैयक्तिक तोंडी परीक्षेवर, जी विद्यार्थ्यांना आधी माहीत नसलेल्या, परीक्षेत दिलेल्या साहित्यावर आधारित असते. IB च्या मार्गदर्शिकेत म्हटले आहे की तोंडी परीक्षेची ‘आधी तालीम केलेली असू नये’, आणि दिलेल्या साहित्यावर लक्ष केंद्रित न करणाऱ्या, आधीच पाठ केलेल्या सादरीकरणांना ‘जास्त गुण मिळणार नाहीत’.",
+  "IB Middle Years Programme":
+    "IB Middle Years Programme",
+  "Language acquisition":
+    "भाषा आत्मसात करणे (Language acquisition)",
+  "Four equally weighted criteria: listening, reading, speaking and writing. Spanish is assessed as a living language, skill by skill.":
+    "समान गुणभार असलेले चार निकष: ऐकणे, वाचणे, बोलणे आणि लिहिणे. स्पॅनिशचे मूल्यमापन एक जिवंत भाषा म्हणून, कौशल्यनिहाय केले जाते.",
+  "Cambridge":
+    "Cambridge",
+  "IGCSE Spanish (0530)":
+    "IGCSE स्पॅनिश (0530)",
+  "Four papers, worth 25% each. In the speaking test, role-play cards are seen only minutes beforehand and conversation topics are allocated at random.":
+    "चार पेपर, प्रत्येकी 25%. तोंडी परीक्षेत रोल-प्ले कार्ड्स फक्त काही मिनिटे आधी पाहायला मिळतात आणि संभाषणाचे विषय रँडम पद्धतीने ठरवले जातात.",
+  "OxfordAQA":
+    "OxfordAQA",
+  "International GCSE Spanish (9269)":
+    "International GCSE स्पॅनिश (9269)",
+  "Students must speak spontaneously and respond to unexpected questions, and translate in both directions in the reading and writing papers.":
+    "विद्यार्थ्यांना उत्स्फूर्तपणे बोलावे लागते आणि अनपेक्षित प्रश्नांना उत्तरे द्यावी लागतात, तसेच वाचन आणि लेखनाच्या पेपरमध्ये दोन्ही दिशांनी भाषांतर करावे लागते.",
+  "CISCE":
+    "CISCE",
+  "ICSE Spanish":
+    "ICSE स्पॅनिश",
+  "Composition, letter writing and an unseen comprehension passage, with grammar tested through use rather than definitions.":
+    "निबंध, पत्रलेखन आणि अपठित उतारा; व्याकरण व्याख्यांद्वारे नव्हे, तर वापरातून तपासले जाते.",
+  "Assessment details are summarised from each board’s published syllabus for current exams. Boards update their courses from time to time.":
+    "मूल्यमापनाचा तपशील प्रत्येक बोर्डाने सध्याच्या परीक्षांसाठी प्रकाशित केलेल्या सिलॅबसवरून थोडक्यात दिला आहे. बोर्ड वेळोवेळी आपले कोर्स अद्ययावत करतात.",
+  "Why learn a second — or third — language?":
+    "दुसरी — किंवा तिसरी — भाषा का शिकावी?",
+  "A new language is one of the few school subjects that keeps paying off for life: in the classroom, at university and in every conversation it makes possible.":
+    "नवी भाषा हा आयुष्यभर उपयोगी पडत राहणाऱ्या मोजक्या शालेय विषयांपैकी एक आहे: वर्गात, विद्यापीठात आणि ती शक्य करून देणाऱ्या प्रत्येक संभाषणात.",
+  "A core part of an international education":
+    "आंतरराष्ट्रीय शिक्षणाचा एक मुख्य भाग",
+  "Every IB Diploma student studies two languages, and the IB Middle Years Programme requires the study of at least two languages.":
+    "IB Diploma चा प्रत्येक विद्यार्थी दोन भाषा शिकतो, आणि IB Middle Years Programme मध्ये किमान दोन भाषांचा अभ्यास करणे आवश्यक आहे.",
+  "Valued by universities abroad":
+    "परदेशातील विद्यापीठे याला महत्त्व देतात",
+  "Harvard, Princeton and Stanford recommend three to four years of one language at school, and the University of California requires at least two.":
+    "हार्वर्ड, प्रिन्स्टन आणि स्टॅनफर्ड शाळेत एकाच भाषेचा तीन ते चार वर्षे अभ्यास करण्याची शिफारस करतात, आणि युनिव्हर्सिटी ऑफ कॅलिफोर्निया किमान दोन वर्षांचा अभ्यास आवश्यक मानते.",
+  "Part of India’s vision for education":
+    "भारताच्या शैक्षणिक दृष्टिकोनाचा भाग",
+  "India’s National Education Policy 2020 names Spanish among the foreign languages to be offered at secondary level, so students can learn about the cultures of the world.":
+    "भारताच्या राष्ट्रीय शैक्षणिक धोरण 2020 मध्ये माध्यमिक स्तरावर उपलब्ध करून द्यायच्या परदेशी भाषांमध्ये स्पॅनिशचा उल्लेख आहे, जेणेकरून विद्यार्थ्यांना जगभरातील संस्कृतींविषयी जाणून घेता येईल.",
+  "A head start for multilingual children":
+    "बहुभाषिक मुलांना मिळणारी आघाडी",
+  "Your child already uses more than one language every day. Research reviews find that people who know several languages tend to pick up new ones more readily.":
+    "तुमचे मूल आधीपासूनच दररोज एकापेक्षा जास्त भाषा वापरते. संशोधनाच्या आढाव्यांमध्ये असे आढळते की अनेक भाषा येणारे लोक नवीन भाषा सहसा अधिक सहजपणे आत्मसात करतात.",
+  "A sharper sense of how language works":
+    "भाषा कशी चालते याची अधिक नेमकी जाण",
+  "Studies of bilingual children link knowing two languages well with a stronger awareness of how language itself works — the very understanding our teaching sets out to build.":
+    "द्विभाषिक मुलांवरील अभ्यास दोन भाषा चांगल्या येण्याचा संबंध भाषा स्वतः कशी चालते याच्या अधिक प्रबळ जाणिवेशी जोडतात — आणि नेमकी हीच समज निर्माण करणे हा आमच्या शिकवण्याचा उद्देश आहे.",
+  "People, places and new perspectives":
+    "माणसे, ठिकाणे आणि नवे दृष्टिकोन",
+  "Most of all, a language lets your child talk with people they could never otherwise understand, and see the world through someone else’s words.":
+    "सर्वात महत्त्वाचे म्हणजे, एखादी भाषा तुमच्या मुलाला अशा लोकांशी बोलू देते ज्यांना ते एरवी कधीच समजू शकले नसते, आणि दुसऱ्याच्या शब्दांतून जग पाहू देते.",
+  "What about ‘brain benefits’?":
+    "‘मेंदूला होणारे फायदे’ याबद्दल काय?",
+  "You may have read that being bilingual makes children smarter or prevents dementia. The strongest current research does not support those claims: large, careful studies find no general boost to attention or problem-solving, and studies that follow people over time find bilingualism does not prevent dementia. We would rather be honest with you. The real rewards are the language itself, the people it connects your child with, and the confidence that comes with it.":
+    "द्विभाषिक असल्याने मुले अधिक हुशार होतात किंवा स्मृतिभ्रंश (डिमेन्शिया) टळतो, असे तुम्ही वाचले असेल. सध्याचे सर्वात भक्कम संशोधन या दाव्यांना दुजोरा देत नाही: मोठ्या, काळजीपूर्वक केलेल्या अभ्यासांमध्ये लक्ष देण्याच्या किंवा समस्या सोडवण्याच्या क्षमतेत कोणतीही सर्वसाधारण वाढ आढळत नाही, आणि दीर्घकाळ लोकांचा पाठपुरावा करणाऱ्या अभ्यासांमध्ये असे आढळते की द्विभाषिकतेमुळे स्मृतिभ्रंश टळत नाही. आम्ही तुमच्याशी प्रामाणिक राहणेच पसंत करतो. खरे फायदे म्हणजे ती भाषा स्वतः, ती तुमच्या मुलाला ज्या लोकांशी जोडते ती माणसे, आणि त्यासोबत येणारा आत्मविश्वास.",
+  "Why Spanish? Because it opens up a whole world":
+    "स्पॅनिशच का? कारण ती एक संपूर्ण जग खुले करते",
+  "520 million":
+    "520 दशलक्ष",
+  "native speakers worldwide":
+    "जगभरातील मातृभाषिक",
+  "630 million+":
+    "630 दशलक्ष+",
+  "people who speak or are learning Spanish":
+    "स्पॅनिश बोलणारे किंवा शिकणारे लोक",
+  "1 of 6":
+    "6 पैकी 1",
+  "official languages of the United Nations":
+    "संयुक्त राष्ट्रांच्या अधिकृत भाषा",
+  "Nobel Prizes in Literature for writers in Spanish (1904–2025)":
+    "स्पॅनिशमध्ये लिहिणाऱ्या लेखकांना मिळालेली साहित्यातील Nobel पारितोषिके (1904–2025)",
+  "One of the world’s top three mother tongues":
+    "जगातील पहिल्या तीन मातृभाषांपैकी एक",
+  "By the Instituto Cervantes count, only Mandarin and Hindi have more native speakers. If your child speaks Hindi, they already know one global giant — Spanish adds another.":
+    "Instituto Cervantes च्या आकडेवारीनुसार, फक्त मँडरिन आणि हिंदी या भाषांचे मातृभाषिक स्पॅनिशपेक्षा जास्त आहेत. तुमचे मूल हिंदी बोलत असेल, तर त्याला जगातील एक मोठी भाषा आधीच येते — स्पॅनिश त्यात आणखी एकीची भर घालते.",
+  "Among the most approachable languages for English speakers":
+    "इंग्रजी बोलणाऱ्यांसाठी सर्वात सुलभ भाषांपैकी एक",
+  "The US Foreign Service Institute places Spanish in its first category, the languages closest to English, alongside French, Italian and Portuguese.":
+    "अमेरिकेच्या फॉरेन सर्व्हिस इन्स्टिट्यूटने स्पॅनिशला फ्रेंच, इटालियन आणि पोर्तुगीजसोबत आपल्या पहिल्या श्रेणीत ठेवले आहे — ही इंग्रजीच्या सर्वात जवळच्या भाषांची श्रेणी आहे.",
+  "Read it as it is written":
+    "जसे लिहिले, तसे वाचा",
+  "Spanish spelling is far more regular than English, so learners can soon read new words aloud with confidence.":
+    "स्पॅनिशचे स्पेलिंग इंग्रजीपेक्षा खूपच अधिक नियमित आहे, त्यामुळे शिकणारे लवकरच नवे शब्द आत्मविश्वासाने मोठ्याने वाचू शकतात.",
+  "Sounds many Indian learners already know":
+    "अनेक भारतीय विद्यार्थ्यांना आधीच परिचित असलेले उच्चार",
+  "Spanish ‘t’ and ‘d’ are made with the tongue against the teeth, close to ~त~ in ~तुम~ and ~द~ in ~दो~, and the Spanish single ‘r’ is a light tap. We use these familiar sounds as anchors for pronunciation.":
+    "स्पॅनिशमधील ‘t’ आणि ‘d’ हे उच्चार जीभ दातांना टेकवून केले जातात — ~तुम~ मधील ~त~ आणि ~दो~ मधील ~द~ यांच्या जवळ जाणारे — आणि स्पॅनिशमधील एकेरी ‘r’ म्हणजे जिभेचा हलकासा स्पर्श. उच्चारांसाठी आम्ही या ओळखीच्या ध्वनींचा आधार घेतो.",
+  "Many words your child can already guess":
+    "तुमचे मूल आधीच अंदाजाने ओळखू शकेल असे अनेक शब्द",
+  "English and Spanish share a large Latin-based vocabulary, and many look-alike words follow regular patterns: information becomes _información_, university becomes _universidad_. A study of common and academic English word lists found a substantial number of these cognates.":
+    "इंग्रजी आणि स्पॅनिशमध्ये लॅटिनवर आधारित मोठा शब्दसंग्रह समान आहे, आणि एकसारखे दिसणारे अनेक शब्द नियमित पॅटर्ननुसार बदलतात: information चे _información_ होते, university चे _universidad_ होते. नेहमीच्या आणि शैक्षणिक इंग्रजी शब्दयाद्यांच्या एका अभ्यासात असे सजातीय शब्द लक्षणीय संख्येने आढळले.",
+  "Strong ties with India":
+    "भारताशी घनिष्ठ संबंध",
+  "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
+    "2026 हे संस्कृती, पर्यटन आणि AI साठीचे भारत–स्पेन दुहेरी वर्ष आहे, जे दोन्ही देशांमधील राजनैतिक संबंधांची 70 वर्षे साजरी करते, आणि 2024 मध्ये भारत–स्पेन व्यापाराने US$11 अब्जचा टप्पा ओलांडला.",
+  "And the culture: Gabriela Mistral, Pablo Neruda and Gabriel García Márquez in the original; flamenco, tango and _Día de Muertos_, all recognised by UNESCO as living heritage of humanity. Spanish skills can also be certified internationally through the Instituto Cervantes DELE diplomas, which never expire.":
+    "आणि संस्कृती: Gabriela Mistral, Pablo Neruda आणि Gabriel García Márquez यांचे साहित्य मूळ भाषेत; flamenco, tango आणि _Día de Muertos_ — या सर्वांना UNESCO ने मानवतेचा जिवंत वारसा म्हणून मान्यता दिली आहे. स्पॅनिश कौशल्यांना Instituto Cervantes च्या DELE डिप्लोमांद्वारे आंतरराष्ट्रीय प्रमाणपत्रही मिळवता येते, आणि हे डिप्लोमा कधीही कालबाह्य होत नाहीत.",
+  "Choose how your child learns":
+    "तुमचे मूल कसे शिकेल, ते निवडा",
+  "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
+    "आनंदात एक पाऊल पुढे जाण्यासाठी सुट्टीतील कॅम्प, आणि वर्षभर सातत्यपूर्ण प्रगतीसाठी लाइव्ह ऑनलाइन क्लासेस.",
+  "Meet your teacher":
+    "तुमच्या शिक्षिकेची ओळख",
+  "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
+    "आस्था या आंतरराष्ट्रीय अभ्यासक्रम — IB, Cambridge, OxfordAQA आणि ICSE — शिकवणाऱ्या अनुभवी स्पॅनिश शिक्षिका आहेत, ज्यांना वर्गात शिकवण्याचा {teacher.yearsOfExperience} वर्षांचा अनुभव आहे. {teacher.qualifications}. स्पॅनिश जशी शिकायला हवी तशीच शिकवण्यासाठी त्यांनी Espanoria Learning ची स्थापना केली: समजून घेतलेली, वापरलेली आणि लक्षात राहिलेली.",
+  "Read Astha’s story":
+    "आस्था यांची कहाणी वाचा",
+  "Questions parents ask":
+    "पालक विचारतात ते प्रश्न",
+  "Is this just more tuition?":
+    "ही म्हणजे आणखी एक ट्यूशनच आहे का?",
+  "No cramming here. Lessons are built around understanding, regular spaced practice and plenty of speaking — the habits research links with long-term learning. The aim is Spanish your child can use, not just answers for one test.":
+    "इथे घोकंपट्टी नाही. धडे समज, नियमित अंतराने केलेला सराव आणि भरपूर बोलणे यांभोवती आखलेले असतात — ज्या सवयींचा संबंध संशोधन दीर्घकालीन शिकण्याशी जोडते, त्याच सवयी. तुमच्या मुलाला वापरता येईल अशी स्पॅनिश हे आमचे ध्येय आहे, फक्त एका परीक्षेसाठीची उत्तरे नव्हेत.",
+  "My child already studies Spanish at school. Why add classes?":
+    "माझे मूल शाळेत आधीच स्पॅनिश शिकते. मग आणखी क्लासेस कशासाठी?",
+  "School lessons share time across a whole class. Our small groups ({onlineClasses.groupSize}) and one-to-one classes give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.":
+    "शाळेतील तासांचा वेळ संपूर्ण वर्गात विभागला जातो. आमचे लहान गट ({onlineClasses.groupSize}) आणि वन-टू-वन क्लासेस प्रत्येक विद्यार्थ्याला बोलण्याच्या अधिक संधी, त्याच्या स्वतःच्या वारंवार होणाऱ्या चुकांवर फीडबॅक, आणि त्याच्या अभ्यासक्रमाला व पातळीला साजेसा अभ्यास देतात.",
+  "Will it improve my child’s grades?":
+    "यामुळे माझ्या मुलाचे गुण सुधारतील का?",
+  "No one can honestly guarantee marks. What we can promise is teaching designed around the skills the IB, Cambridge, OxfordAQA and ICSE assessments reward: understanding unseen texts and audio, writing for a purpose, and speaking spontaneously.":
+    "गुणांची हमी कोणीही प्रामाणिकपणे देऊ शकत नाही. आम्ही वचन देऊ शकतो ते असे: IB, Cambridge, OxfordAQA आणि ICSE च्या मूल्यमापनात ज्या कौशल्यांना गुण मिळतात, त्यांभोवती आखलेले शिकवणे — अपठित मजकूर आणि अपरिचित ऑडिओ समजणे, विशिष्ट उद्देशाने लिहिणे, आणि उत्स्फूर्तपणे बोलणे.",
+  "My child gets nervous about speaking. Will that be a problem?":
+    "माझ्या मुलाला बोलताना दडपण येते. त्यामुळे अडचण येईल का?",
+  "Not at all. Speaking nerves are common and well documented in language learners (Horwitz et al., 1986). Students practise in pairs and small groups first, mistakes are treated as part of learning, and speaking builds up step by step.":
+    "मुळीच नाही. भाषा शिकणाऱ्यांमध्ये बोलताना दडपण येणे सामान्य आहे आणि संशोधनात त्याची चांगली नोंद झाली आहे (Horwitz et al., 1986). विद्यार्थी आधी जोड्यांमध्ये आणि लहान गटांमध्ये सराव करतात, चुकांकडे शिकण्याचा भाग म्हणून पाहिले जाते, आणि बोलणे टप्प्याटप्प्याने विकसित होत जाते.",
+  "Is online learning worth the screen time?":
+    "ऑनलाइन शिक्षणासाठी स्क्रीन टाइम देणे सार्थ ठरते का?",
+  "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last {onlineClasses.sessionLength}, with short practice tasks to do away from the screen.":
+    "आमचे ऑनलाइन क्लासेस लाइव्ह आणि संवादात्मक असतात: विद्यार्थी नुसते निष्क्रियपणे पाहत बसत नाहीत, तर बोलतात, उत्तरे देतात आणि इतरांसोबत काम करतात. प्रत्येक सत्राचा कालावधी {onlineClasses.sessionLength} असतो, आणि स्क्रीनपासून दूर राहून करण्यासाठी सरावाची छोटी कामे दिली जातात.",
+  "Is my child too young — or too old — to start?":
+    "सुरुवात करण्यासाठी माझे मूल खूप लहान — किंवा खूप मोठे — आहे का?",
+  "Neither. Research suggests the ability to learn grammar stays strong through the school years, and in classrooms older starters often make faster progress at first (Hartshorne et al., 2018; Muñoz, 2006). What matters most is regular, well-taught practice.":
+    "दोन्हीही नाही. संशोधन असे सुचवते की व्याकरण शिकण्याची क्षमता संपूर्ण शालेय वर्षांमध्ये भक्कम राहते, आणि वर्गात उशिरा सुरुवात करणारी मोठी मुले सुरुवातीला अनेकदा अधिक वेगाने प्रगती करतात (Hartshorne et al., 2018; Muñoz, 2006). सर्वात महत्त्वाचा असतो तो नियमित आणि चांगल्या प्रकारे शिकवलेला सराव.",
+  "What if my child forgets it all after the exam?":
+    "परीक्षेनंतर माझे मूल सगळे विसरून गेले तर?",
+  "That is exactly what we design against. A study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on (Bahrick, 1984). How well it is learned in the first place is what counts, and it is what our lessons are built for.":
+    "नेमके हेच टाळण्यासाठी आम्ही आमचे धडे आखतो. शाळेत स्पॅनिश शिकलेल्या 733 लोकांची, शिकल्यानंतर 50 वर्षांपर्यंतच्या कालावधीत चाचणी घेणाऱ्या एका अभ्यासात असे आढळले की जे सखोलपणे शिकले गेले होते, त्यातील बरेचसे अनेक दशकांनंतरही लक्षात होते (Bahrick, 1984). सुरुवातीला ते किती चांगल्या प्रकारे शिकले जाते, हेच महत्त्वाचे ठरते, आणि आमचे धडे नेमके त्यासाठीच तयार केले आहेत.",
+  "Sources and research":
+    "स्रोत आणि संशोधन",
+  "Every research-based or factual statement on this page comes from the published sources below. Figures are the latest available as of October 2026.":
+    "या पृष्ठावरील प्रत्येक संशोधनाधारित किंवा तथ्यात्मक विधान खाली दिलेल्या प्रकाशित स्रोतांमधून घेतले आहे. आकडेवारी ऑक्टोबर 2026 पर्यंत उपलब्ध असलेली सर्वात अद्ययावत आकडेवारी आहे.",
+  "Let’s find the right start for your child":
+    "चला, तुमच्या मुलासाठी योग्य सुरुवात शोधूया",
+  "Tell us a little about your child and we will suggest the right camp or class. No pressure, no obligation — just a friendly conversation about Spanish.":
+    "तुमच्या मुलाबद्दल आम्हाला थोडे सांगा, आणि आम्ही योग्य कॅम्प किंवा क्लास सुचवू. कोणताही दबाव नाही, कोणतेही बंधन नाही — फक्त स्पॅनिशबद्दल एक मनमोकळी चर्चा.",
+  "Send an enquiry":
+    "चौकशी पाठवा",
+  "Spanish Summer Camp for School Students":
+    "शालेय विद्यार्थ्यांसाठी स्पॅनिश समर कॅम्प",
+  "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See dates, timings, fees and how to register.":
+    "भारतातील शालेय विद्यार्थ्यांसाठी स्पॅनिश समर कॅम्प: खेळ, गाणी, गोष्टी आणि संस्कृती, खऱ्या समजुतीसाठी शिकवलेले. तारखा, वेळा, फी आणि नोंदणी कशी करायची ते पाहा.",
+  "Spanish Summer Camp":
+    "स्पॅनिश समर कॅम्प",
+  "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
+    "तुमच्या मुलाच्या खरोखर लक्षात राहील असा स्पॅनिशचा उन्हाळा: खेळ, गाणी, गोष्टी आणि संस्कृती, आणि प्रत्येक दिवसात खऱ्या प्रगतीची आखणी. _¡Vamos!_",
+  "A summer camp that builds real Spanish":
+    "खरी स्पॅनिश घडवणारा समर कॅम्प",
+  "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
+    "आमचा स्पॅनिश समर कॅम्प उन्हाळ्याच्या मोठ्या सुट्टीत आनंदाने एक पाऊल पुढे जाण्याची संधी देतो. विद्यार्थी खेळ, संभाषण आणि सर्जनशील प्रोजेक्ट्समधून शिकतात, आणि प्रत्येक उपक्रम स्मृती कशी काम करते यानुसार आखलेला असतो: ते जे शिकतात त्याची दिवसेंदिवस उजळणी होते आणि त्यावरच पुढचे शिक्षण उभे राहते, त्यामुळे ते कॅम्प संपल्यानंतरही दीर्घकाळ टिकून राहण्याची सर्वोत्तम शक्यता असते.",
+  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
+    "अगदी नवशिके आणि शाळेत आधीपासून स्पॅनिश शिकणारे विद्यार्थी, दोघांचेही स्वागत आहे. प्रत्येकाला आत्मविश्वासाने सहभागी होता यावे अशा प्रकारे गट आखले जातात: [GROUPING DETAILS].",
+  "Ages":
+    "वयोगट",
+  "Dates":
+    "तारखा",
+  "Duration":
+    "कालावधी",
+  "Daily timings":
+    "रोजच्या वेळा",
+  "Location / mode":
+    "ठिकाण / पद्धत",
+  "Group size":
+    "गटाचा आकार",
+  "Fees":
+    "फी",
+  "Who it is for":
+    "हा कोणासाठी आहे",
+  "The camp is designed for school students aged {summerCamp.ages}. It suits:":
+    "हा कॅम्प {summerCamp.ages} वयोगटातील शालेय विद्यार्थ्यांसाठी आखलेला आहे. तो यांच्यासाठी योग्य आहे:",
+  "Complete beginners who are curious about Spanish":
+    "स्पॅनिशबद्दल कुतूहल असलेले अगदी नवशिके",
+  "Students who learn Spanish at school (IB, Cambridge, OxfordAQA, ICSE or another board) and want to stay sharp over the holidays":
+    "शाळेत स्पॅनिश शिकणारे (IB, Cambridge, OxfordAQA, ICSE किंवा इतर बोर्ड) आणि सुट्टीतही आपली तयारी ताजी ठेवू इच्छिणारे विद्यार्थी",
+  "Children who feel shy about speaking: activities build confidence step by step":
+    "बोलायला लाजणारी मुले: उपक्रमांमुळे टप्प्याटप्प्याने आत्मविश्वास वाढतो",
+  "Students preparing to start Spanish in the new school year":
+    "नवीन शैक्षणिक वर्षात स्पॅनिश सुरू करण्याची तयारी करणारे विद्यार्थी",
+  "What your child will do":
+    "तुमचे मूल काय करेल",
+  "Every day mixes play with purposeful practice. A typical camp includes:":
+    "दररोज खेळ आणि हेतुपूर्ण सराव यांचा मेळ असतो. साधारणपणे कॅम्पमध्ये हे असते:",
+  "Language games":
+    "भाषेचे खेळ",
+  "Fast, fun games that bring back yesterday's words and patterns: the kind of no-pressure recall that strengthens memory.":
+    "कालचे शब्द आणि पॅटर्न पुन्हा आठवायला लावणारे वेगवान, मजेदार खेळ: स्मृती बळकट करणारा, दडपण नसलेला आठवण्याचा सराव.",
+  "Songs and stories":
+    "गाणी आणि गोष्टी",
+  "Songs, rhymes and short stories that make new language easy to remember and fun to repeat.":
+    "नवी भाषा लक्षात ठेवायला सोपी आणि पुन्हा म्हणायला मजेदार बनवणारी गाणी, कविता आणि छोट्या गोष्टी.",
+  "Speaking every day":
+    "दररोज बोलणे",
+  "Role-plays and partner activities, such as ordering food, asking for directions or interviewing a friend.":
+    "रोल-प्ले आणि जोडीने करायचे उपक्रम, जसे की जेवण ऑर्डर करणे, रस्ता विचारणे किंवा मित्राची मुलाखत घेणे.",
+  "How Spanish works":
+    "स्पॅनिश कशी चालते",
+  "Short, clear explanations of one pattern at a time, so students understand what they are saying, not just repeat it.":
+    "एका वेळी एकाच पॅटर्नचे छोटे, स्पष्ट स्पष्टीकरण, जेणेकरून विद्यार्थी फक्त ते पुन्हा म्हणणार नाहीत, तर आपण काय बोलत आहोत हे त्यांना समजेल.",
+  "The Spanish-speaking world":
+    "स्पॅनिश भाषिक जग",
+  "Summer festivals, music, art and food from Spain and Latin America, explored in Spanish.":
+    "स्पेन आणि लॅटिन अमेरिकेतील उन्हाळ्यातील सण, संगीत, कला आणि खाद्यपदार्थ — स्पॅनिशमधूनच जाणून घेतलेले.",
+  "Creative projects":
+    "सर्जनशील प्रोजेक्ट्स",
+  "Students create something to share, such as a mini travel guide, a comic or a short presentation.":
+    "विद्यार्थी इतरांना दाखवण्यासाठी काहीतरी तयार करतात, जसे की छोटी प्रवास-मार्गदर्शिका, एखादे कॉमिक किंवा छोटे सादरीकरण.",
+  "What students work towards":
+    "विद्यार्थी कशाच्या दिशेने प्रयत्न करतात",
+  "Everyday words and phrases to talk about themselves, family, food, hobbies and summer":
+    "स्वतःबद्दल, कुटुंब, खाद्यपदार्थ, छंद आणि उन्हाळ्याबद्दल बोलण्यासाठी रोजच्या वापरातील शब्द आणि वाक्यांश",
+  "The confidence to hold short conversations in Spanish":
+    "स्पॅनिशमध्ये छोटी संभाषणे करण्याचा आत्मविश्वास",
+  "A clear understanding of key patterns, such as how verbs change and how adjectives agree":
+    "महत्त्वाच्या पॅटर्नची स्पष्ट समज, जसे की क्रियापदे कशी बदलतात आणि विशेषणे नामाशी कशी जुळतात",
+  "A first taste of the culture of the Spanish-speaking world":
+    "स्पॅनिश भाषिक जगाच्या संस्कृतीची पहिली ओळख",
+  "A simple plan to keep practising after the camp ends":
+    "कॅम्प संपल्यानंतरही सराव सुरू ठेवण्यासाठी एक सोपी योजना",
+  "A day at camp":
+    "कॅम्पमधील एक दिवस",
+  "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
+    "कॅम्पमधील दिवस कसा आखलेला असतो याचे एक उदाहरण. नेमक्या वेळा ({summerCamp.dailyTimings}) कॅम्पच्या तारखांसोबत निश्चित केल्या जातात.",
+  "_¡Hola!_ Welcome circle":
+    "_¡Hola!_ स्वागत सत्र",
+  "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
+    "अभिवादन, दिवसाची योजना आणि कालची स्पॅनिश पुन्हा आठवायला लावणारा एक झटपट खेळ.",
+  "Pattern of the day":
+    "आजचा पॅटर्न",
+  "One short, clear explanation, followed by guided practice.":
+    "एक छोटे, स्पष्ट स्पष्टीकरण, आणि त्यानंतर मार्गदर्शनाखाली सराव.",
+  "Games and songs":
+    "खेळ आणि गाणी",
+  "Active games and music using the day's language.":
+    "त्या दिवशी शिकलेली भाषा वापरून सक्रिय खेळ आणि संगीत.",
+  "Break":
+    "विश्रांती",
+  "A short rest.":
+    "थोडी विश्रांती.",
+  "Speaking challenge":
+    "बोलण्याचे आव्हान",
+  "Role-plays and partner tasks that use the new language for real.":
+    "नवी भाषा प्रत्यक्ष वापरायला लावणारे रोल-प्ले आणि जोडीने करायची कामे.",
+  "Culture and project time":
+    "संस्कृती आणि प्रोजेक्टची वेळ",
+  "Explore a festival, a story or a place, or work on the camp project.":
+    "एखादा सण, गोष्ट किंवा ठिकाण जाणून घेणे, किंवा कॅम्पच्या प्रोजेक्टवर काम करणे.",
+  "A quick recap from memory, and one thing to tell the family at home.":
+    "आठवणीतून झटपट उजळणी, आणि घरी कुटुंबाला सांगण्यासाठी एक गोष्ट.",
+  "This sample day is a guide; the final schedule will be shared before the camp starts.":
+    "हा नमुना दिवस केवळ कल्पना देण्यासाठी आहे; अंतिम वेळापत्रक कॅम्प सुरू होण्यापूर्वी कळवले जाईल.",
+  "Does my child need to know any Spanish already?":
+    "माझ्या मुलाला आधीपासून थोडीफार स्पॅनिश येणे आवश्यक आहे का?",
+  "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish at school also work at the right level ([GROUPING DETAILS]).":
+    "नाही. नवशिक्यांचे मनापासून स्वागत आहे, आणि शाळेत आधीपासून स्पॅनिश शिकणारे विद्यार्थीही योग्य पातळीवर काम करतील अशा प्रकारे उपक्रम आखले जातात ([GROUPING DETAILS]).",
+  "When and where is the camp?":
+    "कॅम्प कधी आणि कुठे आहे?",
+  "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
+    "कॅम्पच्या तारखा: {summerCamp.dates}. ठिकाण / पद्धत: {summerCamp.location}. रोजच्या वेळा: {summerCamp.dailyTimings}.",
+  "How much does it cost?":
+    "फी किती आहे?",
+  "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
+    "फी {summerCamp.fees} आहे. [WHAT THE FEE INCLUDES].",
+  "How many students are in each group?":
+    "प्रत्येक गटात किती विद्यार्थी असतात?",
+  "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
+    "गटाचा आकार: {summerCamp.groupSize}. लहान गटांमुळे प्रत्येक मुलाला बोलण्याच्या भरपूर संधी मिळतात.",
+  "How do I register?":
+    "नोंदणी कशी करायची?",
+  "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.":
+    "फॉर्म वापरून आम्हाला चौकशी पाठवा, किंवा WhatsApp वर मेसेज करा. आम्ही जागा उपलब्ध आहे का ते निश्चित करू आणि पुढील पायऱ्या कळवू.",
+  "What if my child misses a day?":
+    "माझ्या मुलाचा एखादा दिवस चुकला तर?",
+  "What is the cancellation and refund policy?":
+    "रद्दीकरण आणि परतावा (रिफंड) धोरण काय आहे?",
+  "Save a place at the Summer Camp":
+    "समर कॅम्पमध्ये तुमची जागा राखून ठेवा",
+  "Tell us about your child and we will confirm dates, availability and the next steps.":
+    "तुमच्या मुलाबद्दल आम्हाला सांगा, आणि आम्ही तारखा, जागांची उपलब्धता आणि पुढील पायऱ्या निश्चित करून कळवू.",
+  "Enquire about Summer Camp":
+    "समर कॅम्पबद्दल चौकशी करा",
+  "Spanish Winter Camp for School Students":
+    "शालेय विद्यार्थ्यांसाठी स्पॅनिश विंटर कॅम्प",
+  "A festive Spanish winter camp for school students in India: Spanish and Latin American winter traditions, stories, songs and games, taught for real understanding.":
+    "भारतातील शालेय विद्यार्थ्यांसाठी सणासुदीचा स्पॅनिश विंटर कॅम्प: स्पेन आणि लॅटिन अमेरिकेतील हिवाळी परंपरा, गोष्टी, गाणी आणि खेळ, खऱ्या समजुतीसाठी शिकवलेले.",
+  "Spanish Winter Camp":
+    "स्पॅनिश विंटर कॅम्प",
+  "Spend the winter break with Spanish: festive traditions, stories, songs and games, with real learning built into every day. _¡Felices fiestas!_":
+    "हिवाळ्याची सुट्टी स्पॅनिशसोबत घालवा: सणांच्या परंपरा, गोष्टी, गाणी आणि खेळ, आणि प्रत्येक दिवसात खऱ्या शिक्षणाची आखणी. _¡Felices fiestas!_",
+  "A festive way to keep Spanish alive":
+    "स्पॅनिश ताजी ठेवण्याचा सणासुदीचा मार्ग",
+  "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
+    "स्पॅनिश भाषिक जग सण कसे साजरे करते हे जाणून घेण्यासाठी हिवाळ्याची सुट्टी ही अगदी योग्य वेळ आहे. आमच्या विंटर कॅम्पमध्ये गोष्टी, गाणी, खेळ आणि सर्जनशील प्रोजेक्ट्सच्या माध्यमातून _Navidad_, _Nochevieja_ आणि _el Día de Reyes_ या परंपरांचा परिचय करून दिला जातो.",
+  "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
+    "या मजेमागे एक स्पष्ट योजना आहे: प्रत्येक दिवशी आधी शिकलेल्याची उजळणी होते आणि त्यावरच पुढचे शिक्षण उभे राहते, त्यामुळे सुट्टीत तुमचे मूल जी स्पॅनिश शिकेल, ती शाळा पुन्हा सुरू झाल्यावरही लक्षात असण्याची सर्वोत्तम शक्यता असते. नवशिके आणि आधीपासून स्पॅनिश शिकणारे विद्यार्थी, दोघांचेही स्वागत आहे: [GROUPING DETAILS].",
+  "The camp is designed for school students aged {winterCamp.ages}. It suits:":
+    "हा कॅम्प {winterCamp.ages} वयोगटातील शालेय विद्यार्थ्यांसाठी आखलेला आहे. तो यांच्यासाठी योग्य आहे:",
+  "Beginners who want a friendly first taste of Spanish":
+    "स्पॅनिशची पहिली ओळख आपुलकीच्या वातावरणात करून घेऊ इच्छिणारे नवशिके",
+  "Students who learn Spanish at school and want to keep it fresh over the break":
+    "शाळेत स्पॅनिश शिकणारे आणि सुट्टीतही ती ताजी ठेवू इच्छिणारे विद्यार्थी",
+  "Students preparing for the next term's Spanish lessons or assessments":
+    "पुढच्या टर्ममधील स्पॅनिशचे धडे किंवा मूल्यमापन यांची तयारी करणारे विद्यार्थी",
+  "Children who love stories, music, games and festivals":
+    "गोष्टी, संगीत, खेळ आणि सण आवडणारी मुले",
+  "Every day combines winter traditions with purposeful Spanish practice. A typical camp includes:":
+    "दररोज हिवाळी परंपरा आणि हेतुपूर्ण स्पॅनिश सराव यांचा मेळ असतो. साधारणपणे कॅम्पमध्ये हे असते:",
+  "Winter traditions":
+    "हिवाळी परंपरा",
+  "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.":
+    "स्पेन आणि लॅटिन अमेरिका हा सणासुदीचा काळ कसा साजरा करतात — नववर्षाच्या पूर्वसंध्येला मध्यरात्री _las doce uvas_ पासून ते 6 जानेवारीच्या _los Reyes Magos_ पर्यंत.",
+  "Carols and stories":
+    "कॅरल्स आणि गोष्टी",
+  "Seasonal songs and short stories that make new words and phrases easy to remember.":
+    "नवे शब्द आणि वाक्यांश लक्षात ठेवायला सोपे करणारी या मोसमातील गाणी आणि छोट्या गोष्टी.",
+  "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.":
+    "आधी शिकलेले शब्द आणि पॅटर्न पुन्हा आठवायला लावणारे झटपट खेळ, जेणेकरून ते दीर्घकालीन स्मृतीत टिकून राहतील.",
+  "Role-plays and partner tasks, such as planning a celebration, describing gifts or talking about the holidays.":
+    "रोल-प्ले आणि जोडीने करायची कामे, जसे की एखाद्या समारंभाचे नियोजन करणे, भेटवस्तूंचे वर्णन करणे किंवा सुट्ट्यांबद्दल बोलणे.",
+  "One clear pattern at a time, with plenty of practice, so students understand what they are saying.":
+    "एका वेळी एकच स्पष्ट पॅटर्न, भरपूर सरावासह, जेणेकरून विद्यार्थ्यांना आपण काय बोलत आहोत ते समजेल.",
+  "Students make something to share, such as a greetings card, a festive recipe card or a short presentation.":
+    "विद्यार्थी इतरांना दाखवण्यासाठी काहीतरी तयार करतात, जसे की शुभेच्छापत्र, सणासुदीच्या पदार्थाचे रेसिपी कार्ड किंवा छोटे सादरीकरण.",
+  "Words and phrases for celebrations, family, food, weather and the holidays":
+    "उत्सव, कुटुंब, खाद्यपदार्थ, हवामान आणि सुट्ट्यांबद्दलचे शब्द आणि वाक्यांश",
+  "The confidence to take part in short conversations in Spanish":
+    "स्पॅनिशमधील छोट्या संभाषणांत सहभागी होण्याचा आत्मविश्वास",
+  "A clear understanding of key patterns, building on what they already know":
+    "त्यांना आधीपासून येत असलेल्या गोष्टींवर आधारित, महत्त्वाच्या पॅटर्नची स्पष्ट समज",
+  "An appreciation of winter traditions across the Spanish-speaking world":
+    "स्पॅनिश भाषिक जगभरातील हिवाळी परंपरांची जाण",
+  "A simple plan to keep practising when school starts again":
+    "शाळा पुन्हा सुरू झाल्यावरही सराव सुरू ठेवण्यासाठी एक सोपी योजना",
+  "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.":
+    "कॅम्पमधील दिवस कसा आखलेला असतो याचे एक उदाहरण. नेमक्या वेळा ({winterCamp.dailyTimings}) कॅम्पच्या तारखांसोबत निश्चित केल्या जातात.",
+  "_¡Buenos días!_ Welcome circle":
+    "_¡Buenos días!_ स्वागत सत्र",
+  "Greetings, the plan for the day and a quick recall game from yesterday.":
+    "अभिवादन, दिवसाची योजना आणि कालचे शिकलेले आठवण्यासाठी एक झटपट खेळ.",
+  "Traditions and stories":
+    "परंपरा आणि गोष्टी",
+  "Discover a winter celebration from the Spanish-speaking world.":
+    "स्पॅनिश भाषिक जगातील एखाद्या हिवाळी उत्सवाची ओळख करून घेणे.",
+  "Role-plays and partner tasks using the new language.":
+    "नवी भाषा वापरून रोल-प्ले आणि जोडीने करायची कामे.",
+  "Project time":
+    "प्रोजेक्टची वेळ",
+  "Work on the camp project, in Spanish.":
+    "कॅम्पच्या प्रोजेक्टवर स्पॅनिशमधून काम करणे.",
+  "A quick recap from memory before going home.":
+    "घरी जाण्यापूर्वी आठवणीतून झटपट उजळणी.",
+  "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).":
+    "नाही. नवशिक्यांचे मनापासून स्वागत आहे, आणि आधीपासून स्पॅनिश शिकणारे विद्यार्थीही योग्य पातळीवर काम करतील अशा प्रकारे उपक्रम आखले जातात ([GROUPING DETAILS]).",
+  "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.":
+    "कॅम्पच्या तारखा: {winterCamp.dates}. ठिकाण / पद्धत: {winterCamp.location}. रोजच्या वेळा: {winterCamp.dailyTimings}.",
+  "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
+    "फी {winterCamp.fees} आहे. [WHAT THE FEE INCLUDES].",
+  "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
+    "गटाचा आकार: {winterCamp.groupSize}. लहान गटांमुळे प्रत्येक मुलाला बोलण्याच्या भरपूर संधी मिळतात.",
+  "Save a place at the Winter Camp":
+    "विंटर कॅम्पमध्ये तुमची जागा राखून ठेवा",
+  "Enquire about Winter Camp":
+    "विंटर कॅम्पबद्दल चौकशी करा",
+  "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE":
+    "IB, IGCSE, OxfordAQA आणि ICSE साठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस",
+  "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. Small groups or one-to-one.":
+    "शालेय विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस: IB MYP आणि DP स्पॅनिश (B आणि ab initio), Cambridge IGCSE, OxfordAQA International GCSE आणि ICSE. लहान गटांमध्ये किंवा वन-टू-वन.",
+  "Timings & fees":
+    "वेळा आणि फी",
+  "Live Online Spanish Classes":
+    "लाइव्ह ऑनलाइन स्पॅनिश क्लासेस",
+  "Live, interactive Spanish lessons for school students, matched to your child's curriculum and level, and taught for real understanding — from anywhere in India.":
+    "शालेय विद्यार्थ्यांसाठी लाइव्ह, संवादात्मक स्पॅनिश धडे — तुमच्या मुलाच्या अभ्यासक्रमाला आणि पातळीला साजेसे, खऱ्या समजुतीसाठी शिकवलेले — भारतात कुठूनही.",
+  "Real Spanish, live, from home":
+    "खरी स्पॅनिश, लाइव्ह, घरबसल्या",
+  "Every class is taught live, so students speak, ask questions and get feedback in the moment. Lessons follow the same principles as everything we do: understand the pattern, practise it until it sticks, and come back to it over time so it lasts.":
+    "प्रत्येक क्लास लाइव्ह घेतला जातो, त्यामुळे विद्यार्थी बोलतात, प्रश्न विचारतात आणि त्याच क्षणी फीडबॅक मिळवतात. आमच्या इतर सर्व उपक्रमांप्रमाणेच धडेही त्याच तत्त्वांवर चालतात: पॅटर्न समजून घ्या, तो पक्का होईपर्यंत त्याचा सराव करा, आणि तो टिकून राहावा म्हणून कालांतराने त्याकडे पुन्हा पुन्हा परत या.",
+  "Classes are planned around the skills your child's board actually assesses, so the work in class builds directly towards school assessments and exams, as well as towards confident everyday Spanish.":
+    "तुमच्या मुलाचे बोर्ड प्रत्यक्षात ज्या कौशल्यांचे मूल्यमापन करते, त्यांभोवती क्लासेस आखले जातात, त्यामुळे वर्गात केलेले काम थेट शालेय मूल्यमापन आणि परीक्षांच्या तयारीला, तसेच रोजच्या व्यवहारात आत्मविश्वासाने स्पॅनिश वापरण्याला हातभार लावते.",
+  "Levels we teach":
+    "आम्ही शिकवत असलेल्या पातळ्या",
+  "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We find the right starting point together. [CONFIRM LEVELS OFFERED]":
+    "पातळ्या कॉमन युरोपियन फ्रेमवर्क ऑफ रेफरन्स (CEFR) नुसार आहेत — ही मोठ्या प्रमाणावर वापरली जाणारी आंतरराष्ट्रीय श्रेणी आहे. योग्य सुरुवातीची पातळी आम्ही तुमच्यासोबत मिळून ठरवतो. [CONFIRM LEVELS OFFERED]",
+  "A1":
+    "A1",
+  "Beginner":
+    "प्रारंभिक",
+  "First steps: sounds, greetings, everyday words and the basic patterns of Spanish. Ideal for complete beginners and IB ab initio starters.":
+    "पहिली पावले: उच्चार, अभिवादन, रोजचे शब्द आणि स्पॅनिशचे मूलभूत पॅटर्न. अगदी नवशिक्यांसाठी आणि IB ab initio सुरू करणाऱ्यांसाठी आदर्श.",
+  "A2":
+    "A2",
+  "Elementary":
+    "प्राथमिक",
+  "Everyday conversations, describing people and places, and talking about the past and the future.":
+    "रोजची संभाषणे, व्यक्ती आणि ठिकाणांचे वर्णन, आणि भूतकाळ व भविष्यकाळाबद्दल बोलणे.",
+  "B1":
+    "B1",
+  "Intermediate":
+    "मध्यम",
+  "Opinions, stories and longer texts. Cambridge IGCSE Spanish is designed around A2, with some elements of B1.":
+    "मते, गोष्टी आणि मोठे मजकूर. Cambridge IGCSE स्पॅनिश A2 पातळीभोवती आखलेले आहे, त्यात B1 चे काही घटक आहेत.",
+  "B2":
+    "B2",
+  "Upper intermediate":
+    "उच्च मध्यम",
+  "Nuanced discussion, complex grammar and wide-ranging texts, for confident students and those following IB DP Spanish B.":
+    "बारकाव्यांसह चर्चा, गुंतागुंतीचे व्याकरण आणि विविध प्रकारचे मजकूर — आत्मविश्वास असलेल्या विद्यार्थ्यांसाठी आणि IB DP Spanish B शिकणाऱ्यांसाठी.",
+  "Curricula we support":
+    "आम्ही साहाय्य करत असलेले अभ्यासक्रम",
+  "Lessons are matched to what each board assesses. We never use or predict real exam material, and nobody can honestly guarantee a grade — but we can make sure students practise the right skills.":
+    "प्रत्येक बोर्ड ज्याचे मूल्यमापन करते, त्यानुसार धडे आखले जातात. आम्ही खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही, आणि कोणीही प्रामाणिकपणे ग्रेडची हमी देऊ शकत नाही — पण विद्यार्थी योग्य कौशल्यांचा सराव करतील, याची खात्री आम्ही करू शकतो.",
+  "MYP Spanish (Language acquisition)":
+    "MYP स्पॅनिश (भाषा आत्मसात करणे)",
+  "Support across all four criteria: listening, reading, speaking and writing.":
+    "चारही निकषांसाठी मदत: ऐकणे, वाचणे, बोलणे आणि लिहिणे.",
+  "DP Spanish B (SL and HL)":
+    "DP Spanish B (SL आणि HL)",
+  "Unseen listening and reading, writing for different text types and audiences, and practice for the individual oral.":
+    "अपरिचित ऑडिओ आणि अपठित मजकुराचे आकलन, विविध प्रकारच्या मजकुरांसाठी आणि वेगवेगळ्या वाचकवर्गासाठी लेखन, आणि वैयक्तिक तोंडी परीक्षेचा सराव.",
+  "DP Spanish ab initio":
+    "DP Spanish ab initio",
+  "Strong foundations from the very first lesson for students new to Spanish.":
+    "स्पॅनिशमध्ये नवीन असलेल्या विद्यार्थ्यांसाठी पहिल्याच धड्यापासून भक्कम पाया.",
+  "All four papers: listening, reading, speaking (role plays and conversation) and writing.":
+    "चारही पेपर: ऐकणे, वाचणे, बोलणे (रोल-प्ले आणि संभाषण) आणि लिहिणे.",
+  "Photo-card and conversation practice, unexpected questions, and translation in both directions.":
+    "फोटो-कार्ड आणि संभाषणाचा सराव, अनपेक्षित प्रश्न, आणि दोन्ही दिशांनी भाषांतर.",
+  "Composition, letter writing, unseen comprehension and grammar in context.":
+    "निबंध, पत्रलेखन, अपठित उताऱ्याचे आकलन आणि संदर्भासह व्याकरण.",
+  "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.":
+    "दुसऱ्या बोर्डाचा अभ्यासक्रम आहे, किंवा प्रवास, शिक्षण किंवा आवड म्हणून स्पॅनिश शिकायची आहे? तुमच्या चौकशीत तुमची गरज आम्हाला सांगा.",
+  "Class formats":
+    "क्लासचे प्रकार",
+  "Small-group classes":
+    "लहान गटातील क्लासेस",
+  "Learn with peers at a similar level, with plenty of pair and group speaking. Group size: {onlineClasses.groupSize}.":
+    "साधारण त्याच पातळीवरील इतर विद्यार्थ्यांसोबत शिका, जोडीने आणि गटात भरपूर बोलण्याच्या संधींसह. गटाचा आकार: {onlineClasses.groupSize}.",
+  "One-to-one classes":
+    "वन-टू-वन क्लासेस",
+  "Fully personalised lessons around your child's curriculum, goals and pace. [1-ON-1 DETAILS]":
+    "तुमच्या मुलाचा अभ्यासक्रम, उद्दिष्टे आणि गती लक्षात घेऊन पूर्णपणे वैयक्तिक धडे. [1-ON-1 DETAILS]",
+  "Timings and fees":
+    "वेळा आणि फी",
+  "Class days & times":
+    "क्लासचे दिवस आणि वेळा",
+  "{onlineClasses.classTimings} (India time)":
+    "{onlineClasses.classTimings} (भारतीय वेळ)",
+  "Session length":
+    "सत्राचा कालावधी",
+  "Platform":
+    "प्लॅटफॉर्म",
+  "Group class fees":
+    "गट क्लासची फी",
+  "1-on-1 fees":
+    "1-ऑन-1 क्लासची फी",
+  "Trial class":
+    "ट्रायल क्लास",
+  "How to start":
+    "सुरुवात कशी करावी",
+  "Use the enquiry form or WhatsApp to tell us about your child, their curriculum and their Spanish so far.":
+    "चौकशी फॉर्म किंवा WhatsApp वापरून तुमचे मूल, त्याचा अभ्यासक्रम आणि आतापर्यंतची त्याची स्पॅनिशची तयारी याबद्दल आम्हाला सांगा.",
+  "Talk with us":
+    "आमच्याशी बोला",
+  "We get in touch to understand your child's level and goals, and suggest the right class or format.":
+    "तुमच्या मुलाची पातळी आणि उद्दिष्टे समजून घेण्यासाठी आम्ही तुमच्याशी संपर्क साधतो, आणि योग्य क्लास किंवा प्रकार सुचवतो.",
+  "Start learning":
+    "शिकायला सुरुवात करा",
+  "Your child joins their first live class. [NEXT STEPS]":
+    "तुमचे मूल आपल्या पहिल्या लाइव्ह क्लासमध्ये सहभागी होते. [NEXT STEPS]",
+  "Which platform do you use?":
+    "तुम्ही कोणता प्लॅटफॉर्म वापरता?",
+  "{onlineClasses.platform}. You will receive a link before each class.":
+    "{onlineClasses.platform}. प्रत्येक क्लासपूर्वी तुम्हाला एक लिंक मिळेल.",
+  "What do we need at home?":
+    "घरी आम्हाला काय लागेल?",
+  "A laptop or tablet with a camera and microphone, a stable internet connection and a quiet space. Headphones help.":
+    "कॅमेरा आणि मायक्रोफोन असलेला लॅपटॉप किंवा टॅबलेट, स्थिर इंटरनेट कनेक्शन आणि शांत जागा. हेडफोन असल्यास मदत होते.",
+  "Can classes follow my child's school syllabus?":
+    "क्लासेस माझ्या मुलाच्या शाळेच्या सिलॅबसनुसार घेता येतील का?",
+  "Yes. Lessons are planned around the skills each curriculum assesses: IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE.":
+    "हो. प्रत्येक अभ्यासक्रम ज्या कौशल्यांचे मूल्यमापन करतो, त्यांभोवती धडे आखले जातात: IB MYP आणि DP, Cambridge IGCSE, OxfordAQA आणि ICSE.",
+  "Do you prepare students for exams?":
+    "तुम्ही विद्यार्थ्यांकडून परीक्षेची तयारी करून घेता का?",
+  "Yes. Students practise the formats their board uses, such as unseen listening and reading, timed writing, and speaking practice with unseen images or role-play cards, while building the understanding those exams reward. We never use or predict real exam material, and no one can guarantee a grade.":
+    "हो. विद्यार्थी त्यांचे बोर्ड वापरत असलेल्या स्वरूपांचा सराव करतात, जसे की अपरिचित ऑडिओ आणि अपठित मजकुराचे आकलन, ठरावीक वेळेत लेखन, आणि आधी न पाहिलेली चित्रे किंवा रोल-प्ले कार्ड्स वापरून बोलण्याचा सराव; आणि त्याचबरोबर त्या परीक्षांमध्ये ज्या समजुतीला गुण मिळतात, ती समज विकसित करतात. आम्ही खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही, आणि कोणीही ग्रेडची हमी देऊ शकत नाही.",
+  "What if we miss a class?":
+    "आमचा एखादा क्लास चुकला तर?",
+  "How will I know how my child is doing?":
+    "माझ्या मुलाची प्रगती कशी आहे, हे मला कसे कळेल?",
+  "Is there a trial class?":
+    "ट्रायल क्लास आहे का?",
+  "Find the right class for your child":
+    "तुमच्या मुलासाठी योग्य क्लास शोधा",
+  "Tell us about your child's curriculum and level, and we will suggest the best way to start.":
+    "तुमच्या मुलाचा अभ्यासक्रम आणि पातळी याबद्दल आम्हाला सांगा, आणि सुरुवात करण्याचा सर्वोत्तम मार्ग आम्ही सुचवू.",
+  "Enquire about Online Classes":
+    "ऑनलाइन क्लासेसबद्दल चौकशी करा",
+  "Holiday camps":
+    "सुट्टीतील कॅम्प",
+  "About Astha Sachdeva & Espanoria Learning":
+    "आस्था सचदेवा आणि Espanoria Learning विषयी",
+  "Meet Astha Sachdeva, an experienced Spanish teacher of IB, Cambridge, OxfordAQA and ICSE curricula, and discover the meaning and teaching approach behind Espanoria Learning.":
+    "IB, Cambridge, OxfordAQA आणि ICSE अभ्यासक्रमांच्या अनुभवी स्पॅनिश शिक्षिका आस्था सचदेवा यांची ओळख करून घ्या, आणि Espanoria Learning या नावामागचा अर्थ व अध्यापनाचा दृष्टिकोन जाणून घ्या.",
+  "_¡Hola!_ I'm Astha.":
+    "_¡Hola!_ मी आस्था.",
+  "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.":
+    "मी स्पॅनिश अशा प्रकारे शिकवते की ती फक्त परीक्षेसाठी पाठ केली जात नाही, तर समजली जाते, वापरली जाते आणि लक्षात राहते.",
+  "My story":
+    "माझी कहाणी",
+  "I am an experienced Spanish teacher who teaches international curricula: IB, Cambridge, OxfordAQA and ICSE. I have {teacher.yearsOfExperience} years of classroom experience. {teacher.qualifications}":
+    "मी आंतरराष्ट्रीय अभ्यासक्रम शिकवणारी अनुभवी स्पॅनिश शिक्षिका आहे: IB, Cambridge, OxfordAQA आणि ICSE. मला वर्गात शिकवण्याचा {teacher.yearsOfExperience} वर्षांचा अनुभव आहे. {teacher.qualifications}",
+  "Astha Sachdeva is an experienced Spanish teacher of international curricula (IB, Cambridge, OxfordAQA and ICSE) and the founder of Espanoria Learning.":
+    "आस्था सचदेवा या आंतरराष्ट्रीय अभ्यासक्रमांच्या (IB, Cambridge, OxfordAQA आणि ICSE) अनुभवी स्पॅनिश शिक्षिका आणि Espanoria Learning च्या संस्थापक आहेत.",
+  "Curricula I teach":
+    "मी शिकवत असलेले अभ्यासक्रम",
+  "IB Middle Years Programme (Language acquisition)":
+    "IB Middle Years Programme (भाषा आत्मसात करणे)",
+  "IB Diploma Programme (Spanish B and Spanish ab initio)":
+    "IB Diploma Programme (Spanish B आणि Spanish ab initio)",
+  "Cambridge IGCSE Spanish":
+    "Cambridge IGCSE स्पॅनिश",
+  "OxfordAQA International GCSE Spanish":
+    "OxfordAQA International GCSE स्पॅनिश",
+  "Qualifications":
+    "पात्रता",
+  "Experience":
+    "अनुभव",
+  "{teacher.yearsOfExperience} years teaching Spanish":
+    "स्पॅनिश शिकवण्याचा {teacher.yearsOfExperience} वर्षांचा अनुभव",
+  "What ESPAÑORIA means":
+    "ESPAÑORIA म्हणजे काय",
+  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
+    "ESPAÑORIA मध्ये दोन स्पॅनिश शब्द एकत्र येतात: _español_, म्हणजे ही भाषा, आणि _memoria_, म्हणजे स्मृती. आमची टॅगलाइन, “तुमच्या _memoria_ मध्ये टिकून राहणारी _Español_”, हीच ती कसोटी आहे जिच्यावर मी प्रत्येक धडा पारखते.",
+  "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
+    "बरीचशी स्पॅनिश एखाद्या परीक्षेसाठी शिकली जाते आणि लवकरच विसरली जाते. विद्यार्थ्यांनी ही भाषा कशी चालते हे समजून घ्यावे, जेणेकरून त्यांनी जे शिकले त्याला धरून ठेवायला आधार मिळेल, आणि परीक्षेनंतरही दीर्घकाळ त्यांनी ती वापरत राहावी, अशी माझी इच्छा आहे.",
+  "How I teach":
+    "मी कसे शिकवते",
+  "My lessons are designed around well-established principles from educational psychology and second-language research. In practice, that means:":
+    "माझे धडे शैक्षणिक मानसशास्त्र आणि दुसरी भाषा शिकण्यावरील संशोधनातील सुप्रस्थापित तत्त्वांभोवती आखलेले असतात. प्रत्यक्षात याचा अर्थ असा:",
+  "Understanding before memorising":
+    "पाठांतराआधी समज",
+  "Grammar is taught as a system of patterns that make sense, so students can build sentences they have never seen.":
+    "व्याकरण अर्थपूर्ण पॅटर्नची एक प्रणाली म्हणून शिकवले जाते, त्यामुळे विद्यार्थी कधीही न पाहिलेली वाक्ये स्वतः तयार करू शकतात.",
+  "Little and often":
+    "थोडे-थोडे आणि वारंवार",
+  "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.":
+    "नवीन शिकलेले काही काळाच्या अंतराने पुन्हा पुन्हा समोर येते — स्मृती बळकट करणाऱ्या, कमी दडपणाच्या, झटपट आठवण्याच्या उपक्रमांमधून.",
+  "Speaking from day one":
+    "पहिल्या दिवसापासून बोलणे",
+  "Students talk in pairs, small groups and real conversations, not just in prepared speeches.":
+    "विद्यार्थी फक्त तयार केलेली भाषणे देत नाहीत, तर जोड्यांमध्ये, लहान गटांमध्ये आणि खऱ्या संभाषणांमध्ये बोलतात.",
+  "Feedback that teaches":
+    "शिकवणारा फीडबॅक",
+  "Corrections name the pattern and help students fix mistakes themselves.":
+    "दुरुस्त्यांमध्ये पॅटर्न नेमका दाखवला जातो आणि विद्यार्थ्यांना स्वतःच चुका सुधारायला मदत होते.",
+  "A calm, warm classroom":
+    "शांत, आपुलकीचा वर्ग",
+  "Mistakes are a normal part of learning, and nobody is put on the spot.":
+    "चुका हा शिकण्याचा सामान्य भाग आहे, आणि कोणालाही अचानक पेचात टाकले जात नाही.",
+  "Culture that brings Spanish to life":
+    "स्पॅनिशला जिवंत करणारी संस्कृती",
+  "Music, stories, festivals and food from across the Spanish-speaking world.":
+    "संपूर्ण स्पॅनिश भाषिक जगातील संगीत, गोष्टी, सण आणि खाद्यपदार्थ.",
+  "See the research behind the method":
+    "या पद्धतीमागचे संशोधन पाहा",
+  "My promise to families":
+    "कुटुंबांना माझे वचन",
+  "Honest advice about your child's level and progress":
+    "तुमच्या मुलाची पातळी आणि प्रगती याबद्दल प्रामाणिक सल्ला",
+  "No grade guarantees and no pressure tactics: just good teaching":
+    "ग्रेडची कोणतीही हमी नाही आणि दबाव आणण्याचे कोणतेही डावपेच नाहीत: फक्त चांगले शिकवणे",
+  "Lessons matched to your child's curriculum and goals":
+    "तुमच्या मुलाच्या अभ्यासक्रमाला आणि उद्दिष्टांना साजेसे धडे",
+  "Clear communication with parents":
+    "पालकांशी स्पष्ट संवाद",
+  "Let's talk about your child's Spanish":
+    "चला, तुमच्या मुलाच्या स्पॅनिशबद्दल बोलूया",
+  "Tell me a little about your child and what you are looking for. I will reply with honest advice on the best place to start.":
+    "तुमच्या मुलाबद्दल आणि तुम्हाला काय हवे आहे याबद्दल मला थोडे सांगा. कुठून सुरुवात करणे सर्वोत्तम ठरेल, याबद्दल मी प्रामाणिक सल्ला देईन.",
+  "Contact Us — Spanish Classes & Camps Enquiry":
+    "आमच्याशी संपर्क साधा — स्पॅनिश क्लासेस आणि कॅम्पसाठी चौकशी",
+  "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning, or send the enquiry form.":
+    "स्पॅनिश समर कॅम्प, विंटर कॅम्प आणि लाइव्ह ऑनलाइन स्पॅनिश क्लासेसबद्दल चौकशी करा. Espanoria Learning ला ईमेल करा, फोन करा किंवा WhatsApp करा, किंवा चौकशी फॉर्म पाठवा.",
+  "Let's talk Spanish":
+    "चला, स्पॅनिशबद्दल बोलूया",
+  "Tell us about your child and what you are looking for, and we will reply with the right next step. Prefer to chat? Email, call or WhatsApp us.":
+    "तुमच्या मुलाबद्दल आणि तुम्हाला काय हवे आहे याबद्दल आम्हाला सांगा, आणि पुढची योग्य पायरी कोणती, हे आम्ही उत्तरात कळवू. थेट बोलायला आवडेल? आम्हाला ईमेल करा, फोन करा किंवा WhatsApp करा.",
+  "It takes about two minutes. We use your details only to reply to you.":
+    "यासाठी सुमारे दोन मिनिटे लागतात. तुमची माहिती आम्ही फक्त तुम्हाला उत्तर देण्यासाठी वापरतो.",
+  "Or reach us directly":
+    "किंवा थेट आमच्याशी संपर्क साधा",
+  "Email":
+    "ईमेल",
+  "Phone":
+    "फोन",
+  "WhatsApp":
+    "WhatsApp",
+  "LinkedIn":
+    "LinkedIn",
+  "Astha Sachdeva":
+    "Astha Sachdeva",
+  "What happens next?":
+    "पुढे काय होते?",
+  "We read every enquiry personally.":
+    "आम्ही प्रत्येक चौकशी स्वतः वाचतो.",
+  "We reply by email or phone to understand your child's level, curriculum and goals.":
+    "तुमच्या मुलाची पातळी, अभ्यासक्रम आणि उद्दिष्टे समजून घेण्यासाठी आम्ही ईमेल किंवा फोनद्वारे उत्तर देतो.",
+  "We suggest the camp or class that fits best. There is no obligation.":
+    "सर्वात योग्य ठरेल असा कॅम्प किंवा क्लास आम्ही सुचवतो. कोणतेही बंधन नाही.",
+  "All fields are required unless marked optional.":
+    "‘ऐच्छिक’ असे लिहिलेले नसल्यास सर्व रकाने भरणे आवश्यक आहे.",
+  "(optional)":
+    "(ऐच्छिक)",
+  "Parent or student name":
+    "पालकांचे किंवा विद्यार्थ्याचे नाव",
+  "Mobile number":
+    "मोबाइल नंबर",
+  "Indian mobile, e.g. +91 98765 43210":
+    "भारतीय मोबाइल नंबर, उदा. +91 98765 43210",
+  "Student's grade":
+    "विद्यार्थ्याची इयत्ता",
+  "Choose a grade":
+    "इयत्ता निवडा",
+  "School curriculum":
+    "शाळेचा अभ्यासक्रम",
+  "Which education board?":
+    "कोणते शैक्षणिक बोर्ड?",
+  "e.g. CBSE, IB PYP, state board":
+    "उदा. CBSE, IB PYP, स्टेट बोर्ड",
+  "Interested in":
+    "तुम्हाला कशात रस आहे",
+  "(choose one or more)":
+    "(एक किंवा अधिक निवडा)",
+  "Message":
+    "संदेश",
+  "Tell us about the student, their level of Spanish and what you are looking for.":
+    "विद्यार्थ्याबद्दल, त्याच्या स्पॅनिशच्या पातळीबद्दल आणि तुम्हाला काय हवे आहे याबद्दल आम्हाला सांगा.",
+  "I am a parent or guardian (or a student aged 18 or over), and I agree that Espanoria Learning may use these details to reply to this enquiry, as described in the {link}.":
+    "मी पालक किंवा संरक्षक आहे (किंवा माझे वय 18 वर्षे किंवा त्याहून अधिक असून मी विद्यार्थी आहे), आणि {link} मध्ये सांगितल्याप्रमाणे, या चौकशीला उत्तर देण्यासाठी Espanoria Learning ही माहिती वापरू शकते, याला माझी संमती आहे.",
+  "privacy notice":
+    "गोपनीयता सूचना",
+  "Leave this field empty":
+    "हा रकाना रिकामा ठेवा",
+  "Below Grade 1":
+    "इयत्ता 1 पूर्वी",
+  "Grade 1":
+    "इयत्ता 1",
+  "Grade 2":
+    "इयत्ता 2",
+  "Grade 3":
+    "इयत्ता 3",
+  "Grade 4":
+    "इयत्ता 4",
+  "Grade 5":
+    "इयत्ता 5",
+  "Grade 6":
+    "इयत्ता 6",
+  "Grade 7":
+    "इयत्ता 7",
+  "Grade 8":
+    "इयत्ता 8",
+  "Grade 9":
+    "इयत्ता 9",
+  "Grade 10":
+    "इयत्ता 10",
+  "Grade 11":
+    "इयत्ता 11",
+  "Grade 12":
+    "इयत्ता 12",
+  "University / adult learner":
+    "विद्यापीठ / प्रौढ विद्यार्थी",
+  "IB (PYP / MYP / DP)":
+    "IB (PYP / MYP / DP)",
+  "Cambridge (IGCSE / A Level)":
+    "Cambridge (IGCSE / A Level)",
+  "ICSE / ISC":
+    "ICSE / ISC",
+  "Other":
+    "इतर",
+  "Send enquiry":
+    "चौकशी पाठवा",
+  "Sending…":
+    "पाठवत आहोत…",
+  "We usually reply by email or phone.":
+    "आम्ही सहसा ईमेल किंवा फोनद्वारे उत्तर देतो.",
+  "Please check the highlighted field.":
+    "कृपया हायलाइट केलेला रकाना तपासा.",
+  "Please check the {count} highlighted fields.":
+    "कृपया हायलाइट केलेले {count} रकाने तपासा.",
+  "Please enter your name.":
+    "कृपया तुमचे नाव लिहा.",
+  "Please keep the name under 80 characters.":
+    "कृपया नाव 80 अक्षरांपेक्षा कमी ठेवा.",
+  "Please use letters only for the name (no numbers or links).":
+    "कृपया नावासाठी फक्त अक्षरे वापरा (अंक किंवा लिंक नकोत).",
+  "Please enter a valid email address, e.g. name@example.com.":
+    "कृपया वैध ईमेल पत्ता लिहा, उदा. name@example.com.",
+  "Please check the email address.":
+    "कृपया ईमेल पत्ता तपासा.",
+  "Please enter a valid Indian mobile number, e.g. +91 98765 43210.":
+    "कृपया वैध भारतीय मोबाइल नंबर लिहा, उदा. +91 98765 43210.",
+  "Please choose the student's grade.":
+    "कृपया विद्यार्थ्याची इयत्ता निवडा.",
+  "Please choose the school curriculum.":
+    "कृपया शाळेचा अभ्यासक्रम निवडा.",
+  "Please tell us the name of the education board.":
+    "कृपया शैक्षणिक बोर्डाचे नाव सांगा.",
+  "Please keep this under 80 characters.":
+    "कृपया हे 80 अक्षरांपेक्षा कमी ठेवा.",
+  "Please enter the board's name only.":
+    "कृपया फक्त बोर्डाचे नाव लिहा.",
+  "Please choose at least one programme.":
+    "कृपया किमान एक प्रोग्राम निवडा.",
+  "Please keep your message under 1,500 characters.":
+    "कृपया तुमचा संदेश 1,500 अक्षरांपेक्षा कमी ठेवा.",
+  "Your message contains invalid characters.":
+    "तुमच्या संदेशात अवैध अक्षरे आहेत.",
+  "Please confirm you are a parent or guardian, or a student aged 18 or over.":
+    "कृपया तुम्ही पालक किंवा संरक्षक आहात, किंवा 18 वर्षे किंवा त्याहून अधिक वयाचे विद्यार्थी आहात, याची पुष्टी करा.",
+  "Please check this answer.":
+    "कृपया हे उत्तर तपासा.",
+  "Sorry, your enquiry could not be sent just now. Please try again in a few minutes, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
+    "क्षमस्व, तुमची चौकशी आत्ता पाठवता आली नाही. कृपया काही मिनिटांनी पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) थेट आमच्याशी संपर्क साधा.",
+  "Too many enquiries have been sent in a short time. Please wait a few minutes and try again, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
+    "थोड्या वेळात खूप जास्त चौकश्या पाठवल्या गेल्या आहेत. कृपया काही मिनिटे थांबून पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) थेट आमच्याशी संपर्क साधा.",
+  "We couldn't reach the server. Please check your connection and try again, or contact us at {contact.email} or on WhatsApp ({contact.phone}).":
+    "सर्व्हरशी संपर्क होऊ शकला नाही. कृपया तुमचे कनेक्शन तपासून पुन्हा प्रयत्न करा, किंवा {contact.email} वर किंवा WhatsApp वर ({contact.phone}) आमच्याशी संपर्क साधा.",
+  "_¡Gracias!_ Your enquiry has been sent.":
+    "_¡Gracias!_ तुमची चौकशी पाठवली गेली आहे.",
+  "Thank you for getting in touch. We will reply by email or phone soon. If your question is urgent, message us on WhatsApp.":
+    "संपर्क साधल्याबद्दल धन्यवाद. आम्ही लवकरच ईमेल किंवा फोनद्वारे उत्तर देऊ. तुमचा प्रश्न तातडीचा असल्यास, आम्हाला WhatsApp वर मेसेज करा.",
+  "Send another enquiry":
+    "आणखी एक चौकशी पाठवा",
+  "Privacy Notice":
+    "गोपनीयता सूचना",
+  "How Espanoria Learning uses the details you share through the enquiry form, and your choices.":
+    "चौकशी फॉर्मद्वारे तुम्ही दिलेली माहिती Espanoria Learning कशी वापरते, आणि त्याबाबत तुमचे पर्याय.",
+  "Privacy notice":
+    "गोपनीयता सूचना",
+  "We collect as little information as possible, and use it only to reply to you and to provide the classes or camps you ask about.":
+    "आम्ही शक्य तितकी कमी माहिती गोळा करतो, आणि ती फक्त तुम्हाला उत्तर देण्यासाठी आणि तुम्ही विचारलेले क्लासेस किंवा कॅम्प उपलब्ध करून देण्यासाठी वापरतो.",
+  "Last updated: {date}":
+    "शेवटचे अपडेट: {date}",
+  "Questions about your data? Email {email} or call {phone}.":
+    "तुमच्या माहितीबद्दल प्रश्न आहेत? {email} वर ईमेल करा किंवा {phone} वर फोन करा.",
+  "7 October 2026":
+    "7 ऑक्टोबर 2026",
+  "What we collect":
+    "आम्ही कोणती माहिती गोळा करतो",
+  "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
+    "तुम्ही चौकशी पाठवता तेव्हा, फॉर्ममध्ये तुम्ही भरलेली माहिती आम्हाला मिळते: तुमचे नाव, ईमेल पत्ता, मोबाइल नंबर, विद्यार्थ्याची इयत्ता, शाळेचा अभ्यासक्रम, तुम्हाला रस असलेले प्रोग्राम आणि तुमचा संदेश.",
+  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
+    "ही वेबसाइट ट्रॅकिंग किंवा जाहिरातींसाठी कुकीज वापरत नाही, आणि त्यावर कोणतेही ॲनालिटिक्स किंवा जाहिरात ट्रॅकर्स चालवले जात नाहीत.",
+  "How we use it":
+    "आम्ही ती कशी वापरतो",
+  "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":
+    "आम्ही तुमची माहिती फक्त तुमच्या चौकशीला उत्तर देण्यासाठी, आणि तुम्ही एखाद्या कॅम्प किंवा क्लासमध्ये सामील होण्याचे ठरवल्यास त्याची तुमच्यासोबत व्यवस्था करण्यासाठी वापरतो. आम्ही तुमची माहिती विकत नाही किंवा मार्केटिंगसाठी इतरांना देत नाही.",
+  "Where it goes":
+    "ती कुठे जाते",
+  "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.":
+    "चौकश्या ईमेलद्वारे आमच्या इनबॉक्समध्ये पाठवल्या जातात. त्या या वेबसाइटवरील कोणत्याही डेटाबेसमध्ये साठवल्या जात नाहीत. आमचा ईमेल सेवा पुरवठादार आणि आमचा वेबसाइट होस्ट ही माहिती आमच्या वतीने, फक्त ईमेल पोहोचवण्यासाठी आणि साइट चालवण्यासाठी हाताळतात.",
+  "Children":
+    "मुले",
+  "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":
+    "आमचे क्लासेस आणि कॅम्प शालेय विद्यार्थ्यांसाठी आहेत, म्हणून 18 वर्षांखालील कोणासाठीही चौकशी पालक किंवा संरक्षकांनी पाठवावी, अशी आमची विनंती आहे.",
+  "How long we keep it":
+    "आम्ही ती किती काळ ठेवतो",
+  "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.":
+    "उत्तर देण्यासाठी आणि तुम्ही नोंदणी केलेली कोणतीही सेवा देण्यासाठी जितका काळ आवश्यक आहे, तितकाच काळ आम्ही चौकशीचे ईमेल ठेवतो: {privacy.retentionPeriod}.",
+  "Your choices":
+    "तुमचे पर्याय",
+  "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":
+    "तुम्ही आम्हाला पाठवलेली माहिती तुम्हाला दाखवावी, दुरुस्त करावी किंवा हटवावी, अशी विनंती तुम्ही कधीही करू शकता. फक्त आम्हाला ईमेल करा, आम्ही तत्परतेने प्रतिसाद देऊ.",
+  "More ways to learn are on the way":
+    "शिकण्याचे आणखी मार्ग लवकरच येत आहेत",
+  "We are preparing more ways to keep Spanish part of everyday life. Want to hear when they launch? _¡Escríbenos!_ Send us a message and we will let you know.":
+    "स्पॅनिश रोजच्या आयुष्याचा भाग राहावी यासाठी आम्ही आणखी मार्ग तयार करत आहोत. ते सुरू झाल्यावर कळावे असे वाटते? _¡Escríbenos!_ आम्हाला संदेश पाठवा, आम्ही तुम्हाला कळवू.",
+  "Spanish textbooks":
+    "स्पॅनिश पाठ्यपुस्तके",
+  "Spanish textbooks written for students of IB, Cambridge, OxfordAQA and ICSE schools, and for CBSE schools from Class 6 to Class 12.":
+    "IB, Cambridge, OxfordAQA आणि ICSE शाळांच्या विद्यार्थ्यांसाठी, तसेच CBSE शाळांमधील इयत्ता 6 ते इयत्ता 12 साठी लिहिलेली स्पॅनिश पाठ्यपुस्तके.",
+  "YouTube":
+    "YouTube",
+  "Free Spanish lessons, pronunciation tips and grammar explained simply, on video.":
+    "व्हिडिओवर मोफत स्पॅनिश धडे, उच्चारांसाठी टिप्स आणि सोप्या भाषेत समजावलेले व्याकरण.",
+  "Instagram":
+    "Instagram",
+  "Everyday Spanish, culture and a little inspiration in your feed.":
+    "तुमच्या फीडमध्ये रोजची स्पॅनिश, संस्कृती आणि थोडी प्रेरणा.",
+  "Visit {name}":
+    "{name} वर जा",
+  "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
+    "उन्हाळ्यात आनंदाने एक पाऊल पुढे: खेळ, गाणी, गोष्टी आणि संस्कृती, आणि प्रत्येक दिवसात खऱ्या प्रगतीची आखणी.",
+  "Ages {summerCamp.ages} · {summerCamp.dates}":
+    "वयोगट {summerCamp.ages} · {summerCamp.dates}",
+  "Explore the Summer Camp":
+    "समर कॅम्पची माहिती पाहा",
+  "Spanish winter traditions, from _Navidad_ to _los Reyes Magos_, explored through stories, songs and games.":
+    "_Navidad_ पासून _los Reyes Magos_ पर्यंत, स्पॅनिश हिवाळी परंपरांची गोष्टी, गाणी आणि खेळांमधून ओळख.",
+  "Ages {winterCamp.ages} · {winterCamp.dates}":
+    "वयोगट {winterCamp.ages} · {winterCamp.dates}",
+  "Explore the Winter Camp":
+    "विंटर कॅम्पची माहिती पाहा",
+  "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
+    "IB, Cambridge IGCSE, OxfordAQA आणि ICSE स्पॅनिशला साजेसे लाइव्ह, संवादात्मक धडे, लहान गटांमध्ये किंवा वन-टू-वन.",
+  "Group & 1-on-1 · {onlineClasses.classTimings}":
+    "गट आणि 1-ऑन-1 · {onlineClasses.classTimings}",
+  "Explore Online Classes":
+    "ऑनलाइन क्लासेसची माहिती पाहा",
+};
+
+export default dictionary;

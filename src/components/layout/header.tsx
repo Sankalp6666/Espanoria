@@ -1,33 +1,57 @@
 import Link from "next/link";
-import { enquireLink, primaryNav } from "@/content/site";
+import { getContent } from "@/i18n/content";
+import { localizeHref, type Locale } from "@/i18n/locales";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { Logo } from "@/components/brand/logo";
 import { Wordmark } from "@/components/brand/wordmark";
+import { LanguageMenu } from "./language-menu";
 import { MobileMenu } from "./mobile-menu";
 import { NavLinks } from "./nav-links";
+import { ThemeToggle } from "./theme-toggle";
 
-export function Header() {
+export async function Header({ locale }: { locale: Locale }) {
+  const { navigation, ui } = await getContent(locale);
+  const items = navigation.primary.map((item) => ({ ...item, href: localizeHref(locale, item.href) }));
+  const enquire = { ...navigation.enquire, href: localizeHref(locale, navigation.enquire.href) };
+
   return (
-    <header className="sticky top-0 z-40 border-b border-cream-200/80 bg-cream-50/95 backdrop-blur-md">
-      <Container className="flex h-16 items-center justify-between gap-3 sm:h-20">
-        <Link href="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+    <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/95 backdrop-blur-md">
+      <Container className="flex h-16 items-center justify-between gap-2 sm:h-20 sm:gap-3">
+        <Link href={localizeHref(locale, "/")} className="flex min-w-0 items-center gap-2.5 sm:gap-3">
           <Logo size={44} />
-          <Wordmark />
-          <span className="sr-only">, home page</span>
+          <Wordmark className="max-[22rem]:sr-only" />
+          <span className="sr-only">{ui.homeLinkSuffix}</span>
         </Link>
 
-        <nav aria-label="Main" className="hidden lg:block">
-          <NavLinks items={primaryNav} layout="bar" />
+        <nav aria-label={ui.mainNavLabel} className="hidden lg:block">
+          <NavLinks items={items} layout="bar" />
         </nav>
 
-        <div className="flex items-center gap-2">
-          <div className="hidden sm:block">
-            <ButtonLink href={enquireLink.href} size="sm">
-              {enquireLink.label}
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <LanguageMenu locale={locale} labels={ui.language} />
+          <ThemeToggle label={ui.theme.darkMode} className="max-sm:hidden" />
+          {/* At 1024–1279px the full menu needs the room (Contact is in it). */}
+          <div className="hidden sm:block lg:hidden xl:block">
+            <ButtonLink href={enquire.href} size="sm">
+              {enquire.label}
             </ButtonLink>
           </div>
-          <MobileMenu items={primaryNav} />
+          <MobileMenu
+            locale={locale}
+            items={items}
+            enquire={enquire}
+            labels={{
+              open: ui.openMenu,
+              close: ui.closeMenu,
+              menu: ui.menuLabel,
+              mainNav: ui.mainNavLabel,
+              whatsapp: ui.whatsappUs,
+              newTab: ui.newTab,
+              language: ui.language.label,
+              darkMode: ui.theme.darkMode,
+            }}
+          />
         </div>
       </Container>
     </header>

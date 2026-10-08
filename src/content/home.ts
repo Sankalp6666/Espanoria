@@ -1,6 +1,6 @@
 /**
- * Home page wording. Edit freely — keep [PLACEHOLDERS] until you have the
- * real details, and keep the `sources` next to any research-based claim.
+ * Home page wording. Edit freely, and keep the `sources` next to any
+ * research-based claim. Details such as group sizes live in facts.ts.
  */
 import type { ReferenceId } from "./references";
 import type { CardContent, FaqItem, SeoContent } from "./types";
@@ -9,7 +9,7 @@ export type SourcedCard = CardContent & {
   sources?: readonly ReferenceId[];
 };
 
-export const homeSeo: SeoContent = {
+const homeSeo: SeoContent = {
   title: "Spanish Classes for IB, IGCSE & ICSE Students | Espanoria Learning",
   description:
     "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India. Spanish taught for understanding, not rote memorisation.",
@@ -29,18 +29,24 @@ export const homeSeo: SeoContent = {
     "learn Spanish online",
     "Spanish teacher India",
   ],
+  shareImage: {
+    title: "Spanish classes & camps for school students",
+    subtitle: "For IB, Cambridge IGCSE, OxfordAQA & ICSE students",
+    alt: "Espanoria Learning: Spanish classes and camps for school students",
+  },
 };
 
-export const hero = {
+const hero = {
   eyebrow: "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students",
   lead: "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.",
   primaryCta: "Enquire now",
   secondaryCta: "Explore programmes",
   teacherLine:
     "Taught by Astha Sachdeva, an experienced Spanish teacher of international curricula.",
+  curriculaLabel: "Spanish for students of",
 } as const;
 
-export const nameStory = {
+const nameStory = {
   eyebrow: "_Español + Memoria_",
   title: "A name that says what we care about",
   paragraphs: [
@@ -50,7 +56,7 @@ export const nameStory = {
   sources: ["bahrick1984"] satisfies readonly ReferenceId[],
 } as const;
 
-export const problems = {
+const problems = {
   eyebrow: "_¿Te suena?_ Sound familiar?",
   title: "When Spanish is memorised but not understood",
   items: [
@@ -63,7 +69,7 @@ export const problems = {
     "None of this means a child is ‘bad at languages’. It usually means Spanish was memorised instead of understood. Understanding gives memory something to hold on to — and that is where we start.",
 } as const;
 
-export const comparison = {
+const comparison = {
   eyebrow: "_Aprender, no solo memorizar_",
   title: "We teach how Spanish works, not just what to memorise",
   intro:
@@ -98,7 +104,7 @@ export const comparison = {
   ],
 } as const;
 
-export const principles = {
+const principles = {
   eyebrow: "_La ciencia_ · The research",
   title: "Built on how memory and language learning actually work",
   intro:
@@ -144,20 +150,23 @@ export const principles = {
   note: "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.",
 } as const;
 
-export const patternDemo = {
+const patternDemo = {
   eyebrow: "_Así funciona_ · See it work",
   title: "Understand one pattern, use hundreds of verbs",
   intro:
     "Spanish verbs follow patterns. A student who understands how one regular -ar verb works can use hundreds of others — even brand-new words like _viralizar_ (to make something go viral) — without memorising each one.",
   verb: { infinitive: "hablar", meaning: "to speak", stem: "habl" },
   forms: [
-    { person: "yo", ending: "o", english: "I speak" },
-    { person: "tú", ending: "as", english: "you speak" },
-    { person: "él / ella", ending: "a", english: "he / she speaks" },
-    { person: "nosotros", ending: "amos", english: "we speak" },
-    { person: "vosotros", ending: "áis", english: "you all speak (Spain)" },
-    { person: "ellos / ellas", ending: "an", english: "they speak" },
+    { person: "yo", ending: "o", meaning: "I speak" },
+    { person: "tú", ending: "as", meaning: "you speak" },
+    { person: "él / ella", ending: "a", meaning: "he / she speaks" },
+    { person: "nosotros", ending: "amos", meaning: "we speak" },
+    { person: "vosotros", ending: "áis", meaning: "you all speak (Spain)" },
+    { person: "ellos / ellas", ending: "an", meaning: "they speak" },
   ],
+  tense: "present tense",
+  columns: { pronoun: "Pronoun", spanish: "Spanish", meaning: "Meaning" },
+  sameEndingsTitle: "The same endings work for…",
   sameEndings: [
     "_bailar_ (to dance)",
     "_cantar_ (to sing)",
@@ -170,18 +179,20 @@ export const patternDemo = {
   agreement: {
     title: "Something your child already knows",
     text: "In Spanish, words like ‘the’ and adjectives change to match the noun. Many Hindi adjectives do something similar, and we use that familiar idea to make the Spanish pattern click.",
+    spanishLabel: "Spanish",
     spanish: [
-      { phrase: "el libro rojo", english: "the red book" },
-      { phrase: "la casa roja", english: "the red house" },
+      { phrase: "el libro rojo", meaning: "the red book" },
+      { phrase: "la casa roja", meaning: "the red house" },
     ],
+    hindiLabel: "Hindi",
     hindi: [
-      { phrase: "अच्छा लड़का", english: "good boy" },
-      { phrase: "अच्छी लड़की", english: "good girl" },
+      { phrase: "अच्छा लड़का", meaning: "good boy" },
+      { phrase: "अच्छी लड़की", meaning: "good girl" },
     ],
   },
 } as const;
 
-export const curriculumFit = {
+const curriculumFit = {
   eyebrow: "_Exámenes_ · Curriculum fit",
   title: "Every major curriculum rewards understanding, so that is what we teach",
   intro:
@@ -221,7 +232,7 @@ export const curriculumFit = {
   note: "Assessment details are summarised from each board’s published syllabus for current exams. Boards update their courses from time to time.",
 } as const;
 
-export const whyLanguages = {
+const whyLanguages = {
   eyebrow: "_¿Por qué aprender idiomas?_",
   title: "Why learn a second — or third — language?",
   intro:
@@ -264,7 +275,7 @@ export const whyLanguages = {
   },
 } as const;
 
-export const whySpanish = {
+const whySpanish = {
   eyebrow: "_¿Por qué español?_",
   title: "Why Spanish? Because it opens up a whole world",
   stats: [
@@ -310,22 +321,20 @@ export const whySpanish = {
   cultureSources: ["nobelUnesco", "dele"] satisfies readonly ReferenceId[],
 } as const;
 
-export const programmesSection = {
+const programmesSection = {
   eyebrow: "_Nuestros programas_",
   title: "Choose how your child learns",
   intro: "Holiday camps for a joyful head start, and live online classes for steady progress all year.",
 } as const;
 
-export const teacher = {
+const teacher = {
   eyebrow: "_Tu profesora_",
   title: "Meet your teacher",
-  name: "Astha Sachdeva",
-  role: "Founder & Spanish teacher",
-  text: "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with [YEARS OF EXPERIENCE] years in the classroom. [QUALIFICATIONS]. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.",
+  text: "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.",
   cta: "Read Astha’s story",
 } as const;
 
-export const parentQuestions = {
+const parentQuestions = {
   eyebrow: "_Preguntas_",
   title: "Questions parents ask",
   items: [
@@ -337,7 +346,7 @@ export const parentQuestions = {
     {
       question: "My child already studies Spanish at school. Why add classes?",
       answer:
-        "School lessons share time across a whole class. Our small groups ([GROUP SIZE]) and one-to-one classes give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.",
+        "School lessons share time across a whole class. Our small groups ({onlineClasses.groupSize}) and one-to-one classes give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.",
     },
     {
       question: "Will it improve my child’s grades?",
@@ -352,7 +361,7 @@ export const parentQuestions = {
     {
       question: "Is online learning worth the screen time?",
       answer:
-        "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last [SESSION LENGTH], with short practice tasks to do away from the screen.",
+        "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last {onlineClasses.sessionLength}, with short practice tasks to do away from the screen.",
     },
     {
       question: "Is my child too young — or too old — to start?",
@@ -368,16 +377,35 @@ export const parentQuestions = {
   sources: ["horwitz1986", "hartshorne2018", "munoz2006", "bahrick1984"] satisfies readonly ReferenceId[],
 } as const;
 
-export const referencesSection = {
+const referencesSection = {
   title: "Sources and research",
   intro:
     "Every research-based or factual statement on this page comes from the published sources below. Figures are the latest available as of October 2026.",
 } as const;
 
-export const finalCta = {
+const finalCta = {
   eyebrow: "_¡Vamos!_",
   title: "Let’s find the right start for your child",
   text: "Tell us a little about your child and we will suggest the right camp or class. No pressure, no obligation — just a friendly conversation about Spanish.",
   primary: "Send an enquiry",
   whatsapp: "WhatsApp us",
+} as const;
+
+/** Everything on the home page, in the order it appears. */
+export const home = {
+  seo: homeSeo,
+  hero,
+  nameStory,
+  problems,
+  comparison,
+  principles,
+  patternDemo,
+  curriculumFit,
+  whyLanguages,
+  whySpanish,
+  programmesSection,
+  teacher,
+  parentQuestions,
+  referencesSection,
+  finalCta,
 } as const;
