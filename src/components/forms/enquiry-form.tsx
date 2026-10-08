@@ -261,7 +261,7 @@ export function EnquiryForm({ locale, text, newTab, privacyHref, defaultInterest
       </div>
 
       <fieldset
-        className="curriculum-group"
+        className="curriculum-group min-w-0"
         aria-describedby={errors.curriculum ? "enquiry-curriculum-error" : undefined}
       >
         <legend className="font-semibold text-heading">{text.curriculum.legend}</legend>
@@ -302,7 +302,7 @@ export function EnquiryForm({ locale, text, newTab, privacyHref, defaultInterest
         </div>
       </fieldset>
 
-      <fieldset aria-describedby={errors.interests ? "enquiry-interests-error" : undefined}>
+      <fieldset className="min-w-0" aria-describedby={errors.interests ? "enquiry-interests-error" : undefined}>
         <legend className="font-semibold text-heading">
           {text.interests.legend} <span className="font-normal text-ink-muted">{text.interests.hint}</span>
         </legend>
@@ -401,7 +401,7 @@ function Field({
   children: ReactNode;
 }) {
   return (
-    <div>
+    <div className="min-w-0">
       <label htmlFor={id} className="block font-semibold text-heading">
         {label}
         {optional ? <span className="font-normal text-ink-muted"> {optionalLabel}</span> : null}

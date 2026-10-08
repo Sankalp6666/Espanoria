@@ -7,7 +7,7 @@ type Variant = "primary" | "secondary" | "gold" | "outline-light" | "whatsapp";
 type Size = "md" | "sm";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full font-sans font-semibold leading-none transition-colors duration-200 motion-reduce:transition-none";
+  "inline-flex items-center justify-center gap-2 rounded-full text-center font-sans font-semibold leading-tight transition-colors duration-200 motion-reduce:transition-none";
 
 const variants: Record<Variant, string> = {
   primary: "bg-terracotta-600 text-white shadow-card hover:bg-terracotta-700",

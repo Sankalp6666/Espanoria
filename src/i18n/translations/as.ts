@@ -15,7 +15,7 @@ const dictionary: Dictionary = {
   "Founder & Spanish teacher":
     "প্ৰতিষ্ঠাপক আৰু স্পেনিছ শিক্ষয়িত্ৰী",
   "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.":
-    "Espanoria Learning এটা স্বতন্ত্ৰ শিক্ষা প্ৰতিষ্ঠান। International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE বা CBSE-ৰ সৈতে ইয়াৰ কোনো সংযোগ নাই, আৰু এই সংস্থাসমূহে ইয়াক অনুমোদন বা সমৰ্থন কৰা নাই। আমাৰ শিক্ষাৰ্থীসকলে অনুসৰণ কৰা পাঠ্যক্ৰমসমূহ বুজাবলৈহে এই সংস্থাসমূহৰ নাম ব্যৱহাৰ কৰা হৈছে।",
+    "Espanoria Learning এটা স্বতন্ত্ৰ শিক্ষাসেৱা প্ৰদানকাৰী। International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE বা CBSE-ৰ সৈতে ইয়াৰ কোনো সংযোগ নাই, আৰু এই সংস্থাসমূহে ইয়াক অনুমোদন বা সমৰ্থন কৰা নাই। আমাৰ শিক্ষাৰ্থীসকলে অনুসৰণ কৰা পাঠ্যক্ৰমসমূহ বুজাবলৈহে এই সংস্থাসমূহৰ নাম ব্যৱহাৰ কৰা হৈছে।",
   "Summer Camp":
     "ছামাৰ কেম্প",
   "Winter Camp":
@@ -125,7 +125,7 @@ const dictionary: Dictionary = {
   "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
     "ESPAÑORIA নামটোৱে দুটা স্পেনিছ শব্দক একত্ৰিত কৰে: _español_, অৰ্থাৎ ভাষাটো, আৰু _memoria_, অৰ্থাৎ স্মৃতি। পৰীক্ষাৰ বাবে স্পেনিছ ঘোকি লোৱাটো যিকোনো লোকৰ বাবেই সম্ভৱ। আমি এনেদৰে শিকাওঁ যাতে ই দীৰ্ঘস্থায়ী হয়: পিছৰ পাঠত, পৰীক্ষাৰ হলত আৰু বছৰ বছৰ পিছতো।",
   "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.":
-    "স্কুলত স্পেনিছ শিকা 733 জন লোকক 50 বছৰ পৰ্যন্ত পিছত পৰীক্ষা কৰা এক যুগান্তকাৰী অধ্যয়নত দেখা গৈছিল যে ভালদৰে শিকা বহু কথা অনুশীলন নকৰাকৈও দশক দশক পিছতো তেওঁলোকৰ মনত আছিল। আৰম্ভণিতে স্পেনিছ কিমান ভালদৰে শিকা হৈছিল, সেইটোৱেই আটাইতকৈ বেছি গুৰুত্বপূৰ্ণ আছিল।",
+    "স্কুলত স্পেনিছ শিকা 733 জন লোকক 50 বছৰ পিছলৈকে পৰীক্ষা কৰা এক যুগান্তকাৰী অধ্যয়নত দেখা গৈছিল যে ভালদৰে শিকা বহু কথা অনুশীলন নকৰাকৈও দশক দশক পিছতো তেওঁলোকৰ মনত আছিল। আৰম্ভণিতে স্পেনিছ কিমান ভালদৰে শিকা হৈছিল, সেইটোৱেই আটাইতকৈ বেছি গুৰুত্বপূৰ্ণ আছিল।",
   "_¿Te suena?_ Sound familiar?":
     "_¿Te suena?_ চিনাকি যেন লাগিছে নেকি?",
   "When Spanish is memorised but not understood":
@@ -195,7 +195,7 @@ const dictionary: Dictionary = {
   "Understanding gives memory something to hold":
     "বুজি পালে স্মৃতিয়ে ধৰি ৰাখিবলৈ কিবা এটা পায়",
   "Words processed for their meaning are generally remembered better than words processed only for how they look or sound. Students use new Spanish to say things they actually mean, not just to fill in blanks.":
-    "যিবোৰ শব্দ সিহঁতৰ অৰ্থৰ ওপৰত মন দি গ্ৰহণ কৰা হয়, সেইবোৰ সাধাৰণতে কেৱল দেখাত বা শুনাত কেনেকুৱা তাৰ ওপৰত মন দি গ্ৰহণ কৰা শব্দতকৈ ভালদৰে মনত থাকে। শিক্ষাৰ্থীসকলে নতুন স্পেনিছ কেৱল খালী ঠাই পূৰণ কৰিবলৈ নহয়, নিজে সঁচাকৈয়ে ক'ব বিচৰা কথা ক'বলৈ ব্যৱহাৰ কৰে।",
+    "যিবোৰ শব্দ অৰ্থৰ ওপৰত মন দি গ্ৰহণ কৰা হয়, সেইবোৰ সাধাৰণতে কেৱল দেখাত বা শুনাত কেনেকুৱা তাৰ ওপৰত মন দি গ্ৰহণ কৰা শব্দতকৈ ভালদৰে মনত থাকে। শিক্ষাৰ্থীসকলে নতুন স্পেনিছ কেৱল খালী ঠাই পূৰণ কৰিবলৈ নহয়, নিজে সঁচাকৈয়ে ক'ব বিচৰা কথা ক'বলৈ ব্যৱহাৰ কৰে।",
   "Grammar as a system":
     "এক ব্যৱস্থা হিচাপে ব্যাকৰণ",
   "Clear patterns, then real use":
@@ -215,7 +215,7 @@ const dictionary: Dictionary = {
   "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
     "যি ফিডবেকে শিক্ষাৰ্থীক নিজেই ভুল শুধৰাবলৈ উদগনি দিয়ে, তাৰ প্ৰভাৱ দীৰ্ঘস্থায়ী হয়; আনহাতে উদ্বেগ কম সাফল্যৰ সৈতে জড়িত। সেয়েহে সংশোধনবোৰ নিৰ্দিষ্ট আৰু সহৃদয় হয়, আৰু কাকো হঠাতে বিপাঙত পেলোৱা নহয়।",
   "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
-    "বেছিভাগ শিক্ষাৰ্থীক সাধাৰণতে কি কথাই সহায় কৰে, গৱেষণাই তাৰ বৰ্ণনা দিয়ে; ই কোনো এটা শিশুৰ বাবে ফলাফলৰ নিশ্চয়তা দিব নোৱাৰে, আৰু কোনো সৎ শিক্ষকে তেনে প্ৰতিশ্ৰুতি নিদিয়ে। গৱেষণাই আমাক যিটো কয়, সেয়া হ'ল কোনবোৰ অভ্যাসে শিকনিক দীৰ্ঘস্থায়ী কৰে — আৰু আমি প্ৰতিটো পাঠ সেইবোৰৰ ওপৰত ভিত্তি কৰি গঢ়ি তুলোঁ।",
+    "বেছিভাগ শিক্ষাৰ্থীক সাধাৰণতে কি কথাই সহায় কৰে, গৱেষণাই তাৰ বৰ্ণনা দিয়ে; ই কোনো এজন শিশুৰ বাবে ফলাফলৰ নিশ্চয়তা দিব নোৱাৰে, আৰু কোনো সৎ শিক্ষকে তেনে প্ৰতিশ্ৰুতি নিদিয়ে। গৱেষণাই আমাক যিটো কয়, সেয়া হ'ল কোনবোৰ অভ্যাসে শিকনিক দীৰ্ঘস্থায়ী কৰে — আৰু আমি প্ৰতিটো পাঠ সেইবোৰৰ ওপৰত ভিত্তি কৰি গঢ়ি তুলোঁ।",
   "_Así funciona_ · See it work":
     "_Así funciona_ · চাওক কেনেকৈ কাম কৰে",
   "Understand one pattern, use hundreds of verbs":
@@ -238,12 +238,14 @@ const dictionary: Dictionary = {
     "তেওঁলোকে কথা কয়",
   "present tense":
     "বৰ্তমান কাল",
+  "Pronoun":
+    "সৰ্বনাম",
   "Spanish":
     "স্পেনিছ",
   "Meaning":
     "অৰ্থ",
   "The same endings work for…":
-    "এই একেই শেষাংশবোৰ এইবোৰতো খাটে…",
+    "একেই শেষাংশবোৰ এইবোৰৰ ক্ষেত্ৰতো খাটে…",
   "_bailar_ (to dance)":
     "_bailar_ (নচা)",
   "_cantar_ (to sing)":
@@ -259,7 +261,7 @@ const dictionary: Dictionary = {
   "Something your child already knows":
     "আপোনাৰ সন্তানে ইতিমধ্যে জনা এটা কথা",
   "In Spanish, words like ‘the’ and adjectives change to match the noun. Many Hindi adjectives do something similar, and we use that familiar idea to make the Spanish pattern click.":
-    "স্পেনিছত ‘the’-ৰ দৰে শব্দ আৰু বিশেষণবোৰ বিশেষ্যৰ সৈতে মিলাই সলনি হয়। বহুতো হিন্দী বিশেষণেও একে ধৰণৰ কাম কৰে, আৰু স্পেনিছ আৰ্হিটো সহজে মনত খাপ খুৱাবলৈ আমি সেই চিনাকি ধাৰণাটো ব্যৱহাৰ কৰোঁ।",
+    "স্পেনিছত ‘the’-ৰ দৰে শব্দ আৰু বিশেষণবোৰ বিশেষ্যৰ সৈতে মিলাই সলনি হয়। বহুতো হিন্দী বিশেষণেও একে ধৰণৰ কাম কৰে, আৰু স্পেনিছ আৰ্হিটো সহজে বোধগম্য কৰি তুলিবলৈ আমি সেই চিনাকি ধাৰণাটো ব্যৱহাৰ কৰোঁ।",
   "the red book":
     "ৰঙা কিতাপখন",
   "the red house":
@@ -287,7 +289,7 @@ const dictionary: Dictionary = {
   "Language acquisition":
     "ভাষা আহৰণ",
   "Four equally weighted criteria: listening, reading, speaking and writing. Spanish is assessed as a living language, skill by skill.":
-    "সমান গুৰুত্বৰ চাৰিটা মাপকাঠী: শুনা, পঢ়া, কোৱা আৰু লিখা। স্পেনিছক এক জীৱন্ত ভাষা হিচাপে, প্ৰতিটো দক্ষতা পৃথকে পৃথকে মূল্যায়ন কৰা হয়।",
+    "সমান গুৰুত্বৰ চাৰিটা মাপকাঠী: শুনা, পঢ়া, কোৱা আৰু লিখা। স্পেনিছক এক জীৱন্ত ভাষা হিচাপে মূল্যায়ন কৰা হয় — প্ৰতিটো দক্ষতা পৃথকে পৃথকে।",
   "Cambridge":
     "Cambridge",
   "IGCSE Spanish (0530)":
@@ -331,7 +333,7 @@ const dictionary: Dictionary = {
   "A sharper sense of how language works":
     "ভাষাই কেনেকৈ কাম কৰে, তাৰ অধিক তীক্ষ্ণ উপলব্ধি",
   "Studies of bilingual children link knowing two languages well with a stronger awareness of how language itself works — the very understanding our teaching sets out to build.":
-    "দ্বিভাষিক শিশুৰ ওপৰত কৰা অধ্যয়নসমূহে দুটা ভাষা ভালদৰে জনাৰ সৈতে ভাষা নিজেই কেনেকৈ কাম কৰে সেই বিষয়ে অধিক সজাগতাৰ সম্পৰ্ক দেখুৱায় — আৰু আমাৰ শিক্ষাদানে ঠিক এই বোধটোকে গঢ়ি তুলিব বিচাৰে।",
+    "দ্বিভাষিক শিশুৰ ওপৰত কৰা অধ্যয়নসমূহত দেখা গৈছে যে দুটা ভাষা ভালদৰে জনাটো ভাষা নিজেই কেনেকৈ কাম কৰে সেই বিষয়ে অধিক সজাগতাৰ সৈতে জড়িত — আৰু আমাৰ শিক্ষাদানে ঠিক এই বোধটোকে গঢ়ি তুলিব বিচাৰে।",
   "People, places and new perspectives":
     "মানুহ, ঠাই আৰু নতুন দৃষ্টিভংগী",
   "Most of all, a language lets your child talk with people they could never otherwise understand, and see the world through someone else’s words.":
@@ -381,7 +383,7 @@ const dictionary: Dictionary = {
   "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
     "2026 চন হৈছে ভাৰত–স্পেইন সংস্কৃতি, পৰ্যটন আৰু AI-ৰ দ্বৈত বৰ্ষ, যিটো দুয়োখন দেশৰ কূটনৈতিক সম্পৰ্কৰ 70 বছৰ পূৰ্তি উপলক্ষে পালন কৰা হৈছে, আৰু 2024 চনত ভাৰত–স্পেইন বাণিজ্য US$11 বিলিয়ন অতিক্ৰম কৰিছিল।",
   "And the culture: Gabriela Mistral, Pablo Neruda and Gabriel García Márquez in the original; flamenco, tango and _Día de Muertos_, all recognised by UNESCO as living heritage of humanity. Spanish skills can also be certified internationally through the Instituto Cervantes DELE diplomas, which never expire.":
-    "আৰু সংস্কৃতি: Gabriela Mistral, Pablo Neruda আৰু Gabriel García Márquez-ক মূল ভাষাতে পঢ়া; flamenco, tango আৰু _Día de Muertos_, যিবোৰক UNESCO-ৱে মানৱতাৰ জীৱন্ত ঐতিহ্য হিচাপে স্বীকৃতি দিছে। Instituto Cervantes-ৰ DELE ডিপ্লমাৰ জৰিয়তে স্পেনিছ দক্ষতাক আন্তঃৰাষ্ট্ৰীয়ভাৱে প্ৰমাণিতও কৰিব পাৰি, আৰু এই ডিপ্লমাৰ ম্যাদ কেতিয়াও উকলি নাযায়।",
+    "আৰু সংস্কৃতি: Gabriela Mistral, Pablo Neruda আৰু Gabriel García Márquez-ক মূল ভাষাতে পঢ়া; flamenco, tango আৰু _Día de Muertos_ — এই আটাইকেইটাকে UNESCO-ৱে মানৱতাৰ জীৱন্ত ঐতিহ্য হিচাপে স্বীকৃতি দিছে। Instituto Cervantes-ৰ DELE ডিপ্লমাৰ জৰিয়তে স্পেনিছ দক্ষতাক আন্তঃৰাষ্ট্ৰীয়ভাৱে প্ৰমাণিতও কৰিব পাৰি, আৰু এই ডিপ্লমাৰ ম্যাদ কেতিয়াও উকলি নাযায়।",
   "Choose how your child learns":
     "আপোনাৰ সন্তানে কেনেকৈ শিকিব, বাছি লওক",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
@@ -417,11 +419,11 @@ const dictionary: Dictionary = {
   "Is my child too young — or too old — to start?":
     "আৰম্ভ কৰিবলৈ মোৰ সন্তান অতি সৰু — বা অতি ডাঙৰ — নেকি?",
   "Neither. Research suggests the ability to learn grammar stays strong through the school years, and in classrooms older starters often make faster progress at first (Hartshorne et al., 2018; Muñoz, 2006). What matters most is regular, well-taught practice.":
-    "দুয়োটাৰ এটাও নহয়। গৱেষণাই ইংগিত দিয়ে যে ব্যাকৰণ শিকাৰ ক্ষমতা গোটেই স্কুলীয়া বছৰকেইটাত শক্তিশালী হৈ থাকে, আৰু শ্ৰেণীকোঠাত বেছি বয়সত আৰম্ভ কৰাসকলে প্ৰায়ে প্ৰথম অৱস্থাত দ্ৰুত উন্নতি কৰে (Hartshorne et al., 2018; Muñoz, 2006)। আটাইতকৈ গুৰুত্বপূৰ্ণ কথা হ'ল নিয়মীয়া আৰু ভালদৰে শিকোৱা অনুশীলন।",
+    "দুয়োটাৰ এটাও নহয়। গৱেষণাই ইংগিত দিয়ে যে ব্যাকৰণ শিকাৰ ক্ষমতা গোটেই স্কুলীয়া বছৰকেইটাত শক্তিশালী হৈ থাকে, আৰু শ্ৰেণীকোঠাত বেছি বয়সত আৰম্ভ কৰাসকলে প্ৰায়ে প্ৰথম অৱস্থাত অধিক দ্ৰুত উন্নতি কৰে (Hartshorne et al., 2018; Muñoz, 2006)। আটাইতকৈ গুৰুত্বপূৰ্ণ কথা হ'ল নিয়মীয়া আৰু ভালদৰে শিকোৱা অনুশীলন।",
   "What if my child forgets it all after the exam?":
     "পৰীক্ষাৰ পিছত মোৰ সন্তানে যদি সকলো পাহৰি যায়?",
   "That is exactly what we design against. A study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on (Bahrick, 1984). How well it is learned in the first place is what counts, and it is what our lessons are built for.":
-    "ঠিক সেইটো ৰোধ কৰিবলৈকে আমাৰ পাঠসমূহ পৰিকল্পনা কৰা হয়। স্কুলত স্পেনিছ শিকা 733 জন লোকক 50 বছৰ পৰ্যন্ত পিছত পৰীক্ষা কৰা এক অধ্যয়নত দেখা গৈছিল যে ভালদৰে শিকা বহু কথা দশক দশক পিছতো তেওঁলোকৰ মনত আছিল (Bahrick, 1984)। আৰম্ভণিতে কিমান ভালদৰে শিকা হয়, সেইটোৱেই আচল কথা, আৰু আমাৰ পাঠসমূহ সেই উদ্দেশ্যেৰেই গঢ়া।",
+    "ঠিক সেইটো ৰোধ কৰিবলৈকে আমাৰ পাঠসমূহ পৰিকল্পনা কৰা হয়। স্কুলত স্পেনিছ শিকা 733 জন লোকক 50 বছৰ পিছলৈকে পৰীক্ষা কৰা এক অধ্যয়নত দেখা গৈছিল যে ভালদৰে শিকা বহু কথা দশক দশক পিছতো তেওঁলোকৰ মনত আছিল (Bahrick, 1984)। আৰম্ভণিতে কিমান ভালদৰে শিকা হয়, সেইটোৱেই আচল কথা, আৰু আমাৰ পাঠসমূহ সেই উদ্দেশ্যেৰেই গঢ়া।",
   "Sources and research":
     "উৎস আৰু গৱেষণা",
   "Every research-based or factual statement on this page comes from the published sources below. Figures are the latest available as of October 2026.":
@@ -443,7 +445,7 @@ const dictionary: Dictionary = {
   "A summer camp that builds real Spanish":
     "প্ৰকৃত স্পেনিছ গঢ়ি তোলা এটা ছামাৰ কেম্প",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "আমাৰ স্পেনিছ ছামাৰ কেম্পে দীঘলীয়া বন্ধটোক এক আনন্দময় আগতীয়া আৰম্ভণিলৈ ৰূপান্তৰ কৰে। শিক্ষাৰ্থীসকলে খেল, কথোপকথন আৰু সৃষ্টিশীল প্ৰজেক্টৰ জৰিয়তে শিকে, আৰু প্ৰতিটো কাৰ্যকলাপ স্মৃতিয়ে কেনেকৈ কাম কৰে তাৰ ওপৰত ভিত্তি কৰি পৰিকল্পনা কৰা হয়: তেওঁলোকে যি শিকে, সেয়া দিনে দিনে পুনৰ চৰ্চা কৰা হয় আৰু তাৰ ওপৰত আগবঢ়া হয়, যাতে কেম্পৰ বহু পিছলৈকে সেয়া মনত থকাৰ সৰ্বোত্তম সম্ভাৱনা থাকে।",
+    "আমাৰ স্পেনিছ ছামাৰ কেম্পে দীঘলীয়া বন্ধটোক এক আনন্দময় আগতীয়া আৰম্ভণিলৈ ৰূপান্তৰ কৰে। শিক্ষাৰ্থীসকলে খেল, কথোপকথন আৰু সৃষ্টিশীল প্ৰজেক্টৰ জৰিয়তে শিকে, আৰু প্ৰতিটো কাৰ্যকলাপ স্মৃতিয়ে কেনেকৈ কাম কৰে তাৰ ওপৰত ভিত্তি কৰি পৰিকল্পনা কৰা হয়: তেওঁলোকে যি শিকে, সেয়া দিনে দিনে পুনৰ চৰ্চা কৰা হয় আৰু তাৰ ওপৰত ভিত্তি কৰি নতুন কথা যোগ কৰা হয়, যাতে কেম্পৰ বহু পিছলৈকে সেয়া মনত থকাৰ সৰ্বোত্তম সম্ভাৱনা থাকে।",
   "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
     "একেবাৰে নতুনকৈ আৰম্ভ কৰা শিক্ষাৰ্থী আৰু স্কুলত ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থী — দুয়োকে আদৰণি জনোৱা হয়। গোটবোৰ এনেদৰে পৰিকল্পনা কৰা হয় যাতে সকলোৱে আত্মবিশ্বাসেৰে অংশ ল'ব পাৰে: [GROUPING DETAILS]।",
   "Ages":
@@ -467,7 +469,7 @@ const dictionary: Dictionary = {
   "Complete beginners who are curious about Spanish":
     "স্পেনিছৰ প্ৰতি কৌতূহলী একেবাৰে নতুন শিক্ষাৰ্থী",
   "Students who learn Spanish at school (IB, Cambridge, OxfordAQA, ICSE or another board) and want to stay sharp over the holidays":
-    "স্কুলত (IB, Cambridge, OxfordAQA, ICSE বা আন কোনো ব'ৰ্ডত) স্পেনিছ শিকা আৰু বন্ধৰ সময়তো নিজকে চোকা ৰাখিব বিচৰা শিক্ষাৰ্থী",
+    "স্কুলত (IB, Cambridge, OxfordAQA, ICSE বা আন কোনো ব'ৰ্ডত) স্পেনিছ শিকা আৰু বন্ধৰ সময়তো স্পেনিছৰ চৰ্চা অব্যাহত ৰাখিব বিচৰা শিক্ষাৰ্থী",
   "Children who feel shy about speaking: activities build confidence step by step":
     "কথা ক'বলৈ লাজ কৰা শিশু: কাৰ্যকলাপবোৰে খোজে খোজে আত্মবিশ্বাস গঢ়ি তোলে",
   "Students preparing to start Spanish in the new school year":
@@ -559,7 +561,7 @@ const dictionary: Dictionary = {
   "How many students are in each group?":
     "প্ৰতিটো গোটত কিমানজন শিক্ষাৰ্থী থাকে?",
   "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
-    "গোটৰ আকাৰ: {summerCamp.groupSize}। সৰু গোট হোৱাৰ বাবে প্ৰতিটো শিশুৱে কথা কোৱাৰ প্ৰচুৰ সুযোগ পায়।",
+    "গোটৰ আকাৰ: {summerCamp.groupSize}। সৰু গোট হোৱাৰ বাবে প্ৰতিজন শিশুৱে কথা কোৱাৰ প্ৰচুৰ সুযোগ পায়।",
   "How do I register?":
     "মই কেনেকৈ পঞ্জীয়ন কৰিম?",
   "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.":
@@ -569,7 +571,7 @@ const dictionary: Dictionary = {
   "What is the cancellation and refund policy?":
     "বাতিলকৰণ আৰু ধন ঘূৰাই দিয়াৰ নীতি কি?",
   "Save a place at the Summer Camp":
-    "ছামাৰ কেম্পত এটা আসন সুৰক্ষিত কৰক",
+    "ছামাৰ কেম্পত এটা আসন সংৰক্ষণ কৰক",
   "Tell us about your child and we will confirm dates, availability and the next steps.":
     "আপোনাৰ সন্তানৰ বিষয়ে আমাক কওক, আমি তাৰিখ, আসনৰ উপলব্ধতা আৰু পৰৱৰ্তী পদক্ষেপসমূহ নিশ্চিত কৰিম।",
   "Enquire about Summer Camp":
@@ -587,7 +589,7 @@ const dictionary: Dictionary = {
   "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
     "স্পেনিছভাষী বিশ্বই কেনেকৈ উৎসৱ পালন কৰে, সেয়া আৱিষ্কাৰ কৰিবলৈ শীতৰ বন্ধেই আদৰ্শ সময়। আমাৰ উইণ্টাৰ কেম্পে কাহিনী, গান, খেল আৰু সৃষ্টিশীল প্ৰজেক্টৰ জৰিয়তে _Navidad_, _Nochevieja_ আৰু _el Día de Reyes_-ৰ পৰম্পৰাসমূহ অন্বেষণ কৰে।",
   "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
-    "আমোদৰ আঁৰত আছে এক স্পষ্ট পৰিকল্পনা: প্ৰতিদিনে আগতে শিকা কথা পুনৰ মনলৈ আনে আৰু তাৰ ওপৰত আগবাঢ়ে, যাতে বন্ধৰ সময়ত আপোনাৰ সন্তানে শিকা স্পেনিছ স্কুল পুনৰ খোলাৰ সময়লৈকে মনত থকাৰ সৰ্বোত্তম সম্ভাৱনা থাকে। নতুন শিক্ষাৰ্থী আৰু ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থী — দুয়োকে আদৰণি জনোৱা হয়: [GROUPING DETAILS]।",
+    "আমোদৰ আঁৰত আছে এক স্পষ্ট পৰিকল্পনা: প্ৰতিদিনৰ পাঠে আগতে শিকা কথা পুনৰ মনলৈ আনে আৰু তাৰ ওপৰত ভিত্তি কৰি আগবাঢ়ে, যাতে বন্ধৰ সময়ত আপোনাৰ সন্তানে শিকা স্পেনিছ স্কুল পুনৰ খোলাৰ সময়লৈকে মনত থকাৰ সৰ্বোত্তম সম্ভাৱনা থাকে। নতুন শিক্ষাৰ্থী আৰু ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থী — দুয়োকে আদৰণি জনোৱা হয়: [GROUPING DETAILS]।",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "এই কেম্পটো {winterCamp.ages} বয়সৰ স্কুলৰ শিক্ষাৰ্থীৰ বাবে পৰিকল্পনা কৰা হৈছে। ই এওঁলোকৰ বাবে উপযুক্ত:",
   "Beginners who want a friendly first taste of Spanish":
@@ -651,9 +653,9 @@ const dictionary: Dictionary = {
   "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
     "মাচুল {winterCamp.fees}। [WHAT THE FEE INCLUDES]।",
   "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
-    "গোটৰ আকাৰ: {winterCamp.groupSize}। সৰু গোট হোৱাৰ বাবে প্ৰতিটো শিশুৱে কথা কোৱাৰ প্ৰচুৰ সুযোগ পায়।",
+    "গোটৰ আকাৰ: {winterCamp.groupSize}। সৰু গোট হোৱাৰ বাবে প্ৰতিজন শিশুৱে কথা কোৱাৰ প্ৰচুৰ সুযোগ পায়।",
   "Save a place at the Winter Camp":
-    "উইণ্টাৰ কেম্পত এটা আসন সুৰক্ষিত কৰক",
+    "উইণ্টাৰ কেম্পত এটা আসন সংৰক্ষণ কৰক",
   "Enquire about Winter Camp":
     "উইণ্টাৰ কেম্পৰ বিষয়ে অনুসন্ধান কৰক",
   "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE":
@@ -671,7 +673,7 @@ const dictionary: Dictionary = {
   "Every class is taught live, so students speak, ask questions and get feedback in the moment. Lessons follow the same principles as everything we do: understand the pattern, practise it until it sticks, and come back to it over time so it lasts.":
     "প্ৰতিটো ক্লাছ লাইভ শিকোৱা হয়, যাতে শিক্ষাৰ্থীসকলে কথা কয়, প্ৰশ্ন সোধে আৰু তেতিয়াই ফিডবেক পায়। আমাৰ আন সকলো কামৰ দৰে পাঠসমূহেও একেই নীতি মানি চলে: আৰ্হিটো বুজা, মনত বহি নোযোৱালৈকে অনুশীলন কৰা, আৰু সময়ে সময়ে তালৈ উভতি অহা, যাতে সেয়া দীৰ্ঘস্থায়ী হয়।",
   "Classes are planned around the skills your child's board actually assesses, so the work in class builds directly towards school assessments and exams, as well as towards confident everyday Spanish.":
-    "আপোনাৰ সন্তানৰ ব'ৰ্ডে প্ৰকৃততে যিবোৰ দক্ষতাৰ মূল্যায়ন কৰে, সেইবোৰৰ ওপৰত ভিত্তি কৰি ক্লাছবোৰ পৰিকল্পনা কৰা হয়, যাতে ক্লাছৰ কামে পোনপটীয়াকৈ স্কুলৰ মূল্যায়ন আৰু পৰীক্ষাৰ দিশে আগবঢ়ায়, লগতে আত্মবিশ্বাসেৰে দৈনন্দিন স্পেনিছ কোৱাৰ দিশতো আগবঢ়ায়।",
+    "আপোনাৰ সন্তানৰ ব'ৰ্ডে প্ৰকৃততে যিবোৰ দক্ষতাৰ মূল্যায়ন কৰে, সেইবোৰৰ ওপৰত ভিত্তি কৰি ক্লাছবোৰ পৰিকল্পনা কৰা হয়, যাতে ক্লাছৰ কামে পোনপটীয়াকৈ স্কুলৰ মূল্যায়ন আৰু পৰীক্ষাৰ প্ৰস্তুতিত সহায় কৰে, লগতে আত্মবিশ্বাসেৰে দৈনন্দিন স্পেনিছ কোৱাৰ দক্ষতাও গঢ়ি তোলে।",
   "Levels we teach":
     "আমি শিকোৱা স্তৰসমূহ",
   "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We find the right starting point together. [CONFIRM LEVELS OFFERED]":
@@ -679,7 +681,7 @@ const dictionary: Dictionary = {
   "A1":
     "A1",
   "Beginner":
-    "আৰম্ভণি",
+    "প্ৰাৰম্ভিক",
   "First steps: sounds, greetings, everyday words and the basic patterns of Spanish. Ideal for complete beginners and IB ab initio starters.":
     "প্ৰথম খোজ: ধ্বনি, সম্ভাষণ, দৈনন্দিন শব্দ আৰু স্পেনিছৰ মৌলিক আৰ্হি। একেবাৰে নতুন শিক্ষাৰ্থী আৰু IB ab initio আৰম্ভ কৰা শিক্ষাৰ্থীৰ বাবে আদৰ্শ।",
   "A2":
@@ -701,7 +703,7 @@ const dictionary: Dictionary = {
   "Nuanced discussion, complex grammar and wide-ranging texts, for confident students and those following IB DP Spanish B.":
     "সূক্ষ্ম আলোচনা, জটিল ব্যাকৰণ আৰু বিভিন্ন ধৰণৰ পাঠ — আত্মবিশ্বাসী শিক্ষাৰ্থী আৰু IB DP Spanish B অনুসৰণ কৰা শিক্ষাৰ্থীসকলৰ বাবে।",
   "Curricula we support":
-    "আমি সমৰ্থন কৰা পাঠ্যক্ৰম",
+    "আমি সামৰি লোৱা পাঠ্যক্ৰম",
   "Lessons are matched to what each board assesses. We never use or predict real exam material, and nobody can honestly guarantee a grade — but we can make sure students practise the right skills.":
     "প্ৰতিখন ব'ৰ্ডে যি মূল্যায়ন কৰে, পাঠসমূহ তাৰ সৈতে মিলাই লোৱা হয়। আমি কেতিয়াও প্ৰকৃত পৰীক্ষাৰ সামগ্ৰী ব্যৱহাৰ নকৰোঁ বা পৰীক্ষাত কি আহিব তাৰ ভৱিষ্যদ্বাণী নকৰোঁ, আৰু কোনেও সততাৰে গ্ৰেডৰ নিশ্চয়তা দিব নোৱাৰে — কিন্তু শিক্ষাৰ্থীসকলে সঠিক দক্ষতাবোৰ অনুশীলন কৰাটো আমি নিশ্চিত কৰিব পাৰোঁ।",
   "MYP Spanish (Language acquisition)":
@@ -971,7 +973,7 @@ const dictionary: Dictionary = {
   "ICSE / ISC":
     "ICSE / ISC",
   "Other":
-    "আন",
+    "অন্যান্য",
   "Send enquiry":
     "অনুসন্ধান পঠিয়াওক",
   "Sending…":
@@ -1043,7 +1045,7 @@ const dictionary: Dictionary = {
   "What we collect":
     "আমি কি সংগ্ৰহ কৰোঁ",
   "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
-    "আপুনি অনুসন্ধান পঠিয়ালে, ফৰ্মখনত আপুনি লিখা তথ্যসমূহ আমি লাভ কৰোঁ: আপোনাৰ নাম, ইমেইল ঠিকনা, মোবাইল নম্বৰ, শিক্ষাৰ্থীৰ শ্ৰেণী, স্কুলৰ পাঠ্যক্ৰম, আপুনি আগ্ৰহী প্ৰ'গ্ৰামসমূহ আৰু আপোনাৰ বাৰ্তা।",
+    "আপুনি অনুসন্ধান পঠিয়ালে, ফৰ্মখনত আপুনি লিখা তথ্যসমূহ আমি লাভ কৰোঁ: আপোনাৰ নাম, ইমেইল ঠিকনা, মোবাইল নম্বৰ, শিক্ষাৰ্থীৰ শ্ৰেণী, স্কুলৰ পাঠ্যক্ৰম, আপোনাৰ আগ্ৰহৰ প্ৰ'গ্ৰামসমূহ আৰু আপোনাৰ বাৰ্তা।",
   "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
     "এই ৱেবছাইটে ট্ৰেকিং বা বিজ্ঞাপনৰ বাবে কুকি ব্যৱহাৰ নকৰে, আৰু ইয়াত কোনো এনালিটিক্স বা বিজ্ঞাপন ট্ৰেকাৰ চলোৱা নহয়।",
   "How we use it":

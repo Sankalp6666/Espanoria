@@ -1,8 +1,10 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import type { Route } from "next";
 import { localeInfo, locales, localizeHref, parsePathname, type Locale } from "@/i18n/locales";
 import { cn } from "@/lib/cn";
+import { useSearch } from "./use-search";
 
 type LanguageListProps = {
   /** The page's current language (marked as current in the list). */
@@ -14,6 +16,8 @@ type LanguageListProps = {
 /** Links to the page the visitor is on, in every language the site is published in. */
 export function LanguageList({ locale, className, linkClassName }: LanguageListProps) {
   const { path } = parsePathname(usePathname());
+  // Keep e.g. ?interest=summer-camp, so the enquiry form stays pre-filled in the new language.
+  const page = `${path}${useSearch()}` as Route;
 
   return (
     <ul className={className}>
@@ -23,7 +27,7 @@ export function LanguageList({ locale, className, linkClassName }: LanguageListP
         return (
           <li key={code}>
             <a
-              href={localizeHref(code, path)}
+              href={localizeHref(code, page)}
               hrefLang={info.htmlLang}
               lang={info.htmlLang}
               aria-current={isCurrent ? "true" : undefined}

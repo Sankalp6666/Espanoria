@@ -11,7 +11,7 @@ const dictionary: Dictionary = {
   "_Español_ that stays in your _memoria_.":
     "உங்கள் _memoria_-வில் நிலைத்திருக்கும் _Español_.",
   "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.":
-    "இந்தியாவில் உள்ள IB, Cambridge IGCSE, OxfordAQA மற்றும் ICSE பள்ளி மாணவர்களுக்கு, மனப்பாடத்திற்குப் பதிலாக உண்மையான புரிதலுடன் கற்பிக்கப்படும் லைவ் ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் மற்றும் ஸ்பானிஷ் சம்மர், விண்டர் கேம்ப்கள்.",
+    "இந்தியாவில் உள்ள IB, Cambridge IGCSE, OxfordAQA மற்றும் ICSE பள்ளி மாணவர்களுக்கான லைவ் ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் மற்றும் ஸ்பானிஷ் சம்மர், விண்டர் கேம்ப்கள் — மனப்பாடத்திற்குப் பதிலாக, உண்மையான புரிதலுக்காகக் கற்பிக்கப்படுகின்றன.",
   "Founder & Spanish teacher":
     "நிறுவனர் & ஸ்பானிஷ் ஆசிரியர்",
   "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.":
@@ -113,7 +113,7 @@ const dictionary: Dictionary = {
   "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
     "_¡Hola!_ IB, IGCSE, OxfordAQA & ICSE மாணவர்களுக்கான ஸ்பானிஷ்",
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
-    "பள்ளி மாணவர்களுக்கான லைவ் ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் மற்றும் விடுமுறை கேம்ப்கள். ஸ்பானிஷ் உண்மையில் எப்படிச் செயல்படுகிறது — அதன் ஒலிகள், பேட்டர்ன்கள், அமைப்பு — என்பதை நாங்கள் கற்பிக்கிறோம். எங்கள் ஒரே இலக்கு: உங்கள் பிள்ளை புரிந்துகொள்ளும், நம்பிக்கையுடன் பேசும், தேர்வு முடிந்து நீண்ட காலத்திற்குப் பிறகும் நினைவில் வைத்திருக்கும் ஸ்பானிஷ்.",
+    "பள்ளி மாணவர்களுக்கான லைவ் ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் மற்றும் விடுமுறைக் கேம்ப்கள். ஸ்பானிஷ் உண்மையில் எப்படிச் செயல்படுகிறது — அதன் ஒலிகள், பேட்டர்ன்கள், அமைப்பு — என்பதை நாங்கள் கற்பிக்கிறோம். எங்கள் ஒரே இலக்கு: உங்கள் பிள்ளை புரிந்துகொள்ளும், நம்பிக்கையுடன் பேசும், தேர்வு முடிந்து நீண்ட காலத்திற்குப் பிறகும் நினைவில் வைத்திருக்கும் ஸ்பானிஷ்.",
   "Explore programmes":
     "பயிற்சித் திட்டங்களைப் பாருங்கள்",
   "Taught by Astha Sachdeva, an experienced Spanish teacher of international curricula.":
@@ -135,7 +135,7 @@ const dictionary: Dictionary = {
   "A memorised paragraph that falls apart when the examiner asks one unexpected question.":
     "தேர்வாளர் எதிர்பாராத ஒரு கேள்வி கேட்டதும் சிதறிப்போகும், மனப்பாடம் செய்த ஒரு பத்தி.",
   "Pages of vocabulary lists, but not the confidence to say a simple sentence.":
-    "பக்கம் பக்கமாகச் சொல் பட்டியல்கள் — ஆனால் ஒரு எளிய வாக்கியத்தைச் சொல்லும் தன்னம்பிக்கை இல்லை.",
+    "பக்கம் பக்கமாகச் சொல் பட்டியல்கள் — ஆனால் ஓர் எளிய வாக்கியத்தைச் சொல்லும் தன்னம்பிக்கை இல்லை.",
   "Nerves before every speaking test, even when the grammar is ‘learned’.":
     "இலக்கணம் ‘கற்றாகிவிட்டது’ என்றாலும், ஒவ்வொரு வாய்மொழித் தேர்வுக்கு முன்பும் பதற்றம்.",
   "None of this means a child is ‘bad at languages’. It usually means Spanish was memorised instead of understood. Understanding gives memory something to hold on to — and that is where we start.":
@@ -201,7 +201,7 @@ const dictionary: Dictionary = {
   "Clear patterns, then real use":
     "தெளிவான பேட்டர்ன்கள், பிறகு உண்மையான பயன்பாடு",
   "When a teacher explains how a part of the grammar works and students then practise it, they tend to learn it better than when the pattern is left unexplained — and the gains held up on later tests.":
-    "இலக்கணத்தின் ஒரு பகுதி எப்படிச் செயல்படுகிறது என்பதை ஆசிரியர் விளக்கி, பிறகு மாணவர்கள் அதைப் பயிற்சி செய்யும்போது, பேட்டர்ன் விளக்கப்படாமல் விடப்படும்போதைவிட அவர்கள் அதைச் சிறப்பாகக் கற்க முனைகிறார்கள் — அந்த முன்னேற்றம் பின்னர் நடந்த தேர்வுகளிலும் நீடித்தது.",
+    "இலக்கணத்தின் ஒரு பகுதி எப்படிச் செயல்படுகிறது என்பதை ஆசிரியர் விளக்கி, பிறகு மாணவர்கள் அதைப் பயிற்சி செய்யும்போது, பேட்டர்ன் விளக்கப்படாமல் விடப்படும்போதைவிட அவர்கள் பொதுவாக அதைச் சிறப்பாகக் கற்கிறார்கள் — அந்த முன்னேற்றம் பின்னர் நடந்த தேர்வுகளிலும் நீடித்தது.",
   "Speaking and interaction":
     "பேச்சும் உரையாடலும்",
   "Students learn to speak by speaking":
@@ -215,13 +215,13 @@ const dictionary: Dictionary = {
   "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
     "மாணவர்களைத் தாங்களே திருத்திக்கொள்ளத் தூண்டும் ஃபீட்பேக் நீடித்த விளைவுகளை ஏற்படுத்துகிறது; பதற்றம் குறைவான கற்றல் அடைவுடன் தொடர்புடையது. எனவே திருத்தங்கள் குறிப்பாகவும் அன்பாகவும் இருக்கும்; யாரையும் திடீரென்று சங்கடப்படுத்துவதில்லை.",
   "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
-    "பெரும்பாலான கற்பவர்களுக்கு எது உதவ முனைகிறது என்பதையே ஆய்வுகள் விவரிக்கின்றன; எந்த ஒரு குறிப்பிட்ட பிள்ளைக்கும் அவை முடிவுகளை உத்தரவாதம் செய்ய முடியாது, நேர்மையான எந்த ஆசிரியரும் அப்படி வாக்குறுதி அளிக்கவும் மாட்டார். ஆனால் எந்தப் பழக்கங்கள் கற்றலை நிலைக்க வைக்கின்றன என்பதை அவை நமக்குச் சொல்கின்றன — ஒவ்வொரு பாடத்தையும் நாங்கள் அவற்றை மையமாக வைத்தே அமைக்கிறோம்.",
+    "பெரும்பாலான கற்பவர்களுக்குப் பொதுவாக எது உதவுகிறது என்பதையே ஆய்வுகள் விவரிக்கின்றன; எந்த ஒரு குறிப்பிட்ட பிள்ளைக்கும் அவை முடிவுகளை உத்தரவாதம் செய்ய முடியாது, நேர்மையான எந்த ஆசிரியரும் அப்படி வாக்குறுதி அளிக்கவும் மாட்டார். ஆனால் எந்தப் பழக்கங்கள் கற்றலை நிலைக்க வைக்கின்றன என்பதை அவை நமக்குச் சொல்கின்றன — ஒவ்வொரு பாடத்தையும் நாங்கள் அவற்றை மையமாக வைத்தே அமைக்கிறோம்.",
   "_Así funciona_ · See it work":
     "_Así funciona_ · செயலில் பாருங்கள்",
   "Understand one pattern, use hundreds of verbs":
     "ஒரு பேட்டர்னைப் புரிந்துகொள்ளுங்கள், நூற்றுக்கணக்கான வினைச்சொற்களைப் பயன்படுத்துங்கள்",
   "Spanish verbs follow patterns. A student who understands how one regular -ar verb works can use hundreds of others — even brand-new words like _viralizar_ (to make something go viral) — without memorising each one.":
-    "ஸ்பானிஷ் வினைச்சொற்கள் பேட்டர்ன்களைப் பின்பற்றுகின்றன. -ar என முடியும் ஒரு ஒழுங்கான வினைச்சொல் எப்படிச் செயல்படுகிறது என்பதைப் புரிந்துகொண்ட மாணவர், ஒவ்வொன்றையும் மனப்பாடம் செய்யாமலேயே நூற்றுக்கணக்கான மற்ற வினைச்சொற்களைப் பயன்படுத்த முடியும் — _viralizar_ (ஒன்றை வைரலாக்குதல்) போன்ற முற்றிலும் புதிய சொற்களையும் கூட.",
+    "ஸ்பானிஷ் வினைச்சொற்கள் பேட்டர்ன்களைப் பின்பற்றுகின்றன. -ar என முடியும் ஓர் ஒழுங்கான வினைச்சொல் எப்படிச் செயல்படுகிறது என்பதைப் புரிந்துகொண்ட மாணவர், ஒவ்வொன்றையும் மனப்பாடம் செய்யாமலேயே நூற்றுக்கணக்கான மற்ற வினைச்சொற்களைப் பயன்படுத்த முடியும் — _viralizar_ (ஒன்றை வைரலாக்குதல்) போன்ற முற்றிலும் புதிய சொற்களையும் கூட.",
   "to speak":
     "பேசுதல்",
   "I speak":
@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "அவர்கள் பேசுகிறார்கள்",
   "present tense":
     "நிகழ்காலம்",
+  "Pronoun":
+    "பிரதிப்பெயர்",
   "Spanish":
     "ஸ்பானிஷ்",
   "Meaning":
@@ -259,7 +261,7 @@ const dictionary: Dictionary = {
   "Something your child already knows":
     "உங்கள் பிள்ளைக்கு ஏற்கனவே தெரிந்த ஒன்று",
   "In Spanish, words like ‘the’ and adjectives change to match the noun. Many Hindi adjectives do something similar, and we use that familiar idea to make the Spanish pattern click.":
-    "ஸ்பானிஷில், ‘the’ போன்ற சொற்களும் பெயரடைகளும் பெயர்ச்சொல்லுக்கு ஏற்ப மாறுகின்றன. பல இந்தி பெயரடைகளும் இதைப் போன்றே மாறுகின்றன; அந்தப் பழக்கமான கருத்தைப் பயன்படுத்தி, ஸ்பானிஷ் பேட்டர்னை எளிதில் புரிய வைக்கிறோம்.",
+    "ஸ்பானிஷில், ‘the’ போன்ற சொற்களும் பெயரடைகளும் பெயர்ச்சொல்லுக்கு ஏற்ப மாறுகின்றன. பல இந்திப் பெயரடைகளிலும் இதே போன்ற மாற்றம் நிகழ்கிறது; அந்தப் பழக்கமான கருத்தைப் பயன்படுத்தி, ஸ்பானிஷ் பேட்டர்னை எளிதில் புரிய வைக்கிறோம்.",
   "the red book":
     "சிவப்புப் புத்தகம்",
   "the red house":
@@ -273,7 +275,7 @@ const dictionary: Dictionary = {
   "_Exámenes_ · Curriculum fit":
     "_Exámenes_ · பாடத்திட்டப் பொருத்தம்",
   "Every major curriculum rewards understanding, so that is what we teach":
-    "ஒவ்வொரு முக்கியப் பாடத்திட்டமும் புரிதலுக்கு மதிப்பளிக்கிறது; அதனால்தான் நாங்கள் அதைக் கற்பிக்கிறோம்",
+    "ஒவ்வொரு முக்கியப் பாடத்திட்டமும் புரிதலுக்கு மதிப்பளிக்கிறது; அதனால்தான் நாங்கள் புரிதலை மையமாக வைத்துக் கற்பிக்கிறோம்",
   "Whatever board your child follows, the Spanish assessments test whether students can understand new material and communicate — not whether they can recite lists.":
     "உங்கள் பிள்ளை எந்த வாரியத்தைப் பின்பற்றினாலும், ஸ்பானிஷ் மதிப்பீடுகள், மாணவர்கள் புதிய விஷயங்களைப் புரிந்துகொண்டு கருத்தைப் பரிமாற முடிகிறதா என்பதைத்தான் சோதிக்கின்றன — பட்டியல்களை ஒப்பிக்க முடிகிறதா என்பதை அல்ல.",
   "IB Diploma Programme":
@@ -285,9 +287,9 @@ const dictionary: Dictionary = {
   "IB Middle Years Programme":
     "IB Middle Years Programme",
   "Language acquisition":
-    "Language acquisition (மொழி கற்றல்)",
+    "Language acquisition (மொழிக் கற்றல்)",
   "Four equally weighted criteria: listening, reading, speaking and writing. Spanish is assessed as a living language, skill by skill.":
-    "சம மதிப்புள்ள நான்கு அளவுகோல்கள்: கேட்டல், படித்தல், பேசுதல், எழுதுதல். ஸ்பானிஷ் ஒரு உயிருள்ள மொழியாக, ஒவ்வொரு திறனாக மதிப்பிடப்படுகிறது.",
+    "சம மதிப்புள்ள நான்கு அளவுகோல்கள்: கேட்டல், படித்தல், பேசுதல், எழுதுதல். ஸ்பானிஷ் ஓர் உயிருள்ள மொழியாக, ஒவ்வொரு திறனாக மதிப்பிடப்படுகிறது.",
   "Cambridge":
     "Cambridge",
   "IGCSE Spanish (0530)":
@@ -327,7 +329,7 @@ const dictionary: Dictionary = {
   "A head start for multilingual children":
     "பன்மொழிப் பிள்ளைகள் ஒரு படி முன்னால்",
   "Your child already uses more than one language every day. Research reviews find that people who know several languages tend to pick up new ones more readily.":
-    "உங்கள் பிள்ளை ஏற்கனவே தினமும் ஒன்றுக்கு மேற்பட்ட மொழிகளைப் பயன்படுத்துகிறார். பல மொழிகள் தெரிந்தவர்கள் புதிய மொழிகளை ஒப்பீட்டளவில் எளிதாகக் கற்றுக்கொள்ள முனைகிறார்கள் என்று ஆய்வு மதிப்பாய்வுகள் கண்டறிந்துள்ளன.",
+    "உங்கள் பிள்ளை ஏற்கனவே தினமும் ஒன்றுக்கு மேற்பட்ட மொழிகளைப் பயன்படுத்துகிறார். பல மொழிகள் தெரிந்தவர்கள் பொதுவாகப் புதிய மொழிகளை ஒப்பீட்டளவில் எளிதாகக் கற்றுக்கொள்கிறார்கள் என்று ஆய்வு மதிப்பாய்வுகள் கண்டறிந்துள்ளன.",
   "A sharper sense of how language works":
     "மொழி எப்படிச் செயல்படுகிறது என்பதில் கூர்மையான புரிதல்",
   "Studies of bilingual children link knowing two languages well with a stronger awareness of how language itself works — the very understanding our teaching sets out to build.":
@@ -375,7 +377,7 @@ const dictionary: Dictionary = {
   "Many words your child can already guess":
     "உங்கள் பிள்ளை ஏற்கனவே ஊகிக்கக்கூடிய பல சொற்கள்",
   "English and Spanish share a large Latin-based vocabulary, and many look-alike words follow regular patterns: information becomes _información_, university becomes _universidad_. A study of common and academic English word lists found a substantial number of these cognates.":
-    "ஆங்கிலமும் ஸ்பானிஷும் லத்தீன் அடிப்படையிலான ஒரு பெரிய சொற்களஞ்சியத்தைப் பகிர்ந்துகொள்கின்றன; ஒன்றைப் போலவே தோன்றும் பல சொற்கள் ஒழுங்கான பேட்டர்ன்களைப் பின்பற்றுகின்றன: ‘information’ என்பது _información_ ஆகிறது, ‘university’ என்பது _universidad_ ஆகிறது. பொதுவான மற்றும் கல்விசார் ஆங்கிலச் சொல் பட்டியல்கள் பற்றிய ஓர் ஆய்வு, இத்தகைய ஒத்த மூலச் சொற்கள் (cognates) கணிசமான எண்ணிக்கையில் இருப்பதைக் கண்டறிந்தது.",
+    "ஆங்கிலமும் ஸ்பானிஷும் லத்தீன் அடிப்படையிலான ஒரு பெரிய சொற்களஞ்சியத்தைப் பகிர்ந்துகொள்கின்றன; இரு மொழிகளிலும் ஒரே மாதிரித் தோன்றும் பல சொற்கள் ஒழுங்கான பேட்டர்ன்களைப் பின்பற்றுகின்றன: ‘information’ என்பது _información_ ஆகிறது, ‘university’ என்பது _universidad_ ஆகிறது. பொதுவான மற்றும் கல்விசார் ஆங்கிலச் சொல் பட்டியல்கள் பற்றிய ஓர் ஆய்வு, இத்தகைய ஒத்த மூலச் சொற்கள் (cognates) கணிசமான எண்ணிக்கையில் இருப்பதைக் கண்டறிந்தது.",
   "Strong ties with India":
     "இந்தியாவுடன் வலுவான உறவுகள்",
   "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
@@ -385,7 +387,7 @@ const dictionary: Dictionary = {
   "Choose how your child learns":
     "உங்கள் பிள்ளை எப்படிக் கற்க வேண்டும் என்பதைத் தேர்ந்தெடுங்கள்",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
-    "மகிழ்ச்சியாக ஒரு படி முன்னேற விடுமுறை கேம்ப்கள்; ஆண்டு முழுவதும் சீரான முன்னேற்றத்துக்கு லைவ் ஆன்லைன் வகுப்புகள்.",
+    "மகிழ்ச்சியாக ஒரு படி முன்னேற விடுமுறைக் கேம்ப்கள்; ஆண்டு முழுவதும் சீரான முன்னேற்றத்துக்கு லைவ் ஆன்லைன் வகுப்புகள்.",
   "Meet your teacher":
     "உங்கள் ஆசிரியரைச் சந்தியுங்கள்",
   "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
@@ -463,7 +465,7 @@ const dictionary: Dictionary = {
   "Who it is for":
     "யாருக்கானது",
   "The camp is designed for school students aged {summerCamp.ages}. It suits:":
-    "இந்த கேம்ப் {summerCamp.ages} வயதுடைய பள்ளி மாணவர்களுக்காக வடிவமைக்கப்பட்டுள்ளது. இது இவர்களுக்கு ஏற்றது:",
+    "இந்தக் கேம்ப் {summerCamp.ages} வயதுடைய பள்ளி மாணவர்களுக்காக வடிவமைக்கப்பட்டுள்ளது. இது இவர்களுக்கு ஏற்றது:",
   "Complete beginners who are curious about Spanish":
     "ஸ்பானிஷ் மீது ஆர்வமுள்ள, முற்றிலும் புதிதாகத் தொடங்குபவர்கள்",
   "Students who learn Spanish at school (IB, Cambridge, OxfordAQA, ICSE or another board) and want to stay sharp over the holidays":
@@ -507,7 +509,7 @@ const dictionary: Dictionary = {
   "The confidence to hold short conversations in Spanish":
     "ஸ்பானிஷில் சிறிய உரையாடல்களை நடத்தும் தன்னம்பிக்கை",
   "A clear understanding of key patterns, such as how verbs change and how adjectives agree":
-    "வினைச்சொற்கள் எப்படி மாறுகின்றன, பெயரடைகள் பெயர்ச்சொல்லுக்கு ஏற்ப எப்படி மாறுகின்றன போன்ற முக்கிய பேட்டர்ன்கள் பற்றிய தெளிவான புரிதல்",
+    "வினைச்சொற்கள் எப்படி மாறுகின்றன, பெயரடைகள் பெயர்ச்சொல்லுக்கு ஏற்ப எப்படி மாறுகின்றன போன்ற முக்கியப் பேட்டர்ன்கள் பற்றிய தெளிவான புரிதல்",
   "A first taste of the culture of the Spanish-speaking world":
     "ஸ்பானிஷ் பேசும் உலகின் கலாச்சாரத்துடன் ஒரு முதல் அறிமுகம்",
   "A simple plan to keep practising after the camp ends":
@@ -533,7 +535,7 @@ const dictionary: Dictionary = {
   "A short rest.":
     "ஒரு சிறிய ஓய்வு.",
   "Speaking challenge":
-    "பேச்சு சவால்",
+    "பேச்சுச் சவால்",
   "Role-plays and partner tasks that use the new language for real.":
     "புதிய மொழியை உண்மையாகப் பயன்படுத்தும் ரோல்-பிளேக்களும் ஜோடிப் பணிகளும்.",
   "Culture and project time":
@@ -589,7 +591,7 @@ const dictionary: Dictionary = {
   "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
     "இந்த வேடிக்கைக்குப் பின்னால் ஒரு தெளிவான திட்டம் உள்ளது: ஒவ்வொரு நாளும், முன்பு கற்றதை மீண்டும் நினைவுக்குக் கொண்டுவந்து அதன் மேல் கட்டியெழுப்புகிறது — அதனால் விடுமுறையில் உங்கள் பிள்ளை கற்கும் ஸ்பானிஷ், பள்ளி மீண்டும் தொடங்கும்போதும் நினைவில் இருப்பதற்கு மிகச் சிறந்த வாய்ப்பு கிடைக்கிறது. தொடக்க நிலை மாணவர்களும், ஏற்கனவே ஸ்பானிஷ் கற்கும் மாணவர்களும் — இருவரும் வரவேற்கப்படுகிறார்கள்: [GROUPING DETAILS].",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
-    "இந்த கேம்ப் {winterCamp.ages} வயதுடைய பள்ளி மாணவர்களுக்காக வடிவமைக்கப்பட்டுள்ளது. இது இவர்களுக்கு ஏற்றது:",
+    "இந்தக் கேம்ப் {winterCamp.ages} வயதுடைய பள்ளி மாணவர்களுக்காக வடிவமைக்கப்பட்டுள்ளது. இது இவர்களுக்கு ஏற்றது:",
   "Beginners who want a friendly first taste of Spanish":
     "ஸ்பானிஷுடன் ஒரு நட்பான முதல் அறிமுகத்தை விரும்பும் தொடக்க நிலை மாணவர்கள்",
   "Students who learn Spanish at school and want to keep it fresh over the break":
@@ -621,7 +623,7 @@ const dictionary: Dictionary = {
   "The confidence to take part in short conversations in Spanish":
     "ஸ்பானிஷில் சிறிய உரையாடல்களில் பங்கேற்கும் தன்னம்பிக்கை",
   "A clear understanding of key patterns, building on what they already know":
-    "ஏற்கனவே தெரிந்தவற்றின் மேல் கட்டியெழுப்பப்படும், முக்கிய பேட்டர்ன்கள் பற்றிய தெளிவான புரிதல்",
+    "ஏற்கனவே தெரிந்தவற்றின் மேல் கட்டியெழுப்பப்படும், முக்கியப் பேட்டர்ன்கள் பற்றிய தெளிவான புரிதல்",
   "An appreciation of winter traditions across the Spanish-speaking world":
     "ஸ்பானிஷ் பேசும் உலகம் முழுவதும் உள்ள குளிர்காலப் பாரம்பரியங்கள் மீதான ரசனை",
   "A simple plan to keep practising when school starts again":
@@ -681,7 +683,7 @@ const dictionary: Dictionary = {
   "Beginner":
     "தொடக்க நிலை",
   "First steps: sounds, greetings, everyday words and the basic patterns of Spanish. Ideal for complete beginners and IB ab initio starters.":
-    "முதல் படிகள்: ஒலிகள், வணக்கங்கள், அன்றாடச் சொற்கள், ஸ்பானிஷின் அடிப்படை பேட்டர்ன்கள். முற்றிலும் புதிதாகத் தொடங்குபவர்களுக்கும் IB ab initio-வைத் தொடங்கும் மாணவர்களுக்கும் மிகப் பொருத்தமானது.",
+    "முதல் படிகள்: ஒலிகள், வணக்கங்கள், அன்றாடச் சொற்கள், ஸ்பானிஷின் அடிப்படைப் பேட்டர்ன்கள். முற்றிலும் புதிதாகத் தொடங்குபவர்களுக்கும் IB ab initio-வைத் தொடங்கும் மாணவர்களுக்கும் மிகப் பொருத்தமானது.",
   "A2":
     "A2",
   "Elementary":
@@ -699,7 +701,7 @@ const dictionary: Dictionary = {
   "Upper intermediate":
     "மேல் இடைநிலை",
   "Nuanced discussion, complex grammar and wide-ranging texts, for confident students and those following IB DP Spanish B.":
-    "நுணுக்கமான விவாதங்கள், சிக்கலான இலக்கணம், பல்வேறு வகையான உரைப்பகுதிகள் — நம்பிக்கையுள்ள மாணவர்களுக்கும் IB DP ஸ்பானிஷ் B படிப்பவர்களுக்கும்.",
+    "நுணுக்கமான விவாதங்கள், சிக்கலான இலக்கணம், பல்வேறு வகையான உரைப்பகுதிகள் — நம்பிக்கையுள்ள மாணவர்களுக்கும் IB DP Spanish B படிப்பவர்களுக்கும்.",
   "Curricula we support":
     "நாங்கள் ஆதரவளிக்கும் பாடத்திட்டங்கள்",
   "Lessons are matched to what each board assesses. We never use or predict real exam material, and nobody can honestly guarantee a grade — but we can make sure students practise the right skills.":
@@ -709,7 +711,7 @@ const dictionary: Dictionary = {
   "Support across all four criteria: listening, reading, speaking and writing.":
     "நான்கு அளவுகோல்களிலும் உதவி: கேட்டல், படித்தல், பேசுதல், எழுதுதல்.",
   "DP Spanish B (SL and HL)":
-    "DP ஸ்பானிஷ் B (SL மற்றும் HL)",
+    "DP Spanish B (SL மற்றும் HL)",
   "Unseen listening and reading, writing for different text types and audiences, and practice for the individual oral.":
     "முன்பின் அறியாத கேட்டல் மற்றும் படித்தல் பகுதிகள், வெவ்வேறு உரை வகைகளுக்கும் வாசகர்களுக்கும் ஏற்ப எழுதுதல், தனிப்பட்ட வாய்மொழித் தேர்வுக்கான (individual oral) பயிற்சி.",
   "DP Spanish ab initio":
@@ -763,7 +765,7 @@ const dictionary: Dictionary = {
   "Your child joins their first live class. [NEXT STEPS]":
     "உங்கள் பிள்ளை தனது முதல் லைவ் வகுப்பில் இணைகிறார். [NEXT STEPS]",
   "Which platform do you use?":
-    "நீங்கள் எந்த பிளாட்ஃபார்மைப் பயன்படுத்துகிறீர்கள்?",
+    "நீங்கள் எந்தப் பிளாட்ஃபார்மைப் பயன்படுத்துகிறீர்கள்?",
   "{onlineClasses.platform}. You will receive a link before each class.":
     "{onlineClasses.platform}. ஒவ்வொரு வகுப்புக்கும் முன் உங்களுக்கு ஒரு லிங்க் அனுப்பப்படும்.",
   "What do we need at home?":
@@ -771,7 +773,7 @@ const dictionary: Dictionary = {
   "A laptop or tablet with a camera and microphone, a stable internet connection and a quiet space. Headphones help.":
     "கேமரா மற்றும் மைக்ரோஃபோனுடன் கூடிய லேப்டாப் அல்லது டேப்லெட், நிலையான இன்டர்நெட் இணைப்பு, அமைதியான ஓர் இடம். ஹெட்ஃபோன்கள் இருந்தால் உதவியாக இருக்கும்.",
   "Can classes follow my child's school syllabus?":
-    "வகுப்புகள் என் பிள்ளையின் பள்ளி சிலபஸைப் பின்பற்றுமா?",
+    "வகுப்புகள் என் பிள்ளையின் பள்ளிச் சிலபஸைப் பின்பற்ற முடியுமா?",
   "Yes. Lessons are planned around the skills each curriculum assesses: IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE.":
     "ஆம். ஒவ்வொரு பாடத்திட்டமும் மதிப்பிடும் திறன்களை மையமாக வைத்துப் பாடங்கள் திட்டமிடப்படுகின்றன: IB MYP மற்றும் DP, Cambridge IGCSE, OxfordAQA, ICSE.",
   "Do you prepare students for exams?":
@@ -791,7 +793,7 @@ const dictionary: Dictionary = {
   "Enquire about Online Classes":
     "ஆன்லைன் வகுப்புகள் பற்றி விசாரியுங்கள்",
   "Holiday camps":
-    "விடுமுறை கேம்ப்கள்",
+    "விடுமுறைக் கேம்ப்கள்",
   "About Astha Sachdeva & Espanoria Learning":
     "ஆஸ்தா சச்தேவா & Espanoria Learning பற்றி",
   "Meet Astha Sachdeva, an experienced Spanish teacher of IB, Cambridge, OxfordAQA and ICSE curricula, and discover the meaning and teaching approach behind Espanoria Learning.":
@@ -809,9 +811,9 @@ const dictionary: Dictionary = {
   "Curricula I teach":
     "நான் கற்பிக்கும் பாடத்திட்டங்கள்",
   "IB Middle Years Programme (Language acquisition)":
-    "IB Middle Years Programme: Language acquisition (மொழி கற்றல்)",
+    "IB Middle Years Programme: Language acquisition (மொழிக் கற்றல்)",
   "IB Diploma Programme (Spanish B and Spanish ab initio)":
-    "IB Diploma Programme (ஸ்பானிஷ் B மற்றும் ஸ்பானிஷ் ab initio)",
+    "IB Diploma Programme (Spanish B மற்றும் Spanish ab initio)",
   "Cambridge IGCSE Spanish":
     "Cambridge IGCSE ஸ்பானிஷ்",
   "OxfordAQA International GCSE Spanish":
@@ -1045,7 +1047,7 @@ const dictionary: Dictionary = {
   "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
     "நீங்கள் ஒரு விசாரணையை அனுப்பும்போது, படிவத்தில் நீங்கள் தட்டச்சு செய்யும் விவரங்கள் எங்களுக்குக் கிடைக்கும்: உங்கள் பெயர், மின்னஞ்சல் முகவரி, மொபைல் எண், மாணவரின் வகுப்பு, பள்ளிப் பாடத்திட்டம், நீங்கள் ஆர்வம் காட்டும் பயிற்சித் திட்டங்கள், உங்கள் செய்தி.",
   "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "இந்த இணையதளம் கண்காணிப்பு அல்லது விளம்பரத்துக்காக குக்கீகளைப் பயன்படுத்துவதில்லை; அனலிட்டிக்ஸ் அல்லது விளம்பர டிராக்கர்களையும் இயக்குவதில்லை.",
+    "இந்த இணையதளம் கண்காணிப்பு அல்லது விளம்பரத்துக்காகக் குக்கீகளைப் பயன்படுத்துவதில்லை; அனலிட்டிக்ஸ் அல்லது விளம்பர டிராக்கர்களையும் இயக்குவதில்லை.",
   "How we use it":
     "நாங்கள் அதை எப்படிப் பயன்படுத்துகிறோம்",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":

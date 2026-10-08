@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "তারা কথা বলে",
   "present tense":
     "বর্তমান কাল",
+  "Pronoun":
+    "সর্বনাম",
   "Spanish":
     "স্প্যানিশ",
   "Meaning":

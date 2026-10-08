@@ -165,7 +165,7 @@ const patternDemo = {
     { person: "ellos / ellas", ending: "an", meaning: "they speak" },
   ],
   tense: "present tense",
-  columns: { person: "Person", spanish: "Spanish", meaning: "Meaning" },
+  columns: { pronoun: "Pronoun", spanish: "Spanish", meaning: "Meaning" },
   sameEndingsTitle: "The same endings work for…",
   sameEndings: [
     "_bailar_ (to dance)",

@@ -143,7 +143,7 @@ const dictionary: Dictionary = {
   "We teach how Spanish works, not just what to memorise":
     "സ്പാനിഷ് എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നാണ് ഞങ്ങൾ പഠിപ്പിക്കുന്നത്, എന്ത് മനഃപാഠമാക്കണം എന്നു മാത്രമല്ല",
   "Rote learning asks students to store Spanish. We help them understand it, then practise it in the ways memory research shows make learning last.":
-    "കാണാപ്പാഠ രീതി വിദ്യാർത്ഥികളോട് സ്പാനിഷ് ഓർമ്മയിൽ സൂക്ഷിച്ചുവയ്ക്കാൻ മാത്രം ആവശ്യപ്പെടുന്നു. ഞങ്ങൾ അത് മനസ്സിലാക്കാൻ അവരെ സഹായിക്കുന്നു; തുടർന്ന്, പഠനം നിലനിൽക്കാൻ സഹായിക്കുമെന്ന് ഓർമ്മയെക്കുറിച്ചുള്ള ഗവേഷണം കാണിക്കുന്ന രീതികളിൽ അത് പരിശീലിപ്പിക്കുന്നു.",
+    "കാണാപ്പാഠ രീതി വിദ്യാർത്ഥികളോട് സ്പാനിഷ് ഓർമ്മയിൽ സൂക്ഷിച്ചുവയ്ക്കാൻ ആവശ്യപ്പെടുന്നു. ഞങ്ങൾ അത് മനസ്സിലാക്കാൻ അവരെ സഹായിക്കുന്നു; തുടർന്ന്, പഠനം നിലനിൽക്കാൻ ഇടയാക്കുന്നതായി ഓർമ്മയെക്കുറിച്ചുള്ള ഗവേഷണം കാണിക്കുന്ന രീതികളിൽ അത് പരിശീലിപ്പിക്കുന്നു.",
   "The rote route":
     "കാണാപ്പാഠ വഴി",
   "The ESPAÑORIA way":
@@ -175,7 +175,7 @@ const dictionary: Dictionary = {
   "_La ciencia_ · The research":
     "_La ciencia_ · ഗവേഷണം",
   "Built on how memory and language learning actually work":
-    "ഓർമ്മയും ഭാഷാപഠനവും യഥാർത്ഥത്തിൽ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിന്റെ അടിസ്ഥാനത്തിൽ",
+    "ഓർമ്മയും ഭാഷാപഠനവും യഥാർത്ഥത്തിൽ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിൽ അധിഷ്ഠിതം",
   "Every lesson is designed around well-established findings from educational psychology and second-language research. Each claim below links to its source.":
     "വിദ്യാഭ്യാസ മനഃശാസ്ത്രത്തിലെയും രണ്ടാം ഭാഷാ ഗവേഷണത്തിലെയും സുസ്ഥാപിതമായ കണ്ടെത്തലുകളെ ആധാരമാക്കിയാണ് ഓരോ ക്ലാസും രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്. താഴെയുള്ള ഓരോ പ്രസ്താവനയ്ക്കൊപ്പവും അതിന്റെ ഉറവിടത്തിലേക്കുള്ള ലിങ്കുണ്ട്.",
   "Spaced practice":
@@ -201,23 +201,23 @@ const dictionary: Dictionary = {
   "Clear patterns, then real use":
     "വ്യക്തമായ പാറ്റേണുകൾ, പിന്നെ യഥാർത്ഥ ഉപയോഗം",
   "When a teacher explains how a part of the grammar works and students then practise it, they tend to learn it better than when the pattern is left unexplained — and the gains held up on later tests.":
-    "വ്യാകരണത്തിന്റെ ഒരു ഭാഗം എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് അധ്യാപകർ വിശദീകരിക്കുകയും തുടർന്ന് വിദ്യാർത്ഥികൾ അത് പരിശീലിക്കുകയും ചെയ്യുമ്പോൾ, പാറ്റേൺ വിശദീകരിക്കാതെ വിടുന്നതിനേക്കാൾ നന്നായി അവർ അത് പഠിക്കാറുണ്ട് — പിന്നീട് നടത്തിയ ടെസ്റ്റുകളിലും ആ നേട്ടങ്ങൾ നിലനിന്നു.",
+    "വ്യാകരണത്തിന്റെ ഒരു ഭാഗം എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് അധ്യാപകർ വിശദീകരിക്കുകയും തുടർന്ന് വിദ്യാർത്ഥികൾ അത് പരിശീലിക്കുകയും ചെയ്യുമ്പോൾ, പാറ്റേൺ വിശദീകരിക്കാതെ വിടുന്നതിനേക്കാൾ നന്നായി അവർ അത് പഠിക്കുന്ന പ്രവണതയുണ്ട് — പിന്നീട് നടത്തിയ ടെസ്റ്റുകളിലും ആ നേട്ടങ്ങൾ നിലനിന്നു.",
   "Speaking and interaction":
     "സംസാരവും ആശയവിനിമയവും",
   "Students learn to speak by speaking":
     "സംസാരിച്ചുകൊണ്ടാണ് വിദ്യാർത്ഥികൾ സംസാരിക്കാൻ പഠിക്കുന്നത്",
   "Understanding Spanish is not the same as speaking it. Students improve when they have to say and write things themselves and work out meaning in real conversation.":
-    "സ്പാനിഷ് മനസ്സിലാക്കുന്നതും സംസാരിക്കുന്നതും ഒന്നല്ല. കാര്യങ്ങൾ സ്വയം പറയുകയും എഴുതുകയും, യഥാർത്ഥ സംഭാഷണത്തിൽ അർത്ഥം മനസ്സിലാക്കിയെടുക്കുകയും ചെയ്യേണ്ടിവരുമ്പോഴാണ് വിദ്യാർത്ഥികൾ മെച്ചപ്പെടുന്നത്.",
+    "സ്പാനിഷ് മനസ്സിലാക്കുന്നതും സംസാരിക്കുന്നതും ഒന്നല്ല. കാര്യങ്ങൾ സ്വയം പറയുകയും എഴുതുകയും, യഥാർത്ഥ സംഭാഷണത്തിൽ അർത്ഥം മനസ്സിലാക്കിയെടുക്കുകയും ചെയ്യേണ്ടിവരുമ്പോൾ വിദ്യാർത്ഥികൾ മെച്ചപ്പെടുന്നു.",
   "Feedback and a calm classroom":
     "ഫീഡ്ബാക്കും ശാന്തമായ ക്ലാസ് മുറിയും",
   "Mistakes are part of learning":
     "തെറ്റുകൾ പഠനത്തിന്റെ ഭാഗമാണ്",
   "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
-    "സ്വയം തിരുത്താൻ വിദ്യാർത്ഥികളെ പ്രേരിപ്പിക്കുന്ന ഫീഡ്ബാക്കിന് ദീർഘകാല ഫലമുണ്ട്; ഉത്കണ്ഠ താഴ്ന്ന പഠനനേട്ടവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. അതുകൊണ്ട് തിരുത്തലുകൾ കൃത്യവും സൗമ്യവുമാണ്, ആരെയും എല്ലാവർക്കും മുന്നിൽ പെട്ടെന്ന് സമ്മർദ്ദത്തിലാക്കാറില്ല.",
+    "സ്വയം തിരുത്താൻ വിദ്യാർത്ഥികളെ പ്രേരിപ്പിക്കുന്ന ഫീഡ്ബാക്കിന് ദീർഘകാല ഫലമുണ്ട്; ഉത്കണ്ഠ താഴ്ന്ന പഠനനേട്ടവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. അതുകൊണ്ട് തിരുത്തലുകൾ കൃത്യവും സൗമ്യവുമാണ്; ആരെയും മറ്റുള്ളവരുടെ മുന്നിൽ വെച്ച് പെട്ടെന്ന് സമ്മർദ്ദത്തിലാക്കാറുമില്ല.",
   "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
     "മിക്ക പഠിതാക്കളെയും സാധാരണയായി എന്താണ് സഹായിക്കുന്നത് എന്നാണ് ഗവേഷണം വിവരിക്കുന്നത്; ഏതെങ്കിലും ഒരു കുട്ടിക്ക് ഫലം ഉറപ്പുനൽകാൻ അതിന് കഴിയില്ല, സത്യസന്ധരായ അധ്യാപകരാരും അങ്ങനെ വാഗ്ദാനം ചെയ്യുകയുമില്ല. എന്നാൽ ഏതൊക്കെ ശീലങ്ങളാണ് പഠനം നിലനിർത്തുന്നത് എന്ന് അത് നമ്മോട് പറയുന്നു — ഓരോ ക്ലാസും ഞങ്ങൾ ഒരുക്കുന്നത് ആ ശീലങ്ങളെ ആധാരമാക്കിയാണ്.",
   "_Así funciona_ · See it work":
-    "_Así funciona_ · പ്രവർത്തനത്തിൽ കാണാം",
+    "_Así funciona_ · എങ്ങനെയെന്ന് കണ്ടുനോക്കൂ",
   "Understand one pattern, use hundreds of verbs":
     "ഒരു പാറ്റേൺ മനസ്സിലാക്കൂ, നൂറുകണക്കിന് ക്രിയകൾ ഉപയോഗിക്കൂ",
   "Spanish verbs follow patterns. A student who understands how one regular -ar verb works can use hundreds of others — even brand-new words like _viralizar_ (to make something go viral) — without memorising each one.":
@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "അവർ സംസാരിക്കുന്നു",
   "present tense":
     "വർത്തമാനകാലം",
+  "Pronoun":
+    "സർവനാമം",
   "Spanish":
     "സ്പാനിഷ്",
   "Meaning":
@@ -287,7 +289,7 @@ const dictionary: Dictionary = {
   "Language acquisition":
     "ഭാഷാ ആർജ്ജനം",
   "Four equally weighted criteria: listening, reading, speaking and writing. Spanish is assessed as a living language, skill by skill.":
-    "തുല്യ വെയ്റ്റേജുള്ള നാല് മാനദണ്ഡങ്ങൾ: കേൾക്കൽ, വായന, സംസാരം, എഴുത്ത്. ഓരോ കഴിവും വെവ്വേറെ വിലയിരുത്തി, സ്പാനിഷിനെ ഒരു ജീവനുള്ള ഭാഷയായാണ് മൂല്യനിർണയം ചെയ്യുന്നത്.",
+    "തുല്യ വെയ്റ്റേജുള്ള നാല് മാനദണ്ഡങ്ങൾ: കേൾക്കൽ, വായന, സംസാരം, എഴുത്ത്. ഓരോ കഴിവും വെവ്വേറെ വിലയിരുത്തി, സ്പാനിഷിനെ ജീവിക്കുന്ന ഒരു ഭാഷയായാണ് മൂല്യനിർണയം നടത്തുന്നത്.",
   "Cambridge":
     "Cambridge",
   "IGCSE Spanish (0530)":
@@ -317,7 +319,7 @@ const dictionary: Dictionary = {
   "Every IB Diploma student studies two languages, and the IB Middle Years Programme requires the study of at least two languages.":
     "ഓരോ IB Diploma വിദ്യാർത്ഥിയും രണ്ട് ഭാഷകൾ പഠിക്കുന്നു; IB Middle Years Programme കുറഞ്ഞത് രണ്ട് ഭാഷകളുടെ പഠനം നിർബന്ധമാക്കുന്നു.",
   "Valued by universities abroad":
-    "വിദേശ സർവകലാശാലകൾ വിലമതിക്കുന്നത്",
+    "വിദേശ സർവകലാശാലകൾ വിലമതിക്കുന്നു",
   "Harvard, Princeton and Stanford recommend three to four years of one language at school, and the University of California requires at least two.":
     "സ്കൂളിൽ ഒരു ഭാഷ മൂന്നു മുതൽ നാലു വർഷം വരെ പഠിക്കാൻ ഹാർവാർഡ്, പ്രിൻസ്റ്റൺ, സ്റ്റാൻഫോർഡ് സർവകലാശാലകൾ ശുപാർശ ചെയ്യുന്നു; യൂണിവേഴ്സിറ്റി ഓഫ് കാലിഫോർണിയ കുറഞ്ഞത് രണ്ടു വർഷം നിർബന്ധമാക്കുന്നു.",
   "Part of India’s vision for education":
@@ -339,7 +341,7 @@ const dictionary: Dictionary = {
   "What about ‘brain benefits’?":
     "‘തലച്ചോറിനുള്ള ഗുണങ്ങളുടെ’ കാര്യമോ?",
   "You may have read that being bilingual makes children smarter or prevents dementia. The strongest current research does not support those claims: large, careful studies find no general boost to attention or problem-solving, and studies that follow people over time find bilingualism does not prevent dementia. We would rather be honest with you. The real rewards are the language itself, the people it connects your child with, and the confidence that comes with it.":
-    "ദ്വിഭാഷികളാകുന്നത് കുട്ടികളെ കൂടുതൽ ബുദ്ധിയുള്ളവരാക്കുമെന്നോ ഡിമെൻഷ്യ (മറവിരോഗം) തടയുമെന്നോ നിങ്ങൾ വായിച്ചിട്ടുണ്ടാകാം. ഇപ്പോഴുള്ളതിൽ ഏറ്റവും ശക്തമായ ഗവേഷണം ആ അവകാശവാദങ്ങളെ പിന്തുണയ്ക്കുന്നില്ല: വലുതും ശ്രദ്ധാപൂർവം നടത്തിയതുമായ പഠനങ്ങൾ ശ്രദ്ധയിലോ പ്രശ്നപരിഹാര ശേഷിയിലോ പൊതുവായ ഒരു ഉയർച്ചയും കണ്ടെത്തുന്നില്ല; ആളുകളെ വർഷങ്ങളോളം പിന്തുടരുന്ന പഠനങ്ങൾ ദ്വിഭാഷാശേഷി ഡിമെൻഷ്യ തടയുന്നില്ലെന്നും കണ്ടെത്തുന്നു. നിങ്ങളോട് സത്യസന്ധത പുലർത്താനാണ് ഞങ്ങൾക്ക് താൽപ്പര്യം. യഥാർത്ഥ നേട്ടങ്ങൾ ഭാഷ തന്നെയാണ്, അത് നിങ്ങളുടെ കുട്ടിയെ ബന്ധിപ്പിക്കുന്ന ആളുകളും, അതോടൊപ്പം വരുന്ന ആത്മവിശ്വാസവും.",
+    "ദ്വിഭാഷികളാകുന്നത് കുട്ടികളെ കൂടുതൽ ബുദ്ധിയുള്ളവരാക്കുമെന്നോ ഡിമെൻഷ്യ (മറവിരോഗം) തടയുമെന്നോ നിങ്ങൾ വായിച്ചിട്ടുണ്ടാകാം. ഇപ്പോഴുള്ളതിൽ ഏറ്റവും ശക്തമായ ഗവേഷണം ആ അവകാശവാദങ്ങളെ പിന്തുണയ്ക്കുന്നില്ല: വലുതും ശ്രദ്ധാപൂർവം നടത്തിയതുമായ പഠനങ്ങൾ ശ്രദ്ധയിലോ പ്രശ്നപരിഹാര ശേഷിയിലോ പൊതുവായ ഒരു ഉയർച്ചയും കണ്ടെത്തുന്നില്ല; ആളുകളെ ദീർഘകാലം പിന്തുടരുന്ന പഠനങ്ങൾ ദ്വിഭാഷാശേഷി ഡിമെൻഷ്യ തടയുന്നില്ലെന്നും കണ്ടെത്തുന്നു. നിങ്ങളോട് സത്യസന്ധത പുലർത്താനാണ് ഞങ്ങൾക്ക് താൽപ്പര്യം. യഥാർത്ഥ നേട്ടങ്ങൾ ഇവയാണ്: ഭാഷ തന്നെ, അത് നിങ്ങളുടെ കുട്ടിയെ ബന്ധിപ്പിക്കുന്ന ആളുകൾ, അതോടൊപ്പം വരുന്ന ആത്മവിശ്വാസം.",
   "Why Spanish? Because it opens up a whole world":
     "എന്തുകൊണ്ട് സ്പാനിഷ്? കാരണം അത് ഒരു ലോകം മുഴുവൻ തുറന്നുതരുന്നു",
   "520 million":
@@ -441,9 +443,9 @@ const dictionary: Dictionary = {
   "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
     "നിങ്ങളുടെ കുട്ടി ശരിക്കും ഓർത്തുവയ്ക്കുന്ന, സ്പാനിഷ് നിറഞ്ഞ ഒരു വേനൽക്കാലം: കളികൾ, പാട്ടുകൾ, കഥകൾ, സംസ്കാരം — ഓരോ ദിവസത്തിലും യഥാർത്ഥ പുരോഗതി ഉൾച്ചേർത്ത്. _¡Vamos!_",
   "A summer camp that builds real Spanish":
-    "യഥാർത്ഥ സ്പാനിഷ് പടുത്തുയർത്തുന്ന ഒരു സമ്മർ ക്യാമ്പ്",
+    "യഥാർത്ഥ സ്പാനിഷ് ശേഷി വളർത്തുന്ന ഒരു സമ്മർ ക്യാമ്പ്",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "ഞങ്ങളുടെ സ്പാനിഷ് സമ്മർ ക്യാമ്പ് നീണ്ട അവധിക്കാലത്തെ സന്തോഷകരമായ ഒരു മുൻതൂക്കമാക്കി മാറ്റുന്നു. കളിയിലൂടെയും സംഭാഷണത്തിലൂടെയും ക്രിയേറ്റീവ് പ്രോജക്ടുകളിലൂടെയും വിദ്യാർത്ഥികൾ പഠിക്കുന്നു; ഓർമ്മ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിന്റെ അടിസ്ഥാനത്തിലാണ് ഓരോ പ്രവർത്തനവും ആസൂത്രണം ചെയ്തിരിക്കുന്നത്: പഠിക്കുന്നത് ഓരോ ദിവസവും വീണ്ടും ആവർത്തിക്കുകയും അതിന്മേൽ പടുത്തുയർത്തുകയും ചെയ്യുന്നു, അങ്ങനെ ക്യാമ്പ് കഴിഞ്ഞും ഏറെക്കാലം അത് നിലനിൽക്കാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു.",
+    "ഞങ്ങളുടെ സ്പാനിഷ് സമ്മർ ക്യാമ്പ് നീണ്ട അവധിക്കാലത്തെ സന്തോഷകരമായ ഒരു മുൻതൂക്കമാക്കി മാറ്റുന്നു. കളിയിലൂടെയും സംഭാഷണത്തിലൂടെയും ക്രിയേറ്റീവ് പ്രോജക്ടുകളിലൂടെയും വിദ്യാർത്ഥികൾ പഠിക്കുന്നു; ഓർമ്മ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിന്റെ അടിസ്ഥാനത്തിലാണ് ഓരോ പ്രവർത്തനവും ആസൂത്രണം ചെയ്തിരിക്കുന്നത്: പഠിക്കുന്ന കാര്യങ്ങളിലേക്ക് ദിവസേന വീണ്ടും മടങ്ങിവരികയും അവയുടെ തുടർച്ചയായി പുതിയവ പഠിക്കുകയും ചെയ്യുന്നു; അങ്ങനെ ക്യാമ്പ് കഴിഞ്ഞും ഏറെക്കാലം അത് നിലനിൽക്കാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു.",
   "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
     "തീർത്തും തുടക്കക്കാർക്കും സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്നവർക്കും ഒരുപോലെ സ്വാഗതം. എല്ലാവർക്കും ആത്മവിശ്വാസത്തോടെ പങ്കെടുക്കാൻ കഴിയുന്ന വിധത്തിലാണ് ഗ്രൂപ്പുകൾ ആസൂത്രണം ചെയ്യുന്നത്: [GROUPING DETAILS].",
   "Ages":
@@ -587,7 +589,7 @@ const dictionary: Dictionary = {
   "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
     "സ്പാനിഷ് സംസാരിക്കുന്ന ലോകം എങ്ങനെ ആഘോഷിക്കുന്നു എന്ന് കണ്ടെത്താൻ ഏറ്റവും അനുയോജ്യമായ സമയമാണ് ശൈത്യകാല അവധി. കഥകൾ, പാട്ടുകൾ, കളികൾ, ക്രിയേറ്റീവ് പ്രോജക്ടുകൾ എന്നിവയിലൂടെ _Navidad_, _Nochevieja_, _el Día de Reyes_ എന്നിവയുടെ പാരമ്പര്യങ്ങൾ ഞങ്ങളുടെ വിന്റർ ക്യാമ്പ് അടുത്തറിയുന്നു.",
   "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
-    "ഈ രസത്തിനു പിന്നിൽ വ്യക്തമായ ഒരു പ്ലാനുണ്ട്: ഓരോ ദിവസവും മുമ്പ് പഠിച്ചത് തിരികെ കൊണ്ടുവന്ന് അതിന്മേൽ പടുത്തുയർത്തുന്നു; അങ്ങനെ അവധിക്കാലത്ത് നിങ്ങളുടെ കുട്ടി പഠിക്കുന്ന സ്പാനിഷ് സ്കൂൾ വീണ്ടും തുറക്കുമ്പോഴും ഓർമ്മയിൽ ഉണ്ടാകാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു. തുടക്കക്കാർക്കും ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും ഒരുപോലെ സ്വാഗതം: [GROUPING DETAILS].",
+    "ഈ രസത്തിനു പിന്നിൽ വ്യക്തമായ ഒരു പ്ലാനുണ്ട്: ഓരോ ദിവസവും മുമ്പ് പഠിച്ചത് തിരികെ കൊണ്ടുവരികയും അതിന്റെ തുടർച്ചയായി പുതിയവ പഠിക്കുകയും ചെയ്യുന്നു; അങ്ങനെ അവധിക്കാലത്ത് നിങ്ങളുടെ കുട്ടി പഠിക്കുന്ന സ്പാനിഷ് സ്കൂൾ വീണ്ടും തുറക്കുമ്പോഴും ഓർമ്മയിൽ ഉണ്ടാകാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു. തുടക്കക്കാർക്കും ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും ഒരുപോലെ സ്വാഗതം: [GROUPING DETAILS].",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "{winterCamp.ages} വയസ്സ് പ്രായമുള്ള സ്കൂൾ വിദ്യാർത്ഥികൾക്കായാണ് ഈ ക്യാമ്പ് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്. ഇത് അനുയോജ്യമായത്:",
   "Beginners who want a friendly first taste of Spanish":
@@ -603,7 +605,7 @@ const dictionary: Dictionary = {
   "Winter traditions":
     "ശൈത്യകാല പാരമ്പര്യങ്ങൾ",
   "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.":
-    "പുതുവത്സരത്തലേന്ന് അർദ്ധരാത്രിയിലെ _las doce uvas_ മുതൽ ജനുവരി 6-ലെ _los Reyes Magos_ വരെ, സ്പെയിനും ലാറ്റിൻ അമേരിക്കയും ഈ കാലം എങ്ങനെ ആഘോഷിക്കുന്നു എന്ന്.",
+    "പുതുവത്സരത്തലേന്ന് അർദ്ധരാത്രിയിലെ _las doce uvas_ മുതൽ ജനുവരി 6-ലെ _los Reyes Magos_ വരെ, സ്പെയിനും ലാറ്റിൻ അമേരിക്കയും ഈ ആഘോഷകാലം എങ്ങനെ ആഘോഷിക്കുന്നു എന്ന്.",
   "Carols and stories":
     "കരോളുകളും കഥകളും",
   "Seasonal songs and short stories that make new words and phrases easy to remember.":
@@ -641,7 +643,7 @@ const dictionary: Dictionary = {
   "Project time":
     "പ്രോജക്ട് സമയം",
   "Work on the camp project, in Spanish.":
-    "ക്യാമ്പ് പ്രോജക്ടിൽ പ്രവർത്തിക്കാം, സ്പാനിഷിൽ.",
+    "ക്യാമ്പ് പ്രോജക്ടിൽ സ്പാനിഷിൽ തന്നെ പ്രവർത്തിക്കാം.",
   "A quick recap from memory before going home.":
     "വീട്ടിലേക്ക് പോകുന്നതിനു മുമ്പ് ഓർമ്മയിൽ നിന്ന് ഒരു ചെറിയ റിവിഷൻ.",
   "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).":
@@ -679,25 +681,25 @@ const dictionary: Dictionary = {
   "A1":
     "A1",
   "Beginner":
-    "തുടക്കക്കാർ",
+    "ബിഗിനർ",
   "First steps: sounds, greetings, everyday words and the basic patterns of Spanish. Ideal for complete beginners and IB ab initio starters.":
     "ആദ്യ ചുവടുകൾ: ശബ്ദങ്ങൾ, അഭിവാദ്യങ്ങൾ, ദൈനംദിന വാക്കുകൾ, സ്പാനിഷിന്റെ അടിസ്ഥാന പാറ്റേണുകൾ. തീർത്തും തുടക്കക്കാർക്കും IB ab initio തുടങ്ങുന്നവർക്കും അനുയോജ്യം.",
   "A2":
     "A2",
   "Elementary":
-    "പ്രാഥമികം",
+    "എലിമെന്ററി",
   "Everyday conversations, describing people and places, and talking about the past and the future.":
     "ദൈനംദിന സംഭാഷണങ്ങൾ, ആളുകളെയും സ്ഥലങ്ങളെയും വിവരിക്കൽ, ഭൂതകാലത്തെയും ഭാവിയെയും കുറിച്ച് സംസാരിക്കൽ.",
   "B1":
     "B1",
   "Intermediate":
-    "ഇടത്തരം",
+    "ഇന്റർമീഡിയറ്റ്",
   "Opinions, stories and longer texts. Cambridge IGCSE Spanish is designed around A2, with some elements of B1.":
     "അഭിപ്രായങ്ങൾ, കഥകൾ, ദൈർഘ്യമേറിയ ടെക്സ്റ്റുകൾ. Cambridge IGCSE സ്പാനിഷ് A2 ലെവലിനെ ആധാരമാക്കിയാണ് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്; B1 ലെവലിലെ ചില ഘടകങ്ങളും അതിലുണ്ട്.",
   "B2":
     "B2",
   "Upper intermediate":
-    "ഉയർന്ന ഇടത്തരം",
+    "അപ്പർ ഇന്റർമീഡിയറ്റ്",
   "Nuanced discussion, complex grammar and wide-ranging texts, for confident students and those following IB DP Spanish B.":
     "സൂക്ഷ്മമായ ചർച്ചകൾ, സങ്കീർണ്ണമായ വ്യാകരണം, വൈവിധ്യമാർന്ന ടെക്സ്റ്റുകൾ — ആത്മവിശ്വാസമുള്ള വിദ്യാർത്ഥികൾക്കും IB DP Spanish B പഠിക്കുന്നവർക്കും.",
   "Curricula we support":
@@ -719,9 +721,9 @@ const dictionary: Dictionary = {
   "All four papers: listening, reading, speaking (role plays and conversation) and writing.":
     "നാല് പേപ്പറുകളും: കേൾക്കൽ, വായന, സംസാരം (റോൾ-പ്ലേകളും സംഭാഷണവും), എഴുത്ത്.",
   "Photo-card and conversation practice, unexpected questions, and translation in both directions.":
-    "ഫോട്ടോ-കാർഡ്, സംഭാഷണ പരിശീലനം, അപ്രതീക്ഷിത ചോദ്യങ്ങൾ, ഇരുദിശകളിലേക്കുമുള്ള വിവർത്തനം.",
+    "ഫോട്ടോ-കാർഡ്, സംഭാഷണം എന്നിവയുടെ പരിശീലനം, അപ്രതീക്ഷിത ചോദ്യങ്ങൾ, ഇരുദിശകളിലേക്കുമുള്ള വിവർത്തനം.",
   "Composition, letter writing, unseen comprehension and grammar in context.":
-    "കോമ്പോസിഷൻ, കത്തെഴുത്ത്, മുമ്പ് കാണാത്ത കോംപ്രിഹെൻഷൻ, സന്ദർഭത്തിലൂടെ വ്യാകരണം.",
+    "കോമ്പോസിഷൻ, കത്തെഴുത്ത്, മുമ്പ് കാണാത്ത കോംപ്രിഹെൻഷൻ, സന്ദർഭത്തിൽ പ്രയോഗിക്കുന്ന വ്യാകരണം.",
   "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.":
     "മറ്റൊരു ബോർഡാണോ പിന്തുടരുന്നത്, അല്ലെങ്കിൽ യാത്രയ്ക്കോ പഠനത്തിനോ ഒരു രസത്തിനോ വേണ്ടി സ്പാനിഷ് പഠിക്കുകയാണോ? നിങ്ങളുടെ ആവശ്യം അന്വേഷണത്തിൽ ഞങ്ങളോട് പറയൂ.",
   "Class formats":
@@ -851,7 +853,7 @@ const dictionary: Dictionary = {
   "A calm, warm classroom":
     "ശാന്തവും ഊഷ്മളവുമായ ക്ലാസ് മുറി",
   "Mistakes are a normal part of learning, and nobody is put on the spot.":
-    "തെറ്റുകൾ പഠനത്തിന്റെ സ്വാഭാവിക ഭാഗമാണ്; ആരെയും എല്ലാവർക്കും മുന്നിൽ പെട്ടെന്ന് സമ്മർദ്ദത്തിലാക്കാറില്ല.",
+    "തെറ്റുകൾ പഠനത്തിന്റെ സ്വാഭാവിക ഭാഗമാണ്; ആരെയും മറ്റുള്ളവരുടെ മുന്നിൽ വെച്ച് പെട്ടെന്ന് സമ്മർദ്ദത്തിലാക്കാറില്ല.",
   "Culture that brings Spanish to life":
     "സ്പാനിഷിന് ജീവൻ പകരുന്ന സംസ്കാരം",
   "Music, stories, festivals and food from across the Spanish-speaking world.":
@@ -897,7 +899,7 @@ const dictionary: Dictionary = {
   "What happens next?":
     "അടുത്തതായി എന്തു സംഭവിക്കും?",
   "We read every enquiry personally.":
-    "ഓരോ അന്വേഷണവും ഞങ്ങൾ നേരിട്ട് വായിക്കുന്നു.",
+    "ഓരോ അന്വേഷണവും ഞങ്ങൾ വ്യക്തിപരമായി വായിക്കുന്നു.",
   "We reply by email or phone to understand your child's level, curriculum and goals.":
     "നിങ്ങളുടെ കുട്ടിയുടെ ലെവൽ, കരിക്കുലം, ലക്ഷ്യങ്ങൾ എന്നിവ മനസ്സിലാക്കാൻ ഞങ്ങൾ ഇമെയിൽ വഴിയോ ഫോൺ വഴിയോ മറുപടി നൽകുന്നു.",
   "We suggest the camp or class that fits best. There is no obligation.":

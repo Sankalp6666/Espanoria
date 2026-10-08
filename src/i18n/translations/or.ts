@@ -101,7 +101,7 @@ const dictionary: Dictionary = {
   "_¡Ups!_ We couldn't find that page.":
     "_¡Ups!_ ଆମେ ସେହି ପେଜଟି ଖୋଜି ପାଇଲୁ ନାହିଁ।",
   "The page may have moved, or the address may be mistyped. Let's get you back on track: _¡vamos!_":
-    "ପେଜଟି ହୁଏତ ଅନ୍ୟ ଜାଗାକୁ ଚାଲିଯାଇଛି, କିମ୍ବା ଠିକଣାଟି ଭୁଲ ଟାଇପ ହୋଇଥାଇପାରେ। ଆସନ୍ତୁ, ଆପଣଙ୍କୁ ପୁଣି ଠିକ ବାଟକୁ ଫେରାଇନେବା: _¡vamos!_",
+    "ପେଜଟି ହୁଏତ ଅନ୍ୟ ଜାଗାକୁ ଚାଲିଯାଇଛି, କିମ୍ବା ଠିକଣାଟି ଭୁଲ ଟାଇପ ହୋଇଥାଇପାରେ। ଆସନ୍ତୁ, ଆପଣଙ୍କୁ ପୁଣି ଠିକ୍ ବାଟକୁ ଫେରାଇନେବା: _¡vamos!_",
   "Back to the home page":
     "ହୋମ ପେଜକୁ ଫେରନ୍ତୁ",
   "Popular pages":
@@ -125,7 +125,7 @@ const dictionary: Dictionary = {
   "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
     "ESPAÑORIA ଦୁଇଟି ସ୍ପାନିଶ ଶବ୍ଦକୁ ଯୋଡ଼େ: _español_, ଅର୍ଥାତ୍ ଭାଷାଟି, ଏବଂ _memoria_, ଅର୍ଥାତ୍ ସ୍ମୃତି। ପରୀକ୍ଷା ପାଇଁ ଯେ କେହି ସ୍ପାନିଶ ଘୋଷି ମୁଖସ୍ଥ କରିପାରେ। ଆମେ ଏହାକୁ ଏପରି ପଢ଼ାଉ ଯେପରି ଏହା ମନେ ରହେ: ପରବର୍ତ୍ତୀ କ୍ଲାସରେ, ପରୀକ୍ଷା ହଲରେ ଏବଂ ବର୍ଷ ବର୍ଷ ପରେ ମଧ୍ୟ।",
   "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.":
-    "ସ୍କୁଲରେ ସ୍ପାନିଶ ଶିଖିଥିବା 733 ଜଣଙ୍କ ଉପରେ ହୋଇଥିବା ଏକ ଯୁଗାନ୍ତକାରୀ ଅଧ୍ୟୟନରେ, ଯେଉଁଥିରେ 50 ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ପରେ ସେମାନଙ୍କୁ ପରୀକ୍ଷା କରାଯାଇଥିଲା, ଦେଖାଗଲା ଯେ ଯାହା ଭଲ ଭାବେ ଶିଖାଯାଇଥିଲା ତାହାର ଅନେକାଂଶ ଅଭ୍ୟାସ ବିନା ମଧ୍ୟ ଦଶନ୍ଧି ଦଶନ୍ଧି ପରେ ମନେ ଥିଲା। ଆରମ୍ଭରେ ସ୍ପାନିଶ କେତେ ଭଲ ଭାବେ ଶିଖାଯାଇଥିଲା, ତାହା ହିଁ ସବୁଠାରୁ ଅଧିକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଥିଲା।",
+    "ସ୍କୁଲରେ ସ୍ପାନିଶ ଶିଖିଥିବା 733 ଜଣଙ୍କ ଉପରେ ହୋଇଥିବା ଏକ ଯୁଗାନ୍ତକାରୀ ଅଧ୍ୟୟନରେ, ଯେଉଁଥିରେ 50 ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ସମୟ ପରେ ସେମାନଙ୍କୁ ପରୀକ୍ଷା କରାଯାଇଥିଲା, ଦେଖାଗଲା ଯେ ଯାହା ଭଲ ଭାବେ ଶିଖାଯାଇଥିଲା ତାହାର ଅନେକାଂଶ ଅଭ୍ୟାସ ବିନା ମଧ୍ୟ ଦଶନ୍ଧି ଦଶନ୍ଧି ପରେ ମନେ ଥିଲା। ଆରମ୍ଭରେ ସ୍ପାନିଶ କେତେ ଭଲ ଭାବେ ଶିଖାଯାଇଥିଲା, ତାହା ହିଁ ସବୁଠାରୁ ଅଧିକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଥିଲା।",
   "_¿Te suena?_ Sound familiar?":
     "_¿Te suena?_ ପରିଚିତ ଲାଗୁଛି କି?",
   "When Spanish is memorised but not understood":
@@ -183,7 +183,7 @@ const dictionary: Dictionary = {
   "Little and often beats cramming":
     "ଘୋଷିବା ଅପେକ୍ଷା ଅଳ୍ପ ଅଳ୍ପ ଓ ବାରମ୍ବାର ଅଭ୍ୟାସ ଅଧିକ ଫଳପ୍ରଦ",
   "Spreading practice over days and weeks builds longer-lasting memory than squeezing the same practice into one sitting — one of the most consistently replicated findings in memory research.":
-    "ସମାନ ଅଭ୍ୟାସକୁ ଗୋଟିଏ ଥରରେ ଚାପି କରିବା ଅପେକ୍ଷା, ତାହାକୁ ଦିନ ଓ ସପ୍ତାହ ଧରି ବାଣ୍ଟି କଲେ ସ୍ମୃତି ଅଧିକ ଦୀର୍ଘସ୍ଥାୟୀ ହୁଏ — ସ୍ମୃତି ଗବେଷଣାରେ ସବୁଠାରୁ ନିରନ୍ତର ଭାବେ ପୁନଃପ୍ରମାଣିତ ହୋଇଥିବା ଫଳାଫଳଗୁଡ଼ିକ ମଧ୍ୟରୁ ଏହା ଗୋଟିଏ।",
+    "ସମାନ ଅଭ୍ୟାସକୁ ଗୋଟିଏ ବୈଠକରେ ଠୁଳ କରି କରିବା ଅପେକ୍ଷା, ତାହାକୁ ଦିନ ଓ ସପ୍ତାହ ଧରି ବାଣ୍ଟି କଲେ ସ୍ମୃତି ଅଧିକ ଦୀର୍ଘସ୍ଥାୟୀ ହୁଏ — ସ୍ମୃତି ଗବେଷଣାରେ ସବୁଠାରୁ ସ୍ଥିରଭାବେ ପୁନଃପ୍ରମାଣିତ ହୋଇଥିବା ଫଳାଫଳଗୁଡ଼ିକ ମଧ୍ୟରୁ ଏହା ଗୋଟିଏ।",
   "Retrieval practice":
     "ମନେ ପକାଇବାର ଅଭ୍ୟାସ",
   "Remembering strengthens memory":
@@ -201,7 +201,7 @@ const dictionary: Dictionary = {
   "Clear patterns, then real use":
     "ସ୍ପଷ୍ଟ ପାଟର୍ନ, ତା'ପରେ ପ୍ରକୃତ ବ୍ୟବହାର",
   "When a teacher explains how a part of the grammar works and students then practise it, they tend to learn it better than when the pattern is left unexplained — and the gains held up on later tests.":
-    "ଯେତେବେଳେ ଶିକ୍ଷକ ବ୍ୟାକରଣର କୌଣସି ଅଂଶ କିପରି କାମ କରେ ତାହା ବୁଝାନ୍ତି ଏବଂ ତା'ପରେ ଛାତ୍ରଛାତ୍ରୀମାନେ ତାହାର ଅଭ୍ୟାସ କରନ୍ତି, ସେତେବେଳେ ପାଟର୍ନଟିକୁ ନ ବୁଝାଇ ଛାଡ଼ିଦେବା ଅପେକ୍ଷା ସେମାନେ ତାହା ଅଧିକ ଭଲ ଭାବେ ଶିଖିବାର ପ୍ରବଣତା ଦେଖାଯାଏ — ଏବଂ ଏହି ଲାଭ ପରବର୍ତ୍ତୀ ପରୀକ୍ଷାଗୁଡ଼ିକରେ ମଧ୍ୟ ବଜାୟ ରହିଥିଲା।",
+    "ଯେତେବେଳେ ଶିକ୍ଷକ ବ୍ୟାକରଣର କୌଣସି ଅଂଶ କିପରି କାମ କରେ ତାହା ବୁଝାନ୍ତି ଏବଂ ତା'ପରେ ଛାତ୍ରଛାତ୍ରୀମାନେ ତାହାର ଅଭ୍ୟାସ କରନ୍ତି, ସେତେବେଳେ ପାଟର୍ନଟିକୁ ନ ବୁଝାଇ ଛାଡ଼ିଦେବା ତୁଳନାରେ ସେମାନେ ତାହା ଅଧିକ ଭଲ ଭାବେ ଶିଖିବାର ପ୍ରବଣତା ରଖନ୍ତି — ଏବଂ ଏହି ଲାଭ ପରବର୍ତ୍ତୀ ପରୀକ୍ଷାଗୁଡ଼ିକରେ ମଧ୍ୟ ବଜାୟ ରହିଥିଲା।",
   "Speaking and interaction":
     "କହିବା ଓ ପାରସ୍ପରିକ କଥାବାର୍ତ୍ତା",
   "Students learn to speak by speaking":
@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "ସେମାନେ କହନ୍ତି",
   "present tense":
     "ବର୍ତ୍ତମାନ କାଳ",
+  "Pronoun":
+    "ସର୍ବନାମ",
   "Spanish":
     "ସ୍ପାନିଶ",
   "Meaning":
@@ -353,7 +355,7 @@ const dictionary: Dictionary = {
   "1 of 6":
     "6ଟି ମଧ୍ୟରୁ 1ଟି",
   "official languages of the United Nations":
-    "ଜାତିସଂଘର ସରକାରୀ ଭାଷା",
+    "ମିଳିତ ଜାତିସଂଘର ସରକାରୀ ଭାଷା",
   "Nobel Prizes in Literature for writers in Spanish (1904–2025)":
     "ସ୍ପାନିଶ ଭାଷାର ଲେଖକଙ୍କୁ ମିଳିଥିବା ସାହିତ୍ୟରେ Nobel ପୁରସ୍କାର (1904–2025)",
   "One of the world’s top three mother tongues":
@@ -421,7 +423,7 @@ const dictionary: Dictionary = {
   "What if my child forgets it all after the exam?":
     "ପରୀକ୍ଷା ପରେ ଯଦି ମୋ ପିଲା ସବୁ ଭୁଲିଯାଏ, ତେବେ?",
   "That is exactly what we design against. A study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on (Bahrick, 1984). How well it is learned in the first place is what counts, and it is what our lessons are built for.":
-    "ଠିକ୍ ଏହାକୁ ରୋକିବା ପାଇଁ ହିଁ ଆମେ ଆମ କ୍ଲାସ ଗଢ଼ୁ। ସ୍କୁଲରେ ସ୍ପାନିଶ ଶିଖିଥିବା 733 ଜଣଙ୍କ ଉପରେ ହୋଇଥିବା ଏକ ଅଧ୍ୟୟନରେ, ଯେଉଁଥିରେ 50 ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ପରେ ସେମାନଙ୍କୁ ପରୀକ୍ଷା କରାଯାଇଥିଲା, ଦେଖାଗଲା ଯେ ଯାହା ଭଲ ଭାବେ ଶିଖାଯାଇଥିଲା ତାହାର ଅନେକାଂଶ ଦଶନ୍ଧି ଦଶନ୍ଧି ପରେ ମଧ୍ୟ ମନେ ଥିଲା (Bahrick, 1984)। ଆରମ୍ଭରେ ଏହା କେତେ ଭଲ ଭାବେ ଶିଖାଯାଏ, ତାହା ହିଁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ, ଏବଂ ଆମ କ୍ଲାସଗୁଡ଼ିକ ଠିକ୍ ସେଥିପାଇଁ ଗଢ଼ାଯାଇଛି।",
+    "ଠିକ୍ ଏହାକୁ ରୋକିବା ପାଇଁ ହିଁ ଆମେ ଆମ କ୍ଲାସ ଗଢ଼ୁ। ସ୍କୁଲରେ ସ୍ପାନିଶ ଶିଖିଥିବା 733 ଜଣଙ୍କ ଉପରେ ହୋଇଥିବା ଏକ ଅଧ୍ୟୟନରେ, ଯେଉଁଥିରେ 50 ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ସମୟ ପରେ ସେମାନଙ୍କୁ ପରୀକ୍ଷା କରାଯାଇଥିଲା, ଦେଖାଗଲା ଯେ ଯାହା ଭଲ ଭାବେ ଶିଖାଯାଇଥିଲା ତାହାର ଅନେକାଂଶ ଦଶନ୍ଧି ଦଶନ୍ଧି ପରେ ମଧ୍ୟ ମନେ ଥିଲା (Bahrick, 1984)। ଆରମ୍ଭରେ ଏହା କେତେ ଭଲ ଭାବେ ଶିଖାଯାଏ, ତାହା ହିଁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ, ଏବଂ ଆମ କ୍ଲାସଗୁଡ଼ିକ ଠିକ୍ ସେଥିପାଇଁ ଗଢ଼ାଯାଇଛି।",
   "Sources and research":
     "ସୂତ୍ର ଓ ଗବେଷଣା",
   "Every research-based or factual statement on this page comes from the published sources below. Figures are the latest available as of October 2026.":
@@ -439,7 +441,7 @@ const dictionary: Dictionary = {
   "Spanish Summer Camp":
     "ସ୍ପାନିଶ ସମର କ୍ୟାମ୍ପ",
   "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
-    "ସ୍ପାନିଶ ସହ ଏମିତି ଏକ ଖରାଛୁଟି, ଯାହା ଆପଣଙ୍କ ପିଲା ପ୍ରକୃତରେ ମନେ ରଖିବ: ଖେଳ, ଗୀତ, କାହାଣୀ ଓ ସଂସ୍କୃତି, ଏବଂ ପ୍ରତିଦିନର ଯୋଜନାରେ ପ୍ରକୃତ ଅଗ୍ରଗତି। _¡Vamos!_",
+    "ସ୍ପାନିଶ ସହ ଏପରି ଏକ ଖରାଛୁଟି, ଯାହା ଆପଣଙ୍କ ପିଲା ପ୍ରକୃତରେ ମନେ ରଖିବ: ଖେଳ, ଗୀତ, କାହାଣୀ ଓ ସଂସ୍କୃତି, ଏବଂ ପ୍ରତିଦିନର ଯୋଜନାରେ ପ୍ରକୃତ ଅଗ୍ରଗତି। _¡Vamos!_",
   "A summer camp that builds real Spanish":
     "ଏକ ସମର କ୍ୟାମ୍ପ, ଯାହା ପ୍ରକୃତ ସ୍ପାନିଶ ଗଢ଼ି ତୋଳେ",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
@@ -511,7 +513,7 @@ const dictionary: Dictionary = {
   "A first taste of the culture of the Spanish-speaking world":
     "ସ୍ପାନିଶଭାଷୀ ଦୁନିଆର ସଂସ୍କୃତି ସହ ପ୍ରଥମ ପରିଚୟ",
   "A simple plan to keep practising after the camp ends":
-    "କ୍ୟାମ୍ପ ସରିବା ପରେ ବି ଅଭ୍ୟାସ ଜାରି ରଖିବା ପାଇଁ ଏକ ସରଳ ଯୋଜନା",
+    "କ୍ୟାମ୍ପ ସରିବା ପରେ ମଧ୍ୟ ଅଭ୍ୟାସ ଜାରି ରଖିବା ପାଇଁ ଏକ ସରଳ ଯୋଜନା",
   "A day at camp":
     "କ୍ୟାମ୍ପରେ ଗୋଟିଏ ଦିନ",
   "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
@@ -675,7 +677,7 @@ const dictionary: Dictionary = {
   "Levels we teach":
     "ଆମେ ପଢ଼ାଉଥିବା ସ୍ତର",
   "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We find the right starting point together. [CONFIRM LEVELS OFFERED]":
-    "ସ୍ତରଗୁଡ଼ିକ Common European Framework of Reference (CEFR) ଅନୁସରଣ କରେ, ଯାହା ବହୁଳ ଭାବେ ବ୍ୟବହୃତ ଏକ ଆନ୍ତର୍ଜାତିକ ମାପକାଠି। ଆମେ ଏକାଠି ମିଶି ସଠିକ୍ ଆରମ୍ଭ ସ୍ତର ଖୋଜୁ। [CONFIRM LEVELS OFFERED]",
+    "ସ୍ତରଗୁଡ଼ିକ କମନ ୟୁରୋପିଆନ ଫ୍ରେମୱାର୍କ ଅଫ ରେଫରେନ୍ସ (CEFR) ଅନୁସରଣ କରେ, ଯାହା ବହୁଳ ଭାବେ ବ୍ୟବହୃତ ଏକ ଆନ୍ତର୍ଜାତିକ ମାପକାଠି। ଆମେ ଏକାଠି ମିଶି ସଠିକ୍ ଆରମ୍ଭ ସ୍ତର ଖୋଜୁ। [CONFIRM LEVELS OFFERED]",
   "A1":
     "A1",
   "Beginner":
@@ -781,7 +783,7 @@ const dictionary: Dictionary = {
   "What if we miss a class?":
     "ଯଦି ଆମର କୌଣସି କ୍ଲାସ ଛୁଟିଯାଏ, ତେବେ?",
   "How will I know how my child is doing?":
-    "ମୋ ପିଲା କେମିତି କରୁଛି, ମୁଁ କିପରି ଜାଣିବି?",
+    "ମୋ ପିଲା କିପରି ପ୍ରଗତି କରୁଛି, ତାହା ମୁଁ କିପରି ଜାଣିବି?",
   "Is there a trial class?":
     "ଟ୍ରାଏଲ କ୍ଲାସର ସୁବିଧା ଅଛି କି?",
   "Find the right class for your child":

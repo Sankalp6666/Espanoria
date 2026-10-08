@@ -28,7 +28,7 @@ export function NavLinks({ items, layout, onNavigate }: NavLinksProps) {
               aria-current={isCurrent ? "page" : undefined}
               className={cn(
                 layout === "bar"
-                  ? "rounded-full px-2.5 py-2 text-[0.95rem] font-semibold whitespace-nowrap transition-colors xl:px-4"
+                  ? "rounded-full px-2 py-2 text-[0.95rem] font-semibold whitespace-nowrap transition-colors xl:px-4"
                   : "block rounded-xl px-4 py-3 font-serif text-2xl font-semibold",
                 isCurrent
                   ? "text-accent underline decoration-gold-500 decoration-2 underline-offset-8"

@@ -72,10 +72,10 @@ export async function SiteDocument({ locale, children }: { locale: Locale; child
         <ThemeScript />
         <SkipLink label={ui.skipLink} />
         <Header locale={locale} />
-        {locale === defaultLocale ? null : (
-          <TranslationNotice text={ui.language.translatedNotice} readInEnglish={ui.language.readInEnglish} />
-        )}
         <main id="main" tabIndex={-1} className="flex-1 focus:outline-none">
+          {locale === defaultLocale ? null : (
+            <TranslationNotice text={ui.language.translatedNotice} readInEnglish={ui.language.readInEnglish} />
+          )}
           {children}
         </main>
         <Footer locale={locale} />

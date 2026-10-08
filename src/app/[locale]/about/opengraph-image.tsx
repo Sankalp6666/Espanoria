@@ -7,7 +7,9 @@ export const alt = content.about.seo.shareImage.alt;
 export const size = ogImageSize;
 export const contentType = ogImageContentType;
 
-/** Drawn once per language when the site is built. */
+/** Drawn once per language when the site is built; any other prefix is a 404. */
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return translatedLocales.map((locale) => ({ locale }));
 }

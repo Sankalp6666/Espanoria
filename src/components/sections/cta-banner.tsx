@@ -31,7 +31,7 @@ export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBann
         <p className="mx-auto mt-6 max-w-2xl text-lg">
           <RichText text={text} />
         </p>
-        <div className="mt-9 flex flex-col items-stretch justify-center gap-3 xs:flex-row xs:items-center">
+        <div className="mt-9 flex flex-col items-stretch justify-center gap-3 xs:flex-row xs:flex-wrap xs:items-center">
           <ButtonLink href={primary.href} variant="gold">
             {primary.label}
             <IconArrowRight className="size-5 rtl:-scale-x-100" />

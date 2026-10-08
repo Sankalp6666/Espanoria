@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "वे बोलते हैं",
   "present tense":
     "वर्तमान काल",
+  "Pronoun":
+    "सर्वनाम",
   "Spanish":
     "स्पैनिश",
   "Meaning":

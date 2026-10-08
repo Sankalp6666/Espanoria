@@ -26,7 +26,7 @@ export function PatternDemo({ content }: { content: SiteContent["home"]["pattern
               </caption>
               <thead className="sr-only">
                 <tr>
-                  <th scope="col">{columns.person}</th>
+                  <th scope="col">{columns.pronoun}</th>
                   <th scope="col">{columns.spanish}</th>
                   <th scope="col">{columns.meaning}</th>
                 </tr>

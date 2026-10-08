@@ -270,6 +270,9 @@
 
   html:not(:lang(en)) body {
     line-height: 1.8;
+    /* Tamil, Malayalam and other languages have long compound words: let them
+       break rather than push the layout wider than the screen. */
+    overflow-wrap: anywhere;
   }
 
 }

@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "వారు మాట్లాడతారు",
   "present tense":
     "వర్తమాన కాలం",
+  "Pronoun":
+    "సర్వనామం",
   "Spanish":
     "స్పానిష్",
   "Meaning":

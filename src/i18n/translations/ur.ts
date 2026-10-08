@@ -238,6 +238,8 @@ const dictionary: Dictionary = {
     "وہ بولتے ہیں",
   "present tense":
     "زمانۂ حال",
+  "Pronoun":
+    "ضمیر",
   "Spanish":
     "ہسپانوی",
   "Meaning":

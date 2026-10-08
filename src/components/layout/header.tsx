@@ -31,7 +31,8 @@ export async function Header({ locale }: { locale: Locale }) {
         <div className="flex items-center gap-1.5 sm:gap-2">
           <LanguageMenu locale={locale} labels={ui.language} />
           <ThemeToggle label={ui.theme.darkMode} className="max-sm:hidden" />
-          <div className="hidden sm:block">
+          {/* At 1024–1279px the full menu needs the room (Contact is in it). */}
+          <div className="hidden sm:block lg:hidden xl:block">
             <ButtonLink href={enquire.href} size="sm">
               {enquire.label}
             </ButtonLink>
