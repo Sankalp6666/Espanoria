@@ -92,9 +92,10 @@
 
 @theme inline {
   /* --font-script is the current language's own script (Devanagari, Tamil…), if any. */
-  --font-serif: var(--font-fraunces), var(--font-script, Georgia), ui-serif, Georgia, serif;
+  /* --font-*-lead lets a language put its script font first (see the Urdu rules). */
+  --font-serif: var(--font-serif-lead, var(--font-fraunces)), var(--font-script, Georgia), ui-serif, Georgia, serif;
   --font-sans:
-    var(--font-source-sans), var(--font-script, system-ui), ui-sans-serif, system-ui, -apple-system,
+    var(--font-sans-lead, var(--font-source-sans)), var(--font-script, system-ui), ui-sans-serif, system-ui, -apple-system,
     "Segoe UI", Roboto, sans-serif;
 }
 
@@ -285,6 +286,28 @@
  */
 :is(p, li, dd, dt, summary, label, legend, td, th, span, a, button):lang(ur) {
   line-height: 2.1;
+}
+
+/*
+ * Urdu uses Noto Nastaliq Urdu (SIL Open Font License, see src/assets/fonts),
+ * for Arabic-script letters only. It goes ahead of the Latin fonts because
+ * their size-matched stand-ins use Times New Roman and Arial, which on Windows
+ * and macOS include Arabic letters and would otherwise draw the Urdu text.
+ * Latin text (Spanish, brand and exam names) still uses Fraunces and Source Sans.
+ */
+@font-face {
+  font-family: "Espanoria Nastaliq";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/NotoNastaliqUrdu-Arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+html:lang(ur) {
+  --font-script: "Espanoria Nastaliq";
+  --font-serif-lead: "Espanoria Nastaliq", var(--font-fraunces);
+  --font-sans-lead: "Espanoria Nastaliq", var(--font-source-sans);
 }
 
 :is(h1, h2, h3, h4):lang(ur) {

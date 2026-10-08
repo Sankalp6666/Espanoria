@@ -217,7 +217,7 @@ No code changes are needed.
 6. Recommended: in Vercel → Domains, redirect the old `<your-project>.vercel.app` address to `espanoria.com` (or leave it — every page's canonical URL already points to espanoria.com).
 7. Register the site in **Google Search Console** (Domain property for `espanoria.com`, verified by DNS) and submit `https://espanoria.com/sitemap.xml`. Optionally do the same in **Bing Webmaster Tools**. If you verify with an HTML meta tag instead, paste the code into `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` and redeploy.
 
-**Hosting somewhere other than Vercel** (any Node.js host, a VPS, a `.in` domain…): run `npm ci && npm run build`, then `npm start` (set `PORT` if needed) behind HTTPS, with the same environment variables. Nothing in the code depends on Vercel. If you run several server instances, put a reverse proxy in front that sets `X-Forwarded-For` (used by the rate limiter).
+**Hosting somewhere other than Vercel** (any Node.js host, a VPS, a `.in` domain…): run `npm ci && npm run build`, then `npm start` (set `PORT` if needed) behind HTTPS, with the same environment variables. Nothing in the code depends on Vercel. Put a reverse proxy (nginx, Caddy…) in front rather than exposing `npm start` directly, and make it **replace** the visitor-address headers instead of passing on what the browser sent — in nginx, `proxy_set_header X-Real-IP $remote_addr;` and `proxy_set_header X-Forwarded-For $remote_addr;`. The enquiry rate limiter uses `X-Real-IP` first; otherwise it takes the `X-Forwarded-For` entry added by your own proxies, counted from the right (set `TRUSTED_PROXY_HOPS` to the number of proxies in front of the site; default 1). Vercel already does this for you.
 
 ---
 
@@ -277,8 +277,9 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
     │   ├── (en)/           # English pages (no address prefix) + their share images
     │   ├── [locale]/       # the same pages for the 12 other languages (/hi, /ta …)
     │   ├── global-not-found.tsx    # one 404 page for every language
-    │   └── sitemap, robots, manifest, icons, globals.css
-    ├── assets/fonts/       # fonts for share images (SIL Open Font License)
+    │   ├── manifest.webmanifest/   # web app manifest (each language has its own)
+    │   └── sitemap, robots, icons, globals.css
+    ├── assets/fonts/       # fonts for share images and Urdu (SIL Open Font License)
     ├── components/
     │   ├── brand/          # Logo, Wordmark, Portrait
     │   ├── forms/          # EnquiryForm (client component)
@@ -298,7 +299,8 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
 ### Technical notes
 - **Design tokens** are in `src/app/globals.css`. The brand palette (navy, terracotta, gold, cream) never changes; the semantic colours (`paper`, `card`, `heading`, `ink`, `accent`, …) have a light and a dark value, which is how dark mode works. Text/background pairs meet WCAG AA contrast in both modes.
 - **Dark mode** follows the device setting. The header switch stores the visitor's choice in their browser (`localStorage`, key `espanoria-theme`); a tiny inline script applies it before the page paints.
-- **Languages**: two root layouts — `(en)` for English and `[locale]` for the rest (all pre-built; unknown prefixes return 404). Each Indian script has its own Noto font from Google Fonts, served from this website and downloaded only on pages in that script.
+- **Languages**: two root layouts — `(en)` for English and `[locale]` for the rest (all pre-built; unknown prefixes return 404). Each Indian script has its own Noto font from Google Fonts, served from this website and downloaded only on pages in that script. Urdu's Noto Nastaliq Urdu is set up in `globals.css` (limited to Arabic-script letters and placed ahead of the Latin fonts), because the automatic Times New Roman/Arial stand-ins that `next/font` adds for the Latin fonts contain Arabic letters on Windows and macOS.
+- **Contact page** is pre-built like every other page; a link such as `/contact?interest=summer-camp` pre-ticks that programme in the browser.
 - **ESLint 9** is used because the plugins bundled with `eslint-config-next` 16.4 support ESLint up to 9.
 - `npm audit` reports advisories only in development tooling (the `braces` package inside the Next.js ESLint plugin, for which no fixed version exists yet). It is not part of the website that visitors load; production dependencies report **0 vulnerabilities** (`npm audit --omit=dev`).
 - `next build` uses Turbopack (the Next.js 16 default). Building with `--webpack` would need a PostCSS config for Tailwind.

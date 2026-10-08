@@ -4,7 +4,6 @@ export function generateMetadata() {
   return contactMetadata("en");
 }
 
-export default async function Page({ searchParams }: PageProps<"/contact">) {
-  const { interest } = await searchParams;
-  return <ContactPage locale="en" interest={interest} />;
+export default function Page() {
+  return <ContactPage locale="en" />;
 }

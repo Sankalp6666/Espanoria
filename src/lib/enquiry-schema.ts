@@ -5,6 +5,10 @@
  */
 import { z } from "zod";
 
+// Zod's faster mode builds code with `new Function`, which the site's Content
+// Security Policy (rightly) forbids; use the plain mode everywhere.
+z.config({ jitless: true });
+
 export const gradeOptions = [
   "Below Grade 1",
   "Grade 1",
@@ -148,7 +152,8 @@ export type EnquiryValues = {
 
 function field(formData: FormData, name: string, maxLength: number): string {
   const value = formData.get(name);
-  return typeof value === "string" ? value.slice(0, maxLength) : "";
+  // Browsers send line breaks as CRLF; count each as one character, as the text box does.
+  return typeof value === "string" ? value.replace(/\r\n?/g, "\n").slice(0, maxLength) : "";
 }
 
 /** Reads the form fields from a submission, capping lengths defensively. */

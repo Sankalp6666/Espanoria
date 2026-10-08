@@ -17,6 +17,7 @@ const text = content.ui.notFound;
 export const metadata: Metadata = {
   title: `${text.title} | ${brand.name}`,
   robots: { index: false, follow: true },
+  manifest: "/manifest.webmanifest",
 };
 
 /**

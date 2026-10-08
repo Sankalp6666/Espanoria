@@ -5,6 +5,7 @@ import { getContent } from "@/i18n/content";
 import { defaultLocale, localeInfo, localizeHref, type Locale } from "@/i18n/locales";
 import { JsonLd } from "@/components/seo/json-ld";
 import { fontClassNames } from "@/lib/fonts";
+import { manifestPath } from "@/lib/manifest";
 import { robotsDirectives } from "@/lib/seo";
 import { siteUrl } from "@/lib/site-config";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/structured-data";
@@ -27,6 +28,7 @@ export async function siteMetadata(locale: Locale): Promise<Metadata> {
     title: { default: home.seo.title, template: `%s | ${brand.name}` },
     description: site.description,
     applicationName: brand.name,
+    manifest: manifestPath(locale),
     authors: [{ name: brand.founder.name, url: contact.linkedin.href }],
     creator: brand.founder.name,
     publisher: brand.name,

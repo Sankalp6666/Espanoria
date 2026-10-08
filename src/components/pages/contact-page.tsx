@@ -10,7 +10,6 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { Container } from "@/components/ui/container";
 import { IconLinkedIn, IconMail, IconPhone, IconWhatsApp } from "@/components/ui/icons";
 import { Section } from "@/components/ui/section";
-import { isInterestValue } from "@/lib/enquiry-schema";
 import { pageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
@@ -51,13 +50,7 @@ function ContactMethod({ icon, label, value, href, newTab }: ContactMethodProps)
   );
 }
 
-type ContactPageProps = {
-  locale: Locale;
-  /** The ?interest= value from the address, used to pre-tick a programme. */
-  interest: string | string[] | undefined;
-};
-
-export async function ContactPage({ locale, interest }: ContactPageProps) {
+export async function ContactPage({ locale }: { locale: Locale }) {
   const t = await getContent(locale);
   const page = t.contactPage;
   const breadcrumbs = [
@@ -87,7 +80,6 @@ export async function ContactPage({ locale, interest }: ContactPageProps) {
               text={t.enquiryForm}
               newTab={t.ui.newTab}
               privacyHref={localizeHref(locale, "/privacy")}
-              defaultInterest={isInterestValue(interest) ? interest : undefined}
             />
           </div>
 

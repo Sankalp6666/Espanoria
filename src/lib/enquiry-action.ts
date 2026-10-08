@@ -6,10 +6,23 @@ import { readEnquiryValues, validateEnquiry, type EnquiryState } from "./enquiry
 import { MailNotConfiguredError, sendEnquiryEmail } from "./mailer";
 import { isRateLimited } from "./rate-limit";
 
+/**
+ * Identifies the visitor for rate limiting. Only addresses added by our own
+ * proxy can be trusted: Vercel (and a correctly configured nginx) sets
+ * X-Real-IP; otherwise the X-Forwarded-For entry added by the nearest
+ * TRUSTED_PROXY_HOPS proxies is used (entries further left are whatever the
+ * visitor chose to send).
+ */
 async function visitorKey(): Promise<string> {
   const requestHeaders = await headers();
-  const forwardedFor = requestHeaders.get("x-forwarded-for")?.split(",")[0]?.trim();
-  return forwardedFor || requestHeaders.get("x-real-ip")?.trim() || "unknown";
+  const realIp = requestHeaders.get("x-real-ip")?.trim();
+  if (realIp) return realIp;
+  const chain = (requestHeaders.get("x-forwarded-for") ?? "")
+    .split(",")
+    .map((entry) => entry.trim())
+    .filter(Boolean);
+  const hops = Math.max(1, Number.parseInt(process.env.TRUSTED_PROXY_HOPS ?? "", 10) || 1);
+  return chain.at(-hops) ?? chain[0] ?? "unknown";
 }
 
 /** Receives the enquiry form, validates it on the server and emails it. */

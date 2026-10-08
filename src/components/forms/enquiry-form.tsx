@@ -12,14 +12,15 @@ import {
   gradeOptions,
   initialEnquiryState,
   interestOptions,
+  isInterestValue,
   readEnquiryValues,
   validateEnquiry,
   type EnquiryErrorCode,
   type EnquiryField,
   type EnquiryFieldErrors,
   type EnquiryState,
-  type InterestValue,
 } from "@/lib/enquiry-schema";
+import { useSearch } from "@/components/layout/use-search";
 import { buttonClasses } from "@/components/ui/button-link";
 import { fillTemplate } from "@/components/ui/fill-template";
 import { IconCheck, IconChevronDown, IconWhatsApp } from "@/components/ui/icons";
@@ -49,7 +50,6 @@ type EnquiryFormProps = {
   newTab: string;
   /** The privacy notice, in the page's language. */
   privacyHref: Route;
-  defaultInterest?: InterestValue;
 };
 
 function focusFirstInvalid(form: HTMLFormElement, errors: EnquiryFieldErrors) {
@@ -58,7 +58,11 @@ function focusFirstInvalid(form: HTMLFormElement, errors: EnquiryFieldErrors) {
   form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
 }
 
-export function EnquiryForm({ locale, text, newTab, privacyHref, defaultInterest }: EnquiryFormProps) {
+export function EnquiryForm({ locale, text, newTab, privacyHref }: EnquiryFormProps) {
+  // Links such as /contact?interest=summer-camp pre-tick that programme. The
+  // address is read in the browser so the page itself can be pre-built.
+  const requestedInterest = new URLSearchParams(useSearch()).get("interest");
+  const defaultInterest = isInterestValue(requestedInterest) ? requestedInterest : undefined;
   const [serverState, formAction, isActionPending] = useActionState(submitEnquiry, initialEnquiryState);
   // When JavaScript is running we submit ourselves (to keep typed answers and
   // handle network errors); without JavaScript the form posts to `formAction`.
@@ -309,7 +313,9 @@ export function EnquiryForm({ locale, text, newTab, privacyHref, defaultInterest
         <div className="mt-3 grid gap-2 sm:grid-cols-3">
           {interestOptions.map((option) => (
             <Choice
-              key={option}
+              // A new key once ?interest= has been read: React does not re-tick
+              // a checkbox that has already appeared on the page.
+              key={`${option}:${defaultInterest ?? ""}`}
               type="checkbox"
               name="interests"
               value={option}

@@ -1,6 +1,5 @@
 import {
   Fraunces,
-  Noto_Nastaliq_Urdu,
   Noto_Sans_Bengali,
   Noto_Sans_Devanagari,
   Noto_Sans_Gujarati,
@@ -46,9 +45,9 @@ const kannada = Noto_Sans_Kannada({ variable: "--font-script", display: "swap", 
 const malayalam = Noto_Sans_Malayalam({ variable: "--font-script", display: "swap", preload: false });
 const gurmukhi = Noto_Sans_Gurmukhi({ variable: "--font-script", display: "swap", preload: false });
 const oriya = Noto_Sans_Oriya({ variable: "--font-script", display: "swap", preload: false });
-const nastaliq = Noto_Nastaliq_Urdu({ variable: "--font-script", display: "swap", preload: false });
-
-const scriptFonts: Record<Exclude<Locale, "en">, { variable: string }> = {
+// Urdu's Nastaliq font is set up in globals.css instead, where it can be
+// limited to Arabic-script letters and placed ahead of the Latin fonts.
+const scriptFonts: Record<Exclude<Locale, "en" | "ur">, { variable: string }> = {
   hi: devanagari,
   mr: devanagari,
   bn: bengali,
@@ -60,11 +59,10 @@ const scriptFonts: Record<Exclude<Locale, "en">, { variable: string }> = {
   ml: malayalam,
   pa: gurmukhi,
   or: oriya,
-  ur: nastaliq,
 };
 
 /** Class names that make the right fonts available on <html> for a language. */
 export function fontClassNames(locale: Locale): string {
   const base = `${fraunces.variable} ${sourceSans.variable}`;
-  return locale === "en" ? base : `${base} ${scriptFonts[locale].variable}`;
+  return locale === "en" || locale === "ur" ? base : `${base} ${scriptFonts[locale].variable}`;
 }
