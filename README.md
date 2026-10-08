@@ -177,8 +177,8 @@ Any other SMTP provider (Zoho Mail, Google Workspace on your domain, Brevo, Rese
 
 ## 7. Deploying to Vercel (Phase 1)
 
-1. Push this repository to GitHub (already done if you are reading this on GitHub).
-2. Sign in at <https://vercel.com> with GitHub → **Add New… → Project** → import the repository.
+1. Push this repository to GitHub (already done if you are reading this on GitHub). Merge the open pull request into `main`, and make `main` the default branch (GitHub → repository **Settings → General → Default branch**), so Vercel publishes `main`.
+2. Sign in at <https://vercel.com> with GitHub → **Add New… → Project** → import the repository. (Later: Project → **Settings → Git → Production Branch** shows which branch goes live; it should be `main`.)
 3. Vercel detects Next.js automatically. Leave **Build Command** (`next build`), **Output** and **Install Command** as they are. Under **Node.js Version** choose 22.x (Project → Settings → General) if it is not already selected.
 4. Before clicking **Deploy**, open **Environment Variables** and add:
 
