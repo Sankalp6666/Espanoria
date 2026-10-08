@@ -824,6 +824,8 @@ const dictionary: Dictionary = {
     "স্প্যানিশ পড়ানোর {teacher.yearsOfExperience} বছরের অভিজ্ঞতা",
   "What ESPAÑORIA means":
     "ESPAÑORIA-র অর্থ",
+  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
+    "ESPAÑORIA দুটি স্প্যানিশ শব্দকে মিলিয়েছে: _español_, অর্থাৎ ভাষাটি, আর _memoria_, অর্থাৎ স্মৃতি। আমাদের ট্যাগলাইন “_Español_, যা থেকে যায় আপনার _memoria_-তে” — প্রতিটি ক্লাসকে আমি এই মাপকাঠিতেই যাচাই করি।",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "অনেক স্প্যানিশই শেখা হয় একটা পরীক্ষার জন্য, আর তার কিছুদিন পরেই তা ভুলে যাওয়া হয়। আমি চাই ছাত্রছাত্রীরা বুঝুক ভাষাটা কীভাবে কাজ করে, যাতে তারা যা শেখে তা আঁকড়ে থাকার মতো একটা ভিত পায়, আর পরীক্ষার অনেক পরেও তারা ভাষাটা ব্যবহার করে যায়।",
   "How I teach":
