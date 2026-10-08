@@ -23,7 +23,8 @@ export function LanguageMenu({ locale, labels }: LanguageMenuProps) {
       >
         <IconGlobe className="size-5" />
         <span className="sr-only">{labels.label}: </span>
-        <span lang={localeInfo[locale].htmlLang} className="text-[0.95rem] font-semibold max-sm:sr-only">
+        {/* Icon only on phones and at 1024–1279px, where the full menu needs the room. */}
+        <span lang={localeInfo[locale].htmlLang} className="text-[0.95rem] font-semibold max-sm:sr-only lg:max-xl:sr-only">
           {localeInfo[locale].nativeName}
         </span>
       </button>

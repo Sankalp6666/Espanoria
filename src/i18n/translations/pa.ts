@@ -13,7 +13,7 @@ const dictionary: Dictionary = {
   "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.":
     "ਭਾਰਤ ਵਿੱਚ IB, Cambridge IGCSE, OxfordAQA ਅਤੇ ICSE ਸਕੂਲਾਂ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ ਅਤੇ ਸਪੈਨਿਸ਼ ਸਮਰ ਤੇ ਵਿੰਟਰ ਕੈਂਪ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਰੱਟੇ ਦੀ ਥਾਂ ਅਸਲ ਸਮਝ ਲਈ ਪੜ੍ਹਾਇਆ ਜਾਂਦਾ ਹੈ।",
   "Founder & Spanish teacher":
-    "ਸੰਸਥਾਪਕ ਅਤੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ",
+    "ਸੰਸਥਾਪਕ ਅਤੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ",
   "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.":
     "Espanoria Learning ਇੱਕ ਸੁਤੰਤਰ ਸੰਸਥਾ ਹੈ। ਇਸ ਦਾ International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE ਜਾਂ CBSE ਨਾਲ ਕੋਈ ਸੰਬੰਧ ਨਹੀਂ ਹੈ, ਅਤੇ ਨਾ ਹੀ ਇਹ ਉਨ੍ਹਾਂ ਵੱਲੋਂ ਅਧਿਕਾਰਤ ਜਾਂ ਸਮਰਥਿਤ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਸਿਰਫ਼ ਇਹ ਦੱਸਣ ਲਈ ਵਰਤੇ ਗਏ ਹਨ ਕਿ ਸਾਡੇ ਵਿਦਿਆਰਥੀ ਕਿਹੜੇ ਪਾਠਕ੍ਰਮ ਪੜ੍ਹਦੇ ਹਨ।",
   "Summer Camp":
@@ -49,7 +49,7 @@ const dictionary: Dictionary = {
   "(opens in a new tab)":
     "(ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ)",
   "WhatsApp us":
-    "WhatsApp ਕਰੋ",
+    "ਸਾਨੂੰ WhatsApp ਕਰੋ",
   "Chat with us":
     "ਸਾਡੇ ਨਾਲ ਚੈਟ ਕਰੋ",
   "Chat with us on WhatsApp":
@@ -85,9 +85,9 @@ const dictionary: Dictionary = {
   "Photo of Astha Sachdeva goes here":
     "ਇੱਥੇ ਆਸਥਾ ਸਚਦੇਵਾ ਦੀ ਫ਼ੋਟੋ ਲੱਗੇਗੀ",
   "Astha Sachdeva, founder and Spanish teacher at Espanoria Learning":
-    "ਆਸਥਾ ਸਚਦੇਵਾ, Espanoria Learning ਦੀ ਸੰਸਥਾਪਕ ਅਤੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ",
+    "ਆਸਥਾ ਸਚਦੇਵਾ, Espanoria Learning ਦੀ ਸੰਸਥਾਪਕ ਅਤੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ",
   "Dates, timings & fees":
-    "ਤਾਰੀਖ਼ਾਂ, ਸਮਾਂ ਅਤੇ ਫੀਸ",
+    "ਤਾਰੀਖ਼ਾਂ, ਸਮਾਂ ਅਤੇ ਫ਼ੀਸ",
   "_De un vistazo_ · At a glance":
     "_De un vistazo_ · ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ",
   "Camp details":
@@ -117,7 +117,7 @@ const dictionary: Dictionary = {
   "Explore programmes":
     "ਪ੍ਰੋਗਰਾਮ ਵੇਖੋ",
   "Taught by Astha Sachdeva, an experienced Spanish teacher of international curricula.":
-    "ਕਲਾਸਾਂ ਆਸਥਾ ਸਚਦੇਵਾ ਪੜ੍ਹਾਉਂਦੇ ਹਨ, ਜੋ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮਾਂ ਦੀ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ ਹਨ।",
+    "ਕਲਾਸਾਂ ਆਸਥਾ ਸਚਦੇਵਾ ਪੜ੍ਹਾਉਂਦੇ ਹਨ, ਜੋ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮਾਂ ਦੀ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਹਨ।",
   "Spanish for students of":
     "ਇਨ੍ਹਾਂ ਪਾਠਕ੍ਰਮਾਂ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਪੈਨਿਸ਼",
   "A name that says what we care about":
@@ -131,7 +131,7 @@ const dictionary: Dictionary = {
   "When Spanish is memorised but not understood":
     "ਜਦੋਂ ਸਪੈਨਿਸ਼ ਰੱਟੀ ਤਾਂ ਜਾਂਦੀ ਹੈ, ਪਰ ਸਮਝੀ ਨਹੀਂ ਜਾਂਦੀ",
   "Verb tables crammed the night before a test, and gone a week later.":
-    "ਟੈਸਟ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਰੱਟੇ ਕਿਰਿਆਵਾਂ ਦੇ ਟੇਬਲ, ਜੋ ਇੱਕ ਹਫ਼ਤੇ ਬਾਅਦ ਦਿਮਾਗ਼ ਵਿੱਚੋਂ ਨਿਕਲ ਜਾਂਦੇ ਹਨ।",
+    "ਟੈਸਟ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਰੱਟੇ ਹੋਏ ਕਿਰਿਆਵਾਂ ਦੇ ਟੇਬਲ, ਜੋ ਇੱਕ ਹਫ਼ਤੇ ਬਾਅਦ ਦਿਮਾਗ਼ ਵਿੱਚੋਂ ਨਿਕਲ ਜਾਂਦੇ ਹਨ।",
   "A memorised paragraph that falls apart when the examiner asks one unexpected question.":
     "ਰੱਟਿਆ ਹੋਇਆ ਪੈਰਾ, ਜੋ ਐਗਜ਼ਾਮੀਨਰ ਦੇ ਇੱਕ ਅਚਾਨਕ ਸਵਾਲ ਪੁੱਛਦੇ ਹੀ ਬਿਖਰ ਜਾਂਦਾ ਹੈ।",
   "Pages of vocabulary lists, but not the confidence to say a simple sentence.":
@@ -143,7 +143,7 @@ const dictionary: Dictionary = {
   "We teach how Spanish works, not just what to memorise":
     "ਅਸੀਂ ਸਿਖਾਉਂਦੇ ਹਾਂ ਕਿ ਸਪੈਨਿਸ਼ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ, ਸਿਰਫ਼ ਇਹ ਨਹੀਂ ਕਿ ਕੀ ਰੱਟਣਾ ਹੈ",
   "Rote learning asks students to store Spanish. We help them understand it, then practise it in the ways memory research shows make learning last.":
-    "ਰੱਟਾ ਵਿਦਿਆਰਥੀਆਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਨੂੰ ਦਿਮਾਗ਼ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਮੰਗ ਕਰਦਾ ਹੈ। ਅਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਇਸ ਨੂੰ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਾਂ, ਫਿਰ ਉਨ੍ਹਾਂ ਤਰੀਕਿਆਂ ਨਾਲ ਅਭਿਆਸ ਕਰਵਾਉਂਦੇ ਹਾਂ ਜਿਨ੍ਹਾਂ ਨਾਲ, ਯਾਦਦਾਸ਼ਤ ਬਾਰੇ ਖੋਜ ਅਨੁਸਾਰ, ਸਿੱਖਿਆ ਹੋਇਆ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਟਿਕਦਾ ਹੈ।",
+    "ਰੱਟੇ ਵਾਲੀ ਪੜ੍ਹਾਈ ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਸਪੈਨਿਸ਼ ਦਿਮਾਗ਼ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਨ ਲਈ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਅਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਇਸ ਨੂੰ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਾਂ, ਫਿਰ ਉਨ੍ਹਾਂ ਤਰੀਕਿਆਂ ਨਾਲ ਅਭਿਆਸ ਕਰਵਾਉਂਦੇ ਹਾਂ ਜਿਨ੍ਹਾਂ ਨਾਲ, ਯਾਦਦਾਸ਼ਤ ਬਾਰੇ ਖੋਜ ਅਨੁਸਾਰ, ਸਿੱਖਿਆ ਹੋਇਆ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਟਿਕਦਾ ਹੈ।",
   "The rote route":
     "ਰੱਟੇ ਵਾਲਾ ਰਾਹ",
   "The ESPAÑORIA way":
@@ -151,13 +151,13 @@ const dictionary: Dictionary = {
   "Copy out verb tables":
     "ਕਿਰਿਆਵਾਂ ਦੇ ਟੇਬਲ ਨਕਲ ਕਰ ਕੇ ਲਿਖਣਾ",
   "Understand the pattern (stem + ending), then use it with verbs you have never seen":
-    "ਪੈਟਰਨ (ਮੂਲ ਰੂਪ + ਅੰਤ) ਸਮਝਣਾ, ਫਿਰ ਉਸ ਨੂੰ ਉਨ੍ਹਾਂ ਕਿਰਿਆਵਾਂ ਨਾਲ ਵਰਤਣਾ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਕਦੇ ਨਹੀਂ ਵੇਖੀਆਂ",
+    "ਪੈਟਰਨ (ਮੂਲ ਰੂਪ + ਅੰਤਲਾ ਹਿੱਸਾ) ਸਮਝਣਾ, ਫਿਰ ਉਸ ਨੂੰ ਉਨ੍ਹਾਂ ਕਿਰਿਆਵਾਂ ਨਾਲ ਵਰਤਣਾ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਕਦੇ ਨਹੀਂ ਵੇਖੀਆਂ",
   "Reread notes and highlight":
     "ਨੋਟਸ ਦੁਬਾਰਾ ਪੜ੍ਹਨਾ ਅਤੇ ਹਾਈਲਾਈਟ ਕਰਨਾ",
   "Recall from memory in quick, no-pressure quizzes, then check":
-    "ਝਟਪਟ, ਬਿਨਾਂ ਦਬਾਅ ਵਾਲੇ ਕੁਇਜ਼ਾਂ ਵਿੱਚ ਯਾਦ ਤੋਂ ਦੱਸਣਾ, ਫਿਰ ਜਾਂਚ ਕਰਨਾ",
+    "ਝਟਪਟ, ਬਿਨਾਂ ਦਬਾਅ ਵਾਲੇ ਕੁਇਜ਼ਾਂ ਵਿੱਚ ਯਾਦ ਵਿੱਚੋਂ ਜਵਾਬ ਕੱਢਣਾ, ਫਿਰ ਜਾਂਚ ਕਰਨਾ",
   "Cram the night before":
-    "ਆਖ਼ਰੀ ਰਾਤ ਰੱਟਾ ਲਾਉਣਾ",
+    "ਇੱਕ ਰਾਤ ਪਹਿਲਾਂ ਰੱਟਾ ਲਾਉਣਾ",
   "Come back to Spanish in short, regular sessions spaced over weeks":
     "ਹਫ਼ਤਿਆਂ ਦੌਰਾਨ ਵਕਫ਼ੇ-ਵਕਫ਼ੇ 'ਤੇ ਛੋਟੇ, ਨਿਯਮਿਤ ਸੈਸ਼ਨਾਂ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਵੱਲ ਮੁੜ-ਮੁੜ ਆਉਣਾ",
   "Memorise a speech for the oral":
@@ -167,7 +167,7 @@ const dictionary: Dictionary = {
   "Red-pen corrections":
     "ਲਾਲ ਪੈੱਨ ਨਾਲ ਸੁਧਾਰ",
   "Feedback that names the pattern and helps students fix it themselves":
-    "ਅਜਿਹਾ ਫੀਡਬੈਕ ਜੋ ਪੈਟਰਨ ਦਾ ਨਾਂ ਲੈ ਕੇ ਦੱਸੇ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਗ਼ਲਤੀ ਆਪ ਸੁਧਾਰਨ ਵਿੱਚ ਮਦਦ ਕਰੇ",
+    "ਅਜਿਹਾ ਫ਼ੀਡਬੈਕ ਜੋ ਪੈਟਰਨ ਦਾ ਨਾਂ ਲੈ ਕੇ ਦੱਸੇ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਗ਼ਲਤੀ ਆਪ ਸੁਧਾਰਨ ਵਿੱਚ ਮਦਦ ਕਰੇ",
   "Stay silent until ‘ready’":
     "‘ਤਿਆਰ’ ਹੋਣ ਤੱਕ ਚੁੱਪ ਰਹਿਣਾ",
   "Speak early, in pairs and small groups, where mistakes are welcome":
@@ -183,7 +183,7 @@ const dictionary: Dictionary = {
   "Little and often beats cramming":
     "ਥੋੜ੍ਹਾ-ਥੋੜ੍ਹਾ, ਵਾਰ-ਵਾਰ — ਰੱਟੇ ਨਾਲੋਂ ਬਿਹਤਰ",
   "Spreading practice over days and weeks builds longer-lasting memory than squeezing the same practice into one sitting — one of the most consistently replicated findings in memory research.":
-    "ਅਭਿਆਸ ਨੂੰ ਦਿਨਾਂ ਅਤੇ ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਵੰਡਣ ਨਾਲ ਯਾਦਦਾਸ਼ਤ ਉਸ ਨਾਲੋਂ ਵੱਧ ਸਮੇਂ ਤੱਕ ਟਿਕਦੀ ਹੈ, ਜਿੰਨੀ ਓਨੇ ਹੀ ਅਭਿਆਸ ਨੂੰ ਇੱਕੋ ਬੈਠਕ ਵਿੱਚ ਨਿਪਟਾਉਣ ਨਾਲ — ਇਹ ਯਾਦਦਾਸ਼ਤ ਬਾਰੇ ਖੋਜ ਦੇ ਉਨ੍ਹਾਂ ਨਤੀਜਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ ਜਿਨ੍ਹਾਂ ਦੀ ਵੱਖ-ਵੱਖ ਅਧਿਐਨਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਲਗਾਤਾਰ ਪੁਸ਼ਟੀ ਹੋਈ ਹੈ।",
+    "ਓਨਾ ਹੀ ਅਭਿਆਸ ਇੱਕੋ ਬੈਠਕ ਵਿੱਚ ਨਿਪਟਾਉਣ ਦੀ ਥਾਂ ਦਿਨਾਂ ਅਤੇ ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਵੰਡ ਕੇ ਕਰਨ ਨਾਲ ਯਾਦਦਾਸ਼ਤ ਜ਼ਿਆਦਾ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਟਿਕਦੀ ਹੈ — ਇਹ ਯਾਦਦਾਸ਼ਤ ਬਾਰੇ ਖੋਜ ਦੇ ਉਨ੍ਹਾਂ ਨਤੀਜਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ ਜਿਨ੍ਹਾਂ ਦੀ ਵੱਖ-ਵੱਖ ਅਧਿਐਨਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਲਗਾਤਾਰ ਪੁਸ਼ਟੀ ਹੋਈ ਹੈ।",
   "Retrieval practice":
     "ਯਾਦ ਵਿੱਚੋਂ ਕੱਢਣ ਦਾ ਅਭਿਆਸ",
   "Remembering strengthens memory":
@@ -209,11 +209,11 @@ const dictionary: Dictionary = {
   "Understanding Spanish is not the same as speaking it. Students improve when they have to say and write things themselves and work out meaning in real conversation.":
     "ਸਪੈਨਿਸ਼ ਸਮਝਣਾ ਅਤੇ ਸਪੈਨਿਸ਼ ਬੋਲਣਾ ਇੱਕੋ ਗੱਲ ਨਹੀਂ ਹੈ। ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚ ਸੁਧਾਰ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਉਨ੍ਹਾਂ ਨੂੰ ਗੱਲਾਂ ਆਪ ਕਹਿਣੀਆਂ ਅਤੇ ਲਿਖਣੀਆਂ ਪੈਂਦੀਆਂ ਹਨ, ਅਤੇ ਅਸਲ ਗੱਲਬਾਤ ਵਿੱਚ ਅਰਥ ਸਮਝਣਾ ਪੈਂਦਾ ਹੈ।",
   "Feedback and a calm classroom":
-    "ਫੀਡਬੈਕ ਅਤੇ ਸ਼ਾਂਤ ਕਲਾਸਰੂਮ",
+    "ਫ਼ੀਡਬੈਕ ਅਤੇ ਸ਼ਾਂਤ ਕਲਾਸਰੂਮ",
   "Mistakes are part of learning":
     "ਗ਼ਲਤੀਆਂ ਸਿੱਖਣ ਦਾ ਹਿੱਸਾ ਹਨ",
   "Feedback that prompts students to correct themselves has lasting effects, and anxiety is linked with lower achievement. So corrections are specific and kind, and nobody is put on the spot.":
-    "ਜਿਹੜਾ ਫੀਡਬੈਕ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਆਪ ਸੁਧਾਰ ਕਰਨ ਲਈ ਪ੍ਰੇਰਦਾ ਹੈ, ਉਸ ਦਾ ਅਸਰ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਰਹਿੰਦਾ ਹੈ, ਅਤੇ ਘਬਰਾਹਟ ਦਾ ਸੰਬੰਧ ਘੱਟ ਪ੍ਰਾਪਤੀ ਨਾਲ ਜੁੜਿਆ ਪਾਇਆ ਗਿਆ ਹੈ। ਇਸ ਲਈ ਸੁਧਾਰ ਸਟੀਕ ਅਤੇ ਨਰਮੀ ਭਰੇ ਹੁੰਦੇ ਹਨ, ਅਤੇ ਕਿਸੇ ਨੂੰ ਵੀ ਅਚਾਨਕ ਸਭ ਦੇ ਸਾਹਮਣੇ ਜਵਾਬ ਦੇਣ ਲਈ ਮਜਬੂਰ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।",
+    "ਜਿਹੜਾ ਫ਼ੀਡਬੈਕ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਆਪ ਸੁਧਾਰ ਕਰਨ ਲਈ ਪ੍ਰੇਰਦਾ ਹੈ, ਉਸ ਦਾ ਅਸਰ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਰਹਿੰਦਾ ਹੈ, ਅਤੇ ਘਬਰਾਹਟ ਨੂੰ ਘੱਟ ਪ੍ਰਾਪਤੀ ਨਾਲ ਜੁੜਿਆ ਪਾਇਆ ਗਿਆ ਹੈ। ਇਸ ਲਈ ਸੁਧਾਰ ਸਟੀਕ ਅਤੇ ਨਰਮੀ ਭਰੇ ਹੁੰਦੇ ਹਨ, ਅਤੇ ਕਿਸੇ ਨੂੰ ਵੀ ਅਚਾਨਕ ਸਭ ਦੇ ਸਾਹਮਣੇ ਜਵਾਬ ਦੇਣ ਲਈ ਮਜਬੂਰ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।",
   "Research describes what tends to help most learners; it cannot guarantee results for any one child, and no honest teacher would promise that. What it does tell us is which habits make learning last — and we build every lesson around them.":
     "ਖੋਜ ਦੱਸਦੀ ਹੈ ਕਿ ਜ਼ਿਆਦਾਤਰ ਸਿੱਖਣ ਵਾਲਿਆਂ ਦੀ ਆਮ ਤੌਰ 'ਤੇ ਕਿਸ ਚੀਜ਼ ਨਾਲ ਮਦਦ ਹੁੰਦੀ ਹੈ; ਇਹ ਕਿਸੇ ਇੱਕ ਬੱਚੇ ਲਈ ਨਤੀਜਿਆਂ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦੇ ਸਕਦੀ, ਅਤੇ ਕੋਈ ਵੀ ਇਮਾਨਦਾਰ ਅਧਿਆਪਕ ਅਜਿਹਾ ਵਾਅਦਾ ਨਹੀਂ ਕਰੇਗਾ। ਪਰ ਇਹ ਸਾਨੂੰ ਇਹ ਜ਼ਰੂਰ ਦੱਸਦੀ ਹੈ ਕਿ ਕਿਹੜੀਆਂ ਆਦਤਾਂ ਨਾਲ ਸਿੱਖਿਆ ਹੋਇਆ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਟਿਕਿਆ ਰਹਿੰਦਾ ਹੈ — ਅਤੇ ਅਸੀਂ ਆਪਣੀ ਹਰ ਕਲਾਸ ਇਨ੍ਹਾਂ ਆਦਤਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਤਿਆਰ ਕਰਦੇ ਹਾਂ।",
   "_Así funciona_ · See it work":
@@ -245,7 +245,7 @@ const dictionary: Dictionary = {
   "Meaning":
     "ਅਰਥ",
   "The same endings work for…":
-    "ਇਹੀ ਅੰਤ ਇਨ੍ਹਾਂ ਨਾਲ ਵੀ ਲੱਗਦੇ ਹਨ…",
+    "ਇਹੀ ਅੰਤਲੇ ਹਿੱਸੇ ਇਨ੍ਹਾਂ ਨਾਲ ਵੀ ਲੱਗਦੇ ਹਨ…",
   "_bailar_ (to dance)":
     "_bailar_ (ਨੱਚਣਾ)",
   "_cantar_ (to sing)":
@@ -275,7 +275,7 @@ const dictionary: Dictionary = {
   "_Exámenes_ · Curriculum fit":
     "_Exámenes_ · ਪਾਠਕ੍ਰਮ ਨਾਲ ਤਾਲਮੇਲ",
   "Every major curriculum rewards understanding, so that is what we teach":
-    "ਹਰ ਪ੍ਰਮੁੱਖ ਪਾਠਕ੍ਰਮ ਸਮਝ ਦੀ ਕਦਰ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਉਹੀ ਸਿਖਾਉਂਦੇ ਹਾਂ",
+    "ਹਰ ਪ੍ਰਮੁੱਖ ਪਾਠਕ੍ਰਮ ਸਮਝ ਲਈ ਅੰਕ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਉਹੀ ਸਿਖਾਉਂਦੇ ਹਾਂ",
   "Whatever board your child follows, the Spanish assessments test whether students can understand new material and communicate — not whether they can recite lists.":
     "ਤੁਹਾਡਾ ਬੱਚਾ ਕਿਸੇ ਵੀ ਬੋਰਡ ਵਿੱਚ ਪੜ੍ਹਦਾ ਹੋਵੇ, ਸਪੈਨਿਸ਼ ਦੇ ਮੁਲਾਂਕਣ ਇਹ ਪਰਖਦੇ ਹਨ ਕਿ ਵਿਦਿਆਰਥੀ ਨਵੀਂ ਸਮੱਗਰੀ ਨੂੰ ਸਮਝ ਸਕਦੇ ਹਨ ਅਤੇ ਆਪਣੀ ਗੱਲ ਕਹਿ ਸਕਦੇ ਹਨ ਜਾਂ ਨਹੀਂ — ਇਹ ਨਹੀਂ ਕਿ ਉਹ ਸੂਚੀਆਂ ਜ਼ਬਾਨੀ ਸੁਣਾ ਸਕਦੇ ਹਨ ਜਾਂ ਨਹੀਂ।",
   "IB Diploma Programme":
@@ -383,15 +383,15 @@ const dictionary: Dictionary = {
   "2026 is the India–Spain Dual Year of Culture, Tourism and AI, marking 70 years of diplomatic relations, and India–Spain trade crossed US$11 billion in 2024.":
     "2026 ਸੱਭਿਆਚਾਰ, ਸੈਰ-ਸਪਾਟੇ ਅਤੇ AI ਦਾ ਭਾਰਤ–ਸਪੇਨ ਦੋਹਰਾ ਸਾਲ ਹੈ, ਜੋ ਦੋਵਾਂ ਦੇਸ਼ਾਂ ਦੇ ਕੂਟਨੀਤਕ ਸੰਬੰਧਾਂ ਦੇ 70 ਸਾਲ ਪੂਰੇ ਹੋਣ ਦੇ ਮੌਕੇ 'ਤੇ ਮਨਾਇਆ ਜਾ ਰਿਹਾ ਹੈ, ਅਤੇ 2024 ਵਿੱਚ ਭਾਰਤ–ਸਪੇਨ ਵਪਾਰ US$11 ਬਿਲੀਅਨ ਤੋਂ ਪਾਰ ਹੋ ਗਿਆ।",
   "And the culture: Gabriela Mistral, Pablo Neruda and Gabriel García Márquez in the original; flamenco, tango and _Día de Muertos_, all recognised by UNESCO as living heritage of humanity. Spanish skills can also be certified internationally through the Instituto Cervantes DELE diplomas, which never expire.":
-    "ਅਤੇ ਸੱਭਿਆਚਾਰ: Gabriela Mistral, Pablo Neruda ਅਤੇ Gabriel García Márquez ਨੂੰ ਮੂਲ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹਨਾ; flamenco, tango ਅਤੇ _Día de Muertos_, ਜਿਨ੍ਹਾਂ ਨੂੰ UNESCO ਨੇ ਮਨੁੱਖਤਾ ਦੀ ਜਿਊਂਦੀ ਵਿਰਾਸਤ ਵਜੋਂ ਮਾਨਤਾ ਦਿੱਤੀ ਹੈ। ਸਪੈਨਿਸ਼ ਦੇ ਹੁਨਰ ਨੂੰ Instituto Cervantes ਦੇ DELE ਡਿਪਲੋਮਿਆਂ ਰਾਹੀਂ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪੱਧਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਵੀ ਕਰਵਾਇਆ ਜਾ ਸਕਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਦੀ ਮਿਆਦ ਕਦੇ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦੀ।",
+    "ਅਤੇ ਸੱਭਿਆਚਾਰ: Gabriela Mistral, Pablo Neruda ਅਤੇ Gabriel García Márquez ਨੂੰ ਮੂਲ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹਨਾ; flamenco, tango ਅਤੇ _Día de Muertos_, ਜਿਨ੍ਹਾਂ ਸਾਰਿਆਂ ਨੂੰ UNESCO ਨੇ ਮਨੁੱਖਤਾ ਦੀ ਜਿਊਂਦੀ ਵਿਰਾਸਤ ਵਜੋਂ ਮਾਨਤਾ ਦਿੱਤੀ ਹੈ। ਸਪੈਨਿਸ਼ ਦੇ ਹੁਨਰ ਨੂੰ Instituto Cervantes ਦੇ DELE ਡਿਪਲੋਮਿਆਂ ਰਾਹੀਂ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪੱਧਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਵੀ ਕਰਵਾਇਆ ਜਾ ਸਕਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਦੀ ਮਿਆਦ ਕਦੇ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦੀ।",
   "Choose how your child learns":
     "ਚੁਣੋ ਕਿ ਤੁਹਾਡਾ ਬੱਚਾ ਕਿਵੇਂ ਸਿੱਖੇ",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
     "ਖ਼ੁਸ਼ੀ ਭਰੀ ਅਗਾਊਂ ਸ਼ੁਰੂਆਤ ਲਈ ਛੁੱਟੀਆਂ ਦੇ ਕੈਂਪ, ਅਤੇ ਸਾਰਾ ਸਾਲ ਲਗਾਤਾਰ ਤਰੱਕੀ ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਕਲਾਸਾਂ।",
   "Meet your teacher":
-    "ਆਪਣੀ ਅਧਿਆਪਿਕਾ ਨੂੰ ਮਿਲੋ",
+    "ਆਪਣੀ ਅਧਿਆਪਕਾ ਨੂੰ ਮਿਲੋ",
   "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
-    "ਆਸਥਾ ਇੱਕ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ ਹਨ, ਜੋ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮ — IB, Cambridge, OxfordAQA ਅਤੇ ICSE — ਪੜ੍ਹਾਉਂਦੇ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਕੋਲ ਕਲਾਸਰੂਮ ਵਿੱਚ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ। {teacher.qualifications}। ਉਨ੍ਹਾਂ ਨੇ Espanoria Learning ਦੀ ਸਥਾਪਨਾ ਇਸ ਲਈ ਕੀਤੀ ਤਾਂ ਜੋ ਸਪੈਨਿਸ਼ ਉਸ ਤਰ੍ਹਾਂ ਸਿਖਾਈ ਜਾਵੇ ਜਿਵੇਂ ਇਹ ਸਿੱਖੀ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ: ਸਮਝ ਕੇ, ਵਰਤ ਕੇ ਅਤੇ ਯਾਦ ਰੱਖ ਕੇ।",
+    "ਆਸਥਾ ਇੱਕ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਹਨ, ਜੋ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮ — IB, Cambridge, OxfordAQA ਅਤੇ ICSE — ਪੜ੍ਹਾਉਂਦੇ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਕੋਲ ਕਲਾਸਰੂਮ ਵਿੱਚ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ। {teacher.qualifications}। ਉਨ੍ਹਾਂ ਨੇ Espanoria Learning ਦੀ ਸਥਾਪਨਾ ਇਸ ਲਈ ਕੀਤੀ ਤਾਂ ਜੋ ਸਪੈਨਿਸ਼ ਉਸ ਤਰ੍ਹਾਂ ਸਿਖਾਈ ਜਾਵੇ ਜਿਵੇਂ ਇਹ ਸਿੱਖੀ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ: ਸਮਝ ਕੇ, ਵਰਤ ਕੇ ਅਤੇ ਯਾਦ ਰੱਖ ਕੇ।",
   "Read Astha’s story":
     "ਆਸਥਾ ਦੀ ਕਹਾਣੀ ਪੜ੍ਹੋ",
   "Questions parents ask":
@@ -403,7 +403,7 @@ const dictionary: Dictionary = {
   "My child already studies Spanish at school. Why add classes?":
     "ਮੇਰਾ ਬੱਚਾ ਪਹਿਲਾਂ ਹੀ ਸਕੂਲ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਦਾ ਹੈ। ਫਿਰ ਵਾਧੂ ਕਲਾਸਾਂ ਕਿਉਂ?",
   "School lessons share time across a whole class. Our small groups ({onlineClasses.groupSize}) and one-to-one classes give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.":
-    "ਸਕੂਲ ਦੀਆਂ ਕਲਾਸਾਂ ਵਿੱਚ ਸਮਾਂ ਪੂਰੀ ਜਮਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਸਾਡੇ ਛੋਟੇ ਗਰੁੱਪ ({onlineClasses.groupSize}) ਅਤੇ ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ ਹਰ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੋਲਣ ਦੇ ਵਧੇਰੇ ਮੌਕੇ, ਉਸ ਦੀਆਂ ਆਪਣੀਆਂ ਵਾਰ-ਵਾਰ ਹੋਣ ਵਾਲੀਆਂ ਗ਼ਲਤੀਆਂ 'ਤੇ ਫੀਡਬੈਕ, ਅਤੇ ਉਸ ਦੇ ਪਾਠਕ੍ਰਮ ਤੇ ਪੱਧਰ ਮੁਤਾਬਕ ਕੰਮ ਦਿੰਦੀਆਂ ਹਨ।",
+    "ਸਕੂਲ ਦੀਆਂ ਕਲਾਸਾਂ ਵਿੱਚ ਸਮਾਂ ਪੂਰੀ ਜਮਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਸਾਡੇ ਛੋਟੇ ਗਰੁੱਪ ({onlineClasses.groupSize}) ਅਤੇ ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ ਹਰ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੋਲਣ ਦੇ ਵਧੇਰੇ ਮੌਕੇ, ਉਸ ਦੀਆਂ ਆਪਣੀਆਂ ਵਾਰ-ਵਾਰ ਹੋਣ ਵਾਲੀਆਂ ਗ਼ਲਤੀਆਂ 'ਤੇ ਫ਼ੀਡਬੈਕ, ਅਤੇ ਉਸ ਦੇ ਪਾਠਕ੍ਰਮ ਤੇ ਪੱਧਰ ਮੁਤਾਬਕ ਕੰਮ ਦਿੰਦੀਆਂ ਹਨ।",
   "Will it improve my child’s grades?":
     "ਕੀ ਇਸ ਨਾਲ ਮੇਰੇ ਬੱਚੇ ਦੇ ਗ੍ਰੇਡ ਸੁਧਰਨਗੇ?",
   "No one can honestly guarantee marks. What we can promise is teaching designed around the skills the IB, Cambridge, OxfordAQA and ICSE assessments reward: understanding unseen texts and audio, writing for a purpose, and speaking spontaneously.":
@@ -437,7 +437,7 @@ const dictionary: Dictionary = {
   "Spanish Summer Camp for School Students":
     "ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪ",
   "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See dates, timings, fees and how to register.":
-    "ਭਾਰਤ ਵਿੱਚ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪ: ਖੇਡਾਂ, ਗੀਤ, ਕਹਾਣੀਆਂ ਅਤੇ ਸੱਭਿਆਚਾਰ, ਅਤੇ ਪੜ੍ਹਾਈ ਅਸਲ ਸਮਝ ਲਈ। ਤਾਰੀਖ਼ਾਂ, ਸਮਾਂ, ਫੀਸ ਅਤੇ ਰਜਿਸਟਰ ਕਰਨ ਦਾ ਤਰੀਕਾ ਵੇਖੋ।",
+    "ਭਾਰਤ ਵਿੱਚ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪ: ਖੇਡਾਂ, ਗੀਤ, ਕਹਾਣੀਆਂ ਅਤੇ ਸੱਭਿਆਚਾਰ, ਅਤੇ ਪੜ੍ਹਾਈ ਅਸਲ ਸਮਝ ਲਈ ਕਰਵਾਈ ਜਾਂਦੀ ਹੈ। ਤਾਰੀਖ਼ਾਂ, ਸਮਾਂ, ਫ਼ੀਸ ਅਤੇ ਰਜਿਸਟਰ ਕਰਨ ਦਾ ਤਰੀਕਾ ਵੇਖੋ।",
   "Spanish Summer Camp":
     "ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪ",
   "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
@@ -461,7 +461,7 @@ const dictionary: Dictionary = {
   "Group size":
     "ਗਰੁੱਪ ਦਾ ਆਕਾਰ",
   "Fees":
-    "ਫੀਸ",
+    "ਫ਼ੀਸ",
   "Who it is for":
     "ਇਹ ਕਿਸ ਲਈ ਹੈ",
   "The camp is designed for school students aged {summerCamp.ages}. It suits:":
@@ -543,7 +543,7 @@ const dictionary: Dictionary = {
   "Explore a festival, a story or a place, or work on the camp project.":
     "ਕਿਸੇ ਤਿਉਹਾਰ, ਕਹਾਣੀ ਜਾਂ ਥਾਂ ਬਾਰੇ ਜਾਣੋ, ਜਾਂ ਕੈਂਪ ਦੇ ਪ੍ਰੋਜੈਕਟ 'ਤੇ ਕੰਮ ਕਰੋ।",
   "A quick recap from memory, and one thing to tell the family at home.":
-    "ਯਾਦ ਤੋਂ ਇੱਕ ਝਟਪਟ ਦੁਹਰਾਈ, ਅਤੇ ਘਰ ਜਾ ਕੇ ਪਰਿਵਾਰ ਨੂੰ ਦੱਸਣ ਲਈ ਇੱਕ ਗੱਲ।",
+    "ਯਾਦ ਦੇ ਸਹਾਰੇ ਇੱਕ ਝਟਪਟ ਦੁਹਰਾਈ, ਅਤੇ ਘਰ ਜਾ ਕੇ ਪਰਿਵਾਰ ਨੂੰ ਦੱਸਣ ਲਈ ਇੱਕ ਗੱਲ।",
   "This sample day is a guide; the final schedule will be shared before the camp starts.":
     "ਇਹ ਨਮੂਨੇ ਵਾਲਾ ਦਿਨ ਇੱਕ ਰੂਪ-ਰੇਖਾ ਹੈ; ਅੰਤਿਮ ਸਮਾਂ-ਸਾਰਣੀ ਕੈਂਪ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਸਾਂਝੀ ਕੀਤੀ ਜਾਵੇਗੀ।",
   "Does my child need to know any Spanish already?":
@@ -555,9 +555,9 @@ const dictionary: Dictionary = {
   "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
     "ਕੈਂਪ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ: {summerCamp.dates}। ਥਾਂ / ਮੋਡ: {summerCamp.location}। ਰੋਜ਼ਾਨਾ ਸਮਾਂ: {summerCamp.dailyTimings}।",
   "How much does it cost?":
-    "ਇਸ ਦੀ ਫੀਸ ਕਿੰਨੀ ਹੈ?",
+    "ਇਸ ਦੀ ਫ਼ੀਸ ਕਿੰਨੀ ਹੈ?",
   "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
-    "ਫੀਸ {summerCamp.fees} ਹੈ। [WHAT THE FEE INCLUDES]।",
+    "ਫ਼ੀਸ {summerCamp.fees} ਹੈ। [WHAT THE FEE INCLUDES]।",
   "How many students are in each group?":
     "ਹਰ ਗਰੁੱਪ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹੁੰਦੇ ਹਨ?",
   "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
@@ -579,7 +579,7 @@ const dictionary: Dictionary = {
   "Spanish Winter Camp for School Students":
     "ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਪੈਨਿਸ਼ ਵਿੰਟਰ ਕੈਂਪ",
   "A festive Spanish winter camp for school students in India: Spanish and Latin American winter traditions, stories, songs and games, taught for real understanding.":
-    "ਭਾਰਤ ਵਿੱਚ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਤਿਉਹਾਰਾਂ ਦੇ ਰੰਗ ਨਾਲ ਭਰਿਆ ਸਪੈਨਿਸ਼ ਵਿੰਟਰ ਕੈਂਪ: ਸਪੇਨ ਅਤੇ ਲਾਤੀਨੀ ਅਮਰੀਕਾ ਦੀਆਂ ਸਰਦੀਆਂ ਦੀਆਂ ਰਵਾਇਤਾਂ, ਕਹਾਣੀਆਂ, ਗੀਤ ਅਤੇ ਖੇਡਾਂ, ਅਤੇ ਪੜ੍ਹਾਈ ਅਸਲ ਸਮਝ ਲਈ।",
+    "ਭਾਰਤ ਵਿੱਚ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਤਿਉਹਾਰਾਂ ਦੇ ਰੰਗ ਨਾਲ ਭਰਿਆ ਸਪੈਨਿਸ਼ ਵਿੰਟਰ ਕੈਂਪ: ਸਪੇਨ ਅਤੇ ਲਾਤੀਨੀ ਅਮਰੀਕਾ ਦੀਆਂ ਸਰਦੀਆਂ ਦੀਆਂ ਰਵਾਇਤਾਂ, ਕਹਾਣੀਆਂ, ਗੀਤ ਅਤੇ ਖੇਡਾਂ, ਅਤੇ ਪੜ੍ਹਾਈ ਅਸਲ ਸਮਝ ਲਈ ਕਰਵਾਈ ਜਾਂਦੀ ਹੈ।",
   "Spanish Winter Camp":
     "ਸਪੈਨਿਸ਼ ਵਿੰਟਰ ਕੈਂਪ",
   "Spend the winter break with Spanish: festive traditions, stories, songs and games, with real learning built into every day. _¡Felices fiestas!_":
@@ -645,13 +645,13 @@ const dictionary: Dictionary = {
   "Work on the camp project, in Spanish.":
     "ਕੈਂਪ ਦੇ ਪ੍ਰੋਜੈਕਟ 'ਤੇ ਕੰਮ, ਸਪੈਨਿਸ਼ ਵਿੱਚ।",
   "A quick recap from memory before going home.":
-    "ਘਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਯਾਦ ਤੋਂ ਇੱਕ ਝਟਪਟ ਦੁਹਰਾਈ।",
+    "ਘਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਯਾਦ ਦੇ ਸਹਾਰੇ ਇੱਕ ਝਟਪਟ ਦੁਹਰਾਈ।",
   "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).":
     "ਨਹੀਂ। ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਦਾ ਦਿਲੋਂ ਸਵਾਗਤ ਹੈ, ਅਤੇ ਗਤੀਵਿਧੀਆਂ ਇਸ ਤਰ੍ਹਾਂ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਕਿ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀ ਵੀ ਆਪਣੇ ਸਹੀ ਪੱਧਰ 'ਤੇ ਕੰਮ ਕਰਨ ([GROUPING DETAILS])।",
   "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.":
     "ਕੈਂਪ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ: {winterCamp.dates}। ਥਾਂ / ਮੋਡ: {winterCamp.location}। ਰੋਜ਼ਾਨਾ ਸਮਾਂ: {winterCamp.dailyTimings}।",
   "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
-    "ਫੀਸ {winterCamp.fees} ਹੈ। [WHAT THE FEE INCLUDES]।",
+    "ਫ਼ੀਸ {winterCamp.fees} ਹੈ। [WHAT THE FEE INCLUDES]।",
   "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
     "ਗਰੁੱਪ ਦਾ ਆਕਾਰ: {winterCamp.groupSize}। ਛੋਟੇ ਗਰੁੱਪਾਂ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਰ ਬੱਚੇ ਨੂੰ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਮੌਕੇ ਮਿਲਦੇ ਹਨ।",
   "Save a place at the Winter Camp":
@@ -663,7 +663,7 @@ const dictionary: Dictionary = {
   "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. Small groups or one-to-one.":
     "ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ: IB MYP ਅਤੇ DP ਸਪੈਨਿਸ਼ (B ਅਤੇ ab initio), Cambridge IGCSE, OxfordAQA International GCSE ਅਤੇ ICSE। ਛੋਟੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਜਾਂ ਵਨ-ਟੂ-ਵਨ।",
   "Timings & fees":
-    "ਸਮਾਂ ਅਤੇ ਫੀਸ",
+    "ਸਮਾਂ ਅਤੇ ਫ਼ੀਸ",
   "Live Online Spanish Classes":
     "ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ",
   "Live, interactive Spanish lessons for school students, matched to your child's curriculum and level, and taught for real understanding — from anywhere in India.":
@@ -671,7 +671,7 @@ const dictionary: Dictionary = {
   "Real Spanish, live, from home":
     "ਅਸਲ ਸਪੈਨਿਸ਼, ਲਾਈਵ, ਘਰ ਬੈਠੇ",
   "Every class is taught live, so students speak, ask questions and get feedback in the moment. Lessons follow the same principles as everything we do: understand the pattern, practise it until it sticks, and come back to it over time so it lasts.":
-    "ਹਰ ਕਲਾਸ ਲਾਈਵ ਪੜ੍ਹਾਈ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਵਿਦਿਆਰਥੀ ਬੋਲਦੇ ਹਨ, ਸਵਾਲ ਪੁੱਛਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਵੇਲੇ ਫੀਡਬੈਕ ਮਿਲਦਾ ਹੈ। ਕਲਾਸਾਂ ਉਨ੍ਹਾਂ ਹੀ ਸਿਧਾਂਤਾਂ 'ਤੇ ਚੱਲਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ 'ਤੇ ਸਾਡਾ ਸਾਰਾ ਕੰਮ ਆਧਾਰਿਤ ਹੈ: ਪੈਟਰਨ ਨੂੰ ਸਮਝੋ, ਉਸ ਦਾ ਉਦੋਂ ਤੱਕ ਅਭਿਆਸ ਕਰੋ ਜਦੋਂ ਤੱਕ ਉਹ ਪੱਕਾ ਨਾ ਹੋ ਜਾਵੇ, ਅਤੇ ਸਮੇਂ-ਸਮੇਂ 'ਤੇ ਉਸ ਵੱਲ ਮੁੜ ਆਓ ਤਾਂ ਜੋ ਉਹ ਟਿਕਿਆ ਰਹੇ।",
+    "ਹਰ ਕਲਾਸ ਲਾਈਵ ਪੜ੍ਹਾਈ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਵਿਦਿਆਰਥੀ ਬੋਲਦੇ ਹਨ, ਸਵਾਲ ਪੁੱਛਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਵੇਲੇ ਫ਼ੀਡਬੈਕ ਮਿਲਦਾ ਹੈ। ਕਲਾਸਾਂ ਉਨ੍ਹਾਂ ਹੀ ਸਿਧਾਂਤਾਂ 'ਤੇ ਚੱਲਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ 'ਤੇ ਸਾਡਾ ਸਾਰਾ ਕੰਮ ਆਧਾਰਿਤ ਹੈ: ਪੈਟਰਨ ਨੂੰ ਸਮਝੋ, ਉਸ ਦਾ ਉਦੋਂ ਤੱਕ ਅਭਿਆਸ ਕਰੋ ਜਦੋਂ ਤੱਕ ਉਹ ਪੱਕਾ ਨਾ ਹੋ ਜਾਵੇ, ਅਤੇ ਸਮੇਂ-ਸਮੇਂ 'ਤੇ ਉਸ ਵੱਲ ਮੁੜ ਆਓ ਤਾਂ ਜੋ ਉਹ ਟਿਕਿਆ ਰਹੇ।",
   "Classes are planned around the skills your child's board actually assesses, so the work in class builds directly towards school assessments and exams, as well as towards confident everyday Spanish.":
     "ਕਲਾਸਾਂ ਉਨ੍ਹਾਂ ਹੁਨਰਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਮੁਲਾਂਕਣ ਤੁਹਾਡੇ ਬੱਚੇ ਦਾ ਬੋਰਡ ਅਸਲ ਵਿੱਚ ਕਰਦਾ ਹੈ, ਤਾਂ ਜੋ ਕਲਾਸ ਦਾ ਕੰਮ ਸਿੱਧਾ ਸਕੂਲ ਦੇ ਮੁਲਾਂਕਣਾਂ ਅਤੇ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਵਿੱਚ ਕੰਮ ਆਵੇ, ਅਤੇ ਨਾਲ ਹੀ ਰੋਜ਼ਮੱਰਾ ਦੀ ਸਪੈਨਿਸ਼ ਆਤਮਵਿਸ਼ਵਾਸ ਨਾਲ ਬੋਲਣ ਵਿੱਚ ਵੀ।",
   "Levels we teach":
@@ -703,7 +703,7 @@ const dictionary: Dictionary = {
   "Nuanced discussion, complex grammar and wide-ranging texts, for confident students and those following IB DP Spanish B.":
     "ਬਾਰੀਕੀਆਂ ਭਰੀ ਚਰਚਾ, ਗੁੰਝਲਦਾਰ ਵਿਆਕਰਨ ਅਤੇ ਵੱਖ-ਵੱਖ ਵਿਸ਼ਿਆਂ ਦੀਆਂ ਲਿਖਤਾਂ, ਆਤਮਵਿਸ਼ਵਾਸੀ ਵਿਦਿਆਰਥੀਆਂ ਅਤੇ IB DP Spanish B ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ।",
   "Curricula we support":
-    "ਪਾਠਕ੍ਰਮ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਅਸੀਂ ਮਦਦ ਕਰਦੇ ਹਾਂ",
+    "ਪਾਠਕ੍ਰਮ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਅਸੀਂ ਮਦਦ ਕਰਦੇ ਹਾਂ",
   "Lessons are matched to what each board assesses. We never use or predict real exam material, and nobody can honestly guarantee a grade — but we can make sure students practise the right skills.":
     "ਕਲਾਸਾਂ ਹਰ ਬੋਰਡ ਦੇ ਮੁਲਾਂਕਣ ਮੁਤਾਬਕ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਅਸੀਂ ਨਾ ਤਾਂ ਕਦੇ ਅਸਲ ਪ੍ਰੀਖਿਆ ਸਮੱਗਰੀ ਵਰਤਦੇ ਹਾਂ ਅਤੇ ਨਾ ਹੀ ਇਹ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦੇ ਹਾਂ ਕਿ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੀ ਆਵੇਗਾ, ਅਤੇ ਕੋਈ ਵੀ ਇਮਾਨਦਾਰੀ ਨਾਲ ਗ੍ਰੇਡ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦੇ ਸਕਦਾ — ਪਰ ਅਸੀਂ ਇਹ ਯਕੀਨੀ ਬਣਾ ਸਕਦੇ ਹਾਂ ਕਿ ਵਿਦਿਆਰਥੀ ਸਹੀ ਹੁਨਰਾਂ ਦਾ ਅਭਿਆਸ ਕਰਨ।",
   "MYP Spanish (Language acquisition)":
@@ -737,7 +737,7 @@ const dictionary: Dictionary = {
   "Fully personalised lessons around your child's curriculum, goals and pace. [1-ON-1 DETAILS]":
     "ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਪਾਠਕ੍ਰਮ, ਟੀਚਿਆਂ ਅਤੇ ਰਫ਼ਤਾਰ ਮੁਤਾਬਕ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਿੱਜੀ ਕਲਾਸਾਂ। [1-ON-1 DETAILS]",
   "Timings and fees":
-    "ਸਮਾਂ ਅਤੇ ਫੀਸ",
+    "ਸਮਾਂ ਅਤੇ ਫ਼ੀਸ",
   "Class days & times":
     "ਕਲਾਸ ਦੇ ਦਿਨ ਅਤੇ ਸਮਾਂ",
   "{onlineClasses.classTimings} (India time)":
@@ -747,9 +747,9 @@ const dictionary: Dictionary = {
   "Platform":
     "ਪਲੈਟਫ਼ਾਰਮ",
   "Group class fees":
-    "ਗਰੁੱਪ ਕਲਾਸ ਦੀ ਫੀਸ",
+    "ਗਰੁੱਪ ਕਲਾਸ ਦੀ ਫ਼ੀਸ",
   "1-on-1 fees":
-    "1-ਆਨ-1 ਕਲਾਸ ਦੀ ਫੀਸ",
+    "1-ਆਨ-1 ਕਲਾਸ ਦੀ ਫ਼ੀਸ",
   "Trial class":
     "ਟ੍ਰਾਇਲ ਕਲਾਸ",
   "How to start":
@@ -797,7 +797,7 @@ const dictionary: Dictionary = {
   "About Astha Sachdeva & Espanoria Learning":
     "ਆਸਥਾ ਸਚਦੇਵਾ ਅਤੇ Espanoria Learning ਬਾਰੇ",
   "Meet Astha Sachdeva, an experienced Spanish teacher of IB, Cambridge, OxfordAQA and ICSE curricula, and discover the meaning and teaching approach behind Espanoria Learning.":
-    "ਮਿਲੋ ਆਸਥਾ ਸਚਦੇਵਾ ਨੂੰ, ਜੋ IB, Cambridge, OxfordAQA ਅਤੇ ICSE ਪਾਠਕ੍ਰਮਾਂ ਦੀ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ ਹਨ, ਅਤੇ Espanoria Learning ਦੇ ਨਾਂ ਦੇ ਅਰਥ ਅਤੇ ਇਸ ਦੇ ਪੜ੍ਹਾਉਣ ਦੇ ਤਰੀਕੇ ਬਾਰੇ ਜਾਣੋ।",
+    "ਆਸਥਾ ਸਚਦੇਵਾ ਨੂੰ ਮਿਲੋ, ਜੋ IB, Cambridge, OxfordAQA ਅਤੇ ICSE ਪਾਠਕ੍ਰਮਾਂ ਦੀ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਹਨ, ਅਤੇ Espanoria Learning ਦੇ ਨਾਂ ਦੇ ਅਰਥ ਅਤੇ ਇਸ ਦੇ ਪੜ੍ਹਾਉਣ ਦੇ ਤਰੀਕੇ ਬਾਰੇ ਜਾਣੋ।",
   "_¡Hola!_ I'm Astha.":
     "_¡Hola!_ ਮੈਂ ਆਸਥਾ ਹਾਂ।",
   "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.":
@@ -805,9 +805,9 @@ const dictionary: Dictionary = {
   "My story":
     "ਮੇਰੀ ਕਹਾਣੀ",
   "I am an experienced Spanish teacher who teaches international curricula: IB, Cambridge, OxfordAQA and ICSE. I have {teacher.yearsOfExperience} years of classroom experience. {teacher.qualifications}":
-    "ਮੈਂ ਇੱਕ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ ਹਾਂ ਅਤੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮ ਪੜ੍ਹਾਉਂਦੀ ਹਾਂ: IB, Cambridge, OxfordAQA ਅਤੇ ICSE। ਮੈਨੂੰ ਕਲਾਸਰੂਮ ਵਿੱਚ ਪੜ੍ਹਾਉਣ ਦਾ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ। {teacher.qualifications}",
+    "ਮੈਂ ਇੱਕ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਹਾਂ ਅਤੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮ ਪੜ੍ਹਾਉਂਦੀ ਹਾਂ: IB, Cambridge, OxfordAQA ਅਤੇ ICSE। ਮੈਨੂੰ ਕਲਾਸਰੂਮ ਵਿੱਚ ਪੜ੍ਹਾਉਣ ਦਾ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ। {teacher.qualifications}",
   "Astha Sachdeva is an experienced Spanish teacher of international curricula (IB, Cambridge, OxfordAQA and ICSE) and the founder of Espanoria Learning.":
-    "ਆਸਥਾ ਸਚਦੇਵਾ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮਾਂ (IB, Cambridge, OxfordAQA ਅਤੇ ICSE) ਦੀ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਿਕਾ ਅਤੇ Espanoria Learning ਦੀ ਸੰਸਥਾਪਕ ਹਨ।",
+    "ਆਸਥਾ ਸਚਦੇਵਾ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਾਠਕ੍ਰਮਾਂ (IB, Cambridge, OxfordAQA ਅਤੇ ICSE) ਦੀ ਤਜਰਬੇਕਾਰ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਅਤੇ Espanoria Learning ਦੀ ਸੰਸਥਾਪਕ ਹਨ।",
   "Curricula I teach":
     "ਪਾਠਕ੍ਰਮ ਜੋ ਮੈਂ ਪੜ੍ਹਾਉਂਦੀ ਹਾਂ",
   "IB Middle Years Programme (Language acquisition)":
@@ -827,7 +827,7 @@ const dictionary: Dictionary = {
   "What ESPAÑORIA means":
     "ESPAÑORIA ਦਾ ਅਰਥ",
   "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
-    "ESPAÑORIA ਦੋ ਸਪੈਨਿਸ਼ ਸ਼ਬਦਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ: _español_, ਯਾਨੀ ਭਾਸ਼ਾ, ਅਤੇ _memoria_, ਯਾਨੀ ਯਾਦਦਾਸ਼ਤ। ਸਾਡੀ ਟੈਗਲਾਈਨ, “_Español_ ਜੋ ਤੁਹਾਡੀ _memoria_ ਵਿੱਚ ਟਿਕੀ ਰਹੇ”, ਉਹ ਕਸੌਟੀ ਹੈ ਜਿਸ 'ਤੇ ਮੈਂ ਹਰ ਕਲਾਸ ਨੂੰ ਪਰਖਦੀ ਹਾਂ।",
+    "ESPAÑORIA ਦੋ ਸਪੈਨਿਸ਼ ਸ਼ਬਦਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ: _español_, ਯਾਨੀ ਭਾਸ਼ਾ, ਅਤੇ _memoria_, ਯਾਨੀ ਯਾਦਦਾਸ਼ਤ। ਸਾਡੀ ਟੈਗਲਾਈਨ, “_Español_ ਜੋ ਤੁਹਾਡੀ _memoria_ ਵਿੱਚ ਟਿਕੀ ਰਹੇ”, ਉਹ ਕਸਵੱਟੀ ਹੈ ਜਿਸ 'ਤੇ ਮੈਂ ਹਰ ਕਲਾਸ ਨੂੰ ਪਰਖਦੀ ਹਾਂ।",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "ਬਹੁਤ ਸਾਰੀ ਸਪੈਨਿਸ਼ ਕਿਸੇ ਇੱਕ ਟੈਸਟ ਲਈ ਸਿੱਖੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਜਲਦੀ ਹੀ ਭੁੱਲ ਜਾਂਦੀ ਹੈ। ਮੈਂ ਚਾਹੁੰਦੀ ਹਾਂ ਕਿ ਵਿਦਿਆਰਥੀ ਸਮਝਣ ਕਿ ਭਾਸ਼ਾ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ, ਤਾਂ ਜੋ ਉਨ੍ਹਾਂ ਦੇ ਸਿੱਖੇ ਹੋਏ ਨੂੰ ਟਿਕਣ ਲਈ ਆਧਾਰ ਮਿਲੇ, ਅਤੇ ਉਹ ਪ੍ਰੀਖਿਆ ਤੋਂ ਬਹੁਤ ਬਾਅਦ ਤੱਕ ਵੀ ਇਸ ਨੂੰ ਵਰਤਦੇ ਰਹਿਣ।",
   "How I teach":
@@ -847,7 +847,7 @@ const dictionary: Dictionary = {
   "Students talk in pairs, small groups and real conversations, not just in prepared speeches.":
     "ਵਿਦਿਆਰਥੀ ਜੋੜੀਆਂ ਵਿੱਚ, ਛੋਟੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਅਤੇ ਅਸਲ ਗੱਲਬਾਤ ਵਿੱਚ ਬੋਲਦੇ ਹਨ, ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਤਿਆਰ ਕੀਤੇ ਭਾਸ਼ਣਾਂ ਵਿੱਚ ਨਹੀਂ।",
   "Feedback that teaches":
-    "ਫੀਡਬੈਕ ਜੋ ਸਿਖਾਉਂਦਾ ਹੈ",
+    "ਫ਼ੀਡਬੈਕ ਜੋ ਸਿਖਾਉਂਦਾ ਹੈ",
   "Corrections name the pattern and help students fix mistakes themselves.":
     "ਸੁਧਾਰ ਕਰਦਿਆਂ ਪੈਟਰਨ ਦਾ ਨਾਂ ਲਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਆਪਣੀਆਂ ਗ਼ਲਤੀਆਂ ਆਪ ਸੁਧਾਰਨ ਵਿੱਚ ਮਦਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
   "A calm, warm classroom":
@@ -855,7 +855,7 @@ const dictionary: Dictionary = {
   "Mistakes are a normal part of learning, and nobody is put on the spot.":
     "ਗ਼ਲਤੀਆਂ ਸਿੱਖਣ ਦਾ ਆਮ ਹਿੱਸਾ ਹਨ, ਅਤੇ ਕਿਸੇ ਨੂੰ ਵੀ ਅਚਾਨਕ ਸਭ ਦੇ ਸਾਹਮਣੇ ਜਵਾਬ ਦੇਣ ਲਈ ਮਜਬੂਰ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।",
   "Culture that brings Spanish to life":
-    "ਸੱਭਿਆਚਾਰ, ਜੋ ਸਪੈਨਿਸ਼ ਨੂੰ ਜਿਊਂਦਾ-ਜਾਗਦਾ ਬਣਾਉਂਦਾ ਹੈ",
+    "ਸੱਭਿਆਚਾਰ, ਜੋ ਸਪੈਨਿਸ਼ ਨੂੰ ਜਿਊਂਦੀ-ਜਾਗਦੀ ਬਣਾਉਂਦਾ ਹੈ",
   "Music, stories, festivals and food from across the Spanish-speaking world.":
     "ਸਪੈਨਿਸ਼ ਬੋਲਣ ਵਾਲੀ ਪੂਰੀ ਦੁਨੀਆ ਦਾ ਸੰਗੀਤ, ਕਹਾਣੀਆਂ, ਤਿਉਹਾਰ ਅਤੇ ਖਾਣਾ।",
   "See the research behind the method":
@@ -1079,7 +1079,7 @@ const dictionary: Dictionary = {
   "YouTube":
     "YouTube",
   "Free Spanish lessons, pronunciation tips and grammar explained simply, on video.":
-    "ਵੀਡੀਓ 'ਤੇ ਮੁਫ਼ਤ ਸਪੈਨਿਸ਼ ਪਾਠ, ਉਚਾਰਨ ਬਾਰੇ ਟਿਪਸ ਅਤੇ ਸੌਖੇ ਢੰਗ ਨਾਲ ਸਮਝਾਈ ਗਈ ਵਿਆਕਰਨ।",
+    "ਵੀਡੀਓ 'ਤੇ ਮੁਫ਼ਤ ਸਪੈਨਿਸ਼ ਪਾਠ, ਉਚਾਰਨ ਬਾਰੇ ਟਿਪਸ ਅਤੇ ਵਿਆਕਰਨ ਦੀ ਸੌਖੀ ਵਿਆਖਿਆ।",
   "Instagram":
     "Instagram",
   "Everyday Spanish, culture and a little inspiration in your feed.":

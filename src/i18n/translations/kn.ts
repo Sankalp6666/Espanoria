@@ -155,11 +155,11 @@ const dictionary: Dictionary = {
   "Reread notes and highlight":
     "ನೋಟ್ಸ್ ಮತ್ತೆ ಓದಿ ಹೈಲೈಟ್ ಮಾಡುವುದು",
   "Recall from memory in quick, no-pressure quizzes, then check":
-    "ಒತ್ತಡವಿಲ್ಲದ ಕಿರು ಕ್ವಿಜ್‌ಗಳಲ್ಲಿ ನೆನಪಿನಿಂದ ಹೇಳಿ, ನಂತರ ಪರಿಶೀಲಿಸುವುದು",
+    "ಒತ್ತಡವಿಲ್ಲದ ಕಿರು ಕ್ವಿಜ್‌ಗಳಲ್ಲಿ ನೆನಪಿನಿಂದಲೇ ಉತ್ತರಿಸಿ, ನಂತರ ಪರಿಶೀಲಿಸುವುದು",
   "Cram the night before":
     "ಹಿಂದಿನ ರಾತ್ರಿ ಉರು ಹೊಡೆಯುವುದು",
   "Come back to Spanish in short, regular sessions spaced over weeks":
-    "ವಾರಗಳ ಅವಧಿಯಲ್ಲಿ ಅಂತರವಿಟ್ಟು, ಚಿಕ್ಕ ಹಾಗೂ ನಿಯಮಿತ ಅವಧಿಗಳಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್‌ಗೆ ಮರಳುವುದು",
+    "ವಾರಗಳ ಅವಧಿಯಲ್ಲಿ ಅಂತರವಿಟ್ಟು, ಚಿಕ್ಕ ಹಾಗೂ ನಿಯಮಿತ ಸೆಷನ್‌ಗಳಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್‌ಗೆ ಮತ್ತೆ ಮರಳುವುದು",
   "Memorise a speech for the oral":
     "ಮೌಖಿಕ ಪರೀಕ್ಷೆಗಾಗಿ ಭಾಷಣವನ್ನು ಬಾಯಿಪಾಠ ಮಾಡುವುದು",
   "Practise real, unscripted conversation with follow-up questions":
@@ -201,7 +201,7 @@ const dictionary: Dictionary = {
   "Clear patterns, then real use":
     "ಸ್ಪಷ್ಟ ಮಾದರಿಗಳು, ನಂತರ ನೈಜ ಬಳಕೆ",
   "When a teacher explains how a part of the grammar works and students then practise it, they tend to learn it better than when the pattern is left unexplained — and the gains held up on later tests.":
-    "ವ್ಯಾಕರಣದ ಒಂದು ಭಾಗ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಶಿಕ್ಷಕರು ವಿವರಿಸಿ, ನಂತರ ವಿದ್ಯಾರ್ಥಿಗಳು ಅದನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿದಾಗ, ಮಾದರಿಯನ್ನು ವಿವರಿಸದೆ ಬಿಟ್ಟಾಗಿನದಕ್ಕಿಂತ ಅವರು ಅದನ್ನು ಹೆಚ್ಚು ಚೆನ್ನಾಗಿ ಕಲಿಯುವ ಪ್ರವೃತ್ತಿ ಕಂಡುಬರುತ್ತದೆ — ಮತ್ತು ಆ ಪ್ರಗತಿ ನಂತರದ ಪರೀಕ್ಷೆಗಳಲ್ಲೂ ಉಳಿದುಕೊಂಡಿತು.",
+    "ವ್ಯಾಕರಣದ ಒಂದು ಭಾಗ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಶಿಕ್ಷಕರು ವಿವರಿಸಿ, ನಂತರ ವಿದ್ಯಾರ್ಥಿಗಳು ಅದನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿದಾಗ, ಮಾದರಿಯನ್ನು ವಿವರಿಸದೆ ಬಿಟ್ಟಾಗ ಕಲಿಯುವುದಕ್ಕಿಂತ ಹೆಚ್ಚು ಚೆನ್ನಾಗಿ ಅದನ್ನು ಕಲಿಯುವ ಪ್ರವೃತ್ತಿ ಅವರಲ್ಲಿ ಕಂಡುಬರುತ್ತದೆ — ಮತ್ತು ಆ ಪ್ರಗತಿ ನಂತರದ ಪರೀಕ್ಷೆಗಳಲ್ಲೂ ಉಳಿದುಕೊಂಡಿತು.",
   "Speaking and interaction":
     "ಮಾತು ಮತ್ತು ಸಂವಹನ",
   "Students learn to speak by speaking":
@@ -295,7 +295,7 @@ const dictionary: Dictionary = {
   "IGCSE Spanish (0530)":
     "IGCSE ಸ್ಪ್ಯಾನಿಷ್ (0530)",
   "Four papers, worth 25% each. In the speaking test, role-play cards are seen only minutes beforehand and conversation topics are allocated at random.":
-    "ತಲಾ 25% ಮೌಲ್ಯದ ನಾಲ್ಕು ಪೇಪರ್‌ಗಳು. ಮಾತನಾಡುವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ರೋಲ್-ಪ್ಲೇ ಕಾರ್ಡ್‌ಗಳನ್ನು ಕೆಲವೇ ನಿಮಿಷಗಳ ಮುಂಚೆ ಮಾತ್ರ ನೋಡಲು ಸಿಗುತ್ತದೆ ಮತ್ತು ಸಂಭಾಷಣೆಯ ವಿಷಯಗಳನ್ನು ಯಾದೃಚ್ಛಿಕವಾಗಿ ನಿಗದಿಪಡಿಸಲಾಗುತ್ತದೆ.",
+    "ತಲಾ 25% ಮೌಲ್ಯದ ನಾಲ್ಕು ಪೇಪರ್‌ಗಳು. ಮಾತನಾಡುವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ರೋಲ್-ಪ್ಲೇ ಕಾರ್ಡ್‌ಗಳನ್ನು ಕೆಲವೇ ನಿಮಿಷಗಳ ಮುಂಚೆ ಮಾತ್ರ ನೋಡಲು ಸಿಗುತ್ತದೆ ಮತ್ತು ಸಂಭಾಷಣೆಯ ವಿಷಯಗಳನ್ನು ರ್ಯಾಂಡಮ್ ಆಗಿ ನಿಗದಿಪಡಿಸಲಾಗುತ್ತದೆ.",
   "OxfordAQA":
     "OxfordAQA",
   "International GCSE Spanish (9269)":
@@ -321,7 +321,7 @@ const dictionary: Dictionary = {
   "Valued by universities abroad":
     "ವಿದೇಶಿ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳಿಂದ ಮನ್ನಣೆ",
   "Harvard, Princeton and Stanford recommend three to four years of one language at school, and the University of California requires at least two.":
-    "ಹಾರ್ವರ್ಡ್, ಪ್ರಿನ್ಸ್‌ಟನ್ ಮತ್ತು ಸ್ಟ್ಯಾನ್‌ಫರ್ಡ್ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು ಶಾಲೆಯಲ್ಲಿ ಒಂದೇ ಭಾಷೆಯನ್ನು ಮೂರರಿಂದ ನಾಲ್ಕು ವರ್ಷಗಳ ಕಾಲ ಕಲಿಯುವಂತೆ ಶಿಫಾರಸು ಮಾಡುತ್ತವೆ, ಮತ್ತು ಯೂನಿವರ್ಸಿಟಿ ಆಫ್ ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ ಕನಿಷ್ಠ ಎರಡು ವರ್ಷಗಳನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸುತ್ತದೆ.",
+    "ಹಾರ್ವರ್ಡ್, ಪ್ರಿನ್ಸ್‌ಟನ್ ಮತ್ತು ಸ್ಟ್ಯಾನ್‌ಫೋರ್ಡ್ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು ಶಾಲೆಯಲ್ಲಿ ಒಂದೇ ಭಾಷೆಯನ್ನು ಮೂರರಿಂದ ನಾಲ್ಕು ವರ್ಷಗಳ ಕಾಲ ಕಲಿಯುವಂತೆ ಶಿಫಾರಸು ಮಾಡುತ್ತವೆ, ಮತ್ತು ಯೂನಿವರ್ಸಿಟಿ ಆಫ್ ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ ಕನಿಷ್ಠ ಎರಡು ವರ್ಷಗಳನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸುತ್ತದೆ.",
   "Part of India’s vision for education":
     "ಭಾರತದ ಶಿಕ್ಷಣ ದೃಷ್ಟಿಕೋನದ ಭಾಗ",
   "India’s National Education Policy 2020 names Spanish among the foreign languages to be offered at secondary level, so students can learn about the cultures of the world.":
@@ -341,7 +341,7 @@ const dictionary: Dictionary = {
   "What about ‘brain benefits’?":
     "‘ಮೆದುಳಿಗೆ ಆಗುವ ಪ್ರಯೋಜನಗಳ’ ಬಗ್ಗೆ ಏನು?",
   "You may have read that being bilingual makes children smarter or prevents dementia. The strongest current research does not support those claims: large, careful studies find no general boost to attention or problem-solving, and studies that follow people over time find bilingualism does not prevent dementia. We would rather be honest with you. The real rewards are the language itself, the people it connects your child with, and the confidence that comes with it.":
-    "ದ್ವಿಭಾಷಿಯಾಗಿರುವುದು ಮಕ್ಕಳನ್ನು ಹೆಚ್ಚು ಬುದ್ಧಿವಂತರನ್ನಾಗಿಸುತ್ತದೆ ಅಥವಾ ಡಿಮೆನ್ಷಿಯಾವನ್ನು (ಮರೆಗುಳಿತನದ ಕಾಯಿಲೆ) ತಡೆಯುತ್ತದೆ ಎಂದು ನೀವು ಓದಿರಬಹುದು. ಈಗಿನ ಅತ್ಯಂತ ಸದೃಢ ಸಂಶೋಧನೆ ಆ ಹೇಳಿಕೆಗಳನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ: ದೊಡ್ಡ ಪ್ರಮಾಣದ, ಎಚ್ಚರಿಕೆಯ ಅಧ್ಯಯನಗಳು ಗಮನ ಅಥವಾ ಸಮಸ್ಯೆ-ಪರಿಹಾರ ಸಾಮರ್ಥ್ಯದಲ್ಲಿ ಯಾವುದೇ ಸಾಮಾನ್ಯ ಹೆಚ್ಚಳವನ್ನು ಕಂಡುಕೊಂಡಿಲ್ಲ, ಮತ್ತು ಜನರನ್ನು ದೀರ್ಘಕಾಲ ಗಮನಿಸುವ ಅಧ್ಯಯನಗಳು ದ್ವಿಭಾಷಿತ್ವವು ಡಿಮೆನ್ಷಿಯಾವನ್ನು ತಡೆಯುವುದಿಲ್ಲ ಎಂದು ಕಂಡುಕೊಂಡಿವೆ. ನಾವು ನಿಮ್ಮೊಂದಿಗೆ ಪ್ರಾಮಾಣಿಕವಾಗಿರಲು ಬಯಸುತ್ತೇವೆ. ನಿಜವಾದ ಪ್ರಯೋಜನಗಳೆಂದರೆ ಭಾಷೆಯೇ, ಅದು ನಿಮ್ಮ ಮಗುವನ್ನು ಬೆಸೆಯುವ ಜನರು, ಮತ್ತು ಅದರೊಂದಿಗೆ ಬರುವ ಆತ್ಮವಿಶ್ವಾಸ.",
+    "ದ್ವಿಭಾಷಿಯಾಗಿರುವುದು ಮಕ್ಕಳನ್ನು ಹೆಚ್ಚು ಬುದ್ಧಿವಂತರನ್ನಾಗಿಸುತ್ತದೆ ಅಥವಾ ಡಿಮೆನ್ಷಿಯಾವನ್ನು (ಮರೆಗುಳಿತನದ ಕಾಯಿಲೆ) ತಡೆಯುತ್ತದೆ ಎಂದು ನೀವು ಓದಿರಬಹುದು. ಈಗಿನ ಅತ್ಯಂತ ಸದೃಢ ಸಂಶೋಧನೆ ಆ ಹೇಳಿಕೆಗಳನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ: ದೊಡ್ಡ ಪ್ರಮಾಣದ, ಎಚ್ಚರಿಕೆಯ ಅಧ್ಯಯನಗಳು ಗಮನ ಅಥವಾ ಸಮಸ್ಯೆ-ಪರಿಹಾರ ಸಾಮರ್ಥ್ಯದಲ್ಲಿ ಯಾವುದೇ ಸಾಮಾನ್ಯ ಹೆಚ್ಚಳವನ್ನು ಕಂಡುಕೊಂಡಿಲ್ಲ, ಮತ್ತು ಜನರನ್ನು ದೀರ್ಘಕಾಲ ಗಮನಿಸುವ ಅಧ್ಯಯನಗಳು ದ್ವಿಭಾಷಿತ್ವವು ಡಿಮೆನ್ಷಿಯಾವನ್ನು ತಡೆಯುವುದಿಲ್ಲ ಎಂದು ಕಂಡುಕೊಂಡಿವೆ. ನಾವು ನಿಮ್ಮೊಂದಿಗೆ ಪ್ರಾಮಾಣಿಕವಾಗಿರಲು ಬಯಸುತ್ತೇವೆ. ನಿಜವಾದ ಪ್ರಯೋಜನಗಳೆಂದರೆ ಭಾಷೆಯೇ, ಅದರ ಮೂಲಕ ನಿಮ್ಮ ಮಗು ಸಂಪರ್ಕ ಸಾಧಿಸುವ ಜನರು, ಮತ್ತು ಅದರೊಂದಿಗೆ ಬರುವ ಆತ್ಮವಿಶ್ವಾಸ.",
   "Why Spanish? Because it opens up a whole world":
     "ಸ್ಪ್ಯಾನಿಷ್ ಏಕೆ? ಏಕೆಂದರೆ ಅದು ಇಡೀ ಒಂದು ಜಗತ್ತನ್ನೇ ತೆರೆದಿಡುತ್ತದೆ",
   "520 million":
@@ -407,7 +407,7 @@ const dictionary: Dictionary = {
   "Will it improve my child’s grades?":
     "ಇದರಿಂದ ನನ್ನ ಮಗುವಿನ ಅಂಕಗಳು ಸುಧಾರಿಸುತ್ತವೆಯೇ?",
   "No one can honestly guarantee marks. What we can promise is teaching designed around the skills the IB, Cambridge, OxfordAQA and ICSE assessments reward: understanding unseen texts and audio, writing for a purpose, and speaking spontaneously.":
-    "ಅಂಕಗಳಿಗೆ ಯಾರೂ ಪ್ರಾಮಾಣಿಕವಾಗಿ ಖಾತರಿ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಾವು ಭರವಸೆ ನೀಡಬಲ್ಲದ್ದು, IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಮೌಲ್ಯಮಾಪನಗಳು ಮನ್ನಣೆ ನೀಡುವ ಕೌಶಲಗಳ ಸುತ್ತ ರೂಪಿಸಿದ ಬೋಧನೆಯನ್ನು: ಅಪರಿಚಿತ ಪಠ್ಯಗಳು ಮತ್ತು ಆಡಿಯೋವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು, ಒಂದು ಉದ್ದೇಶಕ್ಕೆ ತಕ್ಕಂತೆ ಬರೆಯುವುದು, ಮತ್ತು ಮೊದಲೇ ಸಿದ್ಧಪಡಿಸದೆ ಸಹಜವಾಗಿ ಮಾತನಾಡುವುದು.",
+    "ಅಂಕಗಳಿಗೆ ಯಾರೂ ಪ್ರಾಮಾಣಿಕವಾಗಿ ಖಾತರಿ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಾವು ಭರವಸೆ ನೀಡಬಲ್ಲದ್ದು, IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಮೌಲ್ಯಮಾಪನಗಳು ಮನ್ನಣೆ ನೀಡುವ ಕೌಶಲಗಳ ಸುತ್ತ ರೂಪಿಸಿದ ಬೋಧನೆ: ಅಪರಿಚಿತ ಪಠ್ಯಗಳು ಮತ್ತು ಆಡಿಯೋವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು, ಒಂದು ಉದ್ದೇಶಕ್ಕೆ ತಕ್ಕಂತೆ ಬರೆಯುವುದು, ಮತ್ತು ಮೊದಲೇ ಸಿದ್ಧಪಡಿಸದೆ ಸಹಜವಾಗಿ ಮಾತನಾಡುವುದು.",
   "My child gets nervous about speaking. Will that be a problem?":
     "ನನ್ನ ಮಗುವಿಗೆ ಮಾತನಾಡುವಾಗ ಆತಂಕವಾಗುತ್ತದೆ. ಅದು ಸಮಸ್ಯೆಯಾಗುತ್ತದೆಯೇ?",
   "Not at all. Speaking nerves are common and well documented in language learners (Horwitz et al., 1986). Students practise in pairs and small groups first, mistakes are treated as part of learning, and speaking builds up step by step.":
@@ -419,7 +419,7 @@ const dictionary: Dictionary = {
   "Is my child too young — or too old — to start?":
     "ನನ್ನ ಮಗುವಿಗೆ ಕಲಿಕೆ ಆರಂಭಿಸಲು ವಯಸ್ಸು ತೀರಾ ಕಡಿಮೆಯೇ — ಅಥವಾ ತೀರಾ ಹೆಚ್ಚೇ?",
   "Neither. Research suggests the ability to learn grammar stays strong through the school years, and in classrooms older starters often make faster progress at first (Hartshorne et al., 2018; Muñoz, 2006). What matters most is regular, well-taught practice.":
-    "ಎರಡೂ ಅಲ್ಲ. ವ್ಯಾಕರಣ ಕಲಿಯುವ ಸಾಮರ್ಥ್ಯ ಶಾಲಾ ವರ್ಷಗಳುದ್ದಕ್ಕೂ ಬಲವಾಗಿಯೇ ಉಳಿಯುತ್ತದೆ ಎಂದು ಸಂಶೋಧನೆ ಸೂಚಿಸುತ್ತದೆ, ಮತ್ತು ತರಗತಿಗಳಲ್ಲಿ ಹೆಚ್ಚು ವಯಸ್ಸಿನಲ್ಲಿ ಕಲಿಕೆ ಆರಂಭಿಸುವವರು ಆರಂಭದಲ್ಲಿ ಅನೇಕ ಸಲ ಹೆಚ್ಚು ವೇಗವಾಗಿ ಪ್ರಗತಿ ಸಾಧಿಸುತ್ತಾರೆ (Hartshorne et al., 2018; Muñoz, 2006). ಎಲ್ಲಕ್ಕಿಂತ ಮುಖ್ಯವಾದುದು ನಿಯಮಿತವಾದ, ಚೆನ್ನಾಗಿ ಕಲಿಸಲಾದ ಅಭ್ಯಾಸ.",
+    "ಎರಡೂ ಅಲ್ಲ. ವ್ಯಾಕರಣ ಕಲಿಯುವ ಸಾಮರ್ಥ್ಯ ಶಾಲಾ ವರ್ಷಗಳುದ್ದಕ್ಕೂ ಬಲವಾಗಿಯೇ ಉಳಿಯುತ್ತದೆ ಎಂದು ಸಂಶೋಧನೆ ಸೂಚಿಸುತ್ತದೆ, ಮತ್ತು ತರಗತಿಗಳಲ್ಲಿ ಹೆಚ್ಚು ವಯಸ್ಸಿನಲ್ಲಿ ಕಲಿಕೆ ಆರಂಭಿಸುವವರು ಮೊದಮೊದಲು ಅನೇಕ ಸಲ ಹೆಚ್ಚು ವೇಗವಾಗಿ ಪ್ರಗತಿ ಸಾಧಿಸುತ್ತಾರೆ (Hartshorne et al., 2018; Muñoz, 2006). ಎಲ್ಲಕ್ಕಿಂತ ಮುಖ್ಯವಾದುದು ನಿಯಮಿತವಾದ, ಚೆನ್ನಾಗಿ ಕಲಿಸಲಾದ ಅಭ್ಯಾಸ.",
   "What if my child forgets it all after the exam?":
     "ಪರೀಕ್ಷೆ ಮುಗಿದ ನಂತರ ನನ್ನ ಮಗು ಎಲ್ಲವನ್ನೂ ಮರೆತುಬಿಟ್ಟರೆ?",
   "That is exactly what we design against. A study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on (Bahrick, 1984). How well it is learned in the first place is what counts, and it is what our lessons are built for.":
@@ -519,7 +519,7 @@ const dictionary: Dictionary = {
   "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
     "ಕ್ಯಾಂಪ್‌ನ ಒಂದು ದಿನ ಹೇಗೆ ರೂಪುಗೊಂಡಿರುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ. ನಿಖರ ಸಮಯವನ್ನು ({summerCamp.dailyTimings}) ಕ್ಯಾಂಪ್ ದಿನಾಂಕಗಳ ಜೊತೆಗೆ ಖಚಿತಪಡಿಸಲಾಗುತ್ತದೆ.",
   "_¡Hola!_ Welcome circle":
-    "_¡Hola!_ ಸ್ವಾಗತ ವೃತ್ತ",
+    "_¡Hola!_ ಸ್ವಾಗತ ಸಮಯ",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
     "ಶುಭಾಶಯಗಳು, ಆ ದಿನದ ಯೋಜನೆ ಮತ್ತು ಹಿಂದಿನ ದಿನದ ಸ್ಪ್ಯಾನಿಷ್ ಅನ್ನು ಮತ್ತೆ ನೆನಪಿಗೆ ತರುವ ಒಂದು ಚಿಕ್ಕ ಆಟ.",
   "Pattern of the day":
@@ -631,7 +631,7 @@ const dictionary: Dictionary = {
   "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.":
     "ಕ್ಯಾಂಪ್‌ನ ಒಂದು ದಿನ ಹೇಗೆ ರೂಪುಗೊಂಡಿರುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ. ನಿಖರ ಸಮಯವನ್ನು ({winterCamp.dailyTimings}) ಕ್ಯಾಂಪ್ ದಿನಾಂಕಗಳ ಜೊತೆಗೆ ಖಚಿತಪಡಿಸಲಾಗುತ್ತದೆ.",
   "_¡Buenos días!_ Welcome circle":
-    "_¡Buenos días!_ ಸ್ವಾಗತ ವೃತ್ತ",
+    "_¡Buenos días!_ ಸ್ವಾಗತ ಸಮಯ",
   "Greetings, the plan for the day and a quick recall game from yesterday.":
     "ಶುಭಾಶಯಗಳು, ಆ ದಿನದ ಯೋಜನೆ ಮತ್ತು ಹಿಂದಿನ ದಿನ ಕಲಿತದ್ದನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳುವ ಒಂದು ಚಿಕ್ಕ ಆಟ.",
   "Traditions and stories":
@@ -715,7 +715,7 @@ const dictionary: Dictionary = {
   "Unseen listening and reading, writing for different text types and audiences, and practice for the individual oral.":
     "ಅಪರಿಚಿತ ಆಡಿಯೋ ಆಲಿಸುವುದು ಮತ್ತು ಅಪರಿಚಿತ ಪಠ್ಯಗಳನ್ನು ಓದುವುದು, ವಿವಿಧ ಬಗೆಯ ಪಠ್ಯಗಳು ಮತ್ತು ಓದುಗರಿಗೆ ತಕ್ಕಂತೆ ಬರೆಯುವುದು, ಹಾಗೂ ವೈಯಕ್ತಿಕ ಮೌಖಿಕ ಪರೀಕ್ಷೆಗೆ ಅಭ್ಯಾಸ.",
   "DP Spanish ab initio":
-    "DP ಸ್ಪ್ಯಾನಿಷ್ ab initio",
+    "DP Spanish ab initio",
   "Strong foundations from the very first lesson for students new to Spanish.":
     "ಸ್ಪ್ಯಾನಿಷ್‌ಗೆ ಹೊಸಬರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೊದಲ ಪಾಠದಿಂದಲೇ ಗಟ್ಟಿಯಾದ ಅಡಿಪಾಯ.",
   "All four papers: listening, reading, speaking (role plays and conversation) and writing.":
@@ -833,7 +833,7 @@ const dictionary: Dictionary = {
   "How I teach":
     "ನಾನು ಹೇಗೆ ಕಲಿಸುತ್ತೇನೆ",
   "My lessons are designed around well-established principles from educational psychology and second-language research. In practice, that means:":
-    "ನನ್ನ ಪಾಠಗಳನ್ನು ಶೈಕ್ಷಣಿಕ ಮನೋವಿಜ್ಞಾನ ಮತ್ತು ಎರಡನೇ ಭಾಷೆಯ ಕಲಿಕೆ ಕುರಿತ ಸಂಶೋಧನೆಯ ಸುಸ್ಥಾಪಿತ ತತ್ವಗಳ ಆಧಾರದ ಮೇಲೆ ರೂಪಿಸಲಾಗಿದೆ. ಆಚರಣೆಯಲ್ಲಿ ಇದರ ಅರ್ಥ:",
+    "ನನ್ನ ಪಾಠಗಳನ್ನು ಶೈಕ್ಷಣಿಕ ಮನೋವಿಜ್ಞಾನ ಮತ್ತು ಎರಡನೇ ಭಾಷೆಯ ಕಲಿಕೆ ಕುರಿತ ಸಂಶೋಧನೆಯ ಸುಸ್ಥಾಪಿತ ತತ್ವಗಳ ಆಧಾರದ ಮೇಲೆ ರೂಪಿಸಲಾಗಿದೆ. ಪ್ರಾಯೋಗಿಕವಾಗಿ ಇದರ ಅರ್ಥ:",
   "Understanding before memorising":
     "ಬಾಯಿಪಾಠಕ್ಕಿಂತ ಮೊದಲು ತಿಳುವಳಿಕೆ",
   "Grammar is taught as a system of patterns that make sense, so students can build sentences they have never seen.":
