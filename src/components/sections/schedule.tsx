@@ -9,7 +9,7 @@ export function Schedule({ slots }: { slots: readonly ScheduleSlot[] }) {
         <li key={`${slot.title}-${index}`} className="relative">
           <span
             aria-hidden="true"
-            className="absolute -start-[2.05rem] top-1.5 size-4 rounded-full border-2 border-gold-400 bg-navy-900 sm:-start-[2.55rem]"
+            className="absolute -start-[2.05rem] top-1.5 dot-gradient size-4 rounded-full sm:-start-[2.55rem]"
           />
           <p className="text-sm font-semibold tracking-[0.12em] text-gold-400 uppercase">
             <RichText text={slot.time} />

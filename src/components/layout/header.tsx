@@ -16,7 +16,7 @@ export async function Header({ locale }: { locale: Locale }) {
   const enquire = { ...navigation.enquire, href: localizeHref(locale, navigation.enquire.href) };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/95 backdrop-blur-md">
+    <header className="hairline hairline-bottom sticky top-0 z-40 border-b border-line/60 bg-paper/80 backdrop-blur-xl backdrop-saturate-150">
       <Container className="flex h-16 items-center justify-between gap-2 sm:h-20 sm:gap-3">
         <Link href={localizeHref(locale, "/")} className="flex min-w-0 items-center gap-2.5 sm:gap-3">
           <Logo size={44} />

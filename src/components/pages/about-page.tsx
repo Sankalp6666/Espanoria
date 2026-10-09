@@ -102,7 +102,7 @@ export async function AboutPage({ locale }: { locale: Locale }) {
                   <li key={item.text} className="relative">
                     <span
                       aria-hidden="true"
-                      className="absolute top-1.5 -start-[calc(1.875rem+1px)] size-3 rounded-full bg-accent"
+                      className="dot-gradient absolute top-1.5 -start-[calc(1.875rem+1px)] size-3 rounded-full"
                     />
                     <p className="text-sm font-semibold tracking-[0.12em] text-accent uppercase">{item.period}</p>
                     <p className="mt-1 text-ink">

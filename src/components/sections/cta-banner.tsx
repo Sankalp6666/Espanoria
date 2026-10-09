@@ -2,6 +2,7 @@ import type { Route } from "next";
 import { contact } from "@/content/site";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
+import { Glow } from "@/components/ui/glow";
 import { IconArrowRight, IconWhatsApp } from "@/components/ui/icons";
 import { Ornament } from "@/components/ui/ornament";
 import { RichText } from "@/components/ui/rich-text";
@@ -19,8 +20,9 @@ type CtaBannerProps = {
 /** A navy call-to-action band with an enquiry button and a WhatsApp option. */
 export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBannerProps) {
   return (
-    <section aria-labelledby={id} className="theme-dark bg-navy-900 bg-azulejo">
-      <Container className="py-16 text-center sm:py-20">
+    <section aria-labelledby={id} className="theme-dark bg-night relative overflow-hidden">
+      <Glow variant="night" />
+      <Container className="relative py-16 text-center sm:py-20">
         <p className="eyebrow">
           <RichText text={eyebrow} />
         </p>

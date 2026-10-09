@@ -10,7 +10,7 @@ export function StatGrid({ stats, sourceLabels }: { stats: readonly Stat[]; sour
       {stats.map((stat) => (
         <div key={stat.label} className="reveal flex flex-col rounded-2xl border border-white/10 bg-white/5 p-6">
           <dt className="order-2 mt-2 text-navy-200">{stat.label}</dt>
-          <dd className="order-1 font-serif text-4xl font-semibold text-gold-400 sm:text-[2.6rem]">{stat.value}</dd>
+          <dd className="order-1 font-serif text-4xl font-semibold text-gradient-warm sm:text-[2.6rem]">{stat.value}</dd>
           <dd className="order-3 mt-auto pt-3">
             <SourceLinks ids={stat.sources} labels={sourceLabels} className="text-xs" />
           </dd>

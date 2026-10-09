@@ -28,10 +28,12 @@ export function ProgramCards({ locale, programmes, exclude }: ProgramCardsProps)
         return (
           <li
             key={programme.id}
-            className="reveal group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-line bg-card shadow-card transition-shadow duration-300 hover:shadow-lift has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-focus"
+            className="reveal card-premium group flex flex-col rounded-[1.75rem] border border-line bg-card shadow-card has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-focus"
           >
-            <div className="flex items-center justify-between bg-navy-900 bg-azulejo px-6 py-5 text-gold-400">
-              <span className="font-serif text-lg text-cream-50 italic" lang="es">
+            <div
+              className={`bg-programme-${programme.id} flex items-center justify-between rounded-t-[calc(1.75rem-1px)] px-6 py-5 text-white`}
+            >
+              <span className="font-serif text-lg text-white italic" lang="es">
                 {programme.spanishName}
               </span>
               <Icon className="size-7" />

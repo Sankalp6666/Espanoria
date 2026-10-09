@@ -35,7 +35,7 @@ export async function Footer({ locale }: { locale: Locale }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="theme-dark bg-navy-950 bg-azulejo pb-28 text-[0.97rem]">
+    <footer className="theme-dark bg-night-deep hairline hairline-top pb-28 text-[0.97rem]">
       <Container className="grid gap-12 pt-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.3fr_1.2fr] lg:gap-10">
         <div>
           <Link href={localizeHref(locale, "/")} className="inline-flex items-center gap-3">
