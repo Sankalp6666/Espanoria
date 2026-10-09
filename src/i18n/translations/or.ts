@@ -390,8 +390,8 @@ const dictionary: Dictionary = {
     "ଆନନ୍ଦଭରା ଆଗୁଆ ଆରମ୍ଭ ପାଇଁ ଛୁଟି କ୍ୟାମ୍ପ, ଏବଂ ବର୍ଷସାରା ନିୟମିତ ଅଗ୍ରଗତି ପାଇଁ ଲାଇଭ ଅନଲାଇନ କ୍ଲାସ।",
   "Meet your teacher":
     "ଆପଣଙ୍କ ଶିକ୍ଷୟିତ୍ରୀଙ୍କୁ ଭେଟନ୍ତୁ",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She teaches full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "ଆସ୍ଥାଙ୍କର {teacher.yearsOfExperience} ବର୍ଷର ଶିକ୍ଷାଦାନ ଅଭିଜ୍ଞତା ଅଛି, ଏବଂ ସେ IB, Cambridge, OxfordAQA ଓ ICSE ପାଠ୍ୟକ୍ରମର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ସ୍ପାନିଶ ପଢ଼ାନ୍ତି। ସେ ଗୋଟିଏ IB ସ୍କୁଲରେ ପୂର୍ଣ୍ଣକାଳୀନ ଭାବେ ପଢ଼ାନ୍ତି, ନୂଆଦିଲ୍ଲୀର Instituto Cervantesରୁ C1 ସ୍ତରର ସ୍ପାନିଶ ହାସଲ କରିଛନ୍ତି, ଏବଂ ତାଙ୍କର B.Ed. ଓ M.Ed. ଡିଗ୍ରୀ ଅଛି। ଏହା ସହିତ ସେ ସ୍ପେନର ଗୋଟିଏ ମାଧ୍ୟମିକ ସ୍କୁଲରେ ଭାଷା ଓ ସଂସ୍କୃତି ସହାୟକ ଭାବେ ଆଠ ମାସ କଟାଇଥିଲେ। ଛାତ୍ରଛାତ୍ରୀମାନେ ଯେଉଁ ସ୍ପାନିଶ ଶିଖନ୍ତି, ତାହା ଯେପରି ସେମାନେ ବୁଝନ୍ତି, ବ୍ୟବହାର କରନ୍ତି ଓ ମନେ ରଖନ୍ତି — ସେହି ଉଦ୍ଦେଶ୍ୟରେ ସେ Espanoria Learning ପ୍ରତିଷ୍ଠା କରିଥିଲେ।",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "ଆସ୍ଥାଙ୍କର {teacher.yearsOfExperience} ବର୍ଷର ଶିକ୍ଷାଦାନ ଅଭିଜ୍ଞତା ଅଛି, ଏବଂ ସେ IB, Cambridge, OxfordAQA ଓ ICSE ପାଠ୍ୟକ୍ରମର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ସ୍ପାନିଶ ପଢ଼ାନ୍ତି। ସେ ଗୋଟିଏ IB ସ୍କୁଲରେ ପୂର୍ଣ୍ଣକାଳୀନ ଭାବେ ସ୍ପାନିଶ ପଢ଼ାଇଛନ୍ତି, ନୂଆଦିଲ୍ଲୀର Instituto Cervantesରୁ C1 ସ୍ତରର ସ୍ପାନିଶ ହାସଲ କରିଛନ୍ତି, ଏବଂ ତାଙ୍କର B.Ed. ଓ M.Ed. ଡିଗ୍ରୀ ଅଛି। ଏହା ସହିତ ସେ ସ୍ପେନର ଗୋଟିଏ ମାଧ୍ୟମିକ ସ୍କୁଲରେ ଭାଷା ଓ ସଂସ୍କୃତି ସହାୟକ ଭାବେ ଆଠ ମାସ କଟାଇଥିଲେ। ଛାତ୍ରଛାତ୍ରୀମାନେ ଯେଉଁ ସ୍ପାନିଶ ଶିଖନ୍ତି, ତାହା ଯେପରି ସେମାନେ ବୁଝନ୍ତି, ବ୍ୟବହାର କରନ୍ତି ଓ ମନେ ରଖନ୍ତି — ସେହି ଉଦ୍ଦେଶ୍ୟରେ ସେ Espanoria Learning ପ୍ରତିଷ୍ଠା କରିଥିଲେ।",
   "Read Astha’s story":
     "ଆସ୍ଥାଙ୍କ କାହାଣୀ ପଢ଼ନ୍ତୁ",
   "Questions parents ask":
@@ -804,8 +804,8 @@ const dictionary: Dictionary = {
     "ମୁଁ ସ୍ପାନିଶ ଏପରି ପଢ଼ାଏ ଯେପରି ତାହା ବୁଝାଯାଏ, ବ୍ୟବହାର କରାଯାଏ ଓ ମନେ ରହେ, କେବଳ ଗୋଟିଏ ପରୀକ୍ଷା ପାଇଁ ମୁଖସ୍ଥ କରାଯାଏ ନାହିଁ।",
   "My story":
     "ମୋ କାହାଣୀ",
-  "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. Today I teach Spanish full-time at an IB school, across MYP 1 to 5 and the Diploma Programme, and I supervise MYP Personal Projects and interdisciplinary units.":
-    "ମୁଁ {teacher.yearsOfExperience} ବର୍ଷର ଶିକ୍ଷାଦାନ ଅଭିଜ୍ଞତା ଥିବା ଜଣେ ସ୍ପାନିଶ ଶିକ୍ଷୟିତ୍ରୀ, ଏବଂ IB, Cambridge, OxfordAQA ଓ ICSE ପାଠ୍ୟକ୍ରମର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ପଢ଼ାଏ। ବର୍ତ୍ତମାନ ମୁଁ ଗୋଟିଏ IB ସ୍କୁଲରେ ପୂର୍ଣ୍ଣକାଳୀନ ଭାବେ ସ୍ପାନିଶ ପଢ଼ାଏ — MYP 1ରୁ 5 ଏବଂ Diploma Programmeରେ — ଏବଂ MYP Personal Projects ଓ ଆନ୍ତଃବିଷୟକ ୟୁନିଟଗୁଡ଼ିକର ତତ୍ତ୍ୱାବଧାନ କରେ।",
+  "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. At an IB school, I have taught Spanish full-time across MYP 1 to 5 and the Diploma Programme, and supervised MYP Personal Projects and interdisciplinary units.":
+    "ମୁଁ {teacher.yearsOfExperience} ବର୍ଷର ଶିକ୍ଷାଦାନ ଅଭିଜ୍ଞତା ଥିବା ଜଣେ ସ୍ପାନିଶ ଶିକ୍ଷୟିତ୍ରୀ, ଏବଂ IB, Cambridge, OxfordAQA ଓ ICSE ପାଠ୍ୟକ୍ରମର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ପଢ଼ାଏ। ମୁଁ ଗୋଟିଏ IB ସ୍କୁଲରେ ପୂର୍ଣ୍ଣକାଳୀନ ଭାବେ ସ୍ପାନିଶ ପଢ଼ାଇଛି — MYP 1ରୁ 5 ଏବଂ Diploma Programmeରେ — ଏବଂ MYP Personal Projects ଓ ଆନ୍ତଃବିଷୟକ ୟୁନିଟଗୁଡ଼ିକର ତତ୍ତ୍ୱାବଧାନ କରିଛି।",
   "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
     "2017ରୁ ମେକାଟ୍ରୋନିକ୍ସରେ B.Tech ସହିତ ମୁଁ Manav Rachna Centre of Foreign Languagesରେ ସ୍ପାନିଶ ପଢ଼ିଥିଲି, ଏବଂ ପ୍ରୋଗ୍ରାମର ସର୍ବାଧିକ ନମ୍ବର ପାଇ ସେଠାକାର Diploma in Spanish ସମାପ୍ତ କରିଥିଲି। ତା'ପରେ ମୁଁ ନୂଆଦିଲ୍ଲୀର Instituto Cervantesରେ C1 ସ୍ତର ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିଲି, ଯେଉଁଠି ମୁଁ ସ୍ପାନିଶ ଶିକ୍ଷୟିତ୍ରୀ ଭାବେ ପ୍ରଶିକ୍ଷଣ ମଧ୍ୟ ନେଇଥିଲି, ଏବଂ ସେବେଠାରୁ B.Ed. ଓ M.Ed. ମଧ୍ୟ ସମ୍ପୂର୍ଣ୍ଣ କରିଛି। ମୋ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପରି ମୁଁ ମଧ୍ୟ ସ୍ପାନିଶକୁ ଏକ ବିଦେଶୀ ଭାଷା ଭାବେ ଧୀରେ ଧୀରେ ଶିଖିଛି — ତେଣୁ ସେମାନେ ଯେଉଁ ବାଟରେ ଚାଲିଛନ୍ତି, ସେହି ବାଟ ମୁଁ ଜାଣେ।",
   "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
@@ -858,7 +858,7 @@ const dictionary: Dictionary = {
     "ଶିକ୍ଷାଦାନ ଓ ଶିକ୍ଷଣରେ ମେଟାକଗ୍ନିଟିଭ ପଦ୍ଧତି ଉପରେ କର୍ମଶାଳା (2026)",
   "Teaching experience":
     "ଶିକ୍ଷାଦାନ ଅଭିଜ୍ଞତା",
-  "Since 2024":
+  "From 2024":
     "2024ରୁ",
   "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation":
     "ଗୋଟିଏ IB ସ୍କୁଲରେ ସ୍ପାନିଶ ଶିକ୍ଷୟିତ୍ରୀ: MYP 1–5 ଓ Diploma Programme; MYP Personal Projects ଓ ଆନ୍ତଃବିଷୟକ ୟୁନିଟର ତତ୍ତ୍ୱାବଧାୟିକା; IB ପରୀକ୍ଷା ନିରୀକ୍ଷଣ",
@@ -874,8 +874,8 @@ const dictionary: Dictionary = {
     "ସ୍ୱୀକୃତି ଓ କାର୍ଯ୍ୟକ୍ରମ",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
     "Achievers Trophy, Manav Rachna Centre of Foreign Languages — Diploma in Spanishରେ ସର୍ବାଧିକ ନମ୍ବର ପାଇଁ (ପ୍ରାୟ ପୂର୍ଣ୍ଣ ନମ୍ବର)",
-  "Two staff awards at my current school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
-    "ମୋ ବର୍ତ୍ତମାନର ସ୍କୁଲରେ ଦୁଇଟି ଷ୍ଟାଫ ପୁରସ୍କାର: ଉତ୍କୃଷ୍ଟ ଅବଦାନ ପାଇଁ ବର୍ଷଶେଷର ଗୋଟିଏ ପୁରସ୍କାର, ଏବଂ ସ୍କୁଲର ଶିକ୍ଷଣ ଉତ୍ସବରେ ମିଡିଲ ସ୍କୁଲର ଗୋଟିଏ ସେସନ ପରିଚାଳନା ପାଇଁ ଗୋଟିଏ ପୁରସ୍କାର",
+  "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
+    "IB ସ୍କୁଲରେ ଦୁଇଟି ଷ୍ଟାଫ ପୁରସ୍କାର: ଉତ୍କୃଷ୍ଟ ଅବଦାନ ପାଇଁ ବର୍ଷଶେଷର ଗୋଟିଏ ପୁରସ୍କାର, ଏବଂ ସ୍କୁଲର ଶିକ୍ଷଣ ଉତ୍ସବରେ ମିଡିଲ ସ୍କୁଲର ଗୋଟିଏ ସେସନ ପରିଚାଳନା ପାଇଁ ଗୋଟିଏ ପୁରସ୍କାର",
   "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi":
     "ମୁମ୍ବାଇ ଓ ଦିଲ୍ଲୀରେ Spanish Olympiad Indiaର ଧାରାବାହିକ କିଛି କାର୍ଯ୍ୟକ୍ରମର ସଞ୍ଚାଳନା ପାଇଁ ପ୍ରଶଂସାସୂଚକ ଶିଲ୍ଡ",
   "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)":

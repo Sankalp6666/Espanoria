@@ -37,7 +37,7 @@ const aboutHero = {
 const story = {
   title: "My story",
   paragraphs: [
-    "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. Today I teach Spanish full-time at an IB school, across MYP 1 to 5 and the Diploma Programme, and I supervise MYP Personal Projects and interdisciplinary units.",
+    "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. At an IB school, I have taught Spanish full-time across MYP 1 to 5 and the Diploma Programme, and supervised MYP Personal Projects and interdisciplinary units.",
     "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.",
     "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.",
     "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.",
@@ -89,7 +89,7 @@ const background = {
     title: "Teaching experience",
     items: [
       {
-        period: "Since 2024",
+        period: "From 2024",
         text: "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation",
       },
       {
@@ -114,7 +114,7 @@ const background = {
     title: "Recognition and events",
     items: [
       "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)",
-      "Two staff awards at my current school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival",
+      "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival",
       "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi",
       "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)",
       "Translator at the World Book Fair in New Delhi with the National Book Trust, working with Spanish and Indian authors on the translation and transliteration of literature from several countries",

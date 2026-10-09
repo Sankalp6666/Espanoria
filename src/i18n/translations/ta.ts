@@ -390,8 +390,8 @@ const dictionary: Dictionary = {
     "மகிழ்ச்சியாக ஒரு படி முன்னேற விடுமுறைக் கேம்ப்கள்; ஆண்டு முழுவதும் சீரான முன்னேற்றத்துக்கு லைவ் ஆன்லைன் வகுப்புகள்.",
   "Meet your teacher":
     "உங்கள் ஆசிரியரைச் சந்தியுங்கள்",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She teaches full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "ஆஸ்தாவுக்கு {teacher.yearsOfExperience} ஆண்டு கற்பித்தல் அனுபவம் உள்ளது; IB, Cambridge, OxfordAQA, ICSE பாடத்திட்டங்களைப் பின்பற்றும் மாணவர்களுக்கு அவர் ஸ்பானிஷ் கற்பிக்கிறார். அவர் ஒரு IB பள்ளியில் முழுநேரமாகக் கற்பிக்கிறார்; புது டெல்லியில் உள்ள Instituto Cervantes-இல் ஸ்பானிஷில் C1 நிலையை எட்டியுள்ளார்; B.Ed., M.Ed. பட்டங்களும் பெற்றுள்ளார். மேலும், ஸ்பெயினில் உள்ள ஒரு மேல்நிலைப் பள்ளியில் மொழி மற்றும் கலாச்சார உதவியாளராக எட்டு மாதங்கள் பணியாற்றியுள்ளார். மாணவர்கள் தாங்கள் புரிந்துகொள்ளும், பயன்படுத்தும், நினைவில் வைத்திருக்கும் ஸ்பானிஷைக் கற்க வேண்டும் என்பதற்காக அவர் Espanoria Learning-ஐ நிறுவினார்.",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "ஆஸ்தாவுக்கு {teacher.yearsOfExperience} ஆண்டு கற்பித்தல் அனுபவம் உள்ளது; IB, Cambridge, OxfordAQA, ICSE பாடத்திட்டங்களைப் பின்பற்றும் மாணவர்களுக்கு அவர் ஸ்பானிஷ் கற்பிக்கிறார். அவர் ஒரு IB பள்ளியில் முழுநேரமாக ஸ்பானிஷ் கற்பித்துள்ளார்; புது டெல்லியில் உள்ள Instituto Cervantes-இல் ஸ்பானிஷில் C1 நிலையை எட்டியுள்ளார்; B.Ed., M.Ed. பட்டங்களும் பெற்றுள்ளார். மேலும், ஸ்பெயினில் உள்ள ஒரு மேல்நிலைப் பள்ளியில் மொழி மற்றும் கலாச்சார உதவியாளராக எட்டு மாதங்கள் பணியாற்றியுள்ளார். மாணவர்கள் தாங்கள் புரிந்துகொள்ளும், பயன்படுத்தும், நினைவில் வைத்திருக்கும் ஸ்பானிஷைக் கற்க வேண்டும் என்பதற்காக அவர் Espanoria Learning-ஐ நிறுவினார்.",
   "Read Astha’s story":
     "ஆஸ்தாவின் கதையைப் படியுங்கள்",
   "Questions parents ask":
@@ -804,8 +804,8 @@ const dictionary: Dictionary = {
     "ஸ்பானிஷ் வெறுமனே ஒரு தேர்வுக்காக மனப்பாடம் செய்யப்படாமல், புரிந்துகொள்ளப்பட்டு, பயன்படுத்தப்பட்டு, நினைவில் நிற்கும்படி நான் கற்பிக்கிறேன்.",
   "My story":
     "என் கதை",
-  "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. Today I teach Spanish full-time at an IB school, across MYP 1 to 5 and the Diploma Programme, and I supervise MYP Personal Projects and interdisciplinary units.":
-    "நான் {teacher.yearsOfExperience} ஆண்டு கற்பித்தல் அனுபவம் கொண்ட ஸ்பானிஷ் ஆசிரியர்; IB, Cambridge, OxfordAQA, ICSE பாடத்திட்டங்களைப் பின்பற்றும் மாணவர்களுக்குக் கற்பிக்கிறேன். தற்போது ஒரு IB பள்ளியில் MYP 1 முதல் 5 வரையிலும் Diploma Programme-இலும் முழுநேரமாக ஸ்பானிஷ் கற்பிக்கிறேன்; MYP Personal Projects-ஐயும், பாடங்களை ஒன்றிணைக்கும் யூனிட்களையும் மேற்பார்வை செய்கிறேன்.",
+  "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. At an IB school, I have taught Spanish full-time across MYP 1 to 5 and the Diploma Programme, and supervised MYP Personal Projects and interdisciplinary units.":
+    "நான் {teacher.yearsOfExperience} ஆண்டு கற்பித்தல் அனுபவம் கொண்ட ஸ்பானிஷ் ஆசிரியர்; IB, Cambridge, OxfordAQA, ICSE பாடத்திட்டங்களைப் பின்பற்றும் மாணவர்களுக்குக் கற்பிக்கிறேன். ஒரு IB பள்ளியில் MYP 1 முதல் 5 வரையிலும் Diploma Programme-இலும் முழுநேரமாக ஸ்பானிஷ் கற்பித்துள்ளேன்; MYP Personal Projects-ஐயும், பாடங்களை ஒன்றிணைக்கும் யூனிட்களையும் மேற்பார்வை செய்துள்ளேன்.",
   "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
     "2017 முதல், மெக்கட்ரானிக்ஸில் B.Tech படித்துக்கொண்டே, Manav Rachna Centre of Foreign Languages-இல் ஸ்பானிஷ் கற்றேன்; அங்கு Diploma in Spanish-ஐ, அதில் அனைவரையும்விட அதிக மதிப்பெண்ணுடன் நிறைவு செய்தேன். பின்னர் புது டெல்லியில் உள்ள Instituto Cervantes-இல் C1 நிலையை எட்டினேன்; அங்கேயே ஸ்பானிஷ் ஆசிரியராகப் பயிற்சியும் பெற்றேன். அதன் பிறகு B.Ed., M.Ed. பட்டங்களையும் பெற்றுள்ளேன். என் மாணவர்களைப் போலவே நானும் ஸ்பானிஷை ஒரு வெளிநாட்டு மொழியாக, படிப்படியாகக் கற்றேன்; அதனால் அவர்கள் பயணிக்கும் பாதை எனக்குத் தெரியும்.",
   "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
@@ -858,7 +858,7 @@ const dictionary: Dictionary = {
     "கற்பித்தல் மற்றும் கற்றலில் மெட்டாகாக்னிட்டிவ் அணுகுமுறைகள் பற்றிய பயிலரங்கு (2026)",
   "Teaching experience":
     "கற்பித்தல் அனுபவம்",
-  "Since 2024":
+  "From 2024":
     "2024 முதல்",
   "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation":
     "ஒரு IB பள்ளியில் ஸ்பானிஷ் ஆசிரியர்: MYP 1–5 மற்றும் Diploma Programme; MYP Personal Projects மற்றும் பாடங்களை ஒன்றிணைக்கும் யூனிட்களுக்கான மேற்பார்வையாளர்; IB தேர்வுக் கண்காணிப்பு",
@@ -874,8 +874,8 @@ const dictionary: Dictionary = {
     "அங்கீகாரங்களும் நிகழ்வுகளும்",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
     "Achievers Trophy, Manav Rachna Centre of Foreign Languages — Diploma in Spanish-இல் அனைவரையும்விட அதிக மதிப்பெண் பெற்றதற்காக (கிட்டத்தட்ட முழு மதிப்பெண்)",
-  "Two staff awards at my current school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
-    "நான் தற்போது பணியாற்றும் பள்ளியில் இரண்டு பணியாளர் விருதுகள்: சிறப்பான பங்களிப்புகளுக்கான ஆண்டு இறுதி விருது; பள்ளியின் கற்றல் திருவிழாவில் நடுநிலைப் பள்ளிப் பிரிவுக்கான ஓர் அமர்வை வழிநடத்தியதற்கான விருது",
+  "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
+    "IB பள்ளியில் இரண்டு பணியாளர் விருதுகள்: சிறப்பான பங்களிப்புகளுக்கான ஆண்டு இறுதி விருது; பள்ளியின் கற்றல் திருவிழாவில் நடுநிலைப் பள்ளிப் பிரிவுக்கான ஓர் அமர்வை வழிநடத்தியதற்கான விருது",
   "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi":
     "மும்பை மற்றும் டெல்லியில் நடைபெற்ற Spanish Olympiad India நிகழ்வுகளின் ஒரு தொடரைத் தொகுத்து வழங்கியதற்காகப் பாராட்டுக் கேடயங்கள்",
   "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)":
