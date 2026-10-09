@@ -390,8 +390,8 @@ const dictionary: Dictionary = {
     "আনন্দের সঙ্গে এক ধাপ এগিয়ে থাকার জন্য ছুটির ক্যাম্প, আর সারা বছর ধারাবাহিক অগ্রগতির জন্য লাইভ অনলাইন ক্লাস।",
   "Meet your teacher":
     "শিক্ষিকার সঙ্গে পরিচিত হোন",
-  "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
-    "আস্থা একজন অভিজ্ঞ স্প্যানিশ শিক্ষিকা, যিনি আন্তর্জাতিক কারিকুলাম — IB, Cambridge, OxfordAQA ও ICSE — পড়ান; ক্লাসরুমে তাঁর অভিজ্ঞতা {teacher.yearsOfExperience} বছরের। {teacher.qualifications}। স্প্যানিশ যেভাবে শেখা উচিত, সেভাবে শেখানোর জন্যই তিনি Espanoria Learning প্রতিষ্ঠা করেছেন: বুঝে, ব্যবহার করে এবং মনে রেখে।",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She teaches full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "আস্থার {teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতা রয়েছে, এবং তিনি IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের স্প্যানিশ পড়ান। তিনি একটি IB স্কুলে ফুল-টাইম পড়ান, নয়াদিল্লির Instituto Cervantes থেকে C1 স্তরের স্প্যানিশ অর্জন করেছেন, এবং তাঁর B.Ed. ও M.Ed. ডিগ্রি রয়েছে। এ ছাড়া তিনি স্পেনের একটি মাধ্যমিক স্কুলে ভাষা ও সংস্কৃতি সহকারী হিসেবে আট মাস কাটিয়েছেন। ছাত্রছাত্রীরা যাতে এমন স্প্যানিশ শেখে, যা তারা বোঝে, ব্যবহার করে এবং মনে রাখে — সেই উদ্দেশ্যেই তিনি Espanoria Learning প্রতিষ্ঠা করেছেন।",
   "Read Astha’s story":
     "আস্থার গল্প পড়ুন",
   "Questions parents ask":
@@ -796,18 +796,24 @@ const dictionary: Dictionary = {
     "ছুটির ক্যাম্প",
   "About Astha Sachdeva & Espanoria Learning":
     "আস্থা সচদেবা ও Espanoria Learning সম্পর্কে",
-  "Meet Astha Sachdeva, an experienced Spanish teacher of IB, Cambridge, OxfordAQA and ICSE curricula, and discover the meaning and teaching approach behind Espanoria Learning.":
-    "IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের অভিজ্ঞ স্প্যানিশ শিক্ষিকা আস্থা সচদেবার সঙ্গে পরিচিত হোন, আর জানুন Espanoria Learning নামের অর্থ ও এর পড়ানোর পদ্ধতি সম্পর্কে।",
+  "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students, with C1-level Spanish from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "আস্থা সচদেবার সঙ্গে পরিচিত হোন — তিনি IB, Cambridge, OxfordAQA ও ICSE-র ছাত্রছাত্রীদের স্প্যানিশ পড়ান, আর তাঁর রয়েছে Instituto Cervantes থেকে C1 স্তরের স্প্যানিশ এবং B.Ed. ও M.Ed. ডিগ্রি।",
   "_¡Hola!_ I'm Astha.":
     "_¡Hola!_ আমি আস্থা।",
   "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.":
     "আমি স্প্যানিশ এমনভাবে পড়াই, যাতে তা বোঝা যায়, ব্যবহার করা যায় এবং মনে থাকে — শুধু পরীক্ষার জন্য মুখস্থ করা নয়।",
   "My story":
     "আমার গল্প",
-  "I am an experienced Spanish teacher who teaches international curricula: IB, Cambridge, OxfordAQA and ICSE. I have {teacher.yearsOfExperience} years of classroom experience. {teacher.qualifications}":
-    "আমি একজন অভিজ্ঞ স্প্যানিশ শিক্ষিকা, আন্তর্জাতিক কারিকুলাম পড়াই: IB, Cambridge, OxfordAQA ও ICSE। ক্লাসরুমে আমার {teacher.yearsOfExperience} বছরের অভিজ্ঞতা রয়েছে। {teacher.qualifications}",
-  "Astha Sachdeva is an experienced Spanish teacher of international curricula (IB, Cambridge, OxfordAQA and ICSE) and the founder of Espanoria Learning.":
-    "আস্থা সচদেবা আন্তর্জাতিক কারিকুলামের (IB, Cambridge, OxfordAQA ও ICSE) একজন অভিজ্ঞ স্প্যানিশ শিক্ষিকা এবং Espanoria Learning-এর প্রতিষ্ঠাতা।",
+  "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. Today I teach Spanish full-time at an IB school, across MYP 1 to 5 and the Diploma Programme, and I supervise MYP Personal Projects and interdisciplinary units.":
+    "আমি {teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতাসম্পন্ন একজন স্প্যানিশ শিক্ষিকা, এবং IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের পড়াই। বর্তমানে আমি একটি IB স্কুলে ফুল-টাইম স্প্যানিশ পড়াই — MYP 1 থেকে 5 এবং Diploma Programme জুড়ে — আর MYP Personal Projects ও আন্তঃবিষয়ক ইউনিটগুলির তত্ত্বাবধান করি।",
+  "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
+    "2017 সাল থেকে মেকাট্রনিক্সে B.Tech-এর পাশাপাশি আমি Manav Rachna Centre of Foreign Languages-এ স্প্যানিশ পড়েছি, এবং সেখানকার Diploma in Spanish শেষ করেছি প্রোগ্রামের সর্বোচ্চ নম্বর পেয়ে। এরপর আমি নয়াদিল্লির Instituto Cervantes-এ C1 স্তর পর্যন্ত পৌঁছেছি, সেখানেই স্প্যানিশ শিক্ষিকা হিসেবে প্রশিক্ষণও নিয়েছি, আর তারপর B.Ed. ও M.Ed.-ও সম্পন্ন করেছি। আমার ছাত্রছাত্রীদের মতোই আমিও স্প্যানিশ শিখেছি একটি বিদেশি ভাষা হিসেবে, ধাপে ধাপে — তাই তারা যে পথ ধরে এগোচ্ছে, সেই পথ আমি চিনি।",
+  "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
+    "আমি স্পেন, ভারত, চীন, মার্কিন যুক্তরাষ্ট্র এবং আরও অনেক দেশের সব বয়সের ও সব স্তরের শিক্ষার্থীদের অনলাইনে স্প্যানিশ পড়িয়েছি; স্কুল ও বিশ্ববিদ্যালয়ের ছাত্রছাত্রীদের পড়িয়েছি অনলাইনে এবং ক্যাম্পাসে; আর গুরুগ্রামের একটি স্কুলে ভিজিটিং ফ্যাকাল্টি হিসেবে গ্রেড 5 থেকে 10-এর ছাত্রছাত্রীদের পড়িয়েছি। এ ছাড়া আমি স্পেনের Castilla-La Mancha-র একটি মাধ্যমিক স্কুলে ভাষা ও সংস্কৃতি সহকারী হিসেবে আট মাস কাটিয়েছি।",
+  "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
+    "Espanoria Learning সেই অভিজ্ঞতাকে সরাসরি পরিবারগুলির কাছে পৌঁছে দেয় — ছুটির ক্যাম্প, ছোট গ্রুপ ও ওয়ান-টু-ওয়ান ক্লাসের মাধ্যমে, প্রতিটি ক্লাসে একই লক্ষ্য নিয়ে: এমন স্প্যানিশ, যা বোঝা যায়, ব্যবহার করা যায় এবং মনে থাকে।",
+  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has C1-level Spanish from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
+    "আস্থা সচদেবা IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের স্প্যানিশ পড়ান। তাঁর রয়েছে নয়াদিল্লির Instituto Cervantes থেকে C1 স্তরের স্প্যানিশ এবং B.Ed. ও M.Ed. ডিগ্রি, আর তিনি Espanoria Learning-এর প্রতিষ্ঠাতা।",
   "Curricula I teach":
     "আমি যে কারিকুলামগুলি পড়াই",
   "IB Middle Years Programme (Language acquisition)":
@@ -818,12 +824,70 @@ const dictionary: Dictionary = {
     "Cambridge IGCSE স্প্যানিশ",
   "OxfordAQA International GCSE Spanish":
     "OxfordAQA International GCSE স্প্যানিশ",
-  "Qualifications":
-    "যোগ্যতা",
   "Experience":
     "অভিজ্ঞতা",
-  "{teacher.yearsOfExperience} years teaching Spanish":
-    "স্প্যানিশ পড়ানোর {teacher.yearsOfExperience} বছরের অভিজ্ঞতা",
+  "{teacher.yearsOfExperience} years of teaching experience":
+    "{teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতা",
+  "Spanish level":
+    "স্প্যানিশের স্তর",
+  "C1, Instituto Cervantes, New Delhi":
+    "C1, Instituto Cervantes, নয়াদিল্লি",
+  "Qualifications and experience":
+    "যোগ্যতা ও অভিজ্ঞতা",
+  "Qualifications":
+    "যোগ্যতা",
+  "Spanish at C1 level, Instituto Cervantes, New Delhi (2023)":
+    "C1 স্তরের স্প্যানিশ, Instituto Cervantes, নয়াদিল্লি (2023)",
+  "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)":
+    "স্প্যানিশ শিক্ষকদের জন্য _Curso de Formación Inicial_, Instituto Cervantes, নয়াদিল্লি (2023)",
+  "DELE B1, Instituto Cervantes, New Delhi (2019)":
+    "DELE B1, Instituto Cervantes, নয়াদিল্লি (2019)",
+  "Diploma in Spanish (150 hours) and Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
+    "Diploma in Spanish (150 ঘণ্টা) ও Spanish Certification Course (120 ঘণ্টা), Manav Rachna Centre of Foreign Languages, ফরিদাবাদ (2017–2019)",
+  "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)":
+    "B.Ed. ও M.Ed., Chaudhary Ranbir Singh University (CRSU), জিন্দ, হরিয়ানা (2023–2025)",
+  "B.Tech in Mechatronics, GGSIPU, New Delhi (2017–2021)":
+    "মেকাট্রনিক্সে B.Tech, GGSIPU, নয়াদিল্লি (2017–2021)",
+  "Professional development":
+    "পেশাগত উন্নয়ন",
+  "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025)":
+    "IB পেশাগত উন্নয়ন: MYP Language Acquisition (Category 2) অনলাইন ওয়ার্কশপ (2024–2025)",
+  "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)":
+    "ECIS (Educational Collaborative for International Schools) প্রদত্ত পেশাগত উন্নয়ন সার্টিফিকেট: Developing critical global perspectives (2026)",
+  "Workshop on metacognitive approaches to teaching and learning (2026)":
+    "পড়ানো ও শেখার ক্ষেত্রে মেটাকগনিটিভ পদ্ধতি নিয়ে ওয়ার্কশপ (2026)",
+  "Teaching experience":
+    "শিক্ষকতার অভিজ্ঞতা",
+  "Since 2024":
+    "2024 থেকে",
+  "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation":
+    "একটি IB স্কুলে স্প্যানিশ শিক্ষিকা: MYP 1–5 ও Diploma Programme; MYP Personal Projects ও আন্তঃবিষয়ক ইউনিটের সুপারভাইজার; IB পরীক্ষার ইনভিজিলেশন",
+  "Visiting Spanish teacher for grades 5 to 10 at a school in Gurugram, including exam marking and orientation sessions for parents and students":
+    "গুরুগ্রামের একটি স্কুলে গ্রেড 5 থেকে 10-এর ভিজিটিং স্প্যানিশ শিক্ষিকা; পরীক্ষার খাতা দেখা এবং অভিভাবক ও ছাত্রছাত্রীদের জন্য ওরিয়েন্টেশন সেশনও এর অন্তর্ভুক্ত",
+  "Language and culture assistant for eight months at a secondary school in Castilla-La Mancha, Spain, on a Spanish government programme":
+    "স্পেন সরকারের একটি প্রোগ্রামে, স্পেনের Castilla-La Mancha-র একটি মাধ্যমিক স্কুলে আট মাস ভাষা ও সংস্কৃতি সহকারী",
+  "Visiting Spanish trainer at an institute in Faridabad, teaching school and university students online and on campus":
+    "ফরিদাবাদের একটি ইনস্টিটিউটে ভিজিটিং স্প্যানিশ ট্রেনার — স্কুল ও বিশ্ববিদ্যালয়ের ছাত্রছাত্রীদের অনলাইনে এবং ক্যাম্পাসে পড়ানো",
+  "Online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries":
+    "স্পেন, ভারত, চীন, মার্কিন যুক্তরাষ্ট্র এবং আরও অনেক দেশের সব বয়সের ও সব স্তরের শিক্ষার্থীদের অনলাইন স্প্যানিশ শিক্ষিকা",
+  "Recognition and events":
+    "স্বীকৃতি ও অনুষ্ঠান",
+  "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
+    "Achievers Trophy, Manav Rachna Centre of Foreign Languages — Diploma in Spanish-এ সর্বোচ্চ নম্বরের জন্য (প্রায় পূর্ণ নম্বর)",
+  "Two staff awards at my current school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
+    "আমার বর্তমান স্কুলে দুটি স্টাফ পুরস্কার: অসামান্য অবদানের জন্য একটি বর্ষশেষের পুরস্কার, এবং স্কুলের লার্নিং ফেস্টিভ্যালে মিডল স্কুলের একটি সেশন পরিচালনার জন্য একটি পুরস্কার",
+  "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi":
+    "মুম্বাই ও দিল্লিতে Spanish Olympiad India-র ধারাবাহিক কয়েকটি অনুষ্ঠান সঞ্চালনার জন্য প্রশংসাসূচক শিল্ড",
+  "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)":
+    "নয়াদিল্লির Instituto Cervantes-এ Spanish Olympiad India কুইজের উপস্থাপক ও সঞ্চালক (দুবার)",
+  "Translator at the World Book Fair in New Delhi with the National Book Trust, working with Spanish and Indian authors on the translation and transliteration of literature from several countries":
+    "নয়াদিল্লির বিশ্ব বইমেলায় National Book Trust-এর সঙ্গে অনুবাদক: স্প্যানিশ ও ভারতীয় লেখকদের সঙ্গে কয়েকটি দেশের সাহিত্যের অনুবাদ ও প্রতিবর্ণীকরণের কাজ",
+  "Spanish–English interpreter for teachers from Romania, Italy and Spain on an Erasmus project in Caudete, Spain":
+    "স্পেনের Caudete-তে একটি Erasmus প্রকল্পে রোমানিয়া, ইতালি ও স্পেনের শিক্ষকদের জন্য স্প্যানিশ–ইংরেজি দোভাষী",
+  "Attended a round-table conference for teachers of Spanish at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi":
+    "Instituto Cervantes, নয়াদিল্লির _Congreso de los profesores de español_-এ স্প্যানিশ শিক্ষকদের একটি গোলটেবিল সম্মেলনে যোগদান",
+  "Language-choice guidance sessions for parents and for students, and a Spanish awareness seminar for students in grades 4 to 6":
+    "অভিভাবকদের জন্য এবং ছাত্রছাত্রীদের জন্য ভাষা বেছে নেওয়া নিয়ে গাইডেন্স সেশন, আর গ্রেড 4 থেকে 6-এর ছাত্রছাত্রীদের জন্য একটি স্প্যানিশ সচেতনতা সেমিনার",
   "What ESPAÑORIA means":
     "ESPAÑORIA-র অর্থ",
   "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
