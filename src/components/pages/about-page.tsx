@@ -73,10 +73,10 @@ export async function AboutPage({ locale }: { locale: Locale }) {
                 </div>
                 <div>
                   <dt className="text-sm font-semibold tracking-[0.12em] text-accent uppercase">
-                    {about.credentials.qualificationsLabel}
+                    {about.credentials.levelLabel}
                   </dt>
                   <dd className="mt-1 text-heading">
-                    <RichText text={about.credentials.qualifications} />
+                    <RichText text={about.credentials.level} />
                   </dd>
                 </div>
               </dl>
@@ -85,7 +85,42 @@ export async function AboutPage({ locale }: { locale: Locale }) {
         </Container>
       </Section>
 
-      <Section tone="sand" labelledBy="meaning-title">
+      <Section tone="sand" labelledBy="background-title">
+        <Container>
+          <SectionHeading id="background-title" eyebrow={about.background.eyebrow} title={about.background.title} />
+          <div className="mt-12 grid gap-12 lg:grid-cols-2 lg:gap-16">
+            <div className="min-w-0">
+              <h3 className="text-2xl font-semibold">{about.background.qualifications.title}</h3>
+              <CheckList items={about.background.qualifications.items} className="mt-6" />
+              <h3 className="mt-12 text-2xl font-semibold">{about.background.development.title}</h3>
+              <CheckList items={about.background.development.items} className="mt-6" />
+            </div>
+            <div className="min-w-0">
+              <h3 className="text-2xl font-semibold">{about.background.experience.title}</h3>
+              <ol className="mt-6 grid gap-7 border-s-2 border-line-strong ps-6">
+                {about.background.experience.items.map((item) => (
+                  <li key={item.text} className="relative">
+                    <span
+                      aria-hidden="true"
+                      className="absolute top-1.5 -start-[calc(1.875rem+1px)] size-3 rounded-full bg-accent"
+                    />
+                    <p className="text-sm font-semibold tracking-[0.12em] text-accent uppercase">{item.period}</p>
+                    <p className="mt-1 text-ink">
+                      <RichText text={item.text} />
+                    </p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+          <div className="mt-14 border-t border-line-strong pt-12">
+            <h3 className="text-2xl font-semibold">{about.background.recognition.title}</h3>
+            <CheckList items={about.background.recognition.items} className="mt-6 md:grid-cols-2 md:gap-x-10" />
+          </div>
+        </Container>
+      </Section>
+
+      <Section labelledBy="meaning-title">
         <Container size="narrow">
           <SectionHeading id="meaning-title" eyebrow={about.meaning.eyebrow} title={about.meaning.title} />
           {about.meaning.paragraphs.map((paragraph) => (
@@ -96,7 +131,7 @@ export async function AboutPage({ locale }: { locale: Locale }) {
         </Container>
       </Section>
 
-      <Section labelledBy="approach-title">
+      <Section tone="sand" labelledBy="approach-title">
         <Container>
           <SectionHeading id="approach-title" eyebrow={about.approach.eyebrow} title={about.approach.title} intro={about.approach.intro} />
           <CardGrid items={about.approach.items} className="mt-12" />

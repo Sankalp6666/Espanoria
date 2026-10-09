@@ -44,7 +44,7 @@ All text lives in **`src/content/`** — you never need to touch the components 
 
 | File | What it controls |
 | --- | --- |
-| `facts.ts` | **Dates, fees, timings, ages, group sizes, years of experience, qualifications** — filled in once for every language (§4) |
+| `facts.ts` | **Dates, fees, timings, ages, group sizes, years of experience** — filled in once for every language (§4) |
 | `site.ts` | Brand name, logo and photo, tagline, contact details, navigation |
 | `ui.ts` | Small interface wording: menu labels, buttons, footer, screen-reader text, 404 page |
 | `home.ts` | Every section of the home page |
@@ -107,8 +107,7 @@ These details appear in several places and in all 13 languages. Replace the brac
 
 | In `facts.ts` | What to write |
 | --- | --- |
-| `teacher.yearsOfExperience` | Years teaching Spanish, e.g. `12` |
-| `teacher.qualifications` | Your degrees and certifications |
+| `teacher.yearsOfExperience` | Already filled in: `5+` (from your CV). Update it as the years go by |
 | `teacher.teachingLanguages` | The languages lessons are taught in, e.g. `Spanish and English` (shown on translated pages) |
 | `summerCamp.ages`, `.dates`, `.duration`, `.dailyTimings`, `.location`, `.groupSize`, `.fees` | Summer Camp details (`ages` as a range, e.g. `8–14`) |
 | `winterCamp.…` | The same for the Winter Camp |
@@ -120,8 +119,8 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 ### Written in the wording files (translate them too once written)
 
 **About you** (`about.ts`)
-- `[YOUR STORY — …]` and `[WHY YOU STARTED ESPANORIA — …]` — your own words for the About page
-- `[YOUR PHOTO]` — add your photo (see §5)
+- Your story, qualifications, teaching experience and awards are written from your CV. Please read them once and correct anything that is not exactly right. Your current school is deliberately not named anywhere.
+- Your photo — add it (see §5)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
 - `[WHAT THE FEE INCLUDES]`, `[GROUPING DETAILS]` (how students are grouped, e.g. by age and level)

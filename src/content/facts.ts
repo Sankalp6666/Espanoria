@@ -13,8 +13,8 @@
  */
 export const facts = {
   teacher: {
-    yearsOfExperience: "[YEARS OF EXPERIENCE]",
-    qualifications: "[QUALIFICATIONS]",
+    /** "Over 5 years of academic experience" in Astha's CV; written so it reads the same in every language. */
+    yearsOfExperience: "5+",
     /** The languages lessons are taught in, shown on the translated versions of the site. */
     teachingLanguages: "[TEACHING LANGUAGES — e.g. Spanish and English]",
   },
