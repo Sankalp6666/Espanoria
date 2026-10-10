@@ -37,16 +37,18 @@ export const summerCamp: CampPageContent = {
     title: "A summer camp that builds real Spanish",
     paragraphs: [
       "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.",
-      "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: students are grouped by age.",
+      "Complete beginners and students who already learn Spanish at school are both welcome, in person or online. Students are grouped by age, in groups of {summerCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).",
     ],
   },
   facts: [
     { label: "Ages", value: "{summerCamp.ages}" },
+    { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
     { label: "Dates", value: "{summerCamp.dates}" },
     { label: "Duration", value: "{summerCamp.duration}" },
     { label: "Daily timings", value: "{summerCamp.dailyTimings}" },
-    { label: "Location / mode", value: "{summerCamp.location}" },
-    { label: "Group size", value: "{summerCamp.groupSize}" },
+    { label: "Mode", value: "In person and online" },
+    { label: "In-person venue", value: "{summerCamp.venue}" },
+    { label: "Group size", value: "Groups of {summerCamp.groupSize}" },
     { label: "Fees", value: "{summerCamp.fees}" },
   ],
   audience: {
@@ -151,7 +153,8 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.",
+      answer:
+        "The camp runs {summerCamp.dates}, both in person and online. In-person venue: {summerCamp.venue}. Daily timings: {summerCamp.dailyTimings}.",
     },
     {
       question: "How much does it cost?",
@@ -159,16 +162,22 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "How many students are in each group?",
-      answer: "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.",
+      answer:
+        "Students learn in groups of {summerCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.",
+    },
+    {
+      question: "Can my child take part online?",
+      answer: "Yes. The camp is offered both in person and online, so you can choose what suits your family.",
+    },
+    {
+      question: "Which language are lessons taught in?",
+      answer:
+        "Astha mainly teaches in English. If your child doesn't know English or is more comfortable in Hindi, she can teach in Hindi.",
     },
     {
       question: "How do I register?",
       answer:
         "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.",
-    },
-    {
-      question: "What if my child misses a day?",
-      answer: "[MISSED DAY POLICY]",
     },
     {
       question: "What is the cancellation and refund policy?",

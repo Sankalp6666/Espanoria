@@ -17,28 +17,32 @@ export const facts = {
     yearsOfExperience: "5+",
   },
   summerCamp: {
-    ages: "[AGES — e.g. 8–14]",
+    /** Junior 6–9, middle 10–14 and senior 14+ groups (named in the page wording). */
+    ages: "6+",
     dates: "[CAMP DATES]",
     duration: "[DURATION]",
     dailyTimings: "[DAILY TIMINGS]",
-    location: "[LOCATION / MODE]",
-    groupSize: "[BATCH SIZE]",
+    /** The camp runs in person and online; this is where the in-person camp takes place. */
+    venue: "[IN-PERSON VENUE]",
+    /** Students learn in groups of this many. */
+    groupSize: "9",
     fees: "[FEES]",
   },
   winterCamp: {
-    ages: "[AGES — e.g. 8–14]",
+    /** Junior 6–9, middle 10–14 and senior 14+ groups (named in the page wording). */
+    ages: "6+",
     dates: "[CAMP DATES]",
     duration: "[DURATION]",
     dailyTimings: "[DAILY TIMINGS]",
-    location: "[LOCATION / MODE]",
-    groupSize: "[BATCH SIZE]",
+    /** The camp runs in person and online; this is where the in-person camp takes place. */
+    venue: "[IN-PERSON VENUE]",
+    /** Students learn in groups of this many. */
+    groupSize: "9",
     fees: "[FEES]",
   },
   onlineClasses: {
-    classTimings: "[CLASS TIMINGS]",
     sessionLength: "[SESSION LENGTH]",
-    platform: "[PLATFORM]",
-    groupSize: "[GROUP SIZE]",
+    platform: "Google Meet",
     groupFees: "[GROUP CLASS FEES]",
     oneToOneFees: "[1-ON-1 FEES]",
   },

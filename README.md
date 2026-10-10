@@ -108,9 +108,9 @@ These details appear in several places and in all 13 languages. Replace the brac
 | In `facts.ts` | What to write |
 | --- | --- |
 | `teacher.yearsOfExperience` | Already filled in: `5+` (from your CV). Update it as the years go by |
-| `summerCamp.ages`, `.dates`, `.duration`, `.dailyTimings`, `.location`, `.groupSize`, `.fees` | Summer Camp details (`ages` as a range, e.g. `8–14`) |
+| `summerCamp.dates`, `.duration`, `.dailyTimings`, `.venue`, `.fees` | Summer Camp details still to fill in. Already filled in: `ages` (`6+`) and `groupSize` (`9`). `venue` is where the in-person camp takes place (the camp also runs online) |
 | `winterCamp.…` | The same for the Winter Camp |
-| `onlineClasses.classTimings`, `.sessionLength`, `.platform`, `.groupSize`, `.groupFees`, `.oneToOneFees` | Online class details |
+| `onlineClasses.sessionLength`, `.groupFees`, `.oneToOneFees` | Online class details still to fill in. Already filled in: `platform` (`Google Meet`) |
 | `privacy.retentionPeriod` | How long you keep enquiry emails, e.g. `12 months` |
 
 If a value contains English words (e.g. `10 days`), you can add its translation to each language file like any other sentence; otherwise it shows as written.
@@ -122,14 +122,15 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 - Your photo — add it (see §5)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
-- `[WHAT THE FEE INCLUDES]`, `[GROUPING DETAILS]` (how students are grouped, e.g. by age and level)
+- `[WHAT THE FEE INCLUDES]`
 - `[TIME]` — the times in the sample day schedule
-- `[MISSED DAY POLICY]`, `[REFUND POLICY]`
+- Winter Camp only: `[REFUND POLICY]` (the Summer Camp policy is already written)
+- Already written: in person and online, groups of 9, and the junior (6–9), middle (10–14) and senior (14+) age groups.
 - The camp **activities, outcomes and sample day** are draft suggestions — edit them to match your plan.
 
 **Online Classes** (`online-classes.ts`)
-- `[CONFIRM LEVELS OFFERED]` — check the A1–B2 level cards and remove this note
-- `[1-ON-1 DETAILS]`, `[TRIAL CLASS POLICY]`, `[NEXT STEPS]`, `[MISSED CLASS POLICY]`, `[PROGRESS UPDATES]`, `[REFUND POLICY]`
+- `[REFUND POLICY]`
+- Already written: one-to-one classes and groups of 2–3 or 4–6, levels A1–B2, the free trial class (which also finds the starting level), class days agreed with parents, Google Meet, monthly PTMs, and lessons mainly in English or in Hindi when a student is more comfortable in it.
 
 **Fees tip:** show the full price including all taxes and mandatory charges, and publish your refund policy — Indian advertising rules treat hidden or "from" pricing as misleading.
 
