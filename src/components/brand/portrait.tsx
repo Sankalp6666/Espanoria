@@ -30,6 +30,8 @@ export function Portrait({ labels, className, sizes = "(min-width: 1024px) 28rem
           height={photo.height}
           alt={labels.alt}
           sizes={sizes}
+          // Served as the original file: re-encoding would lose detail.
+          unoptimized
           className="size-full object-cover"
         />
       ) : (
