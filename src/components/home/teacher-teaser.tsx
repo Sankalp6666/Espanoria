@@ -26,7 +26,7 @@ export function TeacherTeaser({ content, role, portraitLabels, aboutHref }: Teac
           sizes="(min-width: 768px) 24rem, 19rem"
         />
         <div>
-          <p className="eyebrow">
+          <p className="eyebrow section-eyebrow">
             <RichText text={content.eyebrow} />
           </p>
           <h2 id="teacher-title" className="mt-3 text-3xl font-semibold sm:text-4xl lg:text-[2.6rem]">
