@@ -10,7 +10,7 @@ const privacyPath: Route = "/privacy";
 
 const privacySeo: SeoContent = {
   title: "Privacy Notice",
-  description: "How Espanoria Learning uses the details you share through the enquiry form, and your choices.",
+  description: "How Espanoria Learning uses the details you share when you contact us, and your choices.",
   keywords: ["Espanoria Learning privacy"],
   shareImage: {
     title: "Privacy notice",
@@ -40,7 +40,7 @@ const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly strin
   {
     title: "What we collect",
     paragraphs: [
-      "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.",
+      "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.",
       "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.",
     ],
   },
@@ -53,19 +53,19 @@ const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly strin
   {
     title: "Where it goes",
     paragraphs: [
-      "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.",
+      "Messages you send us reach us through the email, phone or WhatsApp service you use. Nothing you send us is stored on this website.",
     ],
   },
   {
     title: "Children",
     paragraphs: [
-      "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.",
+      "Our classes and camps are for school students, so we ask a parent or guardian to contact us for anyone under 18.",
     ],
   },
   {
     title: "How long we keep it",
     paragraphs: [
-      "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.",
+      "There is no fixed time limit for how long we keep enquiry messages, but you can ask us to delete yours at any time.",
     ],
   },
   {

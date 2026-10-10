@@ -62,35 +62,29 @@ const credentials = {
   level: "DELE C1, Instituto Cervantes, New Delhi",
 } as const;
 
-/** Qualifications, teaching roles and recognition, from Astha's CV. */
+/**
+ * Every qualification, role, award and skill from Astha's CV. Her Spanish
+ * achievements come first, then teaching, engineering, English and school.
+ */
 const background = {
   eyebrow: "_Mi formación_",
   title: "Qualifications and experience",
-  qualifications: {
-    title: "Qualifications",
+  spanishQualifications: {
+    title: "Spanish qualifications",
     items: [
       "DELE C1, Instituto Cervantes, New Delhi (2023)",
       "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)",
       "DELE B1, Instituto Cervantes, New Delhi (2019)",
-      "Diploma in Spanish (150 hours) and Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)",
-      "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)",
-      "B.Tech in Mechatronics, GGSIPU, New Delhi (2017–2021)",
-    ],
-  },
-  development: {
-    title: "Professional development",
-    items: [
-      "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025)",
-      "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)",
-      "Workshop on metacognitive approaches to teaching and learning (2026)",
+      "Diploma in Spanish (150 hours), with the highest score in the programme, Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)",
+      "Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)",
     ],
   },
   experience: {
-    title: "Teaching experience",
+    title: "Spanish teaching and work experience",
     items: [
       {
         period: "From 2024",
-        text: "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation",
+        text: "Spanish teacher at an IB school: MYP 1–5, the Diploma Programme and the Career-related Programme; supervisor for MYP Personal Projects and interdisciplinary units; Toddle and Veracross records; IB exam invigilation; sharing resources for online learning",
       },
       {
         period: "2023–2024",
@@ -106,21 +100,53 @@ const background = {
       },
       {
         period: "2021–2022",
-        text: "Online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries",
+        text: "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)",
+      },
+      {
+        period: "2022",
+        text: "Spanish-language client communication for a global company in Faridabad, including translating online business meetings",
       },
     ],
   },
   recognition: {
-    title: "Recognition and events",
+    title: "Awards, recognition and events",
     items: [
       "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)",
-      "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival",
-      "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi",
+      "All Smiles Award, a year-end staff award at the IB school for outstanding contributions",
+      "Bravo Recognition Award at the IB school, for leading a middle-school session at the school's learning festival",
+      "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi, sponsored from Madrid",
       "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)",
       "Translator at the World Book Fair in New Delhi with the National Book Trust, working with Spanish and Indian authors on the translation and transliteration of literature from several countries",
       "Spanish–English interpreter for teachers from Romania, Italy and Spain on an Erasmus project in Caudete, Spain",
-      "Attended a round-table conference for teachers of Spanish at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi",
+      "Attended a round-table conference of Spanish trainers from schools and universities such as DPS, JNU, Jamia Millia Islamia and IGNOU, at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi",
       "Language-choice guidance sessions for parents and for students, and a Spanish awareness seminar for students in grades 4 to 6",
+    ],
+  },
+  teaching: {
+    title: "Teaching qualifications and training",
+    items: [
+      "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)",
+      "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025; results awaited)",
+      "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)",
+      "Workshop by Leo Thompson on metacognitive approaches to teaching and learning (2026)",
+    ],
+  },
+  other: {
+    title: "Engineering, English and school",
+    items: [
+      "B.Tech in Mechatronics, Robotics and Automation Engineering, GGSIPU, New Delhi (2017–2021): CGPA 8.1",
+      "AutoCAD with SolidWorks (160 hours) and GD&T (2 weeks), National Small Industries Corporation, New Delhi (2019)",
+      "IELTS: Band 7",
+      "CBSE Class 12 (Non-Medical Science): 82%",
+      "CBSE Class 10: CGPA 9.0",
+    ],
+  },
+  skills: {
+    title: "Skills",
+    items: [
+      "Group and one-to-one coaching and mentoring in language learning",
+      "School systems: ERP, Toddle and Veracross",
+      "Computers: Mac, Windows and Debian-based Linux",
     ],
   },
 } as const;

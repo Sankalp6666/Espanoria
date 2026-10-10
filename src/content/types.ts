@@ -75,7 +75,7 @@ export type CtaContent = {
 /** Content for the Summer Camp and Winter Camp pages (they share one template). */
 export type CampPageContent = {
   path: Route;
-  /** "Summer Camp" — used in breadcrumbs and the enquiry form. */
+  /** "Summer Camp" — used in breadcrumbs. */
   shortName: string;
   seo: SeoContent;
   hero: PageHeroContent;

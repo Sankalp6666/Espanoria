@@ -2,6 +2,7 @@ import type { Route } from "next";
 import { brand } from "@/content/site";
 import type { SiteContent } from "@/i18n/content";
 import { Portrait } from "@/components/brand/portrait";
+import { CheckList } from "@/components/sections/check-list";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { IconArrowRight } from "@/components/ui/icons";
@@ -36,7 +37,8 @@ export function TeacherTeaser({ content, role, portraitLabels, aboutHref }: Teac
             {brand.founder.name}
           </p>
           <p className="mt-1 text-sm font-semibold tracking-[0.14em] text-accent uppercase">{role}</p>
-          <p className="mt-5 text-lg text-ink">
+          <CheckList items={content.highlights} className="mt-6" />
+          <p className="mt-6 text-lg text-ink">
             <RichText text={content.text} />
           </p>
           <ButtonLink href={aboutHref} variant="secondary" className="mt-8">

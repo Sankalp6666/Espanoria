@@ -13,7 +13,7 @@ const contentSecurityPolicy = [
   "font-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  "form-action 'none'",
   "frame-ancestors 'none'",
   ...(siteUrl.protocol === "https:" ? ["upgrade-insecure-requests"] : []),
 ].join("; ");

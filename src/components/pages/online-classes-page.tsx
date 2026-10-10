@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import { getContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
 import { CardGrid } from "@/components/sections/card-grid";
+import { CheckList } from "@/components/sections/check-list";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { FactsGrid } from "@/components/sections/facts-grid";
 import { FaqList } from "@/components/sections/faq-list";
+import { ForStudents } from "@/components/sections/for-students";
 import { PageHero } from "@/components/sections/page-hero";
 import { ProgramCards } from "@/components/sections/program-cards";
 import { Steps } from "@/components/sections/steps";
@@ -25,6 +27,7 @@ export async function onlineClassesMetadata(locale: Locale): Promise<Metadata> {
 export async function OnlineClassesPage({ locale }: { locale: Locale }) {
   const t = await getContent(locale);
   const page = t.onlineClasses;
+  const why = t.whyEspanoria;
   const breadcrumbs = [
     { name: t.ui.home, path: localizeHref(locale, "/") },
     { name: page.labels.breadcrumb, path: localizeHref(locale, page.path) },
@@ -47,15 +50,33 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
       </PageHero>
 
       <Section labelledBy="online-overview-title">
-        <Container size="narrow">
-          <h2 id="online-overview-title" className="text-3xl font-semibold sm:text-4xl">
-            {page.overview.title}
-          </h2>
-          {page.overview.paragraphs.map((paragraph) => (
-            <p key={paragraph} className="mt-5 text-lg text-ink">
-              <RichText text={paragraph} />
-            </p>
-          ))}
+        <Container className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+          <div>
+            <h2 id="online-overview-title" className="text-3xl font-semibold sm:text-4xl">
+              {page.overview.title}
+            </h2>
+            {page.overview.paragraphs.map((paragraph) => (
+              <p key={paragraph} className="mt-5 text-lg text-ink">
+                <RichText text={paragraph} />
+              </p>
+            ))}
+          </div>
+          <div className="h-fit rounded-[1.75rem] border border-line bg-paper-alt p-6 sm:p-8">
+            <h3 className="text-2xl font-semibold">{why.differentShort.title}</h3>
+            <CheckList items={why.differentShort.items} className="mt-5" />
+          </div>
+        </Container>
+      </Section>
+
+      <Section tone="navy" labelledBy="families-title">
+        <Container>
+          <SectionHeading
+            id="families-title"
+            eyebrow={why.families.eyebrow}
+            title={why.families.title}
+            intro={why.families.intro}
+          />
+          <CardGrid items={why.families.items} variant="dark" className="mt-12" />
         </Container>
       </Section>
 
@@ -75,6 +96,13 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
             intro={page.curricula.intro}
           />
           <CardGrid items={page.curricula.items} className="mt-12" />
+          <div className="mt-8 max-w-3xl rounded-2xl border-s-4 border-gold-400 bg-paper-alt p-5 sm:p-6">
+            <p className="eyebrow">{page.curricula.dele.eyebrow}</p>
+            <h3 className="mt-2 text-xl font-semibold sm:text-[1.35rem]">{page.curricula.dele.title}</h3>
+            <p className="mt-2 text-ink">
+              <RichText text={page.curricula.dele.text} />
+            </p>
+          </div>
           <p className="mt-8 max-w-3xl text-ink-muted">
             <RichText text={page.curricula.otherNote} />
           </p>
@@ -87,6 +115,13 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
           <CardGrid items={page.formats.items} columns={3} variant="dark" className="mt-12" />
         </Container>
       </Section>
+
+      <ForStudents
+        id="online-students-title"
+        eyebrow={why.forStudents.eyebrow}
+        title={why.forStudents.online.title}
+        items={why.forStudents.online.items}
+      />
 
       <Section id="timings-and-fees" tone="sand" labelledBy="practicalities-title">
         <Container>
@@ -126,6 +161,7 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
         text={page.cta.text}
         primary={cta}
         labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
+        note={t.ui.ctaNote}
       />
 
       <Section labelledBy="online-more-title">

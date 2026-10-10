@@ -5,7 +5,7 @@ import { useSyncExternalStore } from "react";
 const subscribe = () => () => {};
 
 /**
- * The address's ?query (e.g. "?interest=summer-camp"), read in the browser so
+ * The address's ?query (e.g. "?utm_source=whatsapp"), read in the browser so
  * pages can stay pre-built. Empty during pre-rendering.
  */
 export function useSearch(): string {

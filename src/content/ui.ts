@@ -16,6 +16,8 @@ export const ui = {
   /** Read by screen readers after links that open in a new tab. */
   newTab: "(opens in a new tab)",
   whatsappUs: "WhatsApp us",
+  /** Under the call-to-action buttons near the end of a page. */
+  ctaNote: "No obligation. Ask us anything by WhatsApp, email or phone.",
   chatWithUs: "Chat with us",
   chatOnWhatsapp: "Chat with us on WhatsApp",
   quickContact: "Quick contact",

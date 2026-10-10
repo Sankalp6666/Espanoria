@@ -50,7 +50,7 @@ function citedReferences(home: SiteContent["home"]): ReferenceId[] {
 
 export async function HomePage({ locale }: { locale: Locale }) {
   const t = await getContent(locale);
-  const { home, ui } = t;
+  const { home, ui, whyEspanoria } = t;
   const sourceLabels = { source: ui.source, sources: ui.sources };
   const contactHref = localizeHref(locale, "/contact");
 
@@ -70,6 +70,18 @@ export async function HomePage({ locale }: { locale: Locale }) {
           <div className="mt-12">
             <ProgramCards locale={locale} programmes={t.programmes} />
           </div>
+        </Container>
+      </Section>
+
+      <Section tone="sand" labelledBy="families-title">
+        <Container>
+          <SectionHeading
+            id="families-title"
+            eyebrow={whyEspanoria.families.eyebrow}
+            title={whyEspanoria.families.title}
+            intro={whyEspanoria.families.intro}
+          />
+          <CardGrid items={whyEspanoria.families.items} className="mt-12" />
         </Container>
       </Section>
 
@@ -140,6 +152,18 @@ export async function HomePage({ locale }: { locale: Locale }) {
             </p>
             <SourceLinks ids={home.whySpanish.cultureSources} labels={sourceLabels} className="mt-3" />
           </div>
+        </Container>
+      </Section>
+
+      <Section tone="sand" labelledBy="different-title">
+        <Container>
+          <SectionHeading
+            id="different-title"
+            eyebrow={whyEspanoria.different.eyebrow}
+            title={whyEspanoria.different.title}
+            intro={whyEspanoria.different.intro}
+          />
+          <CardGrid items={whyEspanoria.different.items} className="mt-12" />
         </Container>
       </Section>
 
