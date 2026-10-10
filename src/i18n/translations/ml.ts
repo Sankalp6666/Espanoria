@@ -446,8 +446,8 @@ const dictionary: Dictionary = {
     "യഥാർത്ഥ സ്പാനിഷ് ശേഷി വളർത്തുന്ന ഒരു സമ്മർ ക്യാമ്പ്",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
     "ഞങ്ങളുടെ സ്പാനിഷ് സമ്മർ ക്യാമ്പ് നീണ്ട അവധിക്കാലത്തെ സന്തോഷകരമായ ഒരു മുൻതൂക്കമാക്കി മാറ്റുന്നു. കളിയിലൂടെയും സംഭാഷണത്തിലൂടെയും ക്രിയേറ്റീവ് പ്രോജക്ടുകളിലൂടെയും വിദ്യാർത്ഥികൾ പഠിക്കുന്നു; ഓർമ്മ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിന്റെ അടിസ്ഥാനത്തിലാണ് ഓരോ പ്രവർത്തനവും ആസൂത്രണം ചെയ്തിരിക്കുന്നത്: പഠിക്കുന്ന കാര്യങ്ങളിലേക്ക് ദിവസേന വീണ്ടും മടങ്ങിവരികയും അവയുടെ തുടർച്ചയായി പുതിയവ പഠിക്കുകയും ചെയ്യുന്നു; അങ്ങനെ ക്യാമ്പ് കഴിഞ്ഞും ഏറെക്കാലം അത് നിലനിൽക്കാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു.",
-  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
-    "തീർത്തും തുടക്കക്കാർക്കും സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്നവർക്കും ഒരുപോലെ സ്വാഗതം. എല്ലാവർക്കും ആത്മവിശ്വാസത്തോടെ പങ്കെടുക്കാൻ കഴിയുന്ന വിധത്തിലാണ് ഗ്രൂപ്പുകൾ ആസൂത്രണം ചെയ്യുന്നത്: [GROUPING DETAILS].",
+  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: students are grouped by age.":
+    "തീർത്തും തുടക്കക്കാർക്കും സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്നവർക്കും ഒരുപോലെ സ്വാഗതം. എല്ലാവർക്കും ആത്മവിശ്വാസത്തോടെ പങ്കെടുക്കാൻ കഴിയുന്ന വിധത്തിലാണ് ഗ്രൂപ്പുകൾ ആസൂത്രണം ചെയ്യുന്നത്: വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു.",
   "Ages":
     "പ്രായം",
   "Dates":
@@ -548,8 +548,8 @@ const dictionary: Dictionary = {
     "ഈ മാതൃകാ ദിവസം ഒരു മാർഗരേഖ മാത്രമാണ്; അന്തിമ സമയക്രമം ക്യാമ്പ് തുടങ്ങുന്നതിനു മുമ്പ് പങ്കുവയ്ക്കും.",
   "Does my child need to know any Spanish already?":
     "എന്റെ കുട്ടിക്ക് മുൻകൂട്ടി എന്തെങ്കിലും സ്പാനിഷ് അറിയേണ്ടതുണ്ടോ?",
-  "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish at school also work at the right level ([GROUPING DETAILS]).":
-    "ഇല്ല. തുടക്കക്കാർക്ക് ഹൃദ്യമായ സ്വാഗതം; സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും അനുയോജ്യമായ ലെവലിൽ പ്രവർത്തിക്കാൻ കഴിയുന്ന വിധത്തിലാണ് പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്തിരിക്കുന്നത് ([GROUPING DETAILS]).",
+  "No. Beginners are very welcome. Students are grouped by age, and activities are planned so that those who already learn Spanish at school also work at the right level.":
+    "ഇല്ല. തുടക്കക്കാർക്ക് ഹൃദ്യമായ സ്വാഗതം. വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു; സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും അനുയോജ്യമായ ലെവലിൽ പ്രവർത്തിക്കാൻ കഴിയുന്ന വിധത്തിലാണ് പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്തിരിക്കുന്നത്.",
   "When and where is the camp?":
     "ക്യാമ്പ് എപ്പോൾ, എവിടെ?",
   "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
@@ -570,6 +570,8 @@ const dictionary: Dictionary = {
     "എന്റെ കുട്ടിക്ക് ഒരു ദിവസം പങ്കെടുക്കാൻ കഴിഞ്ഞില്ലെങ്കിൽ?",
   "What is the cancellation and refund policy?":
     "റദ്ദാക്കൽ, റീഫണ്ട് നയം എന്താണ്?",
+  "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
+    "ക്യാമ്പ് തുടങ്ങുന്നതിന് കുറഞ്ഞത് ഒരാഴ്ച മുമ്പെങ്കിലും അറിയിച്ചാൽ റദ്ദാക്കൽ സ്വീകരിക്കും. സാധുവായ കാരണം നൽകിയാൽ റീഫണ്ട് നൽകും.",
   "Save a place at the Summer Camp":
     "സമ്മർ ക്യാമ്പിൽ ഒരു സീറ്റ് റിസർവ് ചെയ്യൂ",
   "Tell us about your child and we will confirm dates, availability and the next steps.":

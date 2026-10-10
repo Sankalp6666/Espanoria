@@ -446,8 +446,8 @@ const dictionary: Dictionary = {
     "প্ৰকৃত স্পেনিছ গঢ়ি তোলা এটা ছামাৰ কেম্প",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
     "আমাৰ স্পেনিছ ছামাৰ কেম্পে দীঘলীয়া বন্ধটোক এক আনন্দময় আগতীয়া আৰম্ভণিলৈ ৰূপান্তৰ কৰে। শিক্ষাৰ্থীসকলে খেল, কথোপকথন আৰু সৃষ্টিশীল প্ৰজেক্টৰ জৰিয়তে শিকে, আৰু প্ৰতিটো কাৰ্যকলাপ স্মৃতিয়ে কেনেকৈ কাম কৰে তাৰ ওপৰত ভিত্তি কৰি পৰিকল্পনা কৰা হয়: তেওঁলোকে যি শিকে, সেয়া দিনে দিনে পুনৰ চৰ্চা কৰা হয় আৰু তাৰ ওপৰত ভিত্তি কৰি নতুন কথা যোগ কৰা হয়, যাতে কেম্পৰ বহু পিছলৈকে সেয়া মনত থকাৰ সৰ্বোত্তম সম্ভাৱনা থাকে।",
-  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
-    "একেবাৰে নতুনকৈ আৰম্ভ কৰা শিক্ষাৰ্থী আৰু স্কুলত ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থী — দুয়োকে আদৰণি জনোৱা হয়। গোটবোৰ এনেদৰে পৰিকল্পনা কৰা হয় যাতে সকলোৱে আত্মবিশ্বাসেৰে অংশ ল'ব পাৰে: [GROUPING DETAILS]।",
+  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: students are grouped by age.":
+    "একেবাৰে নতুনকৈ আৰম্ভ কৰা শিক্ষাৰ্থী আৰু স্কুলত ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থী — দুয়োকে আদৰণি জনোৱা হয়। গোটবোৰ এনেদৰে পৰিকল্পনা কৰা হয় যাতে সকলোৱে আত্মবিশ্বাসেৰে অংশ ল'ব পাৰে: শিক্ষাৰ্থীসকলক বয়স অনুসৰি গোটত ভাগ কৰা হয়।",
   "Ages":
     "বয়স",
   "Dates":
@@ -548,8 +548,8 @@ const dictionary: Dictionary = {
     "এই নমুনা দিনটো এক দিশনিৰ্দেশনা; চূড়ান্ত সময়সূচী কেম্প আৰম্ভ হোৱাৰ আগতে জনোৱা হ'ব।",
   "Does my child need to know any Spanish already?":
     "মোৰ সন্তানে আগৰে পৰা অলপ হ'লেও স্পেনিছ জানিব লাগিবনে?",
-  "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish at school also work at the right level ([GROUPING DETAILS]).":
-    "নালাগে। নতুন শিক্ষাৰ্থীসকলক আন্তৰিকতাৰে আদৰণি জনোৱা হয়, আৰু কাৰ্যকলাপবোৰ এনেদৰে পৰিকল্পনা কৰা হয় যাতে স্কুলত ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থীসকলেও সঠিক স্তৰত কাম কৰিব পাৰে ([GROUPING DETAILS])।",
+  "No. Beginners are very welcome. Students are grouped by age, and activities are planned so that those who already learn Spanish at school also work at the right level.":
+    "নালাগে। নতুন শিক্ষাৰ্থীসকলক আন্তৰিকতাৰে আদৰণি জনোৱা হয়। শিক্ষাৰ্থীসকলক বয়স অনুসৰি গোটত ভাগ কৰা হয়, আৰু কাৰ্যকলাপবোৰ এনেদৰে পৰিকল্পনা কৰা হয় যাতে স্কুলত ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থীসকলেও সঠিক স্তৰত কাম কৰিব পাৰে।",
   "When and where is the camp?":
     "কেম্পটো কেতিয়া আৰু ক'ত হ'ব?",
   "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
@@ -570,6 +570,8 @@ const dictionary: Dictionary = {
     "মোৰ সন্তানে যদি এদিন অনুপস্থিত থাকে?",
   "What is the cancellation and refund policy?":
     "বাতিলকৰণ আৰু ধন ঘূৰাই দিয়াৰ নীতি কি?",
+  "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
+    "কেম্প আৰম্ভ হোৱাৰ অন্ততঃ এসপ্তাহ আগতে জনালে বাতিলকৰণ গ্ৰহণ কৰা হয়। উপযুক্ত কাৰণ দৰ্শালে ধন ঘূৰাই দিয়া হয়।",
   "Save a place at the Summer Camp":
     "ছামাৰ কেম্পত এটা আসন সংৰক্ষণ কৰক",
   "Tell us about your child and we will confirm dates, availability and the next steps.":
