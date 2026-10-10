@@ -104,7 +104,7 @@ const background = {
       },
       {
         period: "2022",
-        text: "Spanish-language client communication for a global company in Faridabad, including translating online business meetings",
+        text: "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings",
       },
     ],
   },

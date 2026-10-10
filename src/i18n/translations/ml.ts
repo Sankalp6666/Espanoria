@@ -496,8 +496,6 @@ const dictionary: Dictionary = {
     "സംസാരിക്കാൻ മടിയുള്ള കുട്ടികൾക്ക്: പ്രവർത്തനങ്ങൾ പടിപടിയായി ആത്മവിശ്വാസം വളർത്തുന്നു",
   "Students preparing to start Spanish in the new school year":
     "പുതിയ അധ്യയന വർഷത്തിൽ സ്പാനിഷ് പഠിച്ചുതുടങ്ങാൻ തയ്യാറെടുക്കുന്ന വിദ്യാർത്ഥികൾക്ക്",
-  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
-    "Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമകളായ DELE-യ്ക്ക് തയ്യാറെടുക്കാൻ ആഗ്രഹിക്കുന്ന സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+)",
   "What your child will do":
     "നിങ്ങളുടെ കുട്ടി എന്തൊക്കെ ചെയ്യും",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -934,8 +932,8 @@ const dictionary: Dictionary = {
     "ഫരീദാബാദിലെ ഒരു ഇൻസ്റ്റിറ്റ്യൂട്ടിൽ വിസിറ്റിങ് സ്പാനിഷ് ട്രെയിനർ; സ്കൂൾ, യൂണിവേഴ്സിറ്റി വിദ്യാർത്ഥികളെ ഓൺലൈനായും ക്യാമ്പസിൽ നേരിട്ടും പഠിപ്പിച്ചു",
   "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
     "Fluent Fast Academy (നോയിഡ), SpanishBOLO (ഹൈദരാബാദ്), Lingo JR (ജയ്പൂർ) എന്നിവയുമായി ചേർന്ന്, സ്പെയിൻ, ഇന്ത്യ, ചൈന, യുഎസ്എ എന്നിവിടങ്ങളിൽ നിന്നും മറ്റു പല രാജ്യങ്ങളിൽ നിന്നുമുള്ള എല്ലാ പ്രായക്കാരായ, എല്ലാ ലെവലുകളിലുമുള്ള പഠിതാക്കൾക്കായുള്ള ഫ്രീലാൻസ് ഓൺലൈൻ സ്പാനിഷ് അധ്യാപിക",
-  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
-    "ഫരീദാബാദിലെ ഒരു ആഗോള കമ്പനിക്കായി സ്പാനിഷ് ഭാഷയിൽ ക്ലയന്റുകളുമായുള്ള ആശയവിനിമയം; ഓൺലൈൻ ബിസിനസ് മീറ്റിംഗുകളുടെ വിവർത്തനം ഉൾപ്പെടെ",
+  "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings":
+    "ഫരീദാബാദിലെ ആഗോള കമ്പനിയായ NetMaxims-ൽ സ്പാനിഷ് ഭാഷയിൽ ക്ലയന്റുകളുമായുള്ള ആശയവിനിമയം; ഓൺലൈൻ ബിസിനസ് മീറ്റിംഗുകളുടെ വിവർത്തനം ഉൾപ്പെടെ",
   "Awards, recognition and events":
     "അവാർഡുകൾ, അംഗീകാരങ്ങൾ, പരിപാടികൾ",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
@@ -1204,8 +1202,8 @@ const dictionary: Dictionary = {
     "സ്പെയിൻ സർക്കാരിന്റെ ഒരു പ്രോഗ്രാമിന്റെ ഭാഗമായി, സ്പെയിനിലെ ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി അവർ എട്ടു മാസം പ്രവർത്തിച്ചു; ആ ദൈനംദിന സ്പാനിഷും സംസ്കാരവും അവർ ക്ലാസിലേക്ക് കൊണ്ടുവരുന്നു.",
   "Official diplomas, and DELE preparation":
     "ഔദ്യോഗിക ഡിപ്ലോമകളും DELE തയ്യാറെടുപ്പും",
-  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
-    "ആസ്ഥ Instituto Cervantes-ൽ നിന്ന് DELE C1-ഉം DELE B1-ഉം നേടിയിട്ടുണ്ട്; അവിടെത്തന്നെ സ്പാനിഷ് അധ്യാപനത്തിൽ പരിശീലനവും നേടി. സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+) ആസ്ഥയോടൊപ്പം DELE പരീക്ഷകൾക്ക് തയ്യാറെടുക്കാം.",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.":
+    "ആസ്ഥ Instituto Cervantes-ൽ നിന്ന് DELE C1-ഉം DELE B1-ഉം നേടിയിട്ടുണ്ട്; അവിടെത്തന്നെ സ്പാനിഷ് അധ്യാപനത്തിൽ പരിശീലനവും നേടി. ഓൺലൈൻ ക്ലാസുകളിൽ, സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+) ആസ്ഥയോടൊപ്പം DELE പരീക്ഷകൾക്ക് തയ്യാറെടുക്കാം.",
   "A method you can check":
     "നിങ്ങൾക്ക് പരിശോധിക്കാവുന്ന ഒരു രീതി",
   "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
@@ -1238,10 +1236,6 @@ const dictionary: Dictionary = {
     "ഓർമ്മയെ ആധാരമാക്കി ആസൂത്രണം ചെയ്തത്",
   "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
     "വിദ്യാർത്ഥികൾ മുമ്പ് പഠിച്ചത് ഓരോ ദിവസവും തിരികെ കൊണ്ടുവരുന്നു; അങ്ങനെ ക്യാമ്പ് കഴിഞ്ഞും ഏറെക്കാലം അത് നിലനിൽക്കാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു.",
-  "DELE preparation for seniors":
-    "സീനിയർ വിദ്യാർത്ഥികൾക്ക് DELE തയ്യാറെടുപ്പ്",
-  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
-    "സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+) Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമകളായ DELE-യ്ക്ക് തയ്യാറെടുക്കാം.",
   "_Para ti_ · For students":
     "_Para ti_ · വിദ്യാർത്ഥികൾക്കായി",
   "What your classes will feel like":

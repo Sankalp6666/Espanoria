@@ -496,8 +496,6 @@ const dictionary: Dictionary = {
     "কথা ক'বলৈ লাজ কৰা শিশু: কাৰ্যকলাপবোৰে খোজে খোজে আত্মবিশ্বাস গঢ়ি তোলে",
   "Students preparing to start Spanish in the new school year":
     "নতুন শিক্ষাবৰ্ষত স্পেনিছ আৰম্ভ কৰিবলৈ প্ৰস্তুতি লৈ থকা শিক্ষাৰ্থী",
-  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
-    "Instituto Cervantes-ৰ আনুষ্ঠানিক স্পেনিছ ডিপ্লমা DELE-ৰ বাবে প্ৰস্তুতি ল'ব বিচৰা চিনিয়ৰ শিক্ষাৰ্থী (14+)",
   "What your child will do":
     "আপোনাৰ সন্তানে কি কি কৰিব",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -934,8 +932,8 @@ const dictionary: Dictionary = {
     "ফৰিদাবাদৰ এটা প্ৰতিষ্ঠানত অতিথি স্পেনিছ প্ৰশিক্ষক — স্কুল আৰু বিশ্ববিদ্যালয়ৰ শিক্ষাৰ্থীক অনলাইনত আৰু কেম্পাছত শিকোৱা",
   "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
     "Fluent Fast Academy (নয়ডা), SpanishBOLO (হায়দৰাবাদ) আৰু Lingo JR (জয়পুৰ)-ৰ সৈতে স্পেইন, ভাৰত, চীন, আমেৰিকা যুক্তৰাষ্ট্ৰ আৰু আন বহু দেশৰ সকলো বয়স আৰু স্তৰৰ শিক্ষাৰ্থীৰ বাবে ফ্ৰিলান্স অনলাইন স্পেনিছ শিক্ষয়িত্ৰী",
-  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
-    "ফৰিদাবাদৰ এটা গ্লোবেল কোম্পানীৰ বাবে স্পেনিছ ভাষাত গ্ৰাহকৰ সৈতে যোগাযোগ; অনলাইন ব্যৱসায়িক মিটিঙৰ অনুবাদো ইয়াৰ অন্তৰ্ভুক্ত",
+  "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings":
+    "ফৰিদাবাদৰ এটা গ্লোবেল কোম্পানী NetMaxims-ত স্পেনিছ ভাষাত গ্ৰাহকৰ সৈতে যোগাযোগ; অনলাইন ব্যৱসায়িক মিটিঙৰ অনুবাদো ইয়াৰ অন্তৰ্ভুক্ত",
   "Awards, recognition and events":
     "বঁটা, স্বীকৃতি আৰু অনুষ্ঠান",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
@@ -1204,8 +1202,8 @@ const dictionary: Dictionary = {
     "স্পেইন চৰকাৰৰ এটা প্ৰ'গ্ৰামৰ অধীনত তেওঁ স্পেইনৰ এখন মাধ্যমিক স্কুলত ভাষা আৰু সংস্কৃতি সহায়ক হিচাপে আঠ মাহ কটাইছিল, আৰু সেই দৈনন্দিন স্পেনিছ ভাষা আৰু সংস্কৃতি তেওঁ ক্লাছলৈ লৈ আহে।",
   "Official diplomas, and DELE preparation":
     "আনুষ্ঠানিক ডিপ্লমা, আৰু DELE প্ৰস্তুতি",
-  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
-    "আস্থাই Instituto Cervantes-ৰ পৰা DELE C1 আৰু DELE B1 অৰ্জন কৰিছে, আৰু তাতেই স্পেনিছ শিক্ষয়িত্ৰী হিচাপে প্ৰশিক্ষণ লৈছিল। চিনিয়ৰ শিক্ষাৰ্থীসকলে (14+) তেওঁৰ সৈতে DELE পৰীক্ষাৰ প্ৰস্তুতি ল'ব পাৰে।",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.":
+    "আস্থাই Instituto Cervantes-ৰ পৰা DELE C1 আৰু DELE B1 অৰ্জন কৰিছে, আৰু তাতেই স্পেনিছ শিক্ষয়িত্ৰী হিচাপে প্ৰশিক্ষণ লৈছিল। অনলাইন ক্লাছত চিনিয়ৰ শিক্ষাৰ্থীসকলে (14+) তেওঁৰ সৈতে DELE পৰীক্ষাৰ প্ৰস্তুতি ল'ব পাৰে।",
   "A method you can check":
     "আপুনি যাচাই কৰিব পৰা এক পদ্ধতি",
   "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
@@ -1238,10 +1236,6 @@ const dictionary: Dictionary = {
     "স্মৃতিক কেন্দ্ৰ কৰি পৰিকল্পিত",
   "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
     "প্ৰতিদিনে শিক্ষাৰ্থীসকলে আগতে শিকা কথাবোৰ পুনৰ মনলৈ অনা হয়, যাতে কেম্পৰ বহু পিছলৈকে সেয়া মনত থকাৰ সৰ্বোত্তম সম্ভাৱনা থাকে।",
-  "DELE preparation for seniors":
-    "চিনিয়ৰসকলৰ বাবে DELE প্ৰস্তুতি",
-  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
-    "চিনিয়ৰ শিক্ষাৰ্থীসকলে (14+) Instituto Cervantes-ৰ আনুষ্ঠানিক স্পেনিছ ডিপ্লমা DELE-ৰ বাবে প্ৰস্তুতি ল'ব পাৰে।",
   "_Para ti_ · For students":
     "_Para ti_ · শিক্ষাৰ্থীসকলৰ বাবে",
   "What your classes will feel like":
