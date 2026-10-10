@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Container } from "@/components/ui/container";
+import { Glow } from "@/components/ui/glow";
 import { Ornament } from "@/components/ui/ornament";
 import { RichText } from "@/components/ui/rich-text";
 import type { Crumb } from "@/lib/structured-data";
@@ -21,7 +22,8 @@ export function PageHero({ eyebrow, title, lead, breadcrumbs, breadcrumbLabel, c
 
   return (
     <section aria-labelledby="page-title" className="bg-azulejo-light relative overflow-hidden border-b border-line bg-paper-alt">
-      <Container className="py-14 sm:py-20">
+      <Glow variant="cool" />
+      <Container className="relative py-14 sm:py-20">
         <nav aria-label={breadcrumbLabel}>
           <ol className="flex flex-wrap items-center gap-2 text-sm text-ink-muted">
             {breadcrumbs.map((crumb) => (

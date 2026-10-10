@@ -7,14 +7,16 @@ type Variant = "primary" | "secondary" | "gold" | "outline-light" | "whatsapp";
 type Size = "md" | "sm";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full text-center font-sans font-semibold leading-tight transition-colors duration-200 motion-reduce:transition-none";
+  "inline-flex items-center justify-center gap-2 rounded-full text-center font-sans font-semibold leading-tight";
 
+// Gradients, glass and hover motion live in globals.css (.btn-*).
 const variants: Record<Variant, string> = {
-  primary: "bg-terracotta-600 text-white shadow-card hover:bg-terracotta-700",
-  secondary: "border border-heading/20 bg-card/70 text-heading hover:border-heading/45 hover:bg-card",
-  gold: "bg-gold-400 text-navy-950 shadow-card hover:bg-gold-300",
-  "outline-light": "border border-cream-50/35 text-cream-50 hover:border-cream-50/70 hover:bg-white/10",
-  whatsapp: "bg-whatsapp text-white shadow-card hover:brightness-110",
+  primary: "btn-primary",
+  secondary: "btn-secondary",
+  gold: "btn-gold",
+  "outline-light": "btn-outline-light",
+  whatsapp:
+    "bg-whatsapp text-white shadow-card transition-[filter] duration-200 hover:brightness-110 motion-reduce:transition-none",
 };
 
 const sizes: Record<Size, string> = {

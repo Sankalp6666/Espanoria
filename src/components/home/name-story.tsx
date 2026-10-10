@@ -17,13 +17,13 @@ export function NameStory({ content, sourceLabels }: NameStoryProps) {
           aria-hidden="true"
           lang="es"
           dir="ltr"
-          className="reveal min-w-0 rounded-[2rem] border border-line bg-paper px-5 py-8 text-center shadow-card xs:px-8 sm:p-12"
+          className="reveal card-premium min-w-0 rounded-[2rem] border border-line bg-paper px-5 py-8 text-center shadow-card xs:px-8 sm:p-12"
         >
           <p className="font-serif text-[1.7rem] text-heading xs:text-3xl sm:text-4xl">Español</p>
           <p className="my-2 font-serif text-3xl text-gold-500">+</p>
           <p className="font-serif text-[1.7rem] text-heading xs:text-3xl sm:text-4xl">Memoria</p>
-          <div className="mx-auto my-5 h-px w-24 bg-gold-500" />
-          <p className="font-serif text-2xl font-semibold tracking-[0.1em] text-accent uppercase xs:text-3xl sm:text-4xl">
+          <div className="line-gradient mx-auto my-5 h-px w-24" />
+          <p className="font-serif text-2xl font-semibold tracking-[0.1em] uppercase text-gradient xs:text-3xl sm:text-4xl">
             Españoria
           </p>
         </div>

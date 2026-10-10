@@ -63,6 +63,47 @@
   /* Olivo — success */
   --color-olive-700: #4f5a2e;
 
+  /*
+   * Colours of the Spanish-speaking world, used for gradients, glows and the
+   * three programmes. Text colours were checked for WCAG AA contrast; white
+   * text sits only on the 600–700 shades.
+   */
+  /* Azafrán — saffron (Spain's spice, India's marigolds) */
+  --color-saffron-200: #fde7b0;
+  --color-saffron-300: #fcd581;
+  --color-saffron-400: #f7b538;
+  --color-saffron-500: #e99a1c;
+  --color-saffron-700: #9a5b06;
+
+  /* Coral — flamenco red-orange */
+  --color-coral-300: #f6a07e;
+  --color-coral-500: #e5603f;
+  --color-coral-600: #c2410c;
+  --color-coral-700: #a8361a;
+
+  /* Buganvilla — bougainvillea pink */
+  --color-rose-200: #fbd0e2;
+  --color-rose-300: #f59ec2;
+  --color-rose-500: #d6407f;
+  --color-rose-600: #b4235f;
+  --color-rose-700: #9b1c53;
+
+  /* Lavanda — lavender violet */
+  --color-violet-200: #ddd3fe;
+  --color-violet-300: #c4b5fd;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #6d3fd1;
+  --color-violet-700: #5b31b5;
+
+  /* Mediterráneo — sea teal, and the cobalt of painted tiles */
+  --color-teal-200: #c4efe9;
+  --color-teal-300: #7fdcd0;
+  --color-teal-500: #14a497;
+  --color-teal-700: #0f6b66;
+  --color-azure-700: #1f4fa8;
+  --color-indigo-800: #2c2a7a;
+  --color-indigo-950: #1d1145;
+
   /* WhatsApp's dark teal (white text on it passes AA) */
   --color-whatsapp: #075e54;
 
@@ -106,6 +147,29 @@
 @layer theme {
   :root {
     color-scheme: light dark;
+
+    /* Gradients. White text is used only on --gradient-brand and the three programme gradients. */
+    --gradient-brand: linear-gradient(115deg, #a84b2a 0%, #b4235f 50%, #6d3fd1 100%);
+    --gradient-gold: linear-gradient(115deg, #fcd581 0%, #f7b538 50%, #f6a07e 100%);
+    --gradient-text: linear-gradient(100deg, #8f3f20 0%, #9b1c53 52%, #5b31b5 100%);
+    --gradient-text-warm: linear-gradient(100deg, #fcd581 0%, #f6a07e 50%, #f59ec2 100%);
+    --gradient-line: linear-gradient(90deg, #e99a1c, #e5603f, #d6407f, #8b5cf6, #14a497, #e99a1c);
+    --gradient-summer: linear-gradient(125deg, #a8361a 0%, #c2410c 45%, #b4235f 100%);
+    --gradient-winter: linear-gradient(125deg, #0f6b66 0%, #1f4fa8 55%, #2c2a7a 100%);
+    --gradient-online: linear-gradient(125deg, #5b31b5 0%, #6d3fd1 45%, #b4235f 100%);
+    --gradient-night: linear-gradient(160deg, #13213f 0%, #17204d 55%, #1d1145 100%);
+    --gradient-sand: linear-gradient(180deg, #f4ebdb 0%, #f6e6dc 100%);
+
+    /* Soft glows behind heroes and dark sections. */
+    --glow-saffron: rgb(247 181 56 / 0.42);
+    --glow-rose: rgb(214 64 127 / 0.24);
+    --glow-teal: rgb(20 164 151 / 0.22);
+    --glow-violet: rgb(139 92 246 / 0.2);
+
+    --shadow-glow: 0 16px 36px -16px rgb(180 35 95 / 0.45), 0 6px 14px -8px rgb(168 75 42 / 0.4);
+    --shadow-card-hover: 0 2px 6px rgb(19 33 63 / 0.06), 0 26px 50px -22px rgb(109 63 209 / 0.32);
+
+    --azulejo-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
     --azulejo-light-stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%2313213F' stroke-opacity='.06' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
   }
 
@@ -137,6 +201,14 @@
       --color-error-soft: #3a1d22;
       --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
       --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -16px rgb(0 0 0 / 0.6);
+      --gradient-text: linear-gradient(100deg, #f6a07e 0%, #f59ec2 52%, #c4b5fd 100%);
+      --gradient-sand: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+      --glow-saffron: rgb(247 181 56 / 0.12);
+      --glow-rose: rgb(214 64 127 / 0.16);
+      --glow-teal: rgb(20 164 151 / 0.14);
+      --glow-violet: rgb(139 92 246 / 0.16);
+      --shadow-glow: 0 16px 36px -16px rgb(214 64 127 / 0.4), 0 6px 14px -8px rgb(0 0 0 / 0.5);
+      --shadow-card-hover: 0 2px 6px rgb(0 0 0 / 0.35), 0 26px 50px -22px rgb(139 92 246 / 0.4);
       --azulejo-light-stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
     }
   }
@@ -161,6 +233,14 @@
     --color-error-soft: #3a1d22;
     --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
     --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -16px rgb(0 0 0 / 0.6);
+    --gradient-text: linear-gradient(100deg, #f6a07e 0%, #f59ec2 52%, #c4b5fd 100%);
+    --gradient-sand: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+    --glow-saffron: rgb(247 181 56 / 0.12);
+    --glow-rose: rgb(214 64 127 / 0.16);
+    --glow-teal: rgb(20 164 151 / 0.14);
+    --glow-violet: rgb(139 92 246 / 0.16);
+    --shadow-glow: 0 16px 36px -16px rgb(214 64 127 / 0.4), 0 6px 14px -8px rgb(0 0 0 / 0.5);
+    --shadow-card-hover: 0 2px 6px rgb(0 0 0 / 0.35), 0 26px 50px -22px rgb(139 92 246 / 0.4);
     --azulejo-light-stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
   }
 }
@@ -375,7 +455,7 @@ html:lang(ur) {
 
   /* Azulejo-inspired tile pattern for navy sections. */
   .bg-azulejo {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D8B65E' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M16 16h24v24H16z'/%3E%3Cpath d='M28 11.03 44.97 28 28 44.97 11.03 28z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 6a6 6 0 0 0 6-6M50 0a6 6 0 0 0 6 6M56 50a6 6 0 0 0-6 6M6 56a6 6 0 0 0-6-6'/%3E%3C/g%3E%3C/svg%3E");
+    background-image: var(--azulejo-tile);
     background-size: 56px 56px;
   }
 
@@ -386,6 +466,505 @@ html:lang(ur) {
   }
 }
 
+@layer components {
+  /* ── Surfaces ─────────────────────────────────────────────────────────── */
+
+  /* Dark sections: navy deepening to indigo, with soft teal and pink light. */
+  .bg-night {
+    background-color: var(--color-navy-900);
+    background-image:
+      var(--azulejo-tile),
+      radial-gradient(48rem 32rem at 0% 0%, rgb(20 164 151 / 0.2), transparent 70%),
+      radial-gradient(46rem 34rem at 100% 100%, rgb(214 64 127 / 0.17), transparent 70%),
+      var(--gradient-night);
+    background-size:
+      56px 56px,
+      auto,
+      auto,
+      auto;
+  }
+
+  .bg-night-deep {
+    background-color: var(--color-navy-950);
+    background-image:
+      var(--azulejo-tile),
+      radial-gradient(50rem 30rem at 100% 0%, rgb(139 92 246 / 0.14), transparent 70%),
+      radial-gradient(40rem 28rem at 0% 100%, rgb(20 164 151 / 0.12), transparent 70%),
+      linear-gradient(180deg, #0a1429 0%, #110f2e 100%);
+    background-size:
+      56px 56px,
+      auto,
+      auto,
+      auto;
+  }
+
+  /* Warm "sand" sections fade gently towards blush. */
+  .bg-sand {
+    background-image: var(--gradient-sand);
+  }
+
+  /* The three programmes each have their own colours. */
+  .bg-programme-summer-camp,
+  .bg-programme-winter-camp,
+  .bg-programme-online-classes {
+    background-size:
+      56px 56px,
+      auto;
+  }
+
+  .bg-programme-summer-camp {
+    background-image: var(--azulejo-tile), var(--gradient-summer);
+  }
+
+  .bg-programme-winter-camp {
+    background-image: var(--azulejo-tile), var(--gradient-winter);
+  }
+
+  .bg-programme-online-classes {
+    background-image: var(--azulejo-tile), var(--gradient-online);
+  }
+
+  /* A thin multicolour line (header edge, footer top, curricula strip). */
+  .hairline {
+    position: relative;
+  }
+
+  .hairline::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    height: 1px;
+    background: var(--gradient-line);
+    background-size: 200% 100%;
+    opacity: 0.55;
+    pointer-events: none;
+  }
+
+  .hairline-bottom::after {
+    bottom: -1px;
+  }
+
+  .hairline-top::after {
+    top: 0;
+  }
+
+  /* ── Text ─────────────────────────────────────────────────────────────── */
+
+  /* Gradient-filled text. Every colour in it meets AA contrast on its own. */
+  .text-gradient,
+  .text-gradient-warm {
+    background-image: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .text-gradient-warm {
+    background-image: var(--gradient-text-warm);
+  }
+
+  @media (forced-colors: active) {
+    .text-gradient,
+    .text-gradient-warm {
+      background: none;
+      color: CanvasText;
+    }
+  }
+
+  /* ── Buttons ──────────────────────────────────────────────────────────── */
+
+  .btn-primary,
+  .btn-gold {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    transition:
+      background-position 0.6s ease,
+      box-shadow 0.3s ease,
+      translate 0.3s ease;
+  }
+
+  .btn-primary {
+    background-image: var(--gradient-brand);
+    color: var(--color-white);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .btn-gold {
+    background-image: var(--gradient-gold);
+    color: var(--color-navy-950);
+    box-shadow: 0 16px 34px -16px rgb(247 181 56 / 0.6);
+  }
+
+  /* A sweep of light across the button on hover. */
+  .btn-primary::after,
+  .btn-gold::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.28) 50%, transparent 70%);
+    translate: -110% 0;
+    transition: translate 0.7s ease;
+  }
+
+  .btn-primary:hover,
+  .btn-gold:hover {
+    background-position: 100% 50%;
+    translate: 0 -1px;
+  }
+
+  .btn-primary:hover::after,
+  .btn-gold:hover::after {
+    translate: 110% 0;
+  }
+
+  .btn-secondary {
+    border: 1px solid color-mix(in oklab, var(--color-heading) 18%, transparent);
+    background-color: color-mix(in oklab, var(--color-card) 72%, transparent);
+    color: var(--color-heading);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    transition:
+      border-color 0.25s ease,
+      background-color 0.25s ease,
+      box-shadow 0.3s ease,
+      translate 0.3s ease;
+  }
+
+  .btn-secondary:hover {
+    border-color: color-mix(in oklab, var(--color-accent) 55%, transparent);
+    background-color: var(--color-card);
+    box-shadow: var(--shadow-card);
+    translate: 0 -1px;
+  }
+
+  .btn-outline-light {
+    border: 1px solid rgb(251 247 239 / 0.35);
+    background-color: rgb(255 255 255 / 0.06);
+    color: var(--color-cream-50);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    transition:
+      border-color 0.25s ease,
+      background-color 0.25s ease,
+      translate 0.3s ease;
+  }
+
+  .btn-outline-light:hover {
+    border-color: rgb(251 247 239 / 0.7);
+    background-color: rgb(255 255 255 / 0.12);
+    translate: 0 -1px;
+  }
+
+  /* ── Cards ────────────────────────────────────────────────────────────── */
+
+  /* Lifts on hover and draws a multicolour border (uses `translate`, so it
+     works together with the scroll reveal, which animates `transform`). */
+  .card-premium {
+    position: relative;
+    transition:
+      translate 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+      box-shadow 0.35s ease;
+  }
+
+  .card-premium::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: var(--gradient-line);
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    pointer-events: none;
+  }
+
+  .card-premium:hover,
+  .card-premium:focus-within {
+    translate: 0 -4px;
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .card-premium:hover::before,
+  .card-premium:focus-within::before {
+    opacity: 1;
+  }
+
+  /* Gradient rules (dividers, the ornament). */
+  .line-gradient {
+    background-image: var(--gradient-line);
+  }
+
+  .ornament-line {
+    background-image: linear-gradient(90deg, transparent, #e99a1c 40%, #d6407f);
+  }
+
+  .ornament-line-end {
+    background-image: linear-gradient(90deg, #d6407f, #8b5cf6 60%, transparent);
+  }
+
+  [dir="rtl"] .ornament-line {
+    background-image: linear-gradient(270deg, transparent, #e99a1c 40%, #d6407f);
+  }
+
+  [dir="rtl"] .ornament-line-end {
+    background-image: linear-gradient(270deg, #d6407f, #8b5cf6 60%, transparent);
+  }
+
+  /*
+   * Cards in a grid take turns with six accent colours: a stripe along the
+   * top and the small label above the title. Label colours meet AA contrast
+   * on cards in both light and dark mode.
+   */
+  .accent-cycle > :nth-child(6n + 1) {
+    --card-accent: linear-gradient(90deg, #a84b2a, #e99a1c);
+    --card-accent-text: #8f3f20;
+    --card-accent-text-dark: #f6a07e;
+  }
+
+  .accent-cycle > :nth-child(6n + 2) {
+    --card-accent: linear-gradient(90deg, #b4235f, #8b5cf6);
+    --card-accent-text: #9b1c53;
+    --card-accent-text-dark: #f59ec2;
+  }
+
+  .accent-cycle > :nth-child(6n + 3) {
+    --card-accent: linear-gradient(90deg, #6d3fd1, #1f4fa8);
+    --card-accent-text: #5b31b5;
+    --card-accent-text-dark: #c4b5fd;
+  }
+
+  .accent-cycle > :nth-child(6n + 4) {
+    --card-accent: linear-gradient(90deg, #0f6b66, #14a497);
+    --card-accent-text: #0f6b66;
+    --card-accent-text-dark: #7fdcd0;
+  }
+
+  .accent-cycle > :nth-child(6n + 5) {
+    --card-accent: linear-gradient(90deg, #1f4fa8, #6d3fd1);
+    --card-accent-text: #1f4fa8;
+    --card-accent-text-dark: #a9c4ff;
+  }
+
+  .accent-cycle > :nth-child(6n) {
+    --card-accent: linear-gradient(90deg, #e99a1c, #e5603f);
+    --card-accent-text: #9a5b06;
+    --card-accent-text-dark: #fcd581;
+  }
+
+  .accent-cycle > * {
+    position: relative;
+  }
+
+  .accent-cycle > *::after {
+    content: "";
+    position: absolute;
+    inset-inline: 1.25rem;
+    top: -1px;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--card-accent);
+    pointer-events: none;
+  }
+
+  .accent-cycle .eyebrow {
+    color: var(--card-accent-text);
+  }
+
+  :root[data-theme="dark"] .accent-cycle .eyebrow {
+    color: var(--card-accent-text-dark);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .accent-cycle .eyebrow {
+      color: var(--card-accent-text-dark);
+    }
+  }
+
+  /* Numbered badges and timeline dots. */
+  .badge-gradient {
+    background-image: var(--gradient-brand);
+    color: var(--color-white);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .dot-gradient {
+    background-image: var(--gradient-brand);
+    box-shadow: 0 0 0 4px color-mix(in oklab, var(--color-rose-500) 18%, transparent);
+  }
+
+  /* ── Glows ────────────────────────────────────────────────────────────── */
+
+  /* Large, soft colour lights (radial gradients, no blur filter, so they are cheap). */
+  .glow-blob {
+    position: absolute;
+    border-radius: 9999px;
+    background: radial-gradient(closest-side, var(--glow-colour), transparent);
+  }
+
+  @media (max-width: 47.99rem) {
+    .glow-blob {
+      scale: 0.6;
+    }
+  }
+
+  .glow-blob-1 {
+    --glow-colour: var(--glow-saffron);
+    top: -16rem;
+    inset-inline-end: -10rem;
+    width: 44rem;
+    height: 44rem;
+  }
+
+  .glow-blob-2 {
+    --glow-colour: var(--glow-rose);
+    bottom: -20rem;
+    inset-inline-start: -14rem;
+    width: 40rem;
+    height: 40rem;
+  }
+
+  .glow-blob-3 {
+    --glow-colour: var(--glow-teal);
+    top: 30%;
+    inset-inline-start: 38%;
+    width: 30rem;
+    height: 30rem;
+  }
+
+  .glow-cool .glow-blob-1 {
+    --glow-colour: var(--glow-violet);
+  }
+
+  .glow-cool .glow-blob-3 {
+    --glow-colour: var(--glow-saffron);
+  }
+
+  .glow-night .glow-blob-1 {
+    --glow-colour: rgb(139 92 246 / 0.22);
+  }
+
+  .glow-night .glow-blob-2 {
+    --glow-colour: rgb(214 64 127 / 0.2);
+  }
+
+  .glow-night .glow-blob-3 {
+    --glow-colour: rgb(20 164 151 / 0.16);
+  }
+
+  /* The coloured halo behind the logo arch on the home page. */
+  .logo-halo {
+    background: conic-gradient(from 0deg, #f7b538, #e5603f, #d6407f, #8b5cf6, #14a497, #f7b538);
+    filter: blur(42px);
+    opacity: 0.45;
+  }
+}
+
+/* Motion: everything below runs only when the visitor allows animation
+   (the drifting lights only on tablets and larger, to spare phone batteries). */
+@media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
+  .glow-blob-1 {
+    animation: glow-drift-1 26s ease-in-out infinite alternate;
+  }
+
+  .glow-blob-2 {
+    animation: glow-drift-2 32s ease-in-out infinite alternate;
+  }
+
+  .glow-blob-3 {
+    animation: glow-drift-3 22s ease-in-out infinite alternate;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo-halo {
+    animation: halo-spin 24s linear infinite;
+  }
+
+  .float-gentle {
+    animation: float-gentle 8s ease-in-out infinite;
+  }
+
+  .hairline::after {
+    animation: hairline-flow 10s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary,
+  .btn-gold,
+  .btn-secondary,
+  .btn-outline-light,
+  .card-premium,
+  .card-premium::before,
+  .btn-primary::after,
+  .btn-gold::after {
+    transition: none;
+  }
+
+  .btn-primary:hover,
+  .btn-gold:hover,
+  .btn-secondary:hover,
+  .btn-outline-light:hover,
+  .card-premium:hover,
+  .card-premium:focus-within {
+    translate: none;
+  }
+}
+
+@keyframes glow-drift-1 {
+  to {
+    transform: translate3d(-7rem, 5rem, 0) scale(1.15);
+  }
+}
+
+@keyframes glow-drift-2 {
+  to {
+    transform: translate3d(8rem, -4rem, 0) scale(1.1);
+  }
+}
+
+@keyframes glow-drift-3 {
+  to {
+    transform: translate3d(-5rem, -6rem, 0) scale(0.9);
+  }
+}
+
+@keyframes halo-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+@keyframes hairline-flow {
+  to {
+    background-position: 200% 0;
+  }
+}
+
 /* Gentle reveal as sections scroll into view (only where the browser
    supports scroll-driven animations and the visitor allows motion). */
 @media (prefers-reduced-motion: no-preference) {
@@ -393,15 +972,15 @@ html:lang(ur) {
     .reveal {
       animation: reveal-up linear both;
       animation-timeline: view();
-      animation-range: entry 0% entry 35%;
+      animation-range: entry 0% entry 40%;
     }
   }
 }
 
 @keyframes reveal-up {
   from {
-    opacity: 0.2;
-    transform: translateY(14px);
+    opacity: 0;
+    transform: translateY(28px) scale(0.985);
   }
   to {
     opacity: 1;

@@ -25,6 +25,7 @@ export function CardGrid({ items, columns = 3, variant = "light", sourceLabels, 
     <ul
       className={cn(
         "grid gap-5 sm:grid-cols-2",
+        variant === "light" && "accent-cycle",
         columns === 3 && "lg:grid-cols-3",
         columns === 4 && "lg:grid-cols-4",
         className,
@@ -36,7 +37,7 @@ export function CardGrid({ items, columns = 3, variant = "light", sourceLabels, 
           className={cn(
             "reveal flex flex-col rounded-2xl p-6 sm:p-7",
             variant === "light"
-              ? "border border-line bg-card/80 shadow-card"
+              ? "card-premium border border-line bg-card/80 shadow-card"
               : "border border-white/10 bg-white/5",
           )}
         >

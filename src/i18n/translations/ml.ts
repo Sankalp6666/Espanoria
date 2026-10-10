@@ -68,8 +68,8 @@ const dictionary: Dictionary = {
     "ഭാഷ",
   "Read this website in":
     "ഈ വെബ്സൈറ്റ് വായിക്കേണ്ട ഭാഷ",
-  "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.":
-    "ഈ പേജ് ഞങ്ങളുടെ ഇംഗ്ലീഷ് വെബ്സൈറ്റിൽ നിന്ന് വിവർത്തനം ചെയ്തതാണ്. ക്ലാസുകളിലെ പഠനമാധ്യമം: {teacher.teachingLanguages}.",
+  "This page is translated from our English website.":
+    "ഈ പേജ് ഞങ്ങളുടെ ഇംഗ്ലീഷ് വെബ്സൈറ്റിൽ നിന്ന് വിവർത്തനം ചെയ്തതാണ്.",
   "Read in English":
     "ഇംഗ്ലീഷിൽ വായിക്കുക",
   "Spanish summer camps, winter camps and live online classes for school students.":
@@ -390,8 +390,8 @@ const dictionary: Dictionary = {
     "സന്തോഷത്തോടെ ഒരു മുൻതൂക്കം നേടാൻ അവധിക്കാല ക്യാമ്പുകൾ, വർഷം മുഴുവൻ സ്ഥിരമായ പുരോഗതിക്ക് ലൈവ് ഓൺലൈൻ ക്ലാസുകൾ.",
   "Meet your teacher":
     "നിങ്ങളുടെ അധ്യാപികയെ പരിചയപ്പെടൂ",
-  "Astha is an experienced Spanish teacher who teaches international curricula — IB, Cambridge, OxfordAQA and ICSE — with {teacher.yearsOfExperience} years in the classroom. {teacher.qualifications}. She founded Espanoria Learning to teach Spanish the way it should be learned: understood, used and remembered.":
-    "IB, Cambridge, OxfordAQA, ICSE എന്നീ അന്താരാഷ്ട്ര കരിക്കുലങ്ങൾ പഠിപ്പിക്കുന്ന, {teacher.yearsOfExperience} വർഷത്തെ ക്ലാസ്റൂം അനുഭവമുള്ള പരിചയസമ്പന്നയായ സ്പാനിഷ് അധ്യാപികയാണ് ആസ്ഥ. {teacher.qualifications}. സ്പാനിഷ് പഠിക്കേണ്ട രീതിയിൽ — മനസ്സിലാക്കി, ഉപയോഗിച്ച്, ഓർമ്മയിൽ നിലനിർത്തി — പഠിപ്പിക്കാനാണ് അവർ Espanoria Learning സ്ഥാപിച്ചത്.",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "ആസ്ഥയ്ക്ക് {teacher.yearsOfExperience} വർഷത്തെ അധ്യാപന പരിചയമുണ്ട്; IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങൾ പിന്തുടരുന്ന വിദ്യാർത്ഥികളെ അവർ സ്പാനിഷ് പഠിപ്പിക്കുന്നു. ഒരു IB സ്കൂളിൽ ഫുൾ-ടൈം ആയി സ്പാനിഷ് പഠിപ്പിച്ചിട്ടുള്ള അവർ ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നിന്ന് C1 ലെവൽ സ്പാനിഷ് നേടിയിട്ടുണ്ട്; B.Ed., M.Ed. ബിരുദങ്ങളുമുണ്ട്. സ്പെയിനിലെ ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി എട്ടു മാസം പ്രവർത്തിച്ച അനുഭവവും അവർക്കുണ്ട്. വിദ്യാർത്ഥികൾ മനസ്സിലാക്കുകയും ഉപയോഗിക്കുകയും ഓർമ്മയിൽ നിലനിർത്തുകയും ചെയ്യുന്ന സ്പാനിഷ് പഠിക്കണം എന്ന ലക്ഷ്യത്തോടെയാണ് അവർ Espanoria Learning സ്ഥാപിച്ചത്.",
   "Read Astha’s story":
     "ആസ്ഥയുടെ കഥ വായിക്കൂ",
   "Questions parents ask":
@@ -446,8 +446,8 @@ const dictionary: Dictionary = {
     "യഥാർത്ഥ സ്പാനിഷ് ശേഷി വളർത്തുന്ന ഒരു സമ്മർ ക്യാമ്പ്",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
     "ഞങ്ങളുടെ സ്പാനിഷ് സമ്മർ ക്യാമ്പ് നീണ്ട അവധിക്കാലത്തെ സന്തോഷകരമായ ഒരു മുൻതൂക്കമാക്കി മാറ്റുന്നു. കളിയിലൂടെയും സംഭാഷണത്തിലൂടെയും ക്രിയേറ്റീവ് പ്രോജക്ടുകളിലൂടെയും വിദ്യാർത്ഥികൾ പഠിക്കുന്നു; ഓർമ്മ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിന്റെ അടിസ്ഥാനത്തിലാണ് ഓരോ പ്രവർത്തനവും ആസൂത്രണം ചെയ്തിരിക്കുന്നത്: പഠിക്കുന്ന കാര്യങ്ങളിലേക്ക് ദിവസേന വീണ്ടും മടങ്ങിവരികയും അവയുടെ തുടർച്ചയായി പുതിയവ പഠിക്കുകയും ചെയ്യുന്നു; അങ്ങനെ ക്യാമ്പ് കഴിഞ്ഞും ഏറെക്കാലം അത് നിലനിൽക്കാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു.",
-  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].":
-    "തീർത്തും തുടക്കക്കാർക്കും സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്നവർക്കും ഒരുപോലെ സ്വാഗതം. എല്ലാവർക്കും ആത്മവിശ്വാസത്തോടെ പങ്കെടുക്കാൻ കഴിയുന്ന വിധത്തിലാണ് ഗ്രൂപ്പുകൾ ആസൂത്രണം ചെയ്യുന്നത്: [GROUPING DETAILS].",
+  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: students are grouped by age.":
+    "തീർത്തും തുടക്കക്കാർക്കും സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്നവർക്കും ഒരുപോലെ സ്വാഗതം. എല്ലാവർക്കും ആത്മവിശ്വാസത്തോടെ പങ്കെടുക്കാൻ കഴിയുന്ന വിധത്തിലാണ് ഗ്രൂപ്പുകൾ ആസൂത്രണം ചെയ്യുന്നത്: വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു.",
   "Ages":
     "പ്രായം",
   "Dates":
@@ -548,8 +548,8 @@ const dictionary: Dictionary = {
     "ഈ മാതൃകാ ദിവസം ഒരു മാർഗരേഖ മാത്രമാണ്; അന്തിമ സമയക്രമം ക്യാമ്പ് തുടങ്ങുന്നതിനു മുമ്പ് പങ്കുവയ്ക്കും.",
   "Does my child need to know any Spanish already?":
     "എന്റെ കുട്ടിക്ക് മുൻകൂട്ടി എന്തെങ്കിലും സ്പാനിഷ് അറിയേണ്ടതുണ്ടോ?",
-  "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish at school also work at the right level ([GROUPING DETAILS]).":
-    "ഇല്ല. തുടക്കക്കാർക്ക് ഹൃദ്യമായ സ്വാഗതം; സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും അനുയോജ്യമായ ലെവലിൽ പ്രവർത്തിക്കാൻ കഴിയുന്ന വിധത്തിലാണ് പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്തിരിക്കുന്നത് ([GROUPING DETAILS]).",
+  "No. Beginners are very welcome. Students are grouped by age, and activities are planned so that those who already learn Spanish at school also work at the right level.":
+    "ഇല്ല. തുടക്കക്കാർക്ക് ഹൃദ്യമായ സ്വാഗതം. വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു; സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും അനുയോജ്യമായ ലെവലിൽ പ്രവർത്തിക്കാൻ കഴിയുന്ന വിധത്തിലാണ് പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്തിരിക്കുന്നത്.",
   "When and where is the camp?":
     "ക്യാമ്പ് എപ്പോൾ, എവിടെ?",
   "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
@@ -570,6 +570,8 @@ const dictionary: Dictionary = {
     "എന്റെ കുട്ടിക്ക് ഒരു ദിവസം പങ്കെടുക്കാൻ കഴിഞ്ഞില്ലെങ്കിൽ?",
   "What is the cancellation and refund policy?":
     "റദ്ദാക്കൽ, റീഫണ്ട് നയം എന്താണ്?",
+  "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
+    "ക്യാമ്പ് തുടങ്ങുന്നതിന് കുറഞ്ഞത് ഒരാഴ്ച മുമ്പെങ്കിലും അറിയിച്ചാൽ റദ്ദാക്കൽ സ്വീകരിക്കും. സാധുവായ കാരണം നൽകിയാൽ റീഫണ്ട് നൽകും.",
   "Save a place at the Summer Camp":
     "സമ്മർ ക്യാമ്പിൽ ഒരു സീറ്റ് റിസർവ് ചെയ്യൂ",
   "Tell us about your child and we will confirm dates, availability and the next steps.":
@@ -796,18 +798,24 @@ const dictionary: Dictionary = {
     "അവധിക്കാല ക്യാമ്പുകൾ",
   "About Astha Sachdeva & Espanoria Learning":
     "ആസ്ഥ സച്ദേവയെയും Espanoria Learning-നെയും കുറിച്ച്",
-  "Meet Astha Sachdeva, an experienced Spanish teacher of IB, Cambridge, OxfordAQA and ICSE curricula, and discover the meaning and teaching approach behind Espanoria Learning.":
-    "IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങളിൽ പരിചയസമ്പന്നയായ സ്പാനിഷ് അധ്യാപിക ആസ്ഥ സച്ദേവയെ പരിചയപ്പെടൂ; Espanoria Learning എന്ന പേരിന്റെ അർത്ഥവും അതിനു പിന്നിലെ അധ്യാപന സമീപനവും അറിയൂ.",
+  "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students, with C1-level Spanish from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "IB, Cambridge, OxfordAQA, ICSE വിദ്യാർത്ഥികളെ സ്പാനിഷ് പഠിപ്പിക്കുന്ന ആസ്ഥ സച്ദേവയെ പരിചയപ്പെടൂ. Instituto Cervantes-ൽ നിന്നുള്ള C1 ലെവൽ സ്പാനിഷും B.Ed.-ഉം M.Ed.-ഉം അവർക്കുണ്ട്.",
   "_¡Hola!_ I'm Astha.":
     "_¡Hola!_ ഞാൻ ആസ്ഥ.",
   "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.":
     "ഞാൻ സ്പാനിഷ് പഠിപ്പിക്കുന്നത് അത് മനസ്സിലാക്കാനും ഉപയോഗിക്കാനും ഓർമ്മയിൽ നിലനിർത്താനും കഴിയുന്ന വിധത്തിലാണ് — ഒരു പരീക്ഷയ്ക്കു വേണ്ടി മനഃപാഠമാക്കാൻ മാത്രമല്ല.",
   "My story":
     "എന്റെ കഥ",
-  "I am an experienced Spanish teacher who teaches international curricula: IB, Cambridge, OxfordAQA and ICSE. I have {teacher.yearsOfExperience} years of classroom experience. {teacher.qualifications}":
-    "IB, Cambridge, OxfordAQA, ICSE എന്നീ അന്താരാഷ്ട്ര കരിക്കുലങ്ങൾ പഠിപ്പിക്കുന്ന പരിചയസമ്പന്നയായ ഒരു സ്പാനിഷ് അധ്യാപികയാണ് ഞാൻ. എനിക്ക് {teacher.yearsOfExperience} വർഷത്തെ ക്ലാസ്റൂം അനുഭവമുണ്ട്. {teacher.qualifications}",
-  "Astha Sachdeva is an experienced Spanish teacher of international curricula (IB, Cambridge, OxfordAQA and ICSE) and the founder of Espanoria Learning.":
-    "അന്താരാഷ്ട്ര കരിക്കുലങ്ങളിൽ (IB, Cambridge, OxfordAQA, ICSE) പരിചയസമ്പന്നയായ സ്പാനിഷ് അധ്യാപികയും Espanoria Learning-ന്റെ സ്ഥാപകയുമാണ് ആസ്ഥ സച്ദേവ.",
+  "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. At an IB school, I have taught Spanish full-time across MYP 1 to 5 and the Diploma Programme, and supervised MYP Personal Projects and interdisciplinary units.":
+    "{teacher.yearsOfExperience} വർഷത്തെ അധ്യാപന പരിചയമുള്ള ഒരു സ്പാനിഷ് അധ്യാപികയാണ് ഞാൻ; IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങൾ പിന്തുടരുന്ന വിദ്യാർത്ഥികളെ ഞാൻ പഠിപ്പിക്കുന്നു. ഒരു IB സ്കൂളിൽ MYP 1 മുതൽ 5 വരെയും Diploma Programme-ലും ഫുൾ-ടൈം ആയി സ്പാനിഷ് പഠിപ്പിച്ചിട്ടുണ്ട്; MYP Personal Projects-ന്റെയും വിവിധ വിഷയങ്ങൾ കോർത്തിണക്കുന്ന യൂണിറ്റുകളുടെയും മേൽനോട്ടവും വഹിച്ചിട്ടുണ്ട്.",
+  "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
+    "2017 മുതൽ, മെക്കാട്രോണിക്സിൽ B.Tech പഠിക്കുന്നതിനൊപ്പം, Manav Rachna Centre of Foreign Languages-ൽ ഞാൻ സ്പാനിഷ് പഠിച്ചു; അവിടത്തെ Diploma in Spanish ആ പ്രോഗ്രാമിലെ ഏറ്റവും ഉയർന്ന സ്കോറോടെ പൂർത്തിയാക്കി. തുടർന്ന് ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ C1 ലെവൽ വരെ എത്തി; അവിടെത്തന്നെ സ്പാനിഷ് അധ്യാപനത്തിൽ പരിശീലനവും നേടി. അതിനുശേഷം B.Ed.-ഉം M.Ed.-ഉം കൂടി നേടി. എന്റെ വിദ്യാർത്ഥികളെപ്പോലെ ഞാനും സ്പാനിഷ് ഒരു വിദേശഭാഷയായി, പടിപടിയായാണ് പഠിച്ചത്; അതുകൊണ്ട് അവർ കടന്നുപോകുന്ന വഴി എനിക്കറിയാം.",
+  "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
+    "സ്പെയിൻ, ഇന്ത്യ, ചൈന, യുഎസ്എ എന്നിവിടങ്ങളിൽ നിന്നും മറ്റു പല രാജ്യങ്ങളിൽ നിന്നുമുള്ള എല്ലാ പ്രായക്കാരായ, എല്ലാ ലെവലുകളിലുമുള്ള പഠിതാക്കളെ ഞാൻ ഓൺലൈനായി സ്പാനിഷ് പഠിപ്പിച്ചിട്ടുണ്ട്; സ്കൂൾ, യൂണിവേഴ്സിറ്റി വിദ്യാർത്ഥികളെ ഓൺലൈനായും ക്യാമ്പസിൽ നേരിട്ടും പഠിപ്പിച്ചിട്ടുണ്ട്; ഗുരുഗ്രാമിലെ ഒരു സ്കൂളിൽ വിസിറ്റിങ് ഫാക്കൽറ്റിയായി ഗ്രേഡ് 5 മുതൽ 10 വരെയുള്ള വിദ്യാർത്ഥികളെയും പഠിപ്പിച്ചിട്ടുണ്ട്. സ്പെയിനിലെ Castilla-La Mancha-യിലുള്ള ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി എട്ടു മാസം ഞാൻ പ്രവർത്തിച്ചിട്ടുമുണ്ട്.",
+  "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
+    "ആ അനുഭവം Espanoria Learning കുടുംബങ്ങളിലേക്ക് നേരിട്ട് എത്തിക്കുന്നു — അവധിക്കാല ക്യാമ്പുകളിലൂടെയും ചെറിയ ഗ്രൂപ്പുകളിലൂടെയും വൺ-ടു-വൺ ക്ലാസുകളിലൂടെയും. ഓരോ ക്ലാസിലും ലക്ഷ്യം ഒന്നുതന്നെ: വിദ്യാർത്ഥികൾ മനസ്സിലാക്കുകയും ഉപയോഗിക്കുകയും ഓർമ്മയിൽ നിലനിർത്തുകയും ചെയ്യുന്ന സ്പാനിഷ്.",
+  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has C1-level Spanish from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
+    "IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങൾ പിന്തുടരുന്ന വിദ്യാർത്ഥികളെ ആസ്ഥ സച്ദേവ സ്പാനിഷ് പഠിപ്പിക്കുന്നു. ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നിന്നുള്ള C1 ലെവൽ സ്പാനിഷും B.Ed.-ഉം M.Ed.-ഉം ഉള്ള അവർ Espanoria Learning-ന്റെ സ്ഥാപകയുമാണ്.",
   "Curricula I teach":
     "ഞാൻ പഠിപ്പിക്കുന്ന കരിക്കുലങ്ങൾ",
   "IB Middle Years Programme (Language acquisition)":
@@ -818,12 +826,70 @@ const dictionary: Dictionary = {
     "Cambridge IGCSE സ്പാനിഷ്",
   "OxfordAQA International GCSE Spanish":
     "OxfordAQA International GCSE സ്പാനിഷ്",
-  "Qualifications":
-    "യോഗ്യതകൾ",
   "Experience":
     "അനുഭവപരിചയം",
-  "{teacher.yearsOfExperience} years teaching Spanish":
-    "സ്പാനിഷ് പഠിപ്പിക്കുന്നതിൽ {teacher.yearsOfExperience} വർഷത്തെ അനുഭവം",
+  "{teacher.yearsOfExperience} years of teaching experience":
+    "{teacher.yearsOfExperience} വർഷത്തെ അധ്യാപന പരിചയം",
+  "Spanish level":
+    "സ്പാനിഷ് ലെവൽ",
+  "C1, Instituto Cervantes, New Delhi":
+    "C1, Instituto Cervantes, ന്യൂഡൽഹി",
+  "Qualifications and experience":
+    "യോഗ്യതകളും അനുഭവപരിചയവും",
+  "Qualifications":
+    "യോഗ്യതകൾ",
+  "Spanish at C1 level, Instituto Cervantes, New Delhi (2023)":
+    "C1 ലെവൽ സ്പാനിഷ്, Instituto Cervantes, ന്യൂഡൽഹി (2023)",
+  "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)":
+    "സ്പാനിഷ് അധ്യാപകർക്കുള്ള _Curso de Formación Inicial_, Instituto Cervantes, ന്യൂഡൽഹി (2023)",
+  "DELE B1, Instituto Cervantes, New Delhi (2019)":
+    "DELE B1, Instituto Cervantes, ന്യൂഡൽഹി (2019)",
+  "Diploma in Spanish (150 hours) and Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
+    "Diploma in Spanish (150 മണിക്കൂർ), Spanish Certification Course (120 മണിക്കൂർ), Manav Rachna Centre of Foreign Languages, ഫരീദാബാദ് (2017–2019)",
+  "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)":
+    "B.Ed., M.Ed., Chaudhary Ranbir Singh University (CRSU), ജിന്ദ്, ഹരിയാന (2023–2025)",
+  "B.Tech in Mechatronics, GGSIPU, New Delhi (2017–2021)":
+    "മെക്കാട്രോണിക്സിൽ B.Tech, GGSIPU, ന്യൂഡൽഹി (2017–2021)",
+  "Professional development":
+    "പ്രൊഫഷണൽ വികസനം",
+  "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025)":
+    "IB പ്രൊഫഷണൽ വികസനം: MYP Language Acquisition (Category 2) ഓൺലൈൻ വർക്ക്ഷോപ്പ് (2024–2025)",
+  "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)":
+    "ECIS (Educational Collaborative for International Schools) നൽകിയ പ്രൊഫഷണൽ വികസന സർട്ടിഫിക്കറ്റ്: Developing critical global perspectives (2026)",
+  "Workshop on metacognitive approaches to teaching and learning (2026)":
+    "അധ്യാപനത്തിലും പഠനത്തിലുമുള്ള മെറ്റാകോഗ്നിറ്റീവ് സമീപനങ്ങളെക്കുറിച്ചുള്ള വർക്ക്ഷോപ്പ് (2026)",
+  "Teaching experience":
+    "അധ്യാപന പരിചയം",
+  "From 2024":
+    "2024 മുതൽ",
+  "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation":
+    "ഒരു IB സ്കൂളിൽ സ്പാനിഷ് അധ്യാപിക: MYP 1–5, Diploma Programme; MYP Personal Projects-ന്റെയും വിവിധ വിഷയങ്ങൾ കോർത്തിണക്കുന്ന യൂണിറ്റുകളുടെയും സൂപ്പർവൈസർ; IB പരീക്ഷാ ഇൻവിജിലേഷൻ",
+  "Visiting Spanish teacher for grades 5 to 10 at a school in Gurugram, including exam marking and orientation sessions for parents and students":
+    "ഗുരുഗ്രാമിലെ ഒരു സ്കൂളിൽ ഗ്രേഡ് 5 മുതൽ 10 വരെ വിസിറ്റിങ് സ്പാനിഷ് അധ്യാപിക; പരീക്ഷാ മൂല്യനിർണ്ണയവും രക്ഷിതാക്കൾക്കും വിദ്യാർത്ഥികൾക്കുമുള്ള ഓറിയന്റേഷൻ സെഷനുകളും ഉൾപ്പെടെ",
+  "Language and culture assistant for eight months at a secondary school in Castilla-La Mancha, Spain, on a Spanish government programme":
+    "സ്പെയിൻ സർക്കാരിന്റെ ഒരു പ്രോഗ്രാമിന്റെ ഭാഗമായി, സ്പെയിനിലെ Castilla-La Mancha-യിലുള്ള ഒരു സെക്കൻഡറി സ്കൂളിൽ എട്ടു മാസം ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റ്",
+  "Visiting Spanish trainer at an institute in Faridabad, teaching school and university students online and on campus":
+    "ഫരീദാബാദിലെ ഒരു ഇൻസ്റ്റിറ്റ്യൂട്ടിൽ വിസിറ്റിങ് സ്പാനിഷ് ട്രെയിനർ; സ്കൂൾ, യൂണിവേഴ്സിറ്റി വിദ്യാർത്ഥികളെ ഓൺലൈനായും ക്യാമ്പസിൽ നേരിട്ടും പഠിപ്പിച്ചു",
+  "Online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries":
+    "സ്പെയിൻ, ഇന്ത്യ, ചൈന, യുഎസ്എ എന്നിവിടങ്ങളിൽ നിന്നും മറ്റു പല രാജ്യങ്ങളിൽ നിന്നുമുള്ള എല്ലാ പ്രായക്കാരായ, എല്ലാ ലെവലുകളിലുമുള്ള പഠിതാക്കൾക്കായുള്ള ഓൺലൈൻ സ്പാനിഷ് അധ്യാപിക",
+  "Recognition and events":
+    "അംഗീകാരങ്ങളും പരിപാടികളും",
+  "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
+    "Achievers Trophy, Manav Rachna Centre of Foreign Languages — Diploma in Spanish-ലെ ഏറ്റവും ഉയർന്ന സ്കോറിന് (ഏതാണ്ട് മുഴുവൻ മാർക്ക്)",
+  "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
+    "IB സ്കൂളിൽ നിന്ന് രണ്ട് സ്റ്റാഫ് അവാർഡുകൾ: മികച്ച സംഭാവനകൾക്കുള്ള വർഷാന്ത്യ അവാർഡ്; സ്കൂളിന്റെ പഠനോത്സവത്തിൽ മിഡിൽ സ്കൂൾ വിഭാഗത്തിനായുള്ള ഒരു സെഷൻ നയിച്ചതിനുള്ള അവാർഡ്",
+  "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi":
+    "മുംബൈയിലും ഡൽഹിയിലും നടന്ന Spanish Olympiad India പരിപാടികളുടെ ഒരു പരമ്പരയിൽ അവതാരകയായതിന് അഭിനന്ദന ഷീൽഡുകൾ",
+  "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)":
+    "ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നടന്ന Spanish Olympiad India ക്വിസിന്റെ അവതാരകയും ഹോസ്റ്റും (രണ്ടുതവണ)",
+  "Translator at the World Book Fair in New Delhi with the National Book Trust, working with Spanish and Indian authors on the translation and transliteration of literature from several countries":
+    "ന്യൂഡൽഹി ലോക പുസ്തകമേളയിൽ National Book Trust-നൊപ്പം വിവർത്തക; പല രാജ്യങ്ങളിലെ സാഹിത്യകൃതികളുടെ വിവർത്തനത്തിലും ലിപ്യന്തരണത്തിലും സ്പാനിഷ്, ഇന്ത്യൻ എഴുത്തുകാരുമായി ചേർന്ന് പ്രവർത്തിച്ചു",
+  "Spanish–English interpreter for teachers from Romania, Italy and Spain on an Erasmus project in Caudete, Spain":
+    "സ്പെയിനിലെ Caudete-ൽ നടന്ന ഒരു Erasmus പ്രോജക്റ്റിൽ റൊമാനിയ, ഇറ്റലി, സ്പെയിൻ എന്നിവിടങ്ങളിൽ നിന്നുള്ള അധ്യാപകർക്കായി സ്പാനിഷ്–ഇംഗ്ലീഷ് ദ്വിഭാഷി",
+  "Attended a round-table conference for teachers of Spanish at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi":
+    "ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നടന്ന _Congreso de los profesores de español_-ൽ സ്പാനിഷ് അധ്യാപകർക്കായുള്ള ഒരു വട്ടമേശ സമ്മേളനത്തിൽ പങ്കെടുത്തു",
+  "Language-choice guidance sessions for parents and for students, and a Spanish awareness seminar for students in grades 4 to 6":
+    "ഏതു ഭാഷ തിരഞ്ഞെടുക്കണം എന്നതിനെക്കുറിച്ച് രക്ഷിതാക്കൾക്കും വിദ്യാർത്ഥികൾക്കുമായി മാർഗനിർദ്ദേശ സെഷനുകൾ; ഗ്രേഡ് 4 മുതൽ 6 വരെയുള്ള വിദ്യാർത്ഥികൾക്കായി സ്പാനിഷ് അവബോധ സെമിനാർ",
   "What ESPAÑORIA means":
     "ESPAÑORIA എന്നതിന്റെ അർത്ഥം",
   "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":

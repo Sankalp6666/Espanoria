@@ -37,7 +37,7 @@ export const summerCamp: CampPageContent = {
     title: "A summer camp that builds real Spanish",
     paragraphs: [
       "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.",
-      "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: [GROUPING DETAILS].",
+      "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: students are grouped by age.",
     ],
   },
   facts: [
@@ -147,7 +147,7 @@ export const summerCamp: CampPageContent = {
     {
       question: "Does my child need to know any Spanish already?",
       answer:
-        "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish at school also work at the right level ([GROUPING DETAILS]).",
+        "No. Beginners are very welcome. Students are grouped by age, and activities are planned so that those who already learn Spanish at school also work at the right level.",
     },
     {
       question: "When and where is the camp?",
@@ -172,7 +172,8 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "What is the cancellation and refund policy?",
-      answer: "[REFUND POLICY]",
+      answer:
+        "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.",
     },
   ],
   cta: {

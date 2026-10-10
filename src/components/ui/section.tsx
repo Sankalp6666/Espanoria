@@ -5,8 +5,8 @@ export type SectionTone = "paper" | "sand" | "navy";
 
 const toneClasses: Record<SectionTone, string> = {
   paper: "bg-paper",
-  sand: "bg-paper-alt",
-  navy: "theme-dark bg-navy-900 bg-azulejo",
+  sand: "bg-paper-alt bg-sand",
+  navy: "theme-dark bg-night",
 };
 
 type SectionProps = {

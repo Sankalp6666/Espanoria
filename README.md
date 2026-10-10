@@ -44,7 +44,7 @@ All text lives in **`src/content/`** — you never need to touch the components 
 
 | File | What it controls |
 | --- | --- |
-| `facts.ts` | **Dates, fees, timings, ages, group sizes, years of experience, qualifications** — filled in once for every language (§4) |
+| `facts.ts` | **Dates, fees, timings, ages, group sizes, years of experience** — filled in once for every language (§4) |
 | `site.ts` | Brand name, logo and photo, tagline, contact details, navigation |
 | `ui.ts` | Small interface wording: menu labels, buttons, footer, screen-reader text, 404 page |
 | `home.ts` | Every section of the home page |
@@ -85,7 +85,7 @@ The site is published in 13 languages. English pages keep their usual addresses 
 | Tamil (தமிழ்) | `/ta` | | Assamese (অসমীয়া) | `/as` |
 | Gujarati (ગુજરાતી) | `/gu` | | Urdu (اردو, right-to-left) | `/ur` |
 
-**How it works.** The English wording in `src/content/` is the original. Each language has one file in `src/i18n/translations/` (e.g. `hi.ts`) that maps every English sentence to its translation. Spanish words (`_…_`), placeholders (`[…]`), details from `facts.ts` (`{…}`), brand, exam-board and curriculum names stay exactly as they are in every language, as do the research citations. Each translated page shows a short note that it is a translation, with a link to the English page, and says which language lessons are taught in (`facts.ts` → `teacher.teachingLanguages`).
+**How it works.** The English wording in `src/content/` is the original. Each language has one file in `src/i18n/translations/` (e.g. `hi.ts`) that maps every English sentence to its translation. Spanish words (`_…_`), placeholders (`[…]`), details from `facts.ts` (`{…}`), brand, exam-board and curriculum names stay exactly as they are in every language, as do the research citations. Each translated page shows a short note that it is a translation, with a link to the English page.
 
 **When you change English wording**, that sentence shows in English on the other language pages until its translation is updated — nothing breaks. Run `npm run translations:check` to see which sentences need a new translation in each language, then add them to each language file (keep the English sentence as the key, exactly as written).
 
@@ -107,9 +107,7 @@ These details appear in several places and in all 13 languages. Replace the brac
 
 | In `facts.ts` | What to write |
 | --- | --- |
-| `teacher.yearsOfExperience` | Years teaching Spanish, e.g. `12` |
-| `teacher.qualifications` | Your degrees and certifications |
-| `teacher.teachingLanguages` | The languages lessons are taught in, e.g. `Spanish and English` (shown on translated pages) |
+| `teacher.yearsOfExperience` | Already filled in: `5+` (from your CV). Update it as the years go by |
 | `summerCamp.ages`, `.dates`, `.duration`, `.dailyTimings`, `.location`, `.groupSize`, `.fees` | Summer Camp details (`ages` as a range, e.g. `8–14`) |
 | `winterCamp.…` | The same for the Winter Camp |
 | `onlineClasses.classTimings`, `.sessionLength`, `.platform`, `.groupSize`, `.groupFees`, `.oneToOneFees` | Online class details |
@@ -120,8 +118,8 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 ### Written in the wording files (translate them too once written)
 
 **About you** (`about.ts`)
-- `[YOUR STORY — …]` and `[WHY YOU STARTED ESPANORIA — …]` — your own words for the About page
-- `[YOUR PHOTO]` — add your photo (see §5)
+- Your story, qualifications, teaching experience and awards are written from your CV. Please read them once and correct anything that is not exactly right. Your current school is deliberately not named anywhere.
+- Your photo — add it (see §5)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
 - `[WHAT THE FEE INCLUDES]`, `[GROUPING DETAILS]` (how students are grouped, e.g. by age and level)
@@ -297,7 +295,8 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
 ```
 
 ### Technical notes
-- **Design tokens** are in `src/app/globals.css`. The brand palette (navy, terracotta, gold, cream) never changes; the semantic colours (`paper`, `card`, `heading`, `ink`, `accent`, …) have a light and a dark value, which is how dark mode works. Text/background pairs meet WCAG AA contrast in both modes.
+- **Design tokens** are in `src/app/globals.css`. The brand palette is navy, terracotta, gold and cream, plus colours of the Spanish-speaking world: saffron, coral, bougainvillea pink, lavender and Mediterranean teal. The semantic colours (`paper`, `card`, `heading`, `ink`, `accent`, …) have a light and a dark value, which is how dark mode works. Text/background pairs meet WCAG AA contrast in both modes.
+- **Gradients and motion** are defined once in `globals.css`: brand and programme gradients (`--gradient-*`), the drifting colour lights (`Glow` component), gradient buttons (`.btn-*`), lifting cards with a multicolour border (`.card-premium`) and six accent colours that card grids take in turn (`.accent-cycle`). Every animation is switched off for visitors who ask their device for reduced motion, and the drifting lights only move on tablets and larger screens.
 - **Dark mode** follows the device setting. The header switch stores the visitor's choice in their browser (`localStorage`, key `espanoria-theme`); a tiny inline script applies it before the page paints.
 - **Languages**: two root layouts — `(en)` for English and `[locale]` for the rest (all pre-built; unknown prefixes return 404). Each Indian script has its own Noto font from Google Fonts, served from this website and downloaded only on pages in that script. Urdu's Noto Nastaliq Urdu is set up in `globals.css` (limited to Arabic-script letters and placed ahead of the Latin fonts), because the automatic Times New Roman/Arial stand-ins that `next/font` adds for the Latin fonts contain Arabic letters on Windows and macOS.
 - **Contact page** is pre-built like every other page; a link such as `/contact?interest=summer-camp` pre-ticks that programme in the browser.
