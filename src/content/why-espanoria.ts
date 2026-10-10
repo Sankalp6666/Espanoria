@@ -10,6 +10,12 @@ import type { CardContent } from "./types";
 
 const bilingualText = "Astha mainly teaches in English, and can teach in Hindi if your child is more comfortable in it.";
 
+const spainCard: CardContent = {
+  eyebrow: "_España_",
+  title: "Real experience of Spain",
+  text: "She spent eight months as a language and culture assistant in a secondary school in Spain, on a Spanish government programme, and brings that everyday Spanish and culture into class.",
+};
+
 /** Home (after the programmes) and Online Classes (after the overview). */
 const families = {
   eyebrow: "_¿Por qué Espanoria?_",
@@ -71,15 +77,11 @@ const different = {
       title: "She learned Spanish the way your child is learning it",
       text: "Astha first learned Spanish as a foreign language in India, step by step, and worked her way up to the DELE C1. She knows the path your child is on, and uses what they already know, including Hindi, as an anchor for new Spanish.",
     },
-    {
-      eyebrow: "_España_",
-      title: "Real experience of Spain",
-      text: "She spent eight months as a language and culture assistant in a secondary school in Spain, on a Spanish government programme, and brings that everyday Spanish and culture into class.",
-    },
+    spainCard,
     {
       eyebrow: "_Diplomas oficiales_",
       title: "Official diplomas, and DELE preparation",
-      text: "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.",
+      text: "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.",
     },
     {
       eyebrow: "_Método comprobable_",
@@ -89,7 +91,7 @@ const different = {
   ] satisfies readonly CardContent[],
 } as const;
 
-/** Online Classes: a short version of "What makes Espanoria different", beside the overview. */
+/** Online Classes: a short version of "What makes Espanoria different", beside the overview. DELE preparation is offered in online classes only, not at the camps. */
 const differentShort = {
   title: "What makes us different",
   items: [
@@ -126,11 +128,7 @@ const camp = {
       title: "Planned around memory",
       text: "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.",
     },
-    {
-      eyebrow: "_Diplomas oficiales_",
-      title: "DELE preparation for seniors",
-      text: "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.",
-    },
+    spainCard,
     {
       eyebrow: "_Inglés o hindi_",
       title: "Taught in English, or in Hindi",

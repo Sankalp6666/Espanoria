@@ -60,7 +60,6 @@ export const summerCamp: CampPageContent = {
       "Students who learn Spanish at school (IB, Cambridge, OxfordAQA, ICSE or another board) and want to stay sharp over the holidays",
       "Children who feel shy about speaking: activities build confidence step by step",
       "Students preparing to start Spanish in the new school year",
-      "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes",
     ],
   },
   activities: {

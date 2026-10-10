@@ -61,7 +61,6 @@ export const winterCamp: CampPageContent = {
       "Students who learn Spanish at school and want to keep it fresh over the break",
       "Students preparing for the next term's Spanish lessons or assessments",
       "Children who love stories, music, games and festivals",
-      "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes",
     ],
   },
   activities: {
