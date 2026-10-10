@@ -1156,8 +1156,8 @@ const dictionary: Dictionary = {
     "শেষবাৰ আপডেট: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "আপোনাৰ তথ্যৰ বিষয়ে প্ৰশ্ন আছে নেকি? {email}-লৈ ইমেইল কৰক বা {phone}-ত ফোন কৰক।",
-  "7 October 2026":
-    "7 অক্টোবৰ 2026",
+  "10 October 2026":
+    "10 অক্টোবৰ 2026",
   "What we collect":
     "আমি কি সংগ্ৰহ কৰোঁ",
   "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
@@ -1178,8 +1178,8 @@ const dictionary: Dictionary = {
     "আমাৰ ক্লাছ আৰু কেম্পবোৰ স্কুলৰ শিক্ষাৰ্থীৰ বাবে, সেয়েহে 18 বছৰৰ কম বয়সৰ যিকোনো জনৰ বাবে আমি পিতৃ/মাতৃ বা অভিভাৱকক অনুসন্ধানটো পঠিয়াবলৈ অনুৰোধ কৰোঁ।",
   "How long we keep it":
     "আমি কিমান দিন তথ্য ৰাখোঁ",
-  "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.":
-    "উত্তৰ দিবলৈ আৰু আপুনি নাম লিখোৱা যিকোনো সেৱা প্ৰদান কৰিবলৈ যিমান দিন প্ৰয়োজন, আমি অনুসন্ধানৰ ইমেইলবোৰ কেৱল সিমান দিনহে ৰাখোঁ: {privacy.retentionPeriod}।",
+  "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
+    "অনুসন্ধানৰ ইমেইল কিমান দিন ৰখা হ'ব, তাৰ কোনো নিৰ্দিষ্ট সময়সীমা নাই, কিন্তু আপুনি যিকোনো সময়তে আপোনাৰ অনুসন্ধানৰ ইমেইল মচি পেলাবলৈ আমাক ক'ব পাৰে।",
   "Your choices":
     "আপোনাৰ বিকল্পসমূহ",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":

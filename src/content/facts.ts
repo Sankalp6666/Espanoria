@@ -36,7 +36,4 @@ export const facts = {
     groupFees: "[GROUP CLASS FEES]",
     oneToOneFees: "[1-ON-1 FEES]",
   },
-  privacy: {
-    retentionPeriod: "[RETENTION PERIOD]",
-  },
 } as const;

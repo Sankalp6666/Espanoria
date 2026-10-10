@@ -176,7 +176,8 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "What is the cancellation and refund policy?",
-      answer: "[REFUND POLICY]",
+      answer:
+        "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.",
     },
   ],
   cta: {

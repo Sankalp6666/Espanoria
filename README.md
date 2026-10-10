@@ -111,7 +111,6 @@ These details appear in several places and in all 13 languages. Replace the brac
 | `summerCamp.ages`, `.groupSize` | Already filled in: `6+` and `9` |
 | `winterCamp.…` | The same for the Winter Camp |
 | `onlineClasses.groupFees`, `.oneToOneFees` | Online class fees still to fill in. Already filled in: `platform` (`Google Meet`) |
-| `privacy.retentionPeriod` | How long you keep enquiry emails, e.g. `12 months` |
 
 If a value contains English words (e.g. `10 days`), you can add its translation to each language file like any other sentence; otherwise it shows as written.
 
@@ -123,7 +122,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
 - The dates, duration, daily timings, in-person venue, fees, what the fee includes and the times in the sample day are shown as "To be finalised soon". When they are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the "Dates to be finalised soon" line in `programmes.ts`); the sample-day slots accept an optional `time`.
-- Winter Camp only: `[REFUND POLICY]` (the Summer Camp policy is already written)
+- Already written for both camps: the cancellation and refund policy (one week's notice; refunds for a valid reason).
 - Already written: in person and online, groups of 9, and the junior (6–9), middle (10–14) and senior (14+) age groups.
 - The camp **activities, outcomes and sample day** are draft suggestions — edit them to match your plan.
 

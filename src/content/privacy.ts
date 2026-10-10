@@ -1,6 +1,7 @@
 /**
  * Privacy notice. It describes exactly what this website does with enquiry
- * details. Review it (ideally with a professional) and fill in the placeholders.
+ * details. Review it, ideally with a professional, and update "lastUpdated"
+ * whenever the wording changes.
  */
 import type { Route } from "next";
 import type { SeoContent } from "./types";
@@ -33,7 +34,7 @@ const privacyLabels = {
   contactText: "Questions about your data? Email {email} or call {phone}.",
 } as const;
 
-const lastUpdated = "7 October 2026";
+const lastUpdated = "10 October 2026";
 
 const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly string[] }> = [
   {
@@ -64,7 +65,7 @@ const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly strin
   {
     title: "How long we keep it",
     paragraphs: [
-      "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.",
+      "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.",
     ],
   },
   {
