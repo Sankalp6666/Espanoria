@@ -84,7 +84,7 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
       <Section tone="navy" labelledBy="formats-title">
         <Container>
           <SectionHeading id="formats-title" eyebrow={page.labels.formatsEyebrow} title={page.formats.title} />
-          <CardGrid items={page.formats.items} columns={2} variant="dark" className="mt-12" />
+          <CardGrid items={page.formats.items} columns={3} variant="dark" className="mt-12" />
         </Container>
       </Section>
 

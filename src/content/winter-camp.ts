@@ -37,16 +37,19 @@ export const winterCamp: CampPageContent = {
     title: "A festive way to keep Spanish alive",
     paragraphs: [
       "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.",
-      "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].",
+      "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome, in person or online.",
+      "Students are grouped by age, in groups of {winterCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).",
     ],
   },
   facts: [
     { label: "Ages", value: "{winterCamp.ages}" },
+    { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
     { label: "Dates", value: "{winterCamp.dates}" },
     { label: "Duration", value: "{winterCamp.duration}" },
     { label: "Daily timings", value: "{winterCamp.dailyTimings}" },
-    { label: "Location / mode", value: "{winterCamp.location}" },
-    { label: "Group size", value: "{winterCamp.groupSize}" },
+    { label: "Mode", value: "In person and online" },
+    { label: "In-person venue", value: "{winterCamp.venue}" },
+    { label: "Group size", value: "Groups of {winterCamp.groupSize}" },
     { label: "Fees", value: "{winterCamp.fees}" },
   ],
   audience: {
@@ -147,11 +150,12 @@ export const winterCamp: CampPageContent = {
     {
       question: "Does my child need to know any Spanish already?",
       answer:
-        "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).",
+        "No. Beginners are very welcome. Students are grouped by age, and activities are planned so that those who already learn Spanish at school also work at the right level.",
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.",
+      answer:
+        "The camp runs {winterCamp.dates}, both in person and online. In-person venue: {winterCamp.venue}. Daily timings: {winterCamp.dailyTimings}.",
     },
     {
       question: "How much does it cost?",
@@ -159,16 +163,22 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "How many students are in each group?",
-      answer: "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.",
+      answer:
+        "Students learn in groups of {winterCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.",
+    },
+    {
+      question: "Can my child take part online?",
+      answer: "Yes. The camp is offered both in person and online, so you can choose what suits your family.",
+    },
+    {
+      question: "Which language are lessons taught in?",
+      answer:
+        "Astha mainly teaches in English. If your child doesn't know English or is more comfortable in Hindi, she can teach in Hindi.",
     },
     {
       question: "How do I register?",
       answer:
         "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.",
-    },
-    {
-      question: "What if my child misses a day?",
-      answer: "[MISSED DAY POLICY]",
     },
     {
       question: "What is the cancellation and refund policy?",

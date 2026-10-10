@@ -2,6 +2,7 @@ import type { Route } from "next";
 import { contact } from "@/content/site";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
+import { BackgroundBeams } from "@/components/motion/background-beams";
 import { Glow } from "@/components/ui/glow";
 import { IconArrowRight, IconWhatsApp } from "@/components/ui/icons";
 import { Ornament } from "@/components/ui/ornament";
@@ -22,6 +23,7 @@ export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBann
   return (
     <section aria-labelledby={id} className="theme-dark bg-night relative overflow-hidden">
       <Glow variant="night" />
+      <BackgroundBeams />
       <Container className="relative py-16 text-center sm:py-20">
         <p className="eyebrow">
           <RichText text={eyebrow} />

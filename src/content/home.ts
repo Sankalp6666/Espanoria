@@ -346,7 +346,7 @@ const parentQuestions = {
     {
       question: "My child already studies Spanish at school. Why add classes?",
       answer:
-        "School lessons share time across a whole class. Our small groups ({onlineClasses.groupSize}) and one-to-one classes give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.",
+        "School lessons share time across a whole class. Our one-to-one classes and small groups of 2 to 6 students give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.",
     },
     {
       question: "Will it improve my child’s grades?",

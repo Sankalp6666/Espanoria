@@ -43,7 +43,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Clases en línea",
     summary:
       "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.",
-    details: "Group & 1-on-1 · {onlineClasses.classTimings}",
+    details: "1-on-1 & small groups · A1–B2 · {onlineClasses.platform}",
     href: "/online-spanish-classes",
     linkLabel: "Explore Online Classes",
   },

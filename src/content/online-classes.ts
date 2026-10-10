@@ -1,8 +1,7 @@
 /**
  * Online Classes page wording.
- * Timings, fees and other details are filled in once in facts.ts. Replace the
- * remaining [PLACEHOLDERS] here with your own wording, and adjust the levels
- * and class formats to match what you offer.
+ * Session length, fees and the platform are filled in once in facts.ts.
+ * Replace the remaining [PLACEHOLDERS] here with your own wording.
  */
 import type { Route } from "next";
 import type { CardContent, FaqItem, SeoContent } from "./types";
@@ -12,7 +11,7 @@ const onlineClassesPath: Route = "/online-spanish-classes";
 const onlineSeo: SeoContent = {
   title: "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE",
   description:
-    "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. Small groups or one-to-one.",
+    "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. One-to-one or in small groups, levels A1 to B2, with a free trial class.",
   keywords: [
     "online Spanish classes",
     "online Spanish classes India",
@@ -36,7 +35,7 @@ const onlineSeo: SeoContent = {
 
 const onlineHero = {
   eyebrow: "_Clases en línea_",
-  detailsButton: "Timings & fees",
+  detailsButton: "Class details & fees",
   title: "Live Online Spanish Classes",
   lead: "Live, interactive Spanish lessons for school students, matched to your child's curriculum and level, and taught for real understanding — from anywhere in India.",
 } as const;
@@ -52,7 +51,7 @@ const onlineOverview = {
 const levels = {
   title: "Levels we teach",
   intro:
-    "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We find the right starting point together. [CONFIRM LEVELS OFFERED]",
+    "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We teach A1, A2, B1 and B2, and the free trial class shows where your child should start.",
   items: [
     {
       eyebrow: "A1",
@@ -120,27 +119,35 @@ const formats = {
   title: "Class formats",
   items: [
     {
-      eyebrow: "_En grupo_",
-      title: "Small-group classes",
-      text: "Learn with peers at a similar level, with plenty of pair and group speaking. Group size: {onlineClasses.groupSize}.",
-    },
-    {
       eyebrow: "_Individual_",
       title: "One-to-one classes",
-      text: "Fully personalised lessons around your child's curriculum, goals and pace. [1-ON-1 DETAILS]",
+      text: "Fully personalised lessons around your child's curriculum, goals and pace.",
+    },
+    {
+      eyebrow: "_Grupos de 2 o 3_",
+      title: "Groups of 2 or 3",
+      text: "Learn alongside one or two other students, with close individual attention and plenty of speaking practice.",
+    },
+    {
+      eyebrow: "_Grupos de 4 a 6_",
+      title: "Groups of 4 to 6",
+      text: "Learn with peers at a similar level, with plenty of pair and group speaking.",
     },
   ] satisfies readonly CardContent[],
 } as const;
 
 const practicalities = {
-  title: "Timings and fees",
+  title: "Class details and fees",
   facts: [
-    { label: "Class days & times", value: "{onlineClasses.classTimings} (India time)" },
+    { label: "Class formats", value: "One-to-one, groups of 2 or 3, or groups of 4 to 6" },
+    { label: "Levels", value: "A1, A2, B1 and B2" },
+    { label: "Trial class", value: "Free, before regular classes begin" },
+    { label: "Class days", value: "Customised, and agreed between parents and the teacher" },
     { label: "Session length", value: "{onlineClasses.sessionLength}" },
     { label: "Platform", value: "{onlineClasses.platform}" },
+    { label: "Taught in", value: "Mainly English, or Hindi if your child is more comfortable in it" },
     { label: "Group class fees", value: "{onlineClasses.groupFees}" },
     { label: "1-on-1 fees", value: "{onlineClasses.oneToOneFees}" },
-    { label: "Trial class", value: "[TRIAL CLASS POLICY]" },
   ],
 } as const;
 
@@ -156,8 +163,12 @@ const howItWorks = {
       text: "We get in touch to understand your child's level and goals, and suggest the right class or format.",
     },
     {
+      title: "Free trial class",
+      text: "Your child takes a free trial class. It gives them a feel for the lessons, and it shows Astha their level of Spanish (A1, A2, B1 or B2), so she knows where to start.",
+    },
+    {
       title: "Start learning",
-      text: "Your child joins their first live class. [NEXT STEPS]",
+      text: "Together we agree the class days and format, and your child starts regular live classes on {onlineClasses.platform}.",
     },
   ] satisfies readonly CardContent[],
 } as const;
@@ -165,7 +176,7 @@ const howItWorks = {
 const onlineFaq: readonly FaqItem[] = [
   {
     question: "Which platform do you use?",
-    answer: "{onlineClasses.platform}. You will receive a link before each class.",
+    answer: "Classes take place live on {onlineClasses.platform}. We share the link to join with you.",
   },
   {
     question: "What do we need at home?",
@@ -183,16 +194,26 @@ const onlineFaq: readonly FaqItem[] = [
       "Yes. Students practise the formats their board uses, such as unseen listening and reading, timed writing, and speaking practice with unseen images or role-play cards, while building the understanding those exams reward. We never use or predict real exam material, and no one can guarantee a grade.",
   },
   {
-    question: "What if we miss a class?",
-    answer: "[MISSED CLASS POLICY]",
+    question: "Is there a trial class?",
+    answer:
+      "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.",
+  },
+  {
+    question: "Which class formats can we choose from?",
+    answer: "One-to-one classes, groups of 2 or 3 students, or groups of 4 to 6 students.",
+  },
+  {
+    question: "How are class days decided?",
+    answer: "Class days are customised for each student, and finalised in a conversation between parents and Astha.",
+  },
+  {
+    question: "Which language are lessons taught in?",
+    answer:
+      "Astha mainly teaches in English. If your child doesn't know English or is more comfortable in Hindi, she can teach in Hindi.",
   },
   {
     question: "How will I know how my child is doing?",
-    answer: "[PROGRESS UPDATES]",
-  },
-  {
-    question: "Is there a trial class?",
-    answer: "[TRIAL CLASS POLICY]",
+    answer: "Every month, you hear about your child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.",
   },
   {
     question: "What is the cancellation and refund policy?",
@@ -212,7 +233,7 @@ const onlineLabels = {
   levelsEyebrow: "_Niveles_",
   curriculaEyebrow: "_Currículos_",
   formatsEyebrow: "_Formatos_",
-  practicalitiesEyebrow: "_Horarios y precios_",
+  practicalitiesEyebrow: "_Detalles y precios_",
   howEyebrow: "_Cómo empezar_",
   faqEyebrow: "_Preguntas frecuentes_",
   faqTitle: "Frequently asked questions",

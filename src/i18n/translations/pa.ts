@@ -68,8 +68,8 @@ const dictionary: Dictionary = {
     "ਭਾਸ਼ਾ",
   "Read this website in":
     "ਇਹ ਵੈੱਬਸਾਈਟ ਇਸ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹੋ",
-  "This page is translated from our English website.":
-    "ਇਹ ਪੇਜ ਸਾਡੀ ਅੰਗਰੇਜ਼ੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਅਨੁਵਾਦ ਕੀਤਾ ਗਿਆ ਹੈ।",
+  "This page is translated from our English website. Lessons are mainly taught in English, or in Hindi for students who are more comfortable in it.":
+    "ਇਹ ਪੇਜ ਸਾਡੀ ਅੰਗਰੇਜ਼ੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਅਨੁਵਾਦ ਕੀਤਾ ਗਿਆ ਹੈ। ਕਲਾਸਾਂ ਮੁੱਖ ਤੌਰ 'ਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੜ੍ਹਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਜਾਂ ਹਿੰਦੀ ਵਿੱਚ ਵਧੇਰੇ ਸਹਿਜ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਹਿੰਦੀ ਵਿੱਚ।",
   "Read in English":
     "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੜ੍ਹੋ",
   "Spanish summer camps, winter camps and live online classes for school students.":
@@ -402,8 +402,8 @@ const dictionary: Dictionary = {
     "ਇੱਥੇ ਕੋਈ ਰੱਟਾ ਨਹੀਂ। ਕਲਾਸਾਂ ਸਮਝ, ਵਕਫ਼ੇ-ਵਕਫ਼ੇ 'ਤੇ ਨਿਯਮਿਤ ਅਭਿਆਸ ਅਤੇ ਖ਼ੂਬ ਬੋਲਣ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ — ਉਹ ਆਦਤਾਂ ਜਿਨ੍ਹਾਂ ਨੂੰ ਖੋਜ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਟਿਕਣ ਵਾਲੀ ਸਿੱਖਿਆ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਟੀਚਾ ਹੈ ਅਜਿਹੀ ਸਪੈਨਿਸ਼ ਜੋ ਤੁਹਾਡਾ ਬੱਚਾ ਵਰਤ ਸਕੇ, ਨਾ ਕਿ ਸਿਰਫ਼ ਇੱਕ ਟੈਸਟ ਦੇ ਜਵਾਬ।",
   "My child already studies Spanish at school. Why add classes?":
     "ਮੇਰਾ ਬੱਚਾ ਪਹਿਲਾਂ ਹੀ ਸਕੂਲ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਦਾ ਹੈ। ਫਿਰ ਵਾਧੂ ਕਲਾਸਾਂ ਕਿਉਂ?",
-  "School lessons share time across a whole class. Our small groups ({onlineClasses.groupSize}) and one-to-one classes give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.":
-    "ਸਕੂਲ ਦੀਆਂ ਕਲਾਸਾਂ ਵਿੱਚ ਸਮਾਂ ਪੂਰੀ ਜਮਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਸਾਡੇ ਛੋਟੇ ਗਰੁੱਪ ({onlineClasses.groupSize}) ਅਤੇ ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ ਹਰ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੋਲਣ ਦੇ ਵਧੇਰੇ ਮੌਕੇ, ਉਸ ਦੀਆਂ ਆਪਣੀਆਂ ਵਾਰ-ਵਾਰ ਹੋਣ ਵਾਲੀਆਂ ਗ਼ਲਤੀਆਂ 'ਤੇ ਫ਼ੀਡਬੈਕ, ਅਤੇ ਉਸ ਦੇ ਪਾਠਕ੍ਰਮ ਤੇ ਪੱਧਰ ਮੁਤਾਬਕ ਕੰਮ ਦਿੰਦੀਆਂ ਹਨ।",
+  "School lessons share time across a whole class. Our one-to-one classes and small groups of 2 to 6 students give each student more chances to speak, feedback on their own recurring mistakes, and work matched to their curriculum and level.":
+    "ਸਕੂਲ ਦੀਆਂ ਕਲਾਸਾਂ ਵਿੱਚ ਸਮਾਂ ਪੂਰੀ ਜਮਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਸਾਡੀਆਂ ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ ਅਤੇ 2 ਤੋਂ 6 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਛੋਟੇ ਗਰੁੱਪ ਹਰ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੋਲਣ ਦੇ ਵਧੇਰੇ ਮੌਕੇ, ਉਸ ਦੀਆਂ ਆਪਣੀਆਂ ਵਾਰ-ਵਾਰ ਹੋਣ ਵਾਲੀਆਂ ਗ਼ਲਤੀਆਂ 'ਤੇ ਫ਼ੀਡਬੈਕ, ਅਤੇ ਉਸ ਦੇ ਪਾਠਕ੍ਰਮ ਤੇ ਪੱਧਰ ਮੁਤਾਬਕ ਕੰਮ ਦਿੰਦੇ ਹਨ।",
   "Will it improve my child’s grades?":
     "ਕੀ ਇਸ ਨਾਲ ਮੇਰੇ ਬੱਚੇ ਦੇ ਗ੍ਰੇਡ ਸੁਧਰਨਗੇ?",
   "No one can honestly guarantee marks. What we can promise is teaching designed around the skills the IB, Cambridge, OxfordAQA and ICSE assessments reward: understanding unseen texts and audio, writing for a purpose, and speaking spontaneously.":
@@ -446,20 +446,30 @@ const dictionary: Dictionary = {
     "ਇੱਕ ਸਮਰ ਕੈਂਪ, ਜਿਸ ਵਿੱਚ ਅਸਲ ਸਪੈਨਿਸ਼ ਸਿੱਖੀ ਜਾਂਦੀ ਹੈ",
   "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
     "ਸਾਡਾ ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪ ਲੰਮੀਆਂ ਛੁੱਟੀਆਂ ਨੂੰ ਖ਼ੁਸ਼ੀ ਭਰੀ ਅਗਾਊਂ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਬਦਲ ਦਿੰਦਾ ਹੈ। ਵਿਦਿਆਰਥੀ ਖੇਡ, ਗੱਲਬਾਤ ਅਤੇ ਰਚਨਾਤਮਕ ਪ੍ਰੋਜੈਕਟਾਂ ਰਾਹੀਂ ਸਿੱਖਦੇ ਹਨ, ਅਤੇ ਹਰ ਗਤੀਵਿਧੀ ਇਸ ਗੱਲ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਤਿਆਰ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਕਿ ਯਾਦਦਾਸ਼ਤ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ: ਜੋ ਕੁਝ ਉਹ ਸਿੱਖਦੇ ਹਨ, ਉਸ ਨੂੰ ਦਿਨੋ-ਦਿਨ ਦੁਹਰਾਇਆ ਅਤੇ ਅੱਗੇ ਵਧਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਉਸ ਦੇ ਕੈਂਪ ਤੋਂ ਬਾਅਦ ਵੀ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਟਿਕੇ ਰਹਿਣ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਭਾਵਨਾ ਹੋਵੇ।",
-  "Complete beginners and students who already learn Spanish at school are both welcome. Groups are planned so everyone can take part with confidence: students are grouped by age.":
-    "ਬਿਲਕੁਲ ਨਵੇਂ ਸਿੱਖਣ ਵਾਲੇ ਵਿਦਿਆਰਥੀਆਂ ਅਤੇ ਸਕੂਲ ਵਿੱਚ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀਆਂ, ਦੋਵਾਂ ਦਾ ਸਵਾਗਤ ਹੈ। ਗਰੁੱਪ ਇਸ ਤਰ੍ਹਾਂ ਬਣਾਏ ਜਾਂਦੇ ਹਨ ਕਿ ਹਰ ਕੋਈ ਆਤਮਵਿਸ਼ਵਾਸ ਨਾਲ ਹਿੱਸਾ ਲੈ ਸਕੇ: ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਗਰੁੱਪ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।",
+  "Complete beginners and students who already learn Spanish at school are both welcome, in person or online. Students are grouped by age, in groups of {summerCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
+    "ਬਿਲਕੁਲ ਨਵੇਂ ਸਿੱਖਣ ਵਾਲੇ ਵਿਦਿਆਰਥੀਆਂ ਅਤੇ ਸਕੂਲ ਵਿੱਚ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀਆਂ, ਦੋਵਾਂ ਦਾ ਸਵਾਗਤ ਹੈ, ਆਫ਼ਲਾਈਨ ਜਾਂ ਆਨਲਾਈਨ। ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ {summerCamp.groupSize} ਜਣਿਆਂ ਦੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ: ਜੂਨੀਅਰ ਗਰੁੱਪ (ਉਮਰ 6–9), ਮਿਡਲ ਗਰੁੱਪ (10–14) ਅਤੇ ਸੀਨੀਅਰ ਗਰੁੱਪ (14+)।",
   "Ages":
     "ਉਮਰ",
+  "Age groups":
+    "ਉਮਰ ਮੁਤਾਬਕ ਗਰੁੱਪ",
+  "Junior 6–9 · Middle 10–14 · Senior 14+":
+    "ਜੂਨੀਅਰ 6–9 · ਮਿਡਲ 10–14 · ਸੀਨੀਅਰ 14+",
   "Dates":
     "ਤਾਰੀਖ਼ਾਂ",
   "Duration":
     "ਮਿਆਦ",
   "Daily timings":
     "ਰੋਜ਼ਾਨਾ ਸਮਾਂ",
-  "Location / mode":
-    "ਥਾਂ / ਮੋਡ",
+  "Mode":
+    "ਮੋਡ",
+  "In person and online":
+    "ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ",
+  "In-person venue":
+    "ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ",
   "Group size":
     "ਗਰੁੱਪ ਦਾ ਆਕਾਰ",
+  "Groups of {summerCamp.groupSize}":
+    "{summerCamp.groupSize} ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ",
   "Fees":
     "ਫ਼ੀਸ",
   "Who it is for":
@@ -552,22 +562,28 @@ const dictionary: Dictionary = {
     "ਨਹੀਂ। ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਦਾ ਦਿਲੋਂ ਸਵਾਗਤ ਹੈ। ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਗਰੁੱਪ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ ਬਣਾਏ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਗਤੀਵਿਧੀਆਂ ਇਸ ਤਰ੍ਹਾਂ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਕਿ ਸਕੂਲ ਵਿੱਚ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀ ਵੀ ਆਪਣੇ ਸਹੀ ਪੱਧਰ 'ਤੇ ਕੰਮ ਕਰਨ।",
   "When and where is the camp?":
     "ਕੈਂਪ ਕਦੋਂ ਅਤੇ ਕਿੱਥੇ ਹੈ?",
-  "The camp runs {summerCamp.dates}. Location / mode: {summerCamp.location}. Daily timings: {summerCamp.dailyTimings}.":
-    "ਕੈਂਪ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ: {summerCamp.dates}। ਥਾਂ / ਮੋਡ: {summerCamp.location}। ਰੋਜ਼ਾਨਾ ਸਮਾਂ: {summerCamp.dailyTimings}।",
+  "The camp runs {summerCamp.dates}, both in person and online. In-person venue: {summerCamp.venue}. Daily timings: {summerCamp.dailyTimings}.":
+    "ਕੈਂਪ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ: {summerCamp.dates}, ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ। ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ: {summerCamp.venue}। ਰੋਜ਼ਾਨਾ ਸਮਾਂ: {summerCamp.dailyTimings}।",
   "How much does it cost?":
     "ਇਸ ਦੀ ਫ਼ੀਸ ਕਿੰਨੀ ਹੈ?",
   "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
     "ਫ਼ੀਸ {summerCamp.fees} ਹੈ। [WHAT THE FEE INCLUDES]।",
   "How many students are in each group?":
     "ਹਰ ਗਰੁੱਪ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹੁੰਦੇ ਹਨ?",
-  "Group size: {summerCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
-    "ਗਰੁੱਪ ਦਾ ਆਕਾਰ: {summerCamp.groupSize}। ਛੋਟੇ ਗਰੁੱਪਾਂ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਰ ਬੱਚੇ ਨੂੰ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਮੌਕੇ ਮਿਲਦੇ ਹਨ।",
+  "Students learn in groups of {summerCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
+    "ਵਿਦਿਆਰਥੀ {summerCamp.groupSize} ਜਣਿਆਂ ਦੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਸਿੱਖਦੇ ਹਨ, ਜੋ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ ਬਣਦੇ ਹਨ: ਜੂਨੀਅਰ (6–9), ਮਿਡਲ (10–14) ਅਤੇ ਸੀਨੀਅਰ (14+)। ਛੋਟੇ ਗਰੁੱਪਾਂ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਰ ਬੱਚੇ ਨੂੰ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਮੌਕੇ ਮਿਲਦੇ ਹਨ।",
+  "Can my child take part online?":
+    "ਕੀ ਮੇਰਾ ਬੱਚਾ ਆਨਲਾਈਨ ਹਿੱਸਾ ਲੈ ਸਕਦਾ ਹੈ?",
+  "Yes. The camp is offered both in person and online, so you can choose what suits your family.":
+    "ਹਾਂ। ਕੈਂਪ ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਲੱਗਦਾ ਹੈ, ਇਸ ਲਈ ਤੁਸੀਂ ਉਹ ਚੁਣ ਸਕਦੇ ਹੋ ਜੋ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਲਈ ਠੀਕ ਹੋਵੇ।",
+  "Which language are lessons taught in?":
+    "ਕਲਾਸਾਂ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+  "Astha mainly teaches in English. If your child doesn't know English or is more comfortable in Hindi, she can teach in Hindi.":
+    "ਆਸਥਾ ਮੁੱਖ ਤੌਰ 'ਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੜ੍ਹਾਉਂਦੇ ਹਨ। ਜੇ ਤੁਹਾਡਾ ਬੱਚਾ ਅੰਗਰੇਜ਼ੀ ਨਹੀਂ ਜਾਣਦਾ ਜਾਂ ਹਿੰਦੀ ਵਿੱਚ ਵਧੇਰੇ ਸਹਿਜ ਹੈ, ਤਾਂ ਉਹ ਹਿੰਦੀ ਵਿੱਚ ਪੜ੍ਹਾ ਸਕਦੇ ਹਨ।",
   "How do I register?":
     "ਮੈਂ ਰਜਿਸਟਰ ਕਿਵੇਂ ਕਰਾਂ?",
   "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.":
     "ਫ਼ਾਰਮ ਰਾਹੀਂ ਸਾਨੂੰ ਪੁੱਛਗਿੱਛ ਭੇਜੋ, ਜਾਂ WhatsApp 'ਤੇ ਮੈਸੇਜ ਕਰੋ। ਅਸੀਂ ਥਾਂ ਉਪਲਬਧ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰਾਂਗੇ ਅਤੇ ਅਗਲੇ ਕਦਮ ਦੱਸਾਂਗੇ।",
-  "What if my child misses a day?":
-    "ਜੇ ਮੇਰੇ ਬੱਚੇ ਦਾ ਕੋਈ ਦਿਨ ਛੁੱਟ ਜਾਵੇ ਤਾਂ?",
   "What is the cancellation and refund policy?":
     "ਰੱਦ ਕਰਨ ਅਤੇ ਰਿਫ਼ੰਡ ਦੀ ਨੀਤੀ ਕੀ ਹੈ?",
   "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
@@ -590,8 +606,12 @@ const dictionary: Dictionary = {
     "ਸਪੈਨਿਸ਼ ਨੂੰ ਤਾਜ਼ਾ ਰੱਖਣ ਦਾ ਇੱਕ ਤਿਉਹਾਰੀ ਤਰੀਕਾ",
   "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
     "ਸਰਦੀਆਂ ਦੀਆਂ ਛੁੱਟੀਆਂ ਇਹ ਜਾਣਨ ਦਾ ਬਿਲਕੁਲ ਸਹੀ ਮੌਕਾ ਹਨ ਕਿ ਸਪੈਨਿਸ਼ ਬੋਲਣ ਵਾਲੀ ਦੁਨੀਆ ਤਿਉਹਾਰ ਕਿਵੇਂ ਮਨਾਉਂਦੀ ਹੈ। ਸਾਡਾ ਵਿੰਟਰ ਕੈਂਪ ਕਹਾਣੀਆਂ, ਗੀਤਾਂ, ਖੇਡਾਂ ਅਤੇ ਰਚਨਾਤਮਕ ਪ੍ਰੋਜੈਕਟਾਂ ਰਾਹੀਂ _Navidad_, _Nochevieja_ ਅਤੇ _el Día de Reyes_ ਦੀਆਂ ਰਵਾਇਤਾਂ ਨਾਲ ਜਾਣ-ਪਛਾਣ ਕਰਵਾਉਂਦਾ ਹੈ।",
-  "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome: [GROUPING DETAILS].":
-    "ਮੌਜ-ਮਸਤੀ ਦੇ ਪਿੱਛੇ ਇੱਕ ਸਪਸ਼ਟ ਯੋਜਨਾ ਹੈ: ਹਰ ਦਿਨ ਪਹਿਲਾਂ ਸਿੱਖੀਆਂ ਗੱਲਾਂ ਨੂੰ ਮੁੜ ਯਾਦ ਕਰਵਾਉਂਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਅੱਗੇ ਵਧਾਉਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਛੁੱਟੀਆਂ ਦੌਰਾਨ ਤੁਹਾਡੇ ਬੱਚੇ ਵੱਲੋਂ ਸਿੱਖੀ ਸਪੈਨਿਸ਼ ਦੇ ਸਕੂਲ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਣ ਤੱਕ ਯਾਦ ਰਹਿਣ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਭਾਵਨਾ ਹੋਵੇ। ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਅਤੇ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀਆਂ, ਦੋਵਾਂ ਦਾ ਸਵਾਗਤ ਹੈ: [GROUPING DETAILS]।",
+  "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome, in person or online.":
+    "ਮੌਜ-ਮਸਤੀ ਦੇ ਪਿੱਛੇ ਇੱਕ ਸਪਸ਼ਟ ਯੋਜਨਾ ਹੈ: ਹਰ ਦਿਨ ਪਹਿਲਾਂ ਸਿੱਖੀਆਂ ਗੱਲਾਂ ਨੂੰ ਮੁੜ ਯਾਦ ਕਰਵਾਉਂਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਅੱਗੇ ਵਧਾਉਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਛੁੱਟੀਆਂ ਦੌਰਾਨ ਤੁਹਾਡੇ ਬੱਚੇ ਵੱਲੋਂ ਸਿੱਖੀ ਸਪੈਨਿਸ਼ ਦੇ ਸਕੂਲ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਣ ਤੱਕ ਯਾਦ ਰਹਿਣ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਭਾਵਨਾ ਹੋਵੇ। ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਅਤੇ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀਆਂ, ਦੋਵਾਂ ਦਾ ਸਵਾਗਤ ਹੈ, ਆਫ਼ਲਾਈਨ ਜਾਂ ਆਨਲਾਈਨ।",
+  "Students are grouped by age, in groups of {winterCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
+    "ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ {winterCamp.groupSize} ਜਣਿਆਂ ਦੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ: ਜੂਨੀਅਰ ਗਰੁੱਪ (ਉਮਰ 6–9), ਮਿਡਲ ਗਰੁੱਪ (10–14) ਅਤੇ ਸੀਨੀਅਰ ਗਰੁੱਪ (14+)।",
+  "Groups of {winterCamp.groupSize}":
+    "{winterCamp.groupSize} ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "ਇਹ ਕੈਂਪ {winterCamp.ages} ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਹ ਇਨ੍ਹਾਂ ਲਈ ਢੁਕਵਾਂ ਹੈ:",
   "Beginners who want a friendly first taste of Spanish":
@@ -648,24 +668,22 @@ const dictionary: Dictionary = {
     "ਕੈਂਪ ਦੇ ਪ੍ਰੋਜੈਕਟ 'ਤੇ ਕੰਮ, ਸਪੈਨਿਸ਼ ਵਿੱਚ।",
   "A quick recap from memory before going home.":
     "ਘਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਯਾਦ ਦੇ ਸਹਾਰੇ ਇੱਕ ਝਟਪਟ ਦੁਹਰਾਈ।",
-  "No. Beginners are very welcome, and activities are planned so that students who already learn Spanish also work at the right level ([GROUPING DETAILS]).":
-    "ਨਹੀਂ। ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਦਾ ਦਿਲੋਂ ਸਵਾਗਤ ਹੈ, ਅਤੇ ਗਤੀਵਿਧੀਆਂ ਇਸ ਤਰ੍ਹਾਂ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਕਿ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀ ਵੀ ਆਪਣੇ ਸਹੀ ਪੱਧਰ 'ਤੇ ਕੰਮ ਕਰਨ ([GROUPING DETAILS])।",
-  "The camp runs {winterCamp.dates}. Location / mode: {winterCamp.location}. Daily timings: {winterCamp.dailyTimings}.":
-    "ਕੈਂਪ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ: {winterCamp.dates}। ਥਾਂ / ਮੋਡ: {winterCamp.location}। ਰੋਜ਼ਾਨਾ ਸਮਾਂ: {winterCamp.dailyTimings}।",
+  "The camp runs {winterCamp.dates}, both in person and online. In-person venue: {winterCamp.venue}. Daily timings: {winterCamp.dailyTimings}.":
+    "ਕੈਂਪ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ: {winterCamp.dates}, ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ। ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ: {winterCamp.venue}। ਰੋਜ਼ਾਨਾ ਸਮਾਂ: {winterCamp.dailyTimings}।",
   "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
     "ਫ਼ੀਸ {winterCamp.fees} ਹੈ। [WHAT THE FEE INCLUDES]।",
-  "Group size: {winterCamp.groupSize}. Small groups mean every child gets plenty of chances to speak.":
-    "ਗਰੁੱਪ ਦਾ ਆਕਾਰ: {winterCamp.groupSize}। ਛੋਟੇ ਗਰੁੱਪਾਂ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਰ ਬੱਚੇ ਨੂੰ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਮੌਕੇ ਮਿਲਦੇ ਹਨ।",
+  "Students learn in groups of {winterCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
+    "ਵਿਦਿਆਰਥੀ {winterCamp.groupSize} ਜਣਿਆਂ ਦੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਸਿੱਖਦੇ ਹਨ, ਜੋ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ ਬਣਦੇ ਹਨ: ਜੂਨੀਅਰ (6–9), ਮਿਡਲ (10–14) ਅਤੇ ਸੀਨੀਅਰ (14+)। ਛੋਟੇ ਗਰੁੱਪਾਂ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਰ ਬੱਚੇ ਨੂੰ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਮੌਕੇ ਮਿਲਦੇ ਹਨ।",
   "Save a place at the Winter Camp":
     "ਵਿੰਟਰ ਕੈਂਪ ਵਿੱਚ ਆਪਣੀ ਥਾਂ ਰਾਖਵੀਂ ਕਰੋ",
   "Enquire about Winter Camp":
     "ਵਿੰਟਰ ਕੈਂਪ ਬਾਰੇ ਪੁੱਛਗਿੱਛ ਕਰੋ",
   "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE":
     "IB, IGCSE, OxfordAQA ਅਤੇ ICSE ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ",
-  "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. Small groups or one-to-one.":
-    "ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ: IB MYP ਅਤੇ DP ਸਪੈਨਿਸ਼ (B ਅਤੇ ab initio), Cambridge IGCSE, OxfordAQA International GCSE ਅਤੇ ICSE। ਛੋਟੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਜਾਂ ਵਨ-ਟੂ-ਵਨ।",
-  "Timings & fees":
-    "ਸਮਾਂ ਅਤੇ ਫ਼ੀਸ",
+  "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. One-to-one or in small groups, levels A1 to B2, with a free trial class.":
+    "ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ: IB MYP ਅਤੇ DP ਸਪੈਨਿਸ਼ (B ਅਤੇ ab initio), Cambridge IGCSE, OxfordAQA International GCSE ਅਤੇ ICSE। ਵਨ-ਟੂ-ਵਨ ਜਾਂ ਛੋਟੇ ਗਰੁੱਪਾਂ ਵਿੱਚ, A1 ਤੋਂ B2 ਤੱਕ ਦੇ ਪੱਧਰ, ਅਤੇ ਇੱਕ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ।",
+  "Class details & fees":
+    "ਕਲਾਸ ਦੀ ਜਾਣਕਾਰੀ ਅਤੇ ਫ਼ੀਸ",
   "Live Online Spanish Classes":
     "ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ",
   "Live, interactive Spanish lessons for school students, matched to your child's curriculum and level, and taught for real understanding — from anywhere in India.":
@@ -678,8 +696,8 @@ const dictionary: Dictionary = {
     "ਕਲਾਸਾਂ ਉਨ੍ਹਾਂ ਹੁਨਰਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਮੁਲਾਂਕਣ ਤੁਹਾਡੇ ਬੱਚੇ ਦਾ ਬੋਰਡ ਅਸਲ ਵਿੱਚ ਕਰਦਾ ਹੈ, ਤਾਂ ਜੋ ਕਲਾਸ ਦਾ ਕੰਮ ਸਿੱਧਾ ਸਕੂਲ ਦੇ ਮੁਲਾਂਕਣਾਂ ਅਤੇ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਵਿੱਚ ਕੰਮ ਆਵੇ, ਅਤੇ ਨਾਲ ਹੀ ਰੋਜ਼ਮੱਰਾ ਦੀ ਸਪੈਨਿਸ਼ ਆਤਮਵਿਸ਼ਵਾਸ ਨਾਲ ਬੋਲਣ ਵਿੱਚ ਵੀ।",
   "Levels we teach":
     "ਅਸੀਂ ਕਿਹੜੇ ਪੱਧਰ ਪੜ੍ਹਾਉਂਦੇ ਹਾਂ",
-  "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We find the right starting point together. [CONFIRM LEVELS OFFERED]":
-    "ਪੱਧਰ Common European Framework of Reference (CEFR) ਮੁਤਾਬਕ ਹਨ, ਜੋ ਵਿਆਪਕ ਤੌਰ 'ਤੇ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪੈਮਾਨਾ ਹੈ। ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਸਹੀ ਪੱਧਰ ਅਸੀਂ ਮਿਲ ਕੇ ਲੱਭਦੇ ਹਾਂ। [CONFIRM LEVELS OFFERED]",
+  "Levels follow the Common European Framework of Reference (CEFR), the widely used international scale. We teach A1, A2, B1 and B2, and the free trial class shows where your child should start.":
+    "ਪੱਧਰ Common European Framework of Reference (CEFR) ਮੁਤਾਬਕ ਹਨ, ਜੋ ਵਿਆਪਕ ਤੌਰ 'ਤੇ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪੈਮਾਨਾ ਹੈ। ਅਸੀਂ A1, A2, B1 ਅਤੇ B2 ਪੱਧਰ ਪੜ੍ਹਾਉਂਦੇ ਹਾਂ, ਅਤੇ ਤੁਹਾਡੇ ਬੱਚੇ ਨੂੰ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ, ਇਹ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ।",
   "A1":
     "A1",
   "Beginner":
@@ -730,30 +748,46 @@ const dictionary: Dictionary = {
     "ਕਿਸੇ ਹੋਰ ਬੋਰਡ ਵਿੱਚ ਪੜ੍ਹਦੇ ਹੋ, ਜਾਂ ਸਫ਼ਰ, ਪੜ੍ਹਾਈ ਜਾਂ ਸ਼ੌਕ ਲਈ ਸਪੈਨਿਸ਼ ਸਿੱਖਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
   "Class formats":
     "ਕਲਾਸਾਂ ਦੇ ਫ਼ਾਰਮੈਟ",
-  "Small-group classes":
-    "ਛੋਟੇ ਗਰੁੱਪ ਦੀਆਂ ਕਲਾਸਾਂ",
-  "Learn with peers at a similar level, with plenty of pair and group speaking. Group size: {onlineClasses.groupSize}.":
-    "ਮਿਲਦੇ-ਜੁਲਦੇ ਪੱਧਰ ਦੇ ਸਾਥੀਆਂ ਨਾਲ ਸਿੱਖੋ, ਜਿੱਥੇ ਜੋੜੀਆਂ ਅਤੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਬੋਲਣ ਦੇ ਖ਼ੂਬ ਮੌਕੇ ਮਿਲਦੇ ਹਨ। ਗਰੁੱਪ ਦਾ ਆਕਾਰ: {onlineClasses.groupSize}।",
   "One-to-one classes":
     "ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ",
-  "Fully personalised lessons around your child's curriculum, goals and pace. [1-ON-1 DETAILS]":
-    "ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਪਾਠਕ੍ਰਮ, ਟੀਚਿਆਂ ਅਤੇ ਰਫ਼ਤਾਰ ਮੁਤਾਬਕ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਿੱਜੀ ਕਲਾਸਾਂ। [1-ON-1 DETAILS]",
-  "Timings and fees":
-    "ਸਮਾਂ ਅਤੇ ਫ਼ੀਸ",
-  "Class days & times":
-    "ਕਲਾਸ ਦੇ ਦਿਨ ਅਤੇ ਸਮਾਂ",
-  "{onlineClasses.classTimings} (India time)":
-    "{onlineClasses.classTimings} (ਭਾਰਤੀ ਸਮਾਂ)",
+  "Fully personalised lessons around your child's curriculum, goals and pace.":
+    "ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਪਾਠਕ੍ਰਮ, ਟੀਚਿਆਂ ਅਤੇ ਰਫ਼ਤਾਰ ਮੁਤਾਬਕ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਿੱਜੀ ਕਲਾਸਾਂ।",
+  "Groups of 2 or 3":
+    "2 ਜਾਂ 3 ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ",
+  "Learn alongside one or two other students, with close individual attention and plenty of speaking practice.":
+    "ਇੱਕ ਜਾਂ ਦੋ ਹੋਰ ਵਿਦਿਆਰਥੀਆਂ ਨਾਲ ਸਿੱਖੋ, ਹਰ ਇੱਕ ਵੱਲ ਨੇੜਿਓਂ ਧਿਆਨ ਅਤੇ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਅਭਿਆਸ ਨਾਲ।",
+  "Groups of 4 to 6":
+    "4 ਤੋਂ 6 ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ",
+  "Learn with peers at a similar level, with plenty of pair and group speaking.":
+    "ਮਿਲਦੇ-ਜੁਲਦੇ ਪੱਧਰ ਦੇ ਸਾਥੀਆਂ ਨਾਲ ਸਿੱਖੋ, ਜਿੱਥੇ ਜੋੜੀਆਂ ਅਤੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਬੋਲਣ ਦੇ ਖ਼ੂਬ ਮੌਕੇ ਮਿਲਦੇ ਹਨ।",
+  "Class details and fees":
+    "ਕਲਾਸ ਦੀ ਜਾਣਕਾਰੀ ਅਤੇ ਫ਼ੀਸ",
+  "One-to-one, groups of 2 or 3, or groups of 4 to 6":
+    "ਵਨ-ਟੂ-ਵਨ, 2 ਜਾਂ 3 ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ, ਜਾਂ 4 ਤੋਂ 6 ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ",
+  "Levels":
+    "ਪੱਧਰ",
+  "A1, A2, B1 and B2":
+    "A1, A2, B1 ਅਤੇ B2",
+  "Trial class":
+    "ਟ੍ਰਾਇਲ ਕਲਾਸ",
+  "Free, before regular classes begin":
+    "ਮੁਫ਼ਤ, ਨਿਯਮਤ ਕਲਾਸਾਂ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ",
+  "Class days":
+    "ਕਲਾਸ ਦੇ ਦਿਨ",
+  "Customised, and agreed between parents and the teacher":
+    "ਹਰ ਵਿਦਿਆਰਥੀ ਮੁਤਾਬਕ, ਮਾਪੇ ਅਤੇ ਅਧਿਆਪਿਕਾ ਮਿਲ ਕੇ ਤੈਅ ਕਰਦੇ ਹਨ",
   "Session length":
     "ਸੈਸ਼ਨ ਦੀ ਮਿਆਦ",
   "Platform":
     "ਪਲੈਟਫ਼ਾਰਮ",
+  "Taught in":
+    "ਪੜ੍ਹਾਉਣ ਦੀ ਭਾਸ਼ਾ",
+  "Mainly English, or Hindi if your child is more comfortable in it":
+    "ਮੁੱਖ ਤੌਰ 'ਤੇ ਅੰਗਰੇਜ਼ੀ, ਜਾਂ ਜੇ ਤੁਹਾਡਾ ਬੱਚਾ ਹਿੰਦੀ ਵਿੱਚ ਵਧੇਰੇ ਸਹਿਜ ਹੈ ਤਾਂ ਹਿੰਦੀ",
   "Group class fees":
     "ਗਰੁੱਪ ਕਲਾਸ ਦੀ ਫ਼ੀਸ",
   "1-on-1 fees":
     "1-ਆਨ-1 ਕਲਾਸ ਦੀ ਫ਼ੀਸ",
-  "Trial class":
-    "ਟ੍ਰਾਇਲ ਕਲਾਸ",
   "How to start":
     "ਸ਼ੁਰੂਆਤ ਕਿਵੇਂ ਕਰੀਏ",
   "Use the enquiry form or WhatsApp to tell us about your child, their curriculum and their Spanish so far.":
@@ -762,14 +796,18 @@ const dictionary: Dictionary = {
     "ਸਾਡੇ ਨਾਲ ਗੱਲ ਕਰੋ",
   "We get in touch to understand your child's level and goals, and suggest the right class or format.":
     "ਅਸੀਂ ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਪੱਧਰ ਅਤੇ ਟੀਚਿਆਂ ਨੂੰ ਸਮਝਣ ਲਈ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹਾਂ, ਅਤੇ ਸਹੀ ਕਲਾਸ ਜਾਂ ਫ਼ਾਰਮੈਟ ਦਾ ਸੁਝਾਅ ਦਿੰਦੇ ਹਾਂ।",
+  "Free trial class":
+    "ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ",
+  "Your child takes a free trial class. It gives them a feel for the lessons, and it shows Astha their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
+    "ਤੁਹਾਡਾ ਬੱਚਾ ਇੱਕ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਲੈਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਬੱਚੇ ਨੂੰ ਕਲਾਸਾਂ ਦਾ ਅੰਦਾਜ਼ਾ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਆਸਥਾ ਨੂੰ ਉਸ ਦੀ ਸਪੈਨਿਸ਼ ਦਾ ਪੱਧਰ (A1, A2, B1 ਜਾਂ B2) ਪਤਾ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਜੋ ਉਹ ਜਾਣ ਸਕਣ ਕਿ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਹੈ।",
   "Start learning":
     "ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰੋ",
-  "Your child joins their first live class. [NEXT STEPS]":
-    "ਤੁਹਾਡਾ ਬੱਚਾ ਆਪਣੀ ਪਹਿਲੀ ਲਾਈਵ ਕਲਾਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੁੰਦਾ ਹੈ। [NEXT STEPS]",
+  "Together we agree the class days and format, and your child starts regular live classes on {onlineClasses.platform}.":
+    "ਫਿਰ ਅਸੀਂ ਮਿਲ ਕੇ ਕਲਾਸ ਦੇ ਦਿਨ ਅਤੇ ਫ਼ਾਰਮੈਟ ਤੈਅ ਕਰਦੇ ਹਾਂ, ਅਤੇ ਤੁਹਾਡਾ ਬੱਚਾ {onlineClasses.platform} 'ਤੇ ਨਿਯਮਤ ਲਾਈਵ ਕਲਾਸਾਂ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।",
   "Which platform do you use?":
     "ਤੁਸੀਂ ਕਿਹੜਾ ਪਲੈਟਫ਼ਾਰਮ ਵਰਤਦੇ ਹੋ?",
-  "{onlineClasses.platform}. You will receive a link before each class.":
-    "{onlineClasses.platform}। ਹਰ ਕਲਾਸ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਇੱਕ ਲਿੰਕ ਭੇਜਿਆ ਜਾਵੇਗਾ।",
+  "Classes take place live on {onlineClasses.platform}. We share the link to join with you.":
+    "ਕਲਾਸਾਂ {onlineClasses.platform} 'ਤੇ ਲਾਈਵ ਹੁੰਦੀਆਂ ਹਨ। ਜੁੜਨ ਦਾ ਲਿੰਕ ਅਸੀਂ ਤੁਹਾਨੂੰ ਭੇਜਦੇ ਹਾਂ।",
   "What do we need at home?":
     "ਸਾਨੂੰ ਘਰ ਵਿੱਚ ਕੀ ਚਾਹੀਦਾ ਹੈ?",
   "A laptop or tablet with a camera and microphone, a stable internet connection and a quiet space. Headphones help.":
@@ -782,12 +820,22 @@ const dictionary: Dictionary = {
     "ਕੀ ਤੁਸੀਂ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਕਰਵਾਉਂਦੇ ਹੋ?",
   "Yes. Students practise the formats their board uses, such as unseen listening and reading, timed writing, and speaking practice with unseen images or role-play cards, while building the understanding those exams reward. We never use or predict real exam material, and no one can guarantee a grade.":
     "ਹਾਂ। ਵਿਦਿਆਰਥੀ ਉਨ੍ਹਾਂ ਫ਼ਾਰਮੈਟਾਂ ਦਾ ਅਭਿਆਸ ਕਰਦੇ ਹਨ ਜੋ ਉਨ੍ਹਾਂ ਦਾ ਬੋਰਡ ਵਰਤਦਾ ਹੈ, ਜਿਵੇਂ ਅਣਡਿੱਠੀ ਸਮੱਗਰੀ ਨੂੰ ਸੁਣ ਕੇ ਅਤੇ ਪੜ੍ਹ ਕੇ ਸਮਝਣਾ, ਮਿੱਥੇ ਸਮੇਂ ਵਿੱਚ ਲਿਖਣਾ, ਅਤੇ ਅਣਡਿੱਠੀਆਂ ਤਸਵੀਰਾਂ ਜਾਂ ਰੋਲ-ਪਲੇ ਕਾਰਡਾਂ ਨਾਲ ਬੋਲਣ ਦਾ ਅਭਿਆਸ, ਅਤੇ ਨਾਲ ਹੀ ਉਹ ਸਮਝ ਵਿਕਸਿਤ ਕਰਦੇ ਹਨ ਜਿਸ ਲਈ ਇਹ ਪ੍ਰੀਖਿਆਵਾਂ ਅੰਕ ਦਿੰਦੀਆਂ ਹਨ। ਅਸੀਂ ਨਾ ਤਾਂ ਕਦੇ ਅਸਲ ਪ੍ਰੀਖਿਆ ਸਮੱਗਰੀ ਵਰਤਦੇ ਹਾਂ ਅਤੇ ਨਾ ਹੀ ਇਹ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦੇ ਹਾਂ ਕਿ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੀ ਆਵੇਗਾ, ਅਤੇ ਕੋਈ ਵੀ ਗ੍ਰੇਡ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦੇ ਸਕਦਾ।",
-  "What if we miss a class?":
-    "ਜੇ ਸਾਡੀ ਕੋਈ ਕਲਾਸ ਛੁੱਟ ਜਾਵੇ ਤਾਂ?",
-  "How will I know how my child is doing?":
-    "ਮੈਨੂੰ ਆਪਣੇ ਬੱਚੇ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਕਿਵੇਂ ਪਤਾ ਲੱਗੇਗਾ?",
   "Is there a trial class?":
     "ਕੀ ਕੋਈ ਟ੍ਰਾਇਲ ਕਲਾਸ ਹੈ?",
+  "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
+    "ਹਾਂ। ਨਿਯਮਤ ਕਲਾਸਾਂ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਡਾ ਬੱਚਾ ਇੱਕ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਲੈਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਬੱਚੇ ਨੂੰ ਕਲਾਸਾਂ ਦਾ ਅੰਦਾਜ਼ਾ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਆਸਥਾ ਨੂੰ ਉਸ ਦੀ ਸਪੈਨਿਸ਼ ਦਾ ਪੱਧਰ (A1, A2, B1 ਜਾਂ B2) ਪਛਾਣਨ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਜੋ ਉਹ ਜਾਣ ਸਕਣ ਕਿ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਹੈ।",
+  "Which class formats can we choose from?":
+    "ਅਸੀਂ ਕਲਾਸਾਂ ਦੇ ਕਿਹੜੇ ਫ਼ਾਰਮੈਟ ਚੁਣ ਸਕਦੇ ਹਾਂ?",
+  "One-to-one classes, groups of 2 or 3 students, or groups of 4 to 6 students.":
+    "ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ, 2 ਜਾਂ 3 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਗਰੁੱਪ, ਜਾਂ 4 ਤੋਂ 6 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਗਰੁੱਪ।",
+  "How are class days decided?":
+    "ਕਲਾਸ ਦੇ ਦਿਨ ਕਿਵੇਂ ਤੈਅ ਹੁੰਦੇ ਹਨ?",
+  "Class days are customised for each student, and finalised in a conversation between parents and Astha.":
+    "ਕਲਾਸ ਦੇ ਦਿਨ ਹਰ ਵਿਦਿਆਰਥੀ ਮੁਤਾਬਕ ਰੱਖੇ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਮਾਪਿਆਂ ਤੇ ਆਸਥਾ ਦੀ ਆਪਸੀ ਗੱਲਬਾਤ ਵਿੱਚ ਪੱਕੇ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।",
+  "How will I know how my child is doing?":
+    "ਮੈਨੂੰ ਆਪਣੇ ਬੱਚੇ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਕਿਵੇਂ ਪਤਾ ਲੱਗੇਗਾ?",
+  "Every month, you hear about your child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.":
+    "ਹਰ ਮਹੀਨੇ ਮਾਪੇ–ਅਧਿਆਪਕ ਮੀਟਿੰਗ (PTM) ਵਿੱਚ ਅਤੇ ਆਸਥਾ ਨਾਲ ਗੱਲਬਾਤ ਵਿੱਚ ਤੁਹਾਨੂੰ ਆਪਣੇ ਬੱਚੇ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਪਤਾ ਲੱਗਦਾ ਹੈ।",
   "Find the right class for your child":
     "ਆਪਣੇ ਬੱਚੇ ਲਈ ਸਹੀ ਕਲਾਸ ਲੱਭੋ",
   "Tell us about your child's curriculum and level, and we will suggest the best way to start.":
@@ -1166,8 +1214,8 @@ const dictionary: Dictionary = {
     "ਵਿੰਟਰ ਕੈਂਪ ਬਾਰੇ ਜਾਣੋ",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
     "IB, Cambridge IGCSE, OxfordAQA ਅਤੇ ICSE ਸਪੈਨਿਸ਼ ਮੁਤਾਬਕ ਲਾਈਵ, ਇੰਟਰਐਕਟਿਵ ਕਲਾਸਾਂ, ਛੋਟੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਜਾਂ ਵਨ-ਟੂ-ਵਨ।",
-  "Group & 1-on-1 · {onlineClasses.classTimings}":
-    "ਗਰੁੱਪ ਅਤੇ 1-ਆਨ-1 · {onlineClasses.classTimings}",
+  "1-on-1 & small groups · A1–B2 · {onlineClasses.platform}":
+    "1-ਆਨ-1 ਅਤੇ ਛੋਟੇ ਗਰੁੱਪ · A1–B2 · {onlineClasses.platform}",
   "Explore Online Classes":
     "ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਬਾਰੇ ਜਾਣੋ",
 };
