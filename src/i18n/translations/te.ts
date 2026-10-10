@@ -68,8 +68,8 @@ const dictionary: Dictionary = {
     "భాష",
   "Read this website in":
     "ఈ వెబ్‌సైట్‌ను ఈ భాషల్లో చదవండి",
-  "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.":
-    "ఈ పేజీని మా ఇంగ్లీష్ వెబ్‌సైట్ నుంచి అనువదించాం. క్లాసుల బోధనా మాధ్యమం: {teacher.teachingLanguages}.",
+  "This page is translated from our English website.":
+    "ఈ పేజీని మా ఇంగ్లీష్ వెబ్‌సైట్ నుంచి అనువదించాం.",
   "Read in English":
     "ఇంగ్లీష్‌లో చదవండి",
   "Spanish summer camps, winter camps and live online classes for school students.":

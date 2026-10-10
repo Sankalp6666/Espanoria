@@ -68,8 +68,8 @@ const dictionary: Dictionary = {
     "ভাষা",
   "Read this website in":
     "ওয়েবসাইটটি কোন ভাষায় পড়বেন",
-  "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.":
-    "এই পেজটি আমাদের ইংরেজি ওয়েবসাইট থেকে অনুবাদ করা হয়েছে। ক্লাসে পড়ানোর ভাষা: {teacher.teachingLanguages}।",
+  "This page is translated from our English website.":
+    "এই পেজটি আমাদের ইংরেজি ওয়েবসাইট থেকে অনুবাদ করা হয়েছে।",
   "Read in English":
     "ইংরেজিতে পড়ুন",
   "Spanish summer camps, winter camps and live online classes for school students.":

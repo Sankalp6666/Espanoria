@@ -32,7 +32,7 @@ export const ui = {
     menuTitle: "Read this website in",
     /** Shown at the top of every page that is not in English. */
     translatedNotice:
-      "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.",
+      "This page is translated from our English website.",
     readInEnglish: "Read in English",
   },
   footer: {

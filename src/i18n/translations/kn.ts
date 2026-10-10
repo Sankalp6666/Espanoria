@@ -68,8 +68,8 @@ const dictionary: Dictionary = {
     "ಭಾಷೆ",
   "Read this website in":
     "ಈ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಈ ಭಾಷೆಯಲ್ಲಿ ಓದಿ",
-  "This page is translated from our English website. Lessons are taught in {teacher.teachingLanguages}.":
-    "ಈ ಪುಟವನ್ನು ನಮ್ಮ ಇಂಗ್ಲಿಷ್ ವೆಬ್‌ಸೈಟ್‌ನಿಂದ ಅನುವಾದಿಸಲಾಗಿದೆ. ಪಾಠಗಳನ್ನು ಕಲಿಸುವ ಭಾಷೆಗಳು: {teacher.teachingLanguages}.",
+  "This page is translated from our English website.":
+    "ಈ ಪುಟವನ್ನು ನಮ್ಮ ಇಂಗ್ಲಿಷ್ ವೆಬ್‌ಸೈಟ್‌ನಿಂದ ಅನುವಾದಿಸಲಾಗಿದೆ.",
   "Read in English":
     "ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಓದಿ",
   "Spanish summer camps, winter camps and live online classes for school students.":

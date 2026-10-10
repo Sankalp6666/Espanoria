@@ -85,7 +85,7 @@ The site is published in 13 languages. English pages keep their usual addresses 
 | Tamil (தமிழ்) | `/ta` | | Assamese (অসমীয়া) | `/as` |
 | Gujarati (ગુજરાતી) | `/gu` | | Urdu (اردو, right-to-left) | `/ur` |
 
-**How it works.** The English wording in `src/content/` is the original. Each language has one file in `src/i18n/translations/` (e.g. `hi.ts`) that maps every English sentence to its translation. Spanish words (`_…_`), placeholders (`[…]`), details from `facts.ts` (`{…}`), brand, exam-board and curriculum names stay exactly as they are in every language, as do the research citations. Each translated page shows a short note that it is a translation, with a link to the English page, and says which language lessons are taught in (`facts.ts` → `teacher.teachingLanguages`).
+**How it works.** The English wording in `src/content/` is the original. Each language has one file in `src/i18n/translations/` (e.g. `hi.ts`) that maps every English sentence to its translation. Spanish words (`_…_`), placeholders (`[…]`), details from `facts.ts` (`{…}`), brand, exam-board and curriculum names stay exactly as they are in every language, as do the research citations. Each translated page shows a short note that it is a translation, with a link to the English page.
 
 **When you change English wording**, that sentence shows in English on the other language pages until its translation is updated — nothing breaks. Run `npm run translations:check` to see which sentences need a new translation in each language, then add them to each language file (keep the English sentence as the key, exactly as written).
 
@@ -108,7 +108,6 @@ These details appear in several places and in all 13 languages. Replace the brac
 | In `facts.ts` | What to write |
 | --- | --- |
 | `teacher.yearsOfExperience` | Already filled in: `5+` (from your CV). Update it as the years go by |
-| `teacher.teachingLanguages` | The languages lessons are taught in, e.g. `Spanish and English` (shown on translated pages) |
 | `summerCamp.ages`, `.dates`, `.duration`, `.dailyTimings`, `.location`, `.groupSize`, `.fees` | Summer Camp details (`ages` as a range, e.g. `8–14`) |
 | `winterCamp.…` | The same for the Winter Camp |
 | `onlineClasses.classTimings`, `.sessionLength`, `.platform`, `.groupSize`, `.groupFees`, `.oneToOneFees` | Online class details |
