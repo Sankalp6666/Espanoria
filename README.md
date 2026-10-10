@@ -117,7 +117,10 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 - Your photo — added (see §5 to change it)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
-- The dates, duration, daily timings, in-person venue, fees, what the fee includes and the times in the sample day are shown as "To be finalised soon". When they are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the "Dates to be finalised soon" line in `programmes.ts`); the sample-day slots accept an optional `time`.
+- Registration is shown as "opens soon" (badge at the top of each camp page, the camp cards in `programmes.ts`, the "How do I register?" answer and the closing call to action).
+- The dates, daily timings and the times in the sample day are shown as "To be announced soon".
+- The duration (number of days), in-person venue, fees and what the fee includes are shown as "To be finalised soon" until you send them.
+- When any of these are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and `programmes.ts`); the sample-day slots accept an optional `time`.
 - Already written for both camps: the cancellation and refund policy (one week's notice; refunds for a valid reason).
 - Already written: in person and online, groups of 9, and the junior (6–9), middle (10–14) and senior (14+) age groups.
 - The camp **activities, outcomes and sample day** are draft suggestions — edit them to match your plan.

@@ -23,7 +23,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Campamento de verano",
     summary:
       "A joyful summer head start in the Spanish language: speaking, words and grammar through games, songs and stories, with a taste of culture.",
-    details: "Ages {summerCamp.ages} · Dates to be finalised soon",
+    details: "Ages {summerCamp.ages} · Registration opens soon",
     href: "/spanish-summer-camp",
     linkLabel: "Explore the Summer Camp",
   },
@@ -33,7 +33,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Campamento de invierno",
     summary:
       "Learn Spanish over the winter break through stories, songs and games, with festive traditions from _Navidad_ to _los Reyes Magos_.",
-    details: "Ages {winterCamp.ages} · Dates to be finalised soon",
+    details: "Ages {winterCamp.ages} · Registration opens soon",
     href: "/spanish-winter-camp",
     linkLabel: "Explore the Winter Camp",
   },

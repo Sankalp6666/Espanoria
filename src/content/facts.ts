@@ -1,8 +1,9 @@
 /**
  * Details that are the same in every language: ages, group sizes, fees, names.
  *
- * The camps' dates, duration, daily timings, venue and fees are shown as
- * "To be finalised soon" in the camp wording files until they are decided.
+ * Camp registration opens soon. In the camp wording files, the dates, daily
+ * timings and sample-day times are "To be announced soon", and the duration,
+ * in-person venue and fees are "To be finalised soon" until they are decided.
  *
  * Fill each one in ONCE here and every language version of the website
  * updates. In the wording files they appear as {tokens}, for example

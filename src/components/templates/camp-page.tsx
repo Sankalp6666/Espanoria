@@ -53,6 +53,12 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         breadcrumbs={breadcrumbs}
         breadcrumbLabel={t.ui.breadcrumbLabel}
       >
+        <p className="w-full">
+          <span className="inline-flex items-center gap-2 rounded-full border border-gold-400/70 bg-card px-4 py-1.5 text-sm font-semibold text-heading shadow-card">
+            <span aria-hidden="true" className="size-2 rounded-full bg-accent" />
+            {labels.registrationSoon}
+          </span>
+        </p>
         <ButtonLink href={cta.href}>{cta.label}</ButtonLink>
         <ButtonAnchor href="#camp-details" variant="secondary">
           {labels.detailsButton}

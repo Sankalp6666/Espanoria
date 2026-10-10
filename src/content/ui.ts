@@ -53,6 +53,8 @@ export const ui = {
   /** Labels on the Summer Camp and Winter Camp pages. */
   camp: {
     detailsButton: "Dates, timings & fees",
+    /** Badge at the top of both camp pages. */
+    registrationSoon: "Registration opens soon",
     detailsEyebrow: "_De un vistazo_ · At a glance",
     detailsTitle: "Camp details",
     activitiesEyebrow: "_Actividades_",
