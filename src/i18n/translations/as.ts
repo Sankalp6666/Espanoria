@@ -1179,7 +1179,7 @@ const dictionary: Dictionary = {
   "How long we keep it":
     "আমি কিমান দিন তথ্য ৰাখোঁ",
   "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
-    "অনুসন্ধানৰ ইমেইল কিমান দিন ৰখা হ'ব, তাৰ কোনো নিৰ্দিষ্ট সময়সীমা নাই, কিন্তু আপুনি যিকোনো সময়তে আপোনাৰ ইমেইল মচি পেলাবলৈ আমাক ক'ব পাৰে।",
+    "অনুসন্ধানৰ ইমেইল কিমান দিন ৰখা হ'ব, তাৰ কোনো নিৰ্দিষ্ট সময়সীমা নাই, কিন্তু আপুনি যিকোনো সময়তে আপোনাৰ অনুসন্ধানৰ ইমেইল মচি পেলাবলৈ আমাক ক'ব পাৰে।",
   "Your choices":
     "আপোনাৰ বিকল্পসমূহ",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":
