@@ -26,11 +26,11 @@ export const brand = {
   founder: {
     name: "Astha Sachdeva",
     /**
-     * Your photo. While this is null a labelled placeholder is shown.
-     * To add it: put the file in /public/images/ and fill this in, e.g.
-     *   photo: { src: "/images/astha-sachdeva.jpg", width: 1200, height: 1500 },
+     * Your photo, in /public/images/ (portrait, 4:5). To change it, replace
+     * the file and update the width and height here; set it to null to show
+     * a labelled placeholder instead.
      */
-    photo: null as ImageAsset | null,
+    photo: { src: "/images/astha-sachdeva.jpg", width: 720, height: 900 } as ImageAsset | null,
   },
 } as const;
 
