@@ -50,6 +50,8 @@ const dictionary: Dictionary = {
     "(പുതിയ ടാബിൽ തുറക്കും)",
   "WhatsApp us":
     "WhatsApp ചെയ്യൂ",
+  "No obligation. Ask us anything by WhatsApp, email or phone.":
+    "യാതൊരു ബാധ്യതയുമില്ല. WhatsApp, ഇമെയിൽ അല്ലെങ്കിൽ ഫോൺ വഴി എന്തും ഞങ്ങളോട് ചോദിക്കൂ.",
   "Chat with us":
     "ഞങ്ങളുമായി ചാറ്റ് ചെയ്യൂ",
   "Chat with us on WhatsApp":
@@ -390,8 +392,16 @@ const dictionary: Dictionary = {
     "സന്തോഷത്തോടെ ഒരു മുൻതൂക്കം നേടാൻ അവധിക്കാല ക്യാമ്പുകൾ, വർഷം മുഴുവൻ സ്ഥിരമായ പുരോഗതിക്ക് ലൈവ് ഓൺലൈൻ ക്ലാസുകൾ.",
   "Meet your teacher":
     "നിങ്ങളുടെ അധ്യാപികയെ പരിചയപ്പെടൂ",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has the DELE C1 from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "ആസ്ഥയ്ക്ക് {teacher.yearsOfExperience} വർഷത്തെ അധ്യാപന പരിചയമുണ്ട്; IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങൾ പിന്തുടരുന്ന വിദ്യാർത്ഥികളെ അവർ സ്പാനിഷ് പഠിപ്പിക്കുന്നു. ഒരു IB സ്കൂളിൽ ഫുൾ-ടൈം ആയി സ്പാനിഷ് പഠിപ്പിച്ചിട്ടുള്ള അവർ ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നിന്ന് DELE C1 നേടിയിട്ടുണ്ട്; B.Ed., M.Ed. ബിരുദങ്ങളുമുണ്ട്. സ്പെയിനിലെ ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി എട്ടു മാസം പ്രവർത്തിച്ച അനുഭവവും അവർക്കുണ്ട്. വിദ്യാർത്ഥികൾ മനസ്സിലാക്കുകയും ഉപയോഗിക്കുകയും ഓർമ്മയിൽ നിലനിർത്തുകയും ചെയ്യുന്ന സ്പാനിഷ് പഠിക്കണം എന്ന ലക്ഷ്യത്തോടെയാണ് അവർ Espanoria Learning സ്ഥാപിച്ചത്.",
+  "DELE C1 from Instituto Cervantes, New Delhi":
+    "ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നിന്നുള്ള DELE C1",
+  "Achievers Trophy for the top score in the Diploma in Spanish":
+    "Diploma in Spanish-ലെ ഏറ്റവും ഉയർന്ന സ്കോറിന് Achievers Trophy",
+  "Two staff awards at an IB school: the All Smiles Award and the Bravo Recognition Award":
+    "ഒരു IB സ്കൂളിൽ ലഭിച്ച രണ്ട് സ്റ്റാഫ് അവാർഡുകൾ: All Smiles Award, Bravo Recognition Award",
+  "Eight months as a language and culture assistant at a secondary school in Spain":
+    "സ്പെയിനിലെ ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി എട്ടു മാസം",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "ആസ്ഥയ്ക്ക് {teacher.yearsOfExperience} വർഷത്തെ അധ്യാപന പരിചയമുണ്ട്; IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങൾ പിന്തുടരുന്ന വിദ്യാർത്ഥികളെ അവർ സ്പാനിഷ് പഠിപ്പിക്കുന്നു. ഒരു IB സ്കൂളിൽ ഫുൾ-ടൈം ആയി സ്പാനിഷ് പഠിപ്പിച്ചിട്ടുള്ള അവർക്ക് B.Ed., M.Ed. ബിരുദങ്ങളുമുണ്ട്. വിദ്യാർത്ഥികൾ മനസ്സിലാക്കുകയും ഉപയോഗിക്കുകയും ഓർമ്മയിൽ നിലനിർത്തുകയും ചെയ്യുന്ന സ്പാനിഷ് പഠിക്കണം എന്ന ലക്ഷ്യത്തോടെയാണ് അവർ Espanoria Learning സ്ഥാപിച്ചത്.",
   "Read Astha’s story":
     "ആസ്ഥയുടെ കഥ വായിക്കൂ",
   "Questions parents ask":
@@ -486,6 +496,8 @@ const dictionary: Dictionary = {
     "സംസാരിക്കാൻ മടിയുള്ള കുട്ടികൾക്ക്: പ്രവർത്തനങ്ങൾ പടിപടിയായി ആത്മവിശ്വാസം വളർത്തുന്നു",
   "Students preparing to start Spanish in the new school year":
     "പുതിയ അധ്യയന വർഷത്തിൽ സ്പാനിഷ് പഠിച്ചുതുടങ്ങാൻ തയ്യാറെടുക്കുന്ന വിദ്യാർത്ഥികൾക്ക്",
+  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
+    "Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമകളായ DELE-യ്ക്ക് തയ്യാറെടുക്കാൻ ആഗ്രഹിക്കുന്ന സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+)",
   "What your child will do":
     "നിങ്ങളുടെ കുട്ടി എന്തൊക്കെ ചെയ്യും",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -584,8 +596,8 @@ const dictionary: Dictionary = {
     "ആസ്ഥ പ്രധാനമായും ഇംഗ്ലീഷിലാണ് പഠിപ്പിക്കുന്നത്. നിങ്ങളുടെ കുട്ടിക്ക് ഇംഗ്ലീഷ് അറിയില്ലെങ്കിലോ ഹിന്ദിയിൽ കൂടുതൽ സൗകര്യമുണ്ടെങ്കിലോ, അവർക്ക് ഹിന്ദിയിൽ പഠിപ്പിക്കാൻ കഴിയും.",
   "How do I register?":
     "എങ്ങനെ രജിസ്റ്റർ ചെയ്യാം?",
-  "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.":
-    "ഫോം ഉപയോഗിച്ച് ഞങ്ങൾക്ക് ഒരു അന്വേഷണം അയയ്ക്കൂ, അല്ലെങ്കിൽ WhatsApp വഴി സന്ദേശം അയയ്ക്കൂ. ലഭ്യത സ്ഥിരീകരിച്ച്, അടുത്ത ഘട്ടങ്ങൾ ഞങ്ങൾ അറിയിക്കാം.",
+  "Email, call or message us on WhatsApp. We will confirm availability and share the next steps.":
+    "ഞങ്ങൾക്ക് ഇമെയിൽ അയയ്ക്കൂ, വിളിക്കൂ, അല്ലെങ്കിൽ WhatsApp വഴി സന്ദേശം അയയ്ക്കൂ. ലഭ്യത സ്ഥിരീകരിച്ച്, അടുത്ത ഘട്ടങ്ങൾ ഞങ്ങൾ അറിയിക്കാം.",
   "What is the cancellation and refund policy?":
     "റദ്ദാക്കൽ, റീഫണ്ട് നയം എന്താണ്?",
   "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
@@ -740,6 +752,12 @@ const dictionary: Dictionary = {
     "ഫോട്ടോ-കാർഡ്, സംഭാഷണം എന്നിവയുടെ പരിശീലനം, അപ്രതീക്ഷിത ചോദ്യങ്ങൾ, ഇരുദിശകളിലേക്കുമുള്ള വിവർത്തനം.",
   "Composition, letter writing, unseen comprehension and grammar in context.":
     "കോമ്പോസിഷൻ, കത്തെഴുത്ത്, മുമ്പ് കാണാത്ത കോംപ്രിഹെൻഷൻ, സന്ദർഭത്തിൽ പ്രയോഗിക്കുന്ന വ്യാകരണം.",
+  "Instituto Cervantes":
+    "Instituto Cervantes",
+  "DELE exam preparation":
+    "DELE പരീക്ഷാ തയ്യാറെടുപ്പ്",
+  "For senior students (14+): preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, with a teacher who holds the DELE C1 and B1 herself.":
+    "സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+): Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമകളായ DELE-യ്ക്കുള്ള തയ്യാറെടുപ്പ് — DELE C1-ഉം B1-ഉം സ്വയം നേടിയിട്ടുള്ള ഒരു അധ്യാപികയോടൊപ്പം.",
   "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.":
     "മറ്റൊരു ബോർഡാണോ പിന്തുടരുന്നത്, അല്ലെങ്കിൽ യാത്രയ്ക്കോ പഠനത്തിനോ ഒരു രസത്തിനോ വേണ്ടി സ്പാനിഷ് പഠിക്കുകയാണോ? നിങ്ങളുടെ ആവശ്യം അന്വേഷണത്തിൽ ഞങ്ങളോട് പറയൂ.",
   "Class formats":
@@ -788,8 +806,8 @@ const dictionary: Dictionary = {
     "1:1 ക്ലാസ് ഫീസ്",
   "How to start":
     "എങ്ങനെ തുടങ്ങാം",
-  "Use the enquiry form or WhatsApp to tell us about your child, their curriculum and their Spanish so far.":
-    "നിങ്ങളുടെ കുട്ടിയെക്കുറിച്ചും അവരുടെ കരിക്കുലത്തെക്കുറിച്ചും ഇതുവരെയുള്ള സ്പാനിഷ് പഠനത്തെക്കുറിച്ചും അന്വേഷണ ഫോം വഴിയോ WhatsApp വഴിയോ ഞങ്ങളോട് പറയൂ.",
+  "Email, call or WhatsApp us to tell us about your child, their curriculum and their Spanish so far.":
+    "നിങ്ങളുടെ കുട്ടിയെക്കുറിച്ചും അവരുടെ കരിക്കുലത്തെക്കുറിച്ചും ഇതുവരെയുള്ള സ്പാനിഷ് പഠനത്തെക്കുറിച്ചും ഞങ്ങളോട് പറയാൻ ഇമെയിൽ അയയ്ക്കൂ, വിളിക്കൂ, അല്ലെങ്കിൽ WhatsApp ചെയ്യൂ.",
   "Talk with us":
     "ഞങ്ങളുമായി സംസാരിക്കൂ",
   "We get in touch to understand your child's level and goals, and suggest the right class or format.":
@@ -818,6 +836,10 @@ const dictionary: Dictionary = {
     "നിങ്ങൾ വിദ്യാർത്ഥികളെ പരീക്ഷകൾക്ക് തയ്യാറാക്കുമോ?",
   "Yes. Students practise the formats their board uses, such as unseen listening and reading, timed writing, and speaking practice with unseen images or role-play cards, while building the understanding those exams reward. We never use or predict real exam material, and no one can guarantee a grade.":
     "അതെ. ബോർഡ് ഉപയോഗിക്കുന്ന ഫോർമാറ്റുകൾ വിദ്യാർത്ഥികൾ പരിശീലിക്കുന്നു — മുമ്പ് കാണാത്ത ഭാഗങ്ങൾ ഉപയോഗിച്ചുള്ള കേൾക്കലും വായനയും, സമയബന്ധിതമായ എഴുത്ത്, മുമ്പ് കാണാത്ത ചിത്രങ്ങളോ റോൾ-പ്ലേ കാർഡുകളോ ഉപയോഗിച്ചുള്ള സംസാര പരിശീലനം എന്നിങ്ങനെ — ഒപ്പം ആ പരീക്ഷകൾ വിലമതിക്കുന്ന ധാരണ വളർത്തിയെടുക്കുകയും ചെയ്യുന്നു. യഥാർത്ഥ പരീക്ഷാ സാമഗ്രികൾ ഞങ്ങൾ ഒരിക്കലും ഉപയോഗിക്കുകയോ പ്രവചിക്കുകയോ ചെയ്യുന്നില്ല; ഒരു ഗ്രേഡ് ഉറപ്പുനൽകാൻ ആർക്കും കഴിയില്ല.",
+  "Do you offer DELE exam preparation?":
+    "നിങ്ങൾ DELE പരീക്ഷാ തയ്യാറെടുപ്പ് നൽകുന്നുണ്ടോ?",
+  "Yes, for senior students (14+). The DELE diplomas are official Spanish qualifications from Instituto Cervantes, and Astha holds the DELE C1 and B1 herself.":
+    "അതെ, സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+). DELE ഡിപ്ലോമകൾ Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് യോഗ്യതകളാണ്; ആസ്ഥ തന്നെ DELE C1-ഉം B1-ഉം നേടിയിട്ടുണ്ട്.",
   "Is there a trial class?":
     "ട്രയൽ ക്ലാസ് ഉണ്ടോ?",
   "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
@@ -842,8 +864,8 @@ const dictionary: Dictionary = {
     "നിങ്ങളുടെ കുട്ടിക്ക് അനുയോജ്യമായ ക്ലാസ് കണ്ടെത്തൂ",
   "Tell us about your child's curriculum and level, and we will suggest the best way to start.":
     "നിങ്ങളുടെ കുട്ടിയുടെ കരിക്കുലവും ലെവലും ഞങ്ങളോട് പറയൂ; തുടങ്ങാനുള്ള ഏറ്റവും നല്ല വഴി ഞങ്ങൾ നിർദ്ദേശിക്കാം.",
-  "Enquire about Online Classes":
-    "ഓൺലൈൻ ക്ലാസുകളെക്കുറിച്ച് അന്വേഷിക്കൂ",
+  "Book a free trial class":
+    "സൗജന്യ ട്രയൽ ക്ലാസ് ബുക്ക് ചെയ്യൂ",
   "Holiday camps":
     "അവധിക്കാല ക്യാമ്പുകൾ",
   "About Astha Sachdeva & Espanoria Learning":
@@ -886,60 +908,84 @@ const dictionary: Dictionary = {
     "DELE C1, Instituto Cervantes, ന്യൂഡൽഹി",
   "Qualifications and experience":
     "യോഗ്യതകളും അനുഭവപരിചയവും",
-  "Qualifications":
-    "യോഗ്യതകൾ",
+  "Spanish qualifications":
+    "സ്പാനിഷ് യോഗ്യതകൾ",
   "DELE C1, Instituto Cervantes, New Delhi (2023)":
     "DELE C1, Instituto Cervantes, ന്യൂഡൽഹി (2023)",
   "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)":
     "സ്പാനിഷ് അധ്യാപകർക്കുള്ള _Curso de Formación Inicial_, Instituto Cervantes, ന്യൂഡൽഹി (2023)",
   "DELE B1, Instituto Cervantes, New Delhi (2019)":
     "DELE B1, Instituto Cervantes, ന്യൂഡൽഹി (2019)",
-  "Diploma in Spanish (150 hours) and Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
-    "Diploma in Spanish (150 മണിക്കൂർ), Spanish Certification Course (120 മണിക്കൂർ), Manav Rachna Centre of Foreign Languages, ഫരീദാബാദ് (2017–2019)",
-  "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)":
-    "B.Ed., M.Ed., Chaudhary Ranbir Singh University (CRSU), ജിന്ദ്, ഹരിയാന (2023–2025)",
-  "B.Tech in Mechatronics, GGSIPU, New Delhi (2017–2021)":
-    "മെക്കാട്രോണിക്സിൽ B.Tech, GGSIPU, ന്യൂഡൽഹി (2017–2021)",
-  "Professional development":
-    "പ്രൊഫഷണൽ വികസനം",
-  "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025)":
-    "IB പ്രൊഫഷണൽ വികസനം: MYP Language Acquisition (Category 2) ഓൺലൈൻ വർക്ക്ഷോപ്പ് (2024–2025)",
-  "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)":
-    "ECIS (Educational Collaborative for International Schools) നൽകിയ പ്രൊഫഷണൽ വികസന സർട്ടിഫിക്കറ്റ്: Developing critical global perspectives (2026)",
-  "Workshop on metacognitive approaches to teaching and learning (2026)":
-    "അധ്യാപനത്തിലും പഠനത്തിലുമുള്ള മെറ്റാകോഗ്നിറ്റീവ് സമീപനങ്ങളെക്കുറിച്ചുള്ള വർക്ക്ഷോപ്പ് (2026)",
-  "Teaching experience":
-    "അധ്യാപന പരിചയം",
+  "Diploma in Spanish (150 hours), with the highest score in the programme, Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
+    "Diploma in Spanish (150 മണിക്കൂർ), പ്രോഗ്രാമിലെ ഏറ്റവും ഉയർന്ന സ്കോറോടെ, Manav Rachna Centre of Foreign Languages, ഫരീദാബാദ് (2017–2019)",
+  "Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
+    "Spanish Certification Course (120 മണിക്കൂർ), Manav Rachna Centre of Foreign Languages, ഫരീദാബാദ് (2017–2019)",
+  "Spanish teaching and work experience":
+    "സ്പാനിഷ് അധ്യാപന പരിചയവും പ്രവൃത്തിപരിചയവും",
   "From 2024":
     "2024 മുതൽ",
-  "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation":
-    "ഒരു IB സ്കൂളിൽ സ്പാനിഷ് അധ്യാപിക: MYP 1–5, Diploma Programme; MYP Personal Projects-ന്റെയും വിവിധ വിഷയങ്ങൾ കോർത്തിണക്കുന്ന യൂണിറ്റുകളുടെയും സൂപ്പർവൈസർ; IB പരീക്ഷാ ഇൻവിജിലേഷൻ",
+  "Spanish teacher at an IB school: MYP 1–5, the Diploma Programme and the Career-related Programme; supervisor for MYP Personal Projects and interdisciplinary units; Toddle and Veracross records; IB exam invigilation; sharing resources for online learning":
+    "ഒരു IB സ്കൂളിൽ സ്പാനിഷ് അധ്യാപിക: MYP 1–5, Diploma Programme, Career-related Programme; MYP Personal Projects-ന്റെയും വിവിധ വിഷയങ്ങൾ കോർത്തിണക്കുന്ന യൂണിറ്റുകളുടെയും സൂപ്പർവൈസർ; Toddle, Veracross എന്നിവയിലെ റെക്കോർഡുകൾ; IB പരീക്ഷാ ഇൻവിജിലേഷൻ; ഓൺലൈൻ പഠനത്തിനായുള്ള റിസോഴ്സുകൾ പങ്കിടൽ",
   "Visiting Spanish teacher for grades 5 to 10 at a school in Gurugram, including exam marking and orientation sessions for parents and students":
     "ഗുരുഗ്രാമിലെ ഒരു സ്കൂളിൽ ഗ്രേഡ് 5 മുതൽ 10 വരെ വിസിറ്റിങ് സ്പാനിഷ് അധ്യാപിക; പരീക്ഷാ മൂല്യനിർണ്ണയവും രക്ഷിതാക്കൾക്കും വിദ്യാർത്ഥികൾക്കുമുള്ള ഓറിയന്റേഷൻ സെഷനുകളും ഉൾപ്പെടെ",
   "Language and culture assistant for eight months at a secondary school in Castilla-La Mancha, Spain, on a Spanish government programme":
     "സ്പെയിൻ സർക്കാരിന്റെ ഒരു പ്രോഗ്രാമിന്റെ ഭാഗമായി, സ്പെയിനിലെ Castilla-La Mancha-യിലുള്ള ഒരു സെക്കൻഡറി സ്കൂളിൽ എട്ടു മാസം ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റ്",
   "Visiting Spanish trainer at an institute in Faridabad, teaching school and university students online and on campus":
     "ഫരീദാബാദിലെ ഒരു ഇൻസ്റ്റിറ്റ്യൂട്ടിൽ വിസിറ്റിങ് സ്പാനിഷ് ട്രെയിനർ; സ്കൂൾ, യൂണിവേഴ്സിറ്റി വിദ്യാർത്ഥികളെ ഓൺലൈനായും ക്യാമ്പസിൽ നേരിട്ടും പഠിപ്പിച്ചു",
-  "Online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries":
-    "സ്പെയിൻ, ഇന്ത്യ, ചൈന, യുഎസ്എ എന്നിവിടങ്ങളിൽ നിന്നും മറ്റു പല രാജ്യങ്ങളിൽ നിന്നുമുള്ള എല്ലാ പ്രായക്കാരായ, എല്ലാ ലെവലുകളിലുമുള്ള പഠിതാക്കൾക്കായുള്ള ഓൺലൈൻ സ്പാനിഷ് അധ്യാപിക",
-  "Recognition and events":
-    "അംഗീകാരങ്ങളും പരിപാടികളും",
+  "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
+    "Fluent Fast Academy (നോയിഡ), SpanishBOLO (ഹൈദരാബാദ്), Lingo JR (ജയ്പൂർ) എന്നിവയുമായി ചേർന്ന്, സ്പെയിൻ, ഇന്ത്യ, ചൈന, യുഎസ്എ എന്നിവിടങ്ങളിൽ നിന്നും മറ്റു പല രാജ്യങ്ങളിൽ നിന്നുമുള്ള എല്ലാ പ്രായക്കാരായ, എല്ലാ ലെവലുകളിലുമുള്ള പഠിതാക്കൾക്കായുള്ള ഫ്രീലാൻസ് ഓൺലൈൻ സ്പാനിഷ് അധ്യാപിക",
+  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
+    "ഫരീദാബാദിലെ ഒരു ആഗോള കമ്പനിക്കായി സ്പാനിഷ് ഭാഷയിൽ ക്ലയന്റുകളുമായുള്ള ആശയവിനിമയം; ഓൺലൈൻ ബിസിനസ് മീറ്റിംഗുകളുടെ വിവർത്തനം ഉൾപ്പെടെ",
+  "Awards, recognition and events":
+    "അവാർഡുകൾ, അംഗീകാരങ്ങൾ, പരിപാടികൾ",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
     "Achievers Trophy, Manav Rachna Centre of Foreign Languages — Diploma in Spanish-ലെ ഏറ്റവും ഉയർന്ന സ്കോറിന് (ഏതാണ്ട് മുഴുവൻ മാർക്ക്)",
-  "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
-    "IB സ്കൂളിൽ നിന്ന് രണ്ട് സ്റ്റാഫ് അവാർഡുകൾ: മികച്ച സംഭാവനകൾക്കുള്ള വർഷാന്ത്യ അവാർഡ്; സ്കൂളിന്റെ പഠനോത്സവത്തിൽ മിഡിൽ സ്കൂൾ വിഭാഗത്തിനായുള്ള ഒരു സെഷൻ നയിച്ചതിനുള്ള അവാർഡ്",
-  "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi":
-    "മുംബൈയിലും ഡൽഹിയിലും നടന്ന Spanish Olympiad India പരിപാടികളുടെ ഒരു പരമ്പരയിൽ അവതാരകയായതിന് അഭിനന്ദന ഷീൽഡുകൾ",
+  "All Smiles Award, a year-end staff award at the IB school for outstanding contributions":
+    "All Smiles Award, മികച്ച സംഭാവനകൾക്കായി IB സ്കൂളിൽ നൽകുന്ന വർഷാന്ത്യ സ്റ്റാഫ് അവാർഡ്",
+  "Bravo Recognition Award at the IB school, for leading a middle-school session at the school's learning festival":
+    "Bravo Recognition Award, സ്കൂളിന്റെ പഠനോത്സവത്തിൽ മിഡിൽ സ്കൂൾ വിഭാഗത്തിനായുള്ള ഒരു സെഷൻ നയിച്ചതിന് IB സ്കൂളിൽ ലഭിച്ചത്",
+  "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi, sponsored from Madrid":
+    "മുംബൈയിലും ഡൽഹിയിലും മാഡ്രിഡിൽ നിന്നുള്ള സ്പോൺസർഷിപ്പോടെ നടന്ന Spanish Olympiad India പരിപാടികളുടെ ഒരു പരമ്പരയിൽ അവതാരകയായതിന് അഭിനന്ദന ഷീൽഡുകൾ",
   "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)":
     "ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നടന്ന Spanish Olympiad India ക്വിസിന്റെ അവതാരകയും ഹോസ്റ്റും (രണ്ടുതവണ)",
   "Translator at the World Book Fair in New Delhi with the National Book Trust, working with Spanish and Indian authors on the translation and transliteration of literature from several countries":
     "ന്യൂഡൽഹി ലോക പുസ്തകമേളയിൽ National Book Trust-നൊപ്പം വിവർത്തക; പല രാജ്യങ്ങളിലെ സാഹിത്യകൃതികളുടെ വിവർത്തനത്തിലും ലിപ്യന്തരണത്തിലും സ്പാനിഷ്, ഇന്ത്യൻ എഴുത്തുകാരുമായി ചേർന്ന് പ്രവർത്തിച്ചു",
   "Spanish–English interpreter for teachers from Romania, Italy and Spain on an Erasmus project in Caudete, Spain":
     "സ്പെയിനിലെ Caudete-ൽ നടന്ന ഒരു Erasmus പ്രോജക്റ്റിൽ റൊമാനിയ, ഇറ്റലി, സ്പെയിൻ എന്നിവിടങ്ങളിൽ നിന്നുള്ള അധ്യാപകർക്കായി സ്പാനിഷ്–ഇംഗ്ലീഷ് ദ്വിഭാഷി",
-  "Attended a round-table conference for teachers of Spanish at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi":
-    "ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നടന്ന _Congreso de los profesores de español_-ൽ സ്പാനിഷ് അധ്യാപകർക്കായുള്ള ഒരു വട്ടമേശ സമ്മേളനത്തിൽ പങ്കെടുത്തു",
+  "Attended a round-table conference of Spanish trainers from schools and universities such as DPS, JNU, Jamia Millia Islamia and IGNOU, at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi":
+    "ന്യൂഡൽഹിയിലെ Instituto Cervantes-ൽ നടന്ന _Congreso de los profesores de español_-ൽ, DPS, JNU, Jamia Millia Islamia, IGNOU തുടങ്ങിയ സ്കൂളുകളിലെയും സർവകലാശാലകളിലെയും സ്പാനിഷ് ട്രെയിനർമാരുടെ ഒരു വട്ടമേശ സമ്മേളനത്തിൽ പങ്കെടുത്തു",
   "Language-choice guidance sessions for parents and for students, and a Spanish awareness seminar for students in grades 4 to 6":
     "ഏതു ഭാഷ തിരഞ്ഞെടുക്കണം എന്നതിനെക്കുറിച്ച് രക്ഷിതാക്കൾക്കും വിദ്യാർത്ഥികൾക്കുമായി മാർഗനിർദ്ദേശ സെഷനുകൾ; ഗ്രേഡ് 4 മുതൽ 6 വരെയുള്ള വിദ്യാർത്ഥികൾക്കായി സ്പാനിഷ് അവബോധ സെമിനാർ",
+  "Teaching qualifications and training":
+    "അധ്യാപന യോഗ്യതകളും പരിശീലനവും",
+  "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)":
+    "B.Ed., M.Ed., Chaudhary Ranbir Singh University (CRSU), ജിന്ദ്, ഹരിയാന (2023–2025)",
+  "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025; results awaited)":
+    "IB പ്രൊഫഷണൽ വികസനം: MYP Language Acquisition (Category 2) ഓൺലൈൻ വർക്ക്ഷോപ്പ് (2024–2025; ഫലം വരാനിരിക്കുന്നു)",
+  "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)":
+    "ECIS (Educational Collaborative for International Schools) നൽകിയ പ്രൊഫഷണൽ വികസന സർട്ടിഫിക്കറ്റ്: Developing critical global perspectives (2026)",
+  "Workshop by Leo Thompson on metacognitive approaches to teaching and learning (2026)":
+    "അധ്യാപനത്തിലും പഠനത്തിലുമുള്ള മെറ്റാകോഗ്നിറ്റീവ് സമീപനങ്ങളെക്കുറിച്ച് Leo Thompson നയിച്ച വർക്ക്ഷോപ്പ് (2026)",
+  "Engineering, English and school":
+    "എഞ്ചിനീയറിംഗ്, ഇംഗ്ലീഷ്, സ്കൂൾ വിദ്യാഭ്യാസം",
+  "B.Tech in Mechatronics, Robotics and Automation Engineering, GGSIPU, New Delhi (2017–2021): CGPA 8.1":
+    "മെക്കാട്രോണിക്സ്, റോബോട്ടിക്സ് ആൻഡ് ഓട്ടോമേഷൻ എഞ്ചിനീയറിംഗിൽ B.Tech, GGSIPU, ന്യൂഡൽഹി (2017–2021): CGPA 8.1",
+  "AutoCAD with SolidWorks (160 hours) and GD&T (2 weeks), National Small Industries Corporation, New Delhi (2019)":
+    "SolidWorks സഹിതം AutoCAD (160 മണിക്കൂർ), GD&T (2 ആഴ്ച), National Small Industries Corporation, ന്യൂഡൽഹി (2019)",
+  "IELTS: Band 7":
+    "IELTS: ബാൻഡ് 7",
+  "CBSE Class 12 (Non-Medical Science): 82%":
+    "CBSE ക്ലാസ് 12 (നോൺ-മെഡിക്കൽ സയൻസ്): 82%",
+  "CBSE Class 10: CGPA 9.0":
+    "CBSE ക്ലാസ് 10: CGPA 9.0",
+  "Skills":
+    "കഴിവുകൾ",
+  "Group and one-to-one coaching and mentoring in language learning":
+    "ഭാഷാപഠനത്തിൽ ഗ്രൂപ്പ്, വൺ-ടു-വൺ കോച്ചിംഗും മെന്ററിംഗും",
+  "School systems: ERP, Toddle and Veracross":
+    "സ്കൂൾ സിസ്റ്റങ്ങൾ: ERP, Toddle, Veracross",
+  "Computers: Mac, Windows and Debian-based Linux":
+    "കമ്പ്യൂട്ടറുകൾ: Mac, Windows, Debian അധിഷ്ഠിത Linux",
   "What ESPAÑORIA means":
     "ESPAÑORIA എന്നതിന്റെ അർത്ഥം",
   "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
@@ -992,16 +1038,14 @@ const dictionary: Dictionary = {
     "നിങ്ങളുടെ കുട്ടിയെക്കുറിച്ചും നിങ്ങൾക്ക് എന്താണ് ആവശ്യമെന്നും എന്നോട് അൽപ്പം പറയൂ. എവിടെ നിന്ന് തുടങ്ങുന്നതാണ് ഏറ്റവും നല്ലത് എന്നതിനെക്കുറിച്ച് സത്യസന്ധമായ ഉപദേശത്തോടെ ഞാൻ മറുപടി നൽകാം.",
   "Contact Us — Spanish Classes & Camps Enquiry":
     "ഞങ്ങളെ ബന്ധപ്പെടുക — സ്പാനിഷ് ക്ലാസ്, ക്യാമ്പ് അന്വേഷണങ്ങൾ",
-  "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning, or send the enquiry form.":
-    "സ്പാനിഷ് സമ്മർ ക്യാമ്പുകൾ, വിന്റർ ക്യാമ്പുകൾ, ലൈവ് ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകൾ എന്നിവയെക്കുറിച്ച് അന്വേഷിക്കൂ. Espanoria Learning-ലേക്ക് ഇമെയിൽ അയയ്ക്കൂ, വിളിക്കൂ, അല്ലെങ്കിൽ WhatsApp ചെയ്യൂ; അതുമല്ലെങ്കിൽ അന്വേഷണ ഫോം അയയ്ക്കൂ.",
+  "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning.":
+    "സ്പാനിഷ് സമ്മർ ക്യാമ്പുകൾ, വിന്റർ ക്യാമ്പുകൾ, ലൈവ് ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകൾ എന്നിവയെക്കുറിച്ച് അന്വേഷിക്കൂ. Espanoria Learning-ലേക്ക് ഇമെയിൽ അയയ്ക്കൂ, വിളിക്കൂ, അല്ലെങ്കിൽ WhatsApp ചെയ്യൂ.",
   "Let's talk Spanish":
     "നമുക്ക് സ്പാനിഷിനെക്കുറിച്ച് സംസാരിക്കാം",
-  "Tell us about your child and what you are looking for, and we will reply with the right next step. Prefer to chat? Email, call or WhatsApp us.":
-    "നിങ്ങളുടെ കുട്ടിയെക്കുറിച്ചും നിങ്ങൾക്ക് എന്താണ് ആവശ്യമെന്നും ഞങ്ങളോട് പറയൂ; ശരിയായ അടുത്ത ഘട്ടം എന്താണെന്ന് ഞങ്ങൾ മറുപടിയായി അറിയിക്കാം. നേരിട്ട് സംസാരിക്കാനാണോ താൽപ്പര്യം? ഞങ്ങൾക്ക് ഇമെയിൽ അയയ്ക്കൂ, വിളിക്കൂ, അല്ലെങ്കിൽ WhatsApp ചെയ്യൂ.",
-  "It takes about two minutes. We use your details only to reply to you.":
-    "ഏകദേശം രണ്ട് മിനിറ്റ് മതി. നിങ്ങൾക്ക് മറുപടി നൽകാൻ മാത്രമാണ് ഞങ്ങൾ നിങ്ങളുടെ വിവരങ്ങൾ ഉപയോഗിക്കുന്നത്.",
-  "Or reach us directly":
-    "അല്ലെങ്കിൽ ഞങ്ങളെ നേരിട്ട് ബന്ധപ്പെടൂ",
+  "Tell us about your child and what you are looking for, and we will reply with the right next step. Email, call or WhatsApp us.":
+    "നിങ്ങളുടെ കുട്ടിയെക്കുറിച്ചും നിങ്ങൾക്ക് എന്താണ് ആവശ്യമെന്നും ഞങ്ങളോട് പറയൂ; ശരിയായ അടുത്ത ഘട്ടം എന്താണെന്ന് ഞങ്ങൾ മറുപടിയായി അറിയിക്കാം. ഞങ്ങൾക്ക് ഇമെയിൽ അയയ്ക്കൂ, വിളിക്കൂ, അല്ലെങ്കിൽ WhatsApp ചെയ്യൂ.",
+  "Get in touch":
+    "ഞങ്ങളെ ബന്ധപ്പെടൂ",
   "Email":
     "ഇമെയിൽ",
   "Phone":
@@ -1016,138 +1060,28 @@ const dictionary: Dictionary = {
     "അടുത്തതായി എന്തു സംഭവിക്കും?",
   "We read every enquiry personally.":
     "ഓരോ അന്വേഷണവും ഞങ്ങൾ വ്യക്തിപരമായി വായിക്കുന്നു.",
-  "We reply by email or phone to understand your child's level, curriculum and goals.":
-    "നിങ്ങളുടെ കുട്ടിയുടെ ലെവൽ, കരിക്കുലം, ലക്ഷ്യങ്ങൾ എന്നിവ മനസ്സിലാക്കാൻ ഞങ്ങൾ ഇമെയിൽ വഴിയോ ഫോൺ വഴിയോ മറുപടി നൽകുന്നു.",
+  "We reply by email, phone or WhatsApp to understand your child's level, curriculum and goals.":
+    "നിങ്ങളുടെ കുട്ടിയുടെ ലെവൽ, കരിക്കുലം, ലക്ഷ്യങ്ങൾ എന്നിവ മനസ്സിലാക്കാൻ ഞങ്ങൾ ഇമെയിൽ, ഫോൺ അല്ലെങ്കിൽ WhatsApp വഴി മറുപടി നൽകുന്നു.",
   "We suggest the camp or class that fits best. There is no obligation.":
     "ഏറ്റവും അനുയോജ്യമായ ക്യാമ്പോ ക്ലാസോ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു. യാതൊരു ബാധ്യതയുമില്ല.",
-  "All fields are required unless marked optional.":
-    "‘നിർബന്ധമില്ല’ എന്ന് അടയാളപ്പെടുത്താത്ത എല്ലാ ഫീൽഡുകളും പൂരിപ്പിക്കണം.",
-  "(optional)":
-    "(നിർബന്ധമില്ല)",
-  "Parent or student name":
-    "രക്ഷിതാവിന്റെയോ വിദ്യാർത്ഥിയുടെയോ പേര്",
-  "Mobile number":
-    "മൊബൈൽ നമ്പർ",
-  "Indian mobile, e.g. +91 98765 43210":
-    "ഇന്ത്യൻ മൊബൈൽ നമ്പർ, ഉദാ. +91 98765 43210",
-  "Student's grade":
-    "വിദ്യാർത്ഥിയുടെ ഗ്രേഡ്",
-  "Choose a grade":
-    "ഗ്രേഡ് തിരഞ്ഞെടുക്കുക",
-  "School curriculum":
-    "സ്കൂൾ കരിക്കുലം",
-  "Which education board?":
-    "ഏത് വിദ്യാഭ്യാസ ബോർഡ്?",
-  "e.g. CBSE, IB PYP, state board":
-    "ഉദാ. CBSE, IB PYP, സ്റ്റേറ്റ് ബോർഡ്",
-  "Interested in":
-    "താൽപ്പര്യമുള്ളത്",
-  "(choose one or more)":
-    "(ഒന്നോ അതിലധികമോ തിരഞ്ഞെടുക്കാം)",
-  "Message":
-    "സന്ദേശം",
-  "Tell us about the student, their level of Spanish and what you are looking for.":
-    "വിദ്യാർത്ഥിയെക്കുറിച്ചും അവരുടെ സ്പാനിഷ് ലെവലിനെക്കുറിച്ചും നിങ്ങൾക്ക് എന്താണ് ആവശ്യമെന്നും ഞങ്ങളോട് പറയൂ.",
-  "I am a parent or guardian (or a student aged 18 or over), and I agree that Espanoria Learning may use these details to reply to this enquiry, as described in the {link}.":
-    "ഞാൻ ഒരു രക്ഷിതാവോ ഗാർഡിയനോ ആണ് (അല്ലെങ്കിൽ 18 വയസ്സോ അതിൽ കൂടുതലോ പ്രായമുള്ള വിദ്യാർത്ഥി). {link} എന്നതിൽ വിവരിച്ചിരിക്കുന്നതുപോലെ, ഈ അന്വേഷണത്തിന് മറുപടി നൽകാൻ Espanoria Learning ഈ വിവരങ്ങൾ ഉപയോഗിക്കുന്നതിന് ഞാൻ സമ്മതിക്കുന്നു.",
-  "privacy notice":
-    "സ്വകാര്യതാ അറിയിപ്പ്",
-  "Leave this field empty":
-    "ഈ ഫീൽഡ് ശൂന്യമായി വിടുക",
-  "Below Grade 1":
-    "ഗ്രേഡ് 1-ന് താഴെ",
-  "Grade 1":
-    "ഗ്രേഡ് 1",
-  "Grade 2":
-    "ഗ്രേഡ് 2",
-  "Grade 3":
-    "ഗ്രേഡ് 3",
-  "Grade 4":
-    "ഗ്രേഡ് 4",
-  "Grade 5":
-    "ഗ്രേഡ് 5",
-  "Grade 6":
-    "ഗ്രേഡ് 6",
-  "Grade 7":
-    "ഗ്രേഡ് 7",
-  "Grade 8":
-    "ഗ്രേഡ് 8",
-  "Grade 9":
-    "ഗ്രേഡ് 9",
-  "Grade 10":
-    "ഗ്രേഡ് 10",
-  "Grade 11":
-    "ഗ്രേഡ് 11",
-  "Grade 12":
-    "ഗ്രേഡ് 12",
-  "University / adult learner":
-    "സർവകലാശാല / മുതിർന്ന പഠിതാവ്",
-  "IB (PYP / MYP / DP)":
-    "IB (PYP / MYP / DP)",
-  "Cambridge (IGCSE / A Level)":
-    "Cambridge (IGCSE / A Level)",
-  "ICSE / ISC":
-    "ICSE / ISC",
-  "Other":
-    "മറ്റുള്ളവ",
-  "Send enquiry":
-    "അന്വേഷണം അയയ്ക്കൂ",
-  "Sending…":
-    "അയയ്ക്കുന്നു…",
-  "We usually reply by email or phone.":
-    "സാധാരണയായി ഞങ്ങൾ ഇമെയിൽ വഴിയോ ഫോൺ വഴിയോ മറുപടി നൽകും.",
-  "Please check the highlighted field.":
-    "ഹൈലൈറ്റ് ചെയ്ത ഫീൽഡ് ദയവായി പരിശോധിക്കുക.",
-  "Please check the {count} highlighted fields.":
-    "ഹൈലൈറ്റ് ചെയ്ത {count} ഫീൽഡുകൾ ദയവായി പരിശോധിക്കുക.",
-  "Please enter your name.":
-    "ദയവായി നിങ്ങളുടെ പേര് നൽകുക.",
-  "Please keep the name under 80 characters.":
-    "ദയവായി പേര് 80 അക്ഷരങ്ങളിൽ കുറവാക്കുക.",
-  "Please use letters only for the name (no numbers or links).":
-    "ദയവായി പേരിൽ അക്ഷരങ്ങൾ മാത്രം ഉപയോഗിക്കുക (അക്കങ്ങളോ ലിങ്കുകളോ പാടില്ല).",
-  "Please enter a valid email address, e.g. name@example.com.":
-    "ദയവായി സാധുവായ ഒരു ഇമെയിൽ വിലാസം നൽകുക, ഉദാ. name@example.com.",
-  "Please check the email address.":
-    "ദയവായി ഇമെയിൽ വിലാസം പരിശോധിക്കുക.",
-  "Please enter a valid Indian mobile number, e.g. +91 98765 43210.":
-    "ദയവായി സാധുവായ ഒരു ഇന്ത്യൻ മൊബൈൽ നമ്പർ നൽകുക, ഉദാ. +91 98765 43210.",
-  "Please choose the student's grade.":
-    "ദയവായി വിദ്യാർത്ഥിയുടെ ഗ്രേഡ് തിരഞ്ഞെടുക്കുക.",
-  "Please choose the school curriculum.":
-    "ദയവായി സ്കൂൾ കരിക്കുലം തിരഞ്ഞെടുക്കുക.",
-  "Please tell us the name of the education board.":
-    "ദയവായി വിദ്യാഭ്യാസ ബോർഡിന്റെ പേര് ഞങ്ങളെ അറിയിക്കുക.",
-  "Please keep this under 80 characters.":
-    "ദയവായി ഇത് 80 അക്ഷരങ്ങളിൽ കുറവാക്കുക.",
-  "Please enter the board's name only.":
-    "ദയവായി ബോർഡിന്റെ പേര് മാത്രം നൽകുക.",
-  "Please choose at least one programme.":
-    "ദയവായി കുറഞ്ഞത് ഒരു പ്രോഗ്രാമെങ്കിലും തിരഞ്ഞെടുക്കുക.",
-  "Please keep your message under 1,500 characters.":
-    "ദയവായി നിങ്ങളുടെ സന്ദേശം 1,500 അക്ഷരങ്ങളിൽ കുറവാക്കുക.",
-  "Your message contains invalid characters.":
-    "നിങ്ങളുടെ സന്ദേശത്തിൽ അനുവദനീയമല്ലാത്ത അക്ഷരങ്ങളോ ചിഹ്നങ്ങളോ ഉണ്ട്.",
-  "Please confirm you are a parent or guardian, or a student aged 18 or over.":
-    "നിങ്ങൾ ഒരു രക്ഷിതാവോ ഗാർഡിയനോ, അല്ലെങ്കിൽ 18 വയസ്സോ അതിൽ കൂടുതലോ പ്രായമുള്ള വിദ്യാർത്ഥിയോ ആണെന്ന് ദയവായി സ്ഥിരീകരിക്കുക.",
-  "Please check this answer.":
-    "ദയവായി ഈ ഉത്തരം പരിശോധിക്കുക.",
-  "Sorry, your enquiry could not be sent just now. Please try again in a few minutes, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
-    "ക്ഷമിക്കണം, ഇപ്പോൾ നിങ്ങളുടെ അന്വേഷണം അയയ്ക്കാൻ കഴിഞ്ഞില്ല. ഏതാനും മിനിറ്റുകൾക്കു ശേഷം വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ {contact.email} എന്ന വിലാസത്തിലോ WhatsApp-ലോ ({contact.phone}) ഞങ്ങളെ നേരിട്ട് ബന്ധപ്പെടുക.",
-  "Too many enquiries have been sent in a short time. Please wait a few minutes and try again, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
-    "ചുരുങ്ങിയ സമയത്തിനുള്ളിൽ വളരെയധികം അന്വേഷണങ്ങൾ അയച്ചിട്ടുണ്ട്. ദയവായി ഏതാനും മിനിറ്റുകൾ കാത്തിരുന്ന് വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ {contact.email} എന്ന വിലാസത്തിലോ WhatsApp-ലോ ({contact.phone}) ഞങ്ങളെ നേരിട്ട് ബന്ധപ്പെടുക.",
-  "We couldn't reach the server. Please check your connection and try again, or contact us at {contact.email} or on WhatsApp ({contact.phone}).":
-    "സെർവറുമായി ബന്ധപ്പെടാൻ കഴിഞ്ഞില്ല. ദയവായി നിങ്ങളുടെ ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ {contact.email} എന്ന വിലാസത്തിലോ WhatsApp-ലോ ({contact.phone}) ഞങ്ങളെ ബന്ധപ്പെടുക.",
-  "_¡Gracias!_ Your enquiry has been sent.":
-    "_¡Gracias!_ നിങ്ങളുടെ അന്വേഷണം അയച്ചുകഴിഞ്ഞു.",
-  "Thank you for getting in touch. We will reply by email or phone soon. If your question is urgent, message us on WhatsApp.":
-    "ഞങ്ങളെ ബന്ധപ്പെട്ടതിന് നന്ദി. ഉടൻ തന്നെ ഇമെയിൽ വഴിയോ ഫോൺ വഴിയോ ഞങ്ങൾ മറുപടി നൽകും. നിങ്ങളുടെ ചോദ്യം അടിയന്തരമാണെങ്കിൽ, WhatsApp-ൽ ഞങ്ങൾക്ക് സന്ദേശം അയയ്ക്കൂ.",
-  "Send another enquiry":
-    "മറ്റൊരു അന്വേഷണം അയയ്ക്കൂ",
+  "Why families choose us":
+    "കുടുംബങ്ങൾ ഞങ്ങളെ തിരഞ്ഞെടുക്കുന്നത് എന്തുകൊണ്ട്",
+  "Every class is taught by Astha herself.":
+    "ഓരോ ക്ലാസും പഠിപ്പിക്കുന്നത് ആസ്ഥ തന്നെയാണ്.",
+  "A qualified Spanish teacher: DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "യോഗ്യതയുള്ള സ്പാനിഷ് അധ്യാപിക: Instituto Cervantes-ൽ നിന്നുള്ള DELE C1; ഒപ്പം B.Ed.-ഉം M.Ed.-ഉം.",
+  "Lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE.":
+    "IB, Cambridge IGCSE, OxfordAQA, ICSE എന്നിവയ്ക്ക് യോജിച്ച ക്ലാസുകൾ.",
+  "One-to-one classes or small groups, so every student gets to speak.":
+    "വൺ-ടു-വൺ ക്ലാസുകൾ അല്ലെങ്കിൽ ചെറിയ ഗ്രൂപ്പുകൾ — അതിനാൽ ഓരോ വിദ്യാർത്ഥിക്കും സംസാരിക്കാൻ അവസരം ലഭിക്കുന്നു.",
+  "Online classes start with a free trial class.":
+    "ഓൺലൈൻ ക്ലാസുകൾ ഒരു സൗജന്യ ട്രയൽ ക്ലാസോടെയാണ് തുടങ്ങുന്നത്.",
+  "Taught in English, or in Hindi if your child is more comfortable in it.":
+    "ഇംഗ്ലീഷിൽ പഠിപ്പിക്കുന്നു, അല്ലെങ്കിൽ നിങ്ങളുടെ കുട്ടിക്ക് ഹിന്ദിയിൽ കൂടുതൽ സൗകര്യമുണ്ടെങ്കിൽ ഹിന്ദിയിൽ.",
   "Privacy Notice":
     "സ്വകാര്യതാ അറിയിപ്പ്",
-  "How Espanoria Learning uses the details you share through the enquiry form, and your choices.":
-    "അന്വേഷണ ഫോം വഴി നിങ്ങൾ പങ്കിടുന്ന വിവരങ്ങൾ Espanoria Learning എങ്ങനെ ഉപയോഗിക്കുന്നു എന്നും, നിങ്ങൾക്കുള്ള തിരഞ്ഞെടുപ്പുകളും.",
+  "How Espanoria Learning uses the details you share when you contact us, and your choices.":
+    "നിങ്ങൾ ഞങ്ങളെ ബന്ധപ്പെടുമ്പോൾ പങ്കിടുന്ന വിവരങ്ങൾ Espanoria Learning എങ്ങനെ ഉപയോഗിക്കുന്നു എന്നും, നിങ്ങൾക്കുള്ള തിരഞ്ഞെടുപ്പുകളും.",
   "Privacy notice":
     "സ്വകാര്യതാ അറിയിപ്പ്",
   "We collect as little information as possible, and use it only to reply to you and to provide the classes or camps you ask about.":
@@ -1160,8 +1094,8 @@ const dictionary: Dictionary = {
     "2026 ഒക്ടോബർ 10",
   "What we collect":
     "ഞങ്ങൾ ശേഖരിക്കുന്നത്",
-  "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
-    "നിങ്ങൾ ഒരു അന്വേഷണം അയയ്ക്കുമ്പോൾ, ഫോമിൽ നിങ്ങൾ ടൈപ്പ് ചെയ്യുന്ന വിവരങ്ങൾ ഞങ്ങൾക്ക് ലഭിക്കുന്നു: നിങ്ങളുടെ പേര്, ഇമെയിൽ വിലാസം, മൊബൈൽ നമ്പർ, വിദ്യാർത്ഥിയുടെ ഗ്രേഡ്, സ്കൂൾ കരിക്കുലം, നിങ്ങൾക്ക് താൽപ്പര്യമുള്ള പ്രോഗ്രാമുകൾ, നിങ്ങളുടെ സന്ദേശം.",
+  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "ഈ വെബ്സൈറ്റിൽ ഫോമുകളൊന്നുമില്ല; ഇത് നിങ്ങളുടെ വിവരങ്ങൾ ശേഖരിക്കുന്നുമില്ല. നിങ്ങൾ ഇമെയിൽ, ഫോൺ അല്ലെങ്കിൽ WhatsApp വഴി ഞങ്ങളെ ബന്ധപ്പെടുമ്പോൾ, നിങ്ങൾ ഞങ്ങളുമായി പങ്കിടാൻ തിരഞ്ഞെടുക്കുന്ന വിവരങ്ങൾ മാത്രമാണ് ഞങ്ങൾക്ക് ലഭിക്കുന്നത് — ഉദാഹരണത്തിന് നിങ്ങളുടെ പേര്, ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ, വിദ്യാർത്ഥിയെക്കുറിച്ചുള്ള വിവരങ്ങൾ.",
   "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
     "ട്രാക്കിംഗിനോ പരസ്യത്തിനോ വേണ്ടി ഈ വെബ്സൈറ്റ് കുക്കികൾ ഉപയോഗിക്കുന്നില്ല; അനലിറ്റിക്സോ പരസ്യ ട്രാക്കറുകളോ പ്രവർത്തിപ്പിക്കുന്നുമില്ല.",
   "How we use it":
@@ -1170,16 +1104,16 @@ const dictionary: Dictionary = {
     "നിങ്ങളുടെ അന്വേഷണത്തിന് മറുപടി നൽകാനും, നിങ്ങൾ ഒരു ക്യാമ്പിലോ ക്ലാസിലോ ചേരാൻ തീരുമാനിക്കുകയാണെങ്കിൽ അത് നിങ്ങളുമായി ചേർന്ന് ക്രമീകരിക്കാനും മാത്രമാണ് ഞങ്ങൾ നിങ്ങളുടെ വിവരങ്ങൾ ഉപയോഗിക്കുന്നത്. ഞങ്ങൾ നിങ്ങളുടെ വിവരങ്ങൾ വിൽക്കുകയോ മാർക്കറ്റിംഗിനായി പങ്കിടുകയോ ചെയ്യുന്നില്ല.",
   "Where it goes":
     "വിവരങ്ങൾ എവിടേക്ക് പോകുന്നു",
-  "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.":
-    "അന്വേഷണങ്ങൾ ഇമെയിൽ വഴി ഞങ്ങളുടെ ഇൻബോക്സിലേക്കാണ് അയയ്ക്കുന്നത്. ഈ വെബ്സൈറ്റിലെ ഒരു ഡാറ്റാബേസിലും അവ സൂക്ഷിക്കുന്നില്ല. ഇമെയിൽ എത്തിക്കാനും സൈറ്റ് പ്രവർത്തിപ്പിക്കാനും മാത്രമായി, ഞങ്ങളുടെ ഇമെയിൽ സേവനദാതാവും വെബ്സൈറ്റ് ഹോസ്റ്റും ഞങ്ങൾക്കു വേണ്ടി ഈ വിവരങ്ങൾ കൈകാര്യം ചെയ്യുന്നു.",
+  "Messages you send us reach us through the email, phone or WhatsApp service you use. Nothing you send us is stored on this website.":
+    "നിങ്ങൾ ഞങ്ങൾക്ക് അയയ്ക്കുന്ന സന്ദേശങ്ങൾ, നിങ്ങൾ ഉപയോഗിക്കുന്ന ഇമെയിൽ, ഫോൺ അല്ലെങ്കിൽ WhatsApp സേവനത്തിലൂടെയാണ് ഞങ്ങളിലേക്ക് എത്തുന്നത്. നിങ്ങൾ ഞങ്ങൾക്ക് അയയ്ക്കുന്ന ഒന്നും ഈ വെബ്സൈറ്റിൽ സൂക്ഷിക്കുന്നില്ല.",
   "Children":
     "കുട്ടികൾ",
-  "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":
-    "ഞങ്ങളുടെ ക്ലാസുകളും ക്യാമ്പുകളും സ്കൂൾ വിദ്യാർത്ഥികൾക്കുള്ളതാണ്; അതിനാൽ 18 വയസ്സിൽ താഴെയുള്ള ആർക്കു വേണ്ടിയും അന്വേഷണം അയയ്ക്കേണ്ടത് ഒരു രക്ഷിതാവോ ഗാർഡിയനോ ആയിരിക്കണമെന്ന് ഞങ്ങൾ ആവശ്യപ്പെടുന്നു.",
+  "Our classes and camps are for school students, so we ask a parent or guardian to contact us for anyone under 18.":
+    "ഞങ്ങളുടെ ക്ലാസുകളും ക്യാമ്പുകളും സ്കൂൾ വിദ്യാർത്ഥികൾക്കുള്ളതാണ്; അതിനാൽ 18 വയസ്സിൽ താഴെയുള്ള ആർക്കു വേണ്ടിയും ഞങ്ങളെ ബന്ധപ്പെടേണ്ടത് ഒരു രക്ഷിതാവോ ഗാർഡിയനോ ആയിരിക്കണമെന്ന് ഞങ്ങൾ ആവശ്യപ്പെടുന്നു.",
   "How long we keep it":
     "എത്ര കാലം സൂക്ഷിക്കുന്നു",
-  "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
-    "അന്വേഷണ ഇമെയിലുകൾ എത്ര കാലം സൂക്ഷിക്കുമെന്നതിന് നിശ്ചിത സമയപരിധിയൊന്നുമില്ല; എന്നാൽ നിങ്ങളുടെ ഇമെയിലുകൾ ഇല്ലാതാക്കാൻ ഏതു സമയത്തും നിങ്ങൾക്ക് ഞങ്ങളോട് ആവശ്യപ്പെടാം.",
+  "There is no fixed time limit for how long we keep enquiry messages, but you can ask us to delete yours at any time.":
+    "അന്വേഷണ സന്ദേശങ്ങൾ എത്ര കാലം സൂക്ഷിക്കുമെന്നതിന് നിശ്ചിത സമയപരിധിയൊന്നുമില്ല; എന്നാൽ നിങ്ങളുടെ സന്ദേശങ്ങൾ ഇല്ലാതാക്കാൻ ഏതു സമയത്തും നിങ്ങൾക്ക് ഞങ്ങളോട് ആവശ്യപ്പെടാം.",
   "Your choices":
     "നിങ്ങളുടെ തിരഞ്ഞെടുപ്പുകൾ",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":
@@ -1220,6 +1154,120 @@ const dictionary: Dictionary = {
     "1:1, ചെറിയ ഗ്രൂപ്പുകൾ · A1–B2 · {onlineClasses.platform}",
   "Explore Online Classes":
     "ഓൺലൈൻ ക്ലാസുകൾ അടുത്തറിയൂ",
+  "Why families choose Espanoria":
+    "കുടുംബങ്ങൾ Espanoria തിരഞ്ഞെടുക്കുന്നത് എന്തുകൊണ്ട്",
+  "What your child gets with us, at a glance.":
+    "ഞങ്ങളോടൊപ്പം നിങ്ങളുടെ കുട്ടിക്ക് എന്തൊക്കെ ലഭിക്കുന്നു — ഒറ്റനോട്ടത്തിൽ.",
+  "A qualified, specialist teacher":
+    "യോഗ്യതയുള്ള, സ്പെഷ്യലിസ്റ്റ് അധ്യാപിക",
+  "Astha holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed., has {teacher.yearsOfExperience} years of teaching experience, and has taught Spanish full-time at an IB school.":
+    "ആസ്ഥ Instituto Cervantes-ൽ നിന്ന് DELE C1 നേടിയിട്ടുണ്ട്; അവർക്ക് B.Ed.-ഉം M.Ed.-ഉം {teacher.yearsOfExperience} വർഷത്തെ അധ്യാപന പരിചയവുമുണ്ട്; ഒരു IB സ്കൂളിൽ ഫുൾ-ടൈം ആയി അവർ സ്പാനിഷ് പഠിപ്പിച്ചിട്ടുമുണ്ട്.",
+  "Matched to your child's board":
+    "നിങ്ങളുടെ കുട്ടിയുടെ ബോർഡിന് യോജിച്ച പഠനം",
+  "Lessons follow what IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE actually assess, so class time builds towards school assessments and exams.":
+    "IB MYP, DP, Cambridge IGCSE, OxfordAQA, ICSE എന്നിവ യഥാർത്ഥത്തിൽ വിലയിരുത്തുന്ന കാര്യങ്ങളാണ് ക്ലാസുകൾ പിന്തുടരുന്നത്; അതിനാൽ ക്ലാസ് സമയം സ്കൂൾ മൂല്യനിർണയങ്ങൾക്കും പരീക്ഷകൾക്കുമുള്ള തയ്യാറെടുപ്പായി മാറുന്നു.",
+  "Small groups, so every child speaks":
+    "ചെറിയ ഗ്രൂപ്പുകൾ; അതിനാൽ ഓരോ കുട്ടിയും സംസാരിക്കും",
+  "Online, choose one-to-one classes, groups of 2 or 3, or groups of 4 to 6. Camps are taught in small groups, sorted by age.":
+    "ഓൺലൈൻ ക്ലാസുകളിൽ, വൺ-ടു-വൺ ക്ലാസുകൾ, 2 അല്ലെങ്കിൽ 3 പേരുള്ള ഗ്രൂപ്പുകൾ, 4 മുതൽ 6 വരെ പേരുള്ള ഗ്രൂപ്പുകൾ എന്നിവയിൽ നിന്ന് തിരഞ്ഞെടുക്കാം. ക്യാമ്പുകളിൽ പ്രായമനുസരിച്ച് തിരിച്ച ചെറിയ ഗ്രൂപ്പുകളിലാണ് പഠിപ്പിക്കുന്നത്.",
+  "Start with a free trial class":
+    "ഒരു സൗജന്യ ട്രയൽ ക്ലാസോടെ തുടങ്ങൂ",
+  "Online classes begin with a free trial class. Your child gets a feel for the lessons, and Astha finds their level, so they start in the right place.":
+    "ഓൺലൈൻ ക്ലാസുകൾ ഒരു സൗജന്യ ട്രയൽ ക്ലാസോടെയാണ് തുടങ്ങുന്നത്. ക്ലാസുകൾ എങ്ങനെയാണെന്ന് നിങ്ങളുടെ കുട്ടിക്ക് മനസ്സിലാകും; ആസ്ഥ കുട്ടിയുടെ ലെവൽ കണ്ടെത്തുകയും ചെയ്യും — അങ്ങനെ കുട്ടി ശരിയായ ഇടത്തുനിന്ന് തുടങ്ങുന്നു.",
+  "You always know how it's going":
+    "പഠനം എങ്ങനെ പോകുന്നു എന്ന് നിങ്ങൾ എപ്പോഴും അറിയും",
+  "In online classes, you hear about your child's progress every month, in a parent–teacher meeting (PTM) and in conversations with Astha.":
+    "ഓൺലൈൻ ക്ലാസുകളിൽ, എല്ലാ മാസവും പേരന്റ്–ടീച്ചർ മീറ്റിംഗിലൂടെയും (PTM) ആസ്ഥയുമായുള്ള സംഭാഷണങ്ങളിലൂടെയും നിങ്ങളുടെ കുട്ടിയുടെ പുരോഗതിയെക്കുറിച്ച് നിങ്ങൾ അറിയുന്നു.",
+  "Taught in English, or in Hindi":
+    "ഇംഗ്ലീഷിലോ ഹിന്ദിയിലോ പഠിപ്പിക്കുന്നു",
+  "Astha mainly teaches in English, and can teach in Hindi if your child is more comfortable in it.":
+    "ആസ്ഥ പ്രധാനമായും ഇംഗ്ലീഷിലാണ് പഠിപ്പിക്കുന്നത്; നിങ്ങളുടെ കുട്ടിക്ക് ഹിന്ദിയിൽ കൂടുതൽ സൗകര്യമുണ്ടെങ്കിൽ ഹിന്ദിയിൽ പഠിപ്പിക്കാനും അവർക്ക് കഴിയും.",
+  "What makes Espanoria different":
+    "Espanoria-യെ വ്യത്യസ്തമാക്കുന്നത്",
+  "Teaching for understanding instead of rote learning is only the start. This is what else your child gets with us.":
+    "കാണാപ്പാഠം പഠിപ്പിക്കുന്നതിനു പകരം മനസ്സിലാക്കാനായി പഠിപ്പിക്കുന്നത് ഒരു തുടക്കം മാത്രമാണ്. ഇതിനു പുറമെ ഞങ്ങളോടൊപ്പം നിങ്ങളുടെ കുട്ടിക്ക് ലഭിക്കുന്നത് ഇവയാണ്.",
+  "Every class is taught by Astha herself":
+    "ഓരോ ക്ലാസും പഠിപ്പിക്കുന്നത് ആസ്ഥ തന്നെ",
+  "There are no rotating tutors. The teacher your child meets on the first day is the teacher who teaches them, and she gets to know how they learn.":
+    "മാറിമാറി വരുന്ന ട്യൂട്ടർമാരില്ല. ആദ്യ ദിവസം നിങ്ങളുടെ കുട്ടി പരിചയപ്പെടുന്ന അധ്യാപിക തന്നെയാണ് കുട്ടിയെ പഠിപ്പിക്കുന്നത്; കുട്ടി എങ്ങനെയാണ് പഠിക്കുന്നതെന്ന് ആ അധ്യാപിക മനസ്സിലാക്കിയെടുക്കുകയും ചെയ്യുന്നു.",
+  "She knows school exams from the inside":
+    "സ്കൂൾ പരീക്ഷകളെക്കുറിച്ച് അവർക്ക് നേരിട്ടുള്ള അറിവുണ്ട്",
+  "Astha has taught IB MYP and DP Spanish full-time and invigilated IB exams, and she teaches students of the IB, Cambridge, OxfordAQA and ICSE curricula. She knows what each board asks of students.":
+    "ആസ്ഥ IB MYP, DP സ്പാനിഷ് ഫുൾ-ടൈം ആയി പഠിപ്പിക്കുകയും IB പരീക്ഷകളിൽ ഇൻവിജിലേറ്ററായി പ്രവർത്തിക്കുകയും ചെയ്തിട്ടുണ്ട്; IB, Cambridge, OxfordAQA, ICSE കരിക്കുലങ്ങൾ പിന്തുടരുന്ന വിദ്യാർത്ഥികളെ അവർ പഠിപ്പിക്കുന്നു. ഓരോ ബോർഡും വിദ്യാർത്ഥികളിൽ നിന്ന് എന്താണ് ആവശ്യപ്പെടുന്നതെന്ന് അവർക്ക് അറിയാം.",
+  "She learned Spanish the way your child is learning it":
+    "നിങ്ങളുടെ കുട്ടി പഠിക്കുന്ന അതേ രീതിയിലാണ് അവർ സ്പാനിഷ് പഠിച്ചത്",
+  "Astha first learned Spanish as a foreign language in India, step by step, and worked her way up to the DELE C1. She knows the path your child is on, and uses what they already know, including Hindi, as an anchor for new Spanish.":
+    "ആസ്ഥ ആദ്യം ഇന്ത്യയിൽ വെച്ച് സ്പാനിഷ് ഒരു വിദേശഭാഷയായി പടിപടിയായി പഠിക്കുകയും, ക്രമേണ മുന്നേറി DELE C1 വരെ എത്തുകയും ചെയ്തു. നിങ്ങളുടെ കുട്ടി കടന്നുപോകുന്ന വഴി അവർക്കറിയാം; ഹിന്ദി ഉൾപ്പെടെ കുട്ടിക്ക് ഇതിനകം അറിയാവുന്ന കാര്യങ്ങളെ പുതിയ സ്പാനിഷ് ഉറപ്പിക്കാനുള്ള ആധാരമായി അവർ ഉപയോഗിക്കുന്നു.",
+  "Real experience of Spain":
+    "സ്പെയിനിലെ യഥാർത്ഥ അനുഭവം",
+  "She spent eight months as a language and culture assistant in a secondary school in Spain, on a Spanish government programme, and brings that everyday Spanish and culture into class.":
+    "സ്പെയിൻ സർക്കാരിന്റെ ഒരു പ്രോഗ്രാമിന്റെ ഭാഗമായി, സ്പെയിനിലെ ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി അവർ എട്ടു മാസം പ്രവർത്തിച്ചു; ആ ദൈനംദിന സ്പാനിഷും സംസ്കാരവും അവർ ക്ലാസിലേക്ക് കൊണ്ടുവരുന്നു.",
+  "Official diplomas, and DELE preparation":
+    "ഔദ്യോഗിക ഡിപ്ലോമകളും DELE തയ്യാറെടുപ്പും",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
+    "ആസ്ഥ Instituto Cervantes-ൽ നിന്ന് DELE C1-ഉം DELE B1-ഉം നേടിയിട്ടുണ്ട്; അവിടെത്തന്നെ സ്പാനിഷ് അധ്യാപനത്തിൽ പരിശീലനവും നേടി. സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+) ആസ്ഥയോടൊപ്പം DELE പരീക്ഷകൾക്ക് തയ്യാറെടുക്കാം.",
+  "A method you can check":
+    "നിങ്ങൾക്ക് പരിശോധിക്കാവുന്ന ഒരു രീതി",
+  "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
+    "ഞങ്ങളുടെ ക്ലാസുകൾക്കു പിന്നിലെ ഓരോ തത്വത്തിനും, അതിന്റെ ഉറവിടമായ ഗവേഷണത്തിലേക്കുള്ള ലിങ്ക് ഈ വെബ്സൈറ്റിലുണ്ട്; അതിനാൽ തെളിവുകൾ നിങ്ങൾക്ക് സ്വയം വായിച്ചുനോക്കാം.",
+  "What makes us different":
+    "ഞങ്ങളെ വ്യത്യസ്തരാക്കുന്നത്",
+  "She has taught IB MYP and DP Spanish full-time, and invigilated IB exams.":
+    "IB MYP, DP സ്പാനിഷ് അവർ ഫുൾ-ടൈം ആയി പഠിപ്പിച്ചിട്ടുണ്ട്; IB പരീക്ഷകളിൽ ഇൻവിജിലേറ്ററായും പ്രവർത്തിച്ചിട്ടുണ്ട്.",
+  "She learned Spanish as a foreign language in India, the way your child is learning it.":
+    "നിങ്ങളുടെ കുട്ടി പഠിക്കുന്ന അതേ രീതിയിൽ, ഇന്ത്യയിൽ വെച്ച് ഒരു വിദേശഭാഷയായാണ് അവർ സ്പാനിഷ് പഠിച്ചത്.",
+  "She spent eight months as a language and culture assistant in a secondary school in Spain.":
+    "സ്പെയിനിലെ ഒരു സെക്കൻഡറി സ്കൂളിൽ ഭാഷാ-സാംസ്കാരിക അസിസ്റ്റന്റായി അവർ എട്ടു മാസം പ്രവർത്തിച്ചു.",
+  "DELE exam preparation is available for senior students (14+).":
+    "സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+) DELE പരീക്ഷാ തയ്യാറെടുപ്പ് ലഭ്യമാണ്.",
+  "Why families choose our camps":
+    "കുടുംബങ്ങൾ ഞങ്ങളുടെ ക്യാമ്പുകൾ തിരഞ്ഞെടുക്കുന്നത് എന്തുകൊണ്ട്",
+  "Taught by Astha herself":
+    "ആസ്ഥ തന്നെ പഠിപ്പിക്കുന്നു",
+  "Every session is taught by Astha, a qualified Spanish teacher with the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "ഓരോ സെഷനും പഠിപ്പിക്കുന്നത് ആസ്ഥയാണ് — Instituto Cervantes-ൽ നിന്ന് DELE C1 നേടിയിട്ടുള്ള, B.Ed.-ഉം M.Ed.-ഉം ഉള്ള, യോഗ്യതയുള്ള ഒരു സ്പാനിഷ് അധ്യാപിക.",
+  "In person or online":
+    "നേരിട്ടോ ഓൺലൈനായോ",
+  "Join the camp in person, or take part online from home.":
+    "ക്യാമ്പിൽ നേരിട്ട് പങ്കെടുക്കാം, അല്ലെങ്കിൽ വീട്ടിലിരുന്ന് ഓൺലൈനായി പങ്കുചേരാം.",
+  "Small groups, by age":
+    "പ്രായമനുസരിച്ച് ചെറിയ ഗ്രൂപ്പുകൾ",
+  "Students learn with others their own age, in a junior (6–9), middle (10–14) or senior (14+) group, so every child gets plenty of chances to speak.":
+    "ജൂനിയർ (6–9), മിഡിൽ (10–14) അല്ലെങ്കിൽ സീനിയർ (14+) ഗ്രൂപ്പിൽ, സമപ്രായക്കാരോടൊപ്പമാണ് വിദ്യാർത്ഥികൾ പഠിക്കുന്നത്; അതിനാൽ ഓരോ കുട്ടിക്കും സംസാരിക്കാൻ ധാരാളം അവസരങ്ങൾ ലഭിക്കും.",
+  "Planned around memory":
+    "ഓർമ്മയെ ആധാരമാക്കി ആസൂത്രണം ചെയ്തത്",
+  "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
+    "വിദ്യാർത്ഥികൾ മുമ്പ് പഠിച്ചത് ഓരോ ദിവസവും തിരികെ കൊണ്ടുവരുന്നു; അങ്ങനെ ക്യാമ്പ് കഴിഞ്ഞും ഏറെക്കാലം അത് നിലനിൽക്കാൻ ഏറ്റവും നല്ല സാധ്യത ലഭിക്കുന്നു.",
+  "DELE preparation for seniors":
+    "സീനിയർ വിദ്യാർത്ഥികൾക്ക് DELE തയ്യാറെടുപ്പ്",
+  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
+    "സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+) Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമകളായ DELE-യ്ക്ക് തയ്യാറെടുക്കാം.",
+  "_Para ti_ · For students":
+    "_Para ti_ · വിദ്യാർത്ഥികൾക്കായി",
+  "What your classes will feel like":
+    "നിങ്ങളുടെ ക്ലാസുകൾ എങ്ങനെയായിരിക്കും",
+  "You speak Spanish from your very first class.":
+    "ആദ്യ ക്ലാസ് മുതൽ തന്നെ നിങ്ങൾ സ്പാനിഷ് സംസാരിക്കും.",
+  "You learn through real conversations, not just tables to copy.":
+    "പകർത്തിയെഴുതാനുള്ള പട്ടികകളിലൂടെ മാത്രമല്ല, യഥാർത്ഥ സംഭാഷണങ്ങളിലൂടെ നിങ്ങൾ പഠിക്കും.",
+  "You understand why Spanish works the way it does, so you can build your own sentences.":
+    "സ്പാനിഷ് എന്തുകൊണ്ട് ഇങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് നിങ്ങൾ മനസ്സിലാക്കും; അതിനാൽ സ്വന്തമായി വാചകങ്ങൾ രൂപപ്പെടുത്താൻ നിങ്ങൾക്ക് കഴിയും.",
+  "Mistakes are welcome. They are how everyone learns, and nobody is put on the spot.":
+    "തെറ്റുകൾക്ക് സ്വാഗതം. എല്ലാവരും പഠിക്കുന്നത് തെറ്റുകളിലൂടെയാണ്; ആരെയും മറ്റുള്ളവരുടെ മുന്നിൽ വെച്ച് പെട്ടെന്ന് സമ്മർദ്ദത്തിലാക്കാറില്ല.",
+  "You get plenty of time to speak, one-to-one or in a small group.":
+    "വൺ-ടു-വൺ ആയോ ചെറിയ ഗ്രൂപ്പിലോ, സംസാരിക്കാൻ നിങ്ങൾക്ക് ധാരാളം സമയം ലഭിക്കും.",
+  "You practise the kinds of tasks your exams use, so your speaking test feels familiar.":
+    "നിങ്ങളുടെ പരീക്ഷകളിൽ വരുന്ന തരം ടാസ്കുകൾ നിങ്ങൾ പരിശീലിക്കും; അതിനാൽ നിങ്ങളുടെ സ്പീക്കിംഗ് ടെസ്റ്റ് പരിചിതമായി തോന്നും.",
+  "What camp will feel like":
+    "ക്യാമ്പ് എങ്ങനെയായിരിക്കും",
+  "You speak Spanish from day one.":
+    "ആദ്യ ദിവസം മുതൽ തന്നെ നിങ്ങൾ സ്പാനിഷ് സംസാരിക്കും.",
+  "You learn through games, songs and stories, not just tables to copy.":
+    "പകർത്തിയെഴുതാനുള്ള പട്ടികകളിലൂടെ മാത്രമല്ല, കളികളിലൂടെയും പാട്ടുകളിലൂടെയും കഥകളിലൂടെയും നിങ്ങൾ പഠിക്കും.",
+  "You learn with students your own age.":
+    "നിങ്ങളുടെ സമപ്രായക്കാരായ വിദ്യാർത്ഥികളോടൊപ്പമാണ് നിങ്ങൾ പഠിക്കുക.",
+  "You make something to share, like a comic or a mini travel guide.":
+    "ഒരു കോമിക് അല്ലെങ്കിൽ ഒരു ചെറിയ യാത്രാ ഗൈഡ് പോലെ, മറ്റുള്ളവരുമായി പങ്കിടാവുന്ന എന്തെങ്കിലും നിങ്ങൾ ഉണ്ടാക്കും.",
 };
 
 export default dictionary;

@@ -25,6 +25,7 @@ export async function aboutMetadata(locale: Locale): Promise<Metadata> {
 export async function AboutPage({ locale }: { locale: Locale }) {
   const t = await getContent(locale);
   const { about } = t;
+  const { background } = about;
   const breadcrumbs = [
     { name: t.ui.home, path: localizeHref(locale, "/") },
     { name: about.labels.breadcrumb, path: localizeHref(locale, about.path) },
@@ -88,19 +89,17 @@ export async function AboutPage({ locale }: { locale: Locale }) {
 
       <Section tone="sand" labelledBy="background-title">
         <Container>
-          <SectionHeading id="background-title" eyebrow={about.background.eyebrow} title={about.background.title} />
+          <SectionHeading id="background-title" eyebrow={background.eyebrow} title={background.title} />
           <div className="mt-12 grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="min-w-0">
-              <h3 className="text-2xl font-semibold">{about.background.qualifications.title}</h3>
-              <CheckList items={about.background.qualifications.items} className="mt-6" />
-              <h3 className="mt-12 text-2xl font-semibold">{about.background.development.title}</h3>
-              <CheckList items={about.background.development.items} className="mt-6" />
+              <h3 className="text-2xl font-semibold">{background.spanishQualifications.title}</h3>
+              <CheckList items={background.spanishQualifications.items} className="mt-6" />
             </div>
             <div className="min-w-0">
-              <h3 className="text-2xl font-semibold">{about.background.experience.title}</h3>
+              <h3 className="text-2xl font-semibold">{background.experience.title}</h3>
               <ol className="relative mt-6 grid gap-7 border-s-2 border-line-strong ps-6">
                 <TracingLine className="-start-0.5 w-0.5" />
-                {about.background.experience.items.map((item) => (
+                {background.experience.items.map((item) => (
                   <li key={item.text} className="relative">
                     <span
                       aria-hidden="true"
@@ -116,8 +115,16 @@ export async function AboutPage({ locale }: { locale: Locale }) {
             </div>
           </div>
           <div className="mt-14 border-t border-line-strong pt-12">
-            <h3 className="text-2xl font-semibold">{about.background.recognition.title}</h3>
-            <CheckList items={about.background.recognition.items} className="mt-6 md:grid-cols-2 md:gap-x-10" />
+            <h3 className="text-2xl font-semibold">{background.recognition.title}</h3>
+            <CheckList items={background.recognition.items} className="mt-6 md:grid-cols-2 md:gap-x-10" />
+          </div>
+          <div className="mt-14 grid gap-12 border-t border-line-strong pt-12 md:grid-cols-2 lg:grid-cols-3 lg:gap-10">
+            {[background.teaching, background.other, background.skills].map((group) => (
+              <div key={group.title} className="min-w-0">
+                <h3 className="text-2xl font-semibold">{group.title}</h3>
+                <CheckList items={group.items} className="mt-6" />
+              </div>
+            ))}
           </div>
         </Container>
       </Section>
@@ -161,6 +168,7 @@ export async function AboutPage({ locale }: { locale: Locale }) {
         text={about.cta.text}
         primary={{ label: about.cta.primary.label, href: localizeHref(locale, about.cta.primary.href) }}
         labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
+        note={t.ui.ctaNote}
       />
 
       <JsonLd

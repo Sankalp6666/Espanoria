@@ -60,6 +60,7 @@ export const summerCamp: CampPageContent = {
       "Students who learn Spanish at school (IB, Cambridge, OxfordAQA, ICSE or another board) and want to stay sharp over the holidays",
       "Children who feel shy about speaking: activities build confidence step by step",
       "Students preparing to start Spanish in the new school year",
+      "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes",
     ],
   },
   activities: {
@@ -171,7 +172,7 @@ export const summerCamp: CampPageContent = {
     {
       question: "How do I register?",
       answer:
-        "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.",
+        "Email, call or message us on WhatsApp. We will confirm availability and share the next steps.",
     },
     {
       question: "What is the cancellation and refund policy?",
@@ -183,6 +184,6 @@ export const summerCamp: CampPageContent = {
     eyebrow: "_¡Inscríbete!_",
     title: "Save a place at the Summer Camp",
     text: "Tell us about your child and we will confirm dates, availability and the next steps.",
-    primary: { label: "Enquire about Summer Camp", href: "/contact?interest=summer-camp" },
+    primary: { label: "Enquire about Summer Camp", href: "/contact" },
   },
 };

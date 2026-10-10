@@ -61,6 +61,7 @@ export const winterCamp: CampPageContent = {
       "Students who learn Spanish at school and want to keep it fresh over the break",
       "Students preparing for the next term's Spanish lessons or assessments",
       "Children who love stories, music, games and festivals",
+      "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes",
     ],
   },
   activities: {
@@ -172,7 +173,7 @@ export const winterCamp: CampPageContent = {
     {
       question: "How do I register?",
       answer:
-        "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.",
+        "Email, call or message us on WhatsApp. We will confirm availability and share the next steps.",
     },
     {
       question: "What is the cancellation and refund policy?",
@@ -184,6 +185,6 @@ export const winterCamp: CampPageContent = {
     eyebrow: "_¡Inscríbete!_",
     title: "Save a place at the Winter Camp",
     text: "Tell us about your child and we will confirm dates, availability and the next steps.",
-    primary: { label: "Enquire about Winter Camp", href: "/contact?interest=winter-camp" },
+    primary: { label: "Enquire about Winter Camp", href: "/contact" },
   },
 };

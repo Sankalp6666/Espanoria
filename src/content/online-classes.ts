@@ -111,6 +111,11 @@ const curriculaSupported = {
       text: "Composition, letter writing, unseen comprehension and grammar in context.",
     },
   ] satisfies readonly CardContent[],
+  dele: {
+    eyebrow: "Instituto Cervantes",
+    title: "DELE exam preparation",
+    text: "For senior students (14+): preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, with a teacher who holds the DELE C1 and B1 herself.",
+  },
   otherNote:
     "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.",
 } as const;
@@ -156,7 +161,7 @@ const howItWorks = {
   steps: [
     {
       title: "Send an enquiry",
-      text: "Use the enquiry form or WhatsApp to tell us about your child, their curriculum and their Spanish so far.",
+      text: "Email, call or WhatsApp us to tell us about your child, their curriculum and their Spanish so far.",
     },
     {
       title: "Talk with us",
@@ -194,6 +199,11 @@ const onlineFaq: readonly FaqItem[] = [
       "Yes. Students practise the formats their board uses, such as unseen listening and reading, timed writing, and speaking practice with unseen images or role-play cards, while building the understanding those exams reward. We never use or predict real exam material, and no one can guarantee a grade.",
   },
   {
+    question: "Do you offer DELE exam preparation?",
+    answer:
+      "Yes, for senior students (14+). The DELE diplomas are official Spanish qualifications from Instituto Cervantes, and Astha holds the DELE C1 and B1 herself.",
+  },
+  {
     question: "Is there a trial class?",
     answer:
       "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.",
@@ -225,7 +235,7 @@ const onlineCta = {
   eyebrow: "_¡Empecemos!_",
   title: "Find the right class for your child",
   text: "Tell us about your child's curriculum and level, and we will suggest the best way to start.",
-  primary: { label: "Enquire about Online Classes", href: "/contact?interest=online-classes" as Route },
+  primary: { label: "Book a free trial class", href: "/contact" as Route },
 } as const;
 
 /** Small labels around the page's sections. */

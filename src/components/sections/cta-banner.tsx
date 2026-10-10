@@ -16,10 +16,12 @@ type CtaBannerProps = {
   /** Link to the enquiry page, already in the page's language. */
   primary: { label: string; href: Route };
   labels: { whatsapp: string; newTab: string };
+  /** Optional reassurance line under the buttons. */
+  note?: string;
 };
 
 /** A navy call-to-action band with an enquiry button and a WhatsApp option. */
-export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBannerProps) {
+export function CtaBanner({ id, eyebrow, title, text, primary, labels, note }: CtaBannerProps) {
   return (
     <section aria-labelledby={id} className="theme-dark bg-night relative overflow-hidden">
       <Glow variant="night" />
@@ -46,6 +48,7 @@ export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBann
             <span className="sr-only">{labels.newTab}</span>
           </ButtonAnchor>
         </div>
+        {note ? <p className="mx-auto mt-6 max-w-2xl text-sm text-navy-200">{note}</p> : null}
       </Container>
     </section>
   );

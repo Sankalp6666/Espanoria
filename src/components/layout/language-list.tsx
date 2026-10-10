@@ -16,7 +16,7 @@ type LanguageListProps = {
 /** Links to the page the visitor is on, in every language the site is published in. */
 export function LanguageList({ locale, className, linkClassName }: LanguageListProps) {
   const { path } = parsePathname(usePathname());
-  // Keep e.g. ?interest=summer-camp, so the enquiry form stays pre-filled in the new language.
+  // Keep any ?query when switching language.
   const page = `${path}${useSearch()}` as Route;
 
   return (

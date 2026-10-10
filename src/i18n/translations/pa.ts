@@ -50,6 +50,8 @@ const dictionary: Dictionary = {
     "(ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ)",
   "WhatsApp us":
     "ਸਾਨੂੰ WhatsApp ਕਰੋ",
+  "No obligation. Ask us anything by WhatsApp, email or phone.":
+    "ਕੋਈ ਮਜਬੂਰੀ ਨਹੀਂ। WhatsApp, ਈਮੇਲ ਜਾਂ ਫ਼ੋਨ ਰਾਹੀਂ ਸਾਨੂੰ ਕੁਝ ਵੀ ਪੁੱਛੋ।",
   "Chat with us":
     "ਸਾਡੇ ਨਾਲ ਚੈਟ ਕਰੋ",
   "Chat with us on WhatsApp":
@@ -390,8 +392,16 @@ const dictionary: Dictionary = {
     "ਖ਼ੁਸ਼ੀ ਭਰੀ ਅਗਾਊਂ ਸ਼ੁਰੂਆਤ ਲਈ ਛੁੱਟੀਆਂ ਦੇ ਕੈਂਪ, ਅਤੇ ਸਾਰਾ ਸਾਲ ਲਗਾਤਾਰ ਤਰੱਕੀ ਲਈ ਲਾਈਵ ਆਨਲਾਈਨ ਕਲਾਸਾਂ।",
   "Meet your teacher":
     "ਆਪਣੀ ਅਧਿਆਪਕਾ ਨੂੰ ਮਿਲੋ",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has the DELE C1 from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "ਆਸਥਾ ਕੋਲ ਪੜ੍ਹਾਉਣ ਦਾ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ ਅਤੇ ਉਹ IB, Cambridge, OxfordAQA ਅਤੇ ICSE ਪਾਠਕ੍ਰਮਾਂ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਾਉਂਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਨੇ ਇੱਕ IB ਸਕੂਲ ਵਿੱਚ ਫੁੱਲ-ਟਾਈਮ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਾਈ ਹੈ, ਨਵੀਂ ਦਿੱਲੀ ਦੇ Instituto Cervantes ਤੋਂ DELE C1 ਹਾਸਲ ਕੀਤਾ ਹੈ, ਅਤੇ ਉਨ੍ਹਾਂ ਕੋਲ B.Ed. ਅਤੇ M.Ed. ਦੀਆਂ ਡਿਗਰੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਨੇ ਸਪੇਨ ਦੇ ਇੱਕ ਸੈਕੰਡਰੀ ਸਕੂਲ ਵਿੱਚ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਸਹਾਇਕ ਵਜੋਂ ਅੱਠ ਮਹੀਨੇ ਵੀ ਬਿਤਾਏ ਹਨ। ਉਨ੍ਹਾਂ ਨੇ Espanoria Learning ਦੀ ਸਥਾਪਨਾ ਇਸ ਲਈ ਕੀਤੀ ਤਾਂ ਜੋ ਵਿਦਿਆਰਥੀ ਅਜਿਹੀ ਸਪੈਨਿਸ਼ ਸਿੱਖਣ ਜਿਸ ਨੂੰ ਉਹ ਸਮਝਣ, ਵਰਤਣ ਅਤੇ ਯਾਦ ਰੱਖਣ।",
+  "DELE C1 from Instituto Cervantes, New Delhi":
+    "ਨਵੀਂ ਦਿੱਲੀ ਦੇ Instituto Cervantes ਤੋਂ DELE C1",
+  "Achievers Trophy for the top score in the Diploma in Spanish":
+    "Diploma in Spanish ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਅੰਕਾਂ ਲਈ Achievers Trophy",
+  "Two staff awards at an IB school: the All Smiles Award and the Bravo Recognition Award":
+    "ਇੱਕ IB ਸਕੂਲ ਵਿੱਚ ਸਟਾਫ਼ ਦੇ ਦੋ ਪੁਰਸਕਾਰ: All Smiles Award ਅਤੇ Bravo Recognition Award",
+  "Eight months as a language and culture assistant at a secondary school in Spain":
+    "ਸਪੇਨ ਦੇ ਇੱਕ ਸੈਕੰਡਰੀ ਸਕੂਲ ਵਿੱਚ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਸਹਾਇਕ ਵਜੋਂ ਅੱਠ ਮਹੀਨੇ",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "ਆਸਥਾ ਕੋਲ ਪੜ੍ਹਾਉਣ ਦਾ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ ਅਤੇ ਉਹ IB, Cambridge, OxfordAQA ਅਤੇ ICSE ਪਾਠਕ੍ਰਮਾਂ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਾਉਂਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਨੇ ਇੱਕ IB ਸਕੂਲ ਵਿੱਚ ਫੁੱਲ-ਟਾਈਮ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਾਈ ਹੈ, ਅਤੇ ਉਨ੍ਹਾਂ ਕੋਲ B.Ed. ਅਤੇ M.Ed. ਦੀਆਂ ਡਿਗਰੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਨੇ Espanoria Learning ਦੀ ਸਥਾਪਨਾ ਇਸ ਲਈ ਕੀਤੀ ਤਾਂ ਜੋ ਵਿਦਿਆਰਥੀ ਅਜਿਹੀ ਸਪੈਨਿਸ਼ ਸਿੱਖਣ ਜਿਸ ਨੂੰ ਉਹ ਸਮਝਣ, ਵਰਤਣ ਅਤੇ ਯਾਦ ਰੱਖਣ।",
   "Read Astha’s story":
     "ਆਸਥਾ ਦੀ ਕਹਾਣੀ ਪੜ੍ਹੋ",
   "Questions parents ask":
@@ -486,6 +496,8 @@ const dictionary: Dictionary = {
     "ਉਹ ਬੱਚੇ ਜੋ ਬੋਲਣ ਤੋਂ ਸੰਗਦੇ ਹਨ: ਗਤੀਵਿਧੀਆਂ ਕਦਮ-ਦਰ-ਕਦਮ ਆਤਮਵਿਸ਼ਵਾਸ ਵਧਾਉਂਦੀਆਂ ਹਨ",
   "Students preparing to start Spanish in the new school year":
     "ਉਹ ਵਿਦਿਆਰਥੀ ਜੋ ਨਵੇਂ ਸਕੂਲੀ ਸਾਲ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਨ",
+  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
+    "ਉਹ ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) ਜੋ DELE — Instituto Cervantes ਦੇ ਅਧਿਕਾਰਤ ਸਪੈਨਿਸ਼ ਡਿਪਲੋਮਿਆਂ — ਦੀ ਤਿਆਰੀ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹਨ",
   "What your child will do":
     "ਤੁਹਾਡਾ ਬੱਚਾ ਕੀ-ਕੀ ਕਰੇਗਾ",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -584,8 +596,8 @@ const dictionary: Dictionary = {
     "ਆਸਥਾ ਮੁੱਖ ਤੌਰ 'ਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੜ੍ਹਾਉਂਦੇ ਹਨ। ਜੇ ਤੁਹਾਡਾ ਬੱਚਾ ਅੰਗਰੇਜ਼ੀ ਨਹੀਂ ਜਾਣਦਾ ਜਾਂ ਹਿੰਦੀ ਵਿੱਚ ਵਧੇਰੇ ਸਹਿਜ ਹੈ, ਤਾਂ ਉਹ ਹਿੰਦੀ ਵਿੱਚ ਪੜ੍ਹਾ ਸਕਦੇ ਹਨ।",
   "How do I register?":
     "ਮੈਂ ਰਜਿਸਟਰ ਕਿਵੇਂ ਕਰਾਂ?",
-  "Send us an enquiry using the form, or message us on WhatsApp. We will confirm availability and share the next steps.":
-    "ਫ਼ਾਰਮ ਰਾਹੀਂ ਸਾਨੂੰ ਪੁੱਛਗਿੱਛ ਭੇਜੋ, ਜਾਂ WhatsApp 'ਤੇ ਮੈਸੇਜ ਕਰੋ। ਅਸੀਂ ਥਾਂ ਉਪਲਬਧ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰਾਂਗੇ ਅਤੇ ਅਗਲੇ ਕਦਮ ਦੱਸਾਂਗੇ।",
+  "Email, call or message us on WhatsApp. We will confirm availability and share the next steps.":
+    "ਸਾਨੂੰ ਈਮੇਲ ਕਰੋ, ਫ਼ੋਨ ਕਰੋ ਜਾਂ WhatsApp 'ਤੇ ਮੈਸੇਜ ਕਰੋ। ਅਸੀਂ ਥਾਂ ਉਪਲਬਧ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰਾਂਗੇ ਅਤੇ ਅਗਲੇ ਕਦਮ ਦੱਸਾਂਗੇ।",
   "What is the cancellation and refund policy?":
     "ਰੱਦ ਕਰਨ ਅਤੇ ਰਿਫ਼ੰਡ ਦੀ ਨੀਤੀ ਕੀ ਹੈ?",
   "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
@@ -740,6 +752,12 @@ const dictionary: Dictionary = {
     "ਫ਼ੋਟੋ-ਕਾਰਡ ਅਤੇ ਗੱਲਬਾਤ ਦਾ ਅਭਿਆਸ, ਅਚਾਨਕ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ, ਅਤੇ ਦੋਵਾਂ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ ਅਨੁਵਾਦ।",
   "Composition, letter writing, unseen comprehension and grammar in context.":
     "ਲੇਖ ਰਚਨਾ, ਪੱਤਰ ਲੇਖਣ, ਅਣਡਿੱਠਾ ਕੰਪਰੀਹੈਂਸ਼ਨ ਅਤੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਵਿਆਕਰਨ।",
+  "Instituto Cervantes":
+    "Instituto Cervantes",
+  "DELE exam preparation":
+    "DELE ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ",
+  "For senior students (14+): preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, with a teacher who holds the DELE C1 and B1 herself.":
+    "ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀਆਂ (14+) ਲਈ: DELE — Instituto Cervantes ਦੇ ਅਧਿਕਾਰਤ ਸਪੈਨਿਸ਼ ਡਿਪਲੋਮਿਆਂ — ਦੀ ਤਿਆਰੀ, ਇੱਕ ਅਜਿਹੀ ਅਧਿਆਪਕਾ ਨਾਲ ਜਿਨ੍ਹਾਂ ਕੋਲ ਖ਼ੁਦ DELE C1 ਅਤੇ B1 ਹਨ।",
   "Following another board, or learning Spanish for travel, study or fun? Tell us what you need in your enquiry.":
     "ਕਿਸੇ ਹੋਰ ਬੋਰਡ ਵਿੱਚ ਪੜ੍ਹਦੇ ਹੋ, ਜਾਂ ਸਫ਼ਰ, ਪੜ੍ਹਾਈ ਜਾਂ ਸ਼ੌਕ ਲਈ ਸਪੈਨਿਸ਼ ਸਿੱਖਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
   "Class formats":
@@ -788,8 +806,8 @@ const dictionary: Dictionary = {
     "1-ਆਨ-1 ਕਲਾਸ ਦੀ ਫ਼ੀਸ",
   "How to start":
     "ਸ਼ੁਰੂਆਤ ਕਿਵੇਂ ਕਰੀਏ",
-  "Use the enquiry form or WhatsApp to tell us about your child, their curriculum and their Spanish so far.":
-    "ਪੁੱਛਗਿੱਛ ਫ਼ਾਰਮ ਜਾਂ WhatsApp ਰਾਹੀਂ ਸਾਨੂੰ ਆਪਣੇ ਬੱਚੇ, ਉਸ ਦੇ ਪਾਠਕ੍ਰਮ ਅਤੇ ਹੁਣ ਤੱਕ ਦੀ ਉਸ ਦੀ ਸਪੈਨਿਸ਼ ਬਾਰੇ ਦੱਸੋ।",
+  "Email, call or WhatsApp us to tell us about your child, their curriculum and their Spanish so far.":
+    "ਸਾਨੂੰ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਕਰ ਕੇ ਆਪਣੇ ਬੱਚੇ, ਉਸ ਦੇ ਪਾਠਕ੍ਰਮ ਅਤੇ ਹੁਣ ਤੱਕ ਦੀ ਉਸ ਦੀ ਸਪੈਨਿਸ਼ ਬਾਰੇ ਦੱਸੋ।",
   "Talk with us":
     "ਸਾਡੇ ਨਾਲ ਗੱਲ ਕਰੋ",
   "We get in touch to understand your child's level and goals, and suggest the right class or format.":
@@ -818,6 +836,10 @@ const dictionary: Dictionary = {
     "ਕੀ ਤੁਸੀਂ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਕਰਵਾਉਂਦੇ ਹੋ?",
   "Yes. Students practise the formats their board uses, such as unseen listening and reading, timed writing, and speaking practice with unseen images or role-play cards, while building the understanding those exams reward. We never use or predict real exam material, and no one can guarantee a grade.":
     "ਹਾਂ। ਵਿਦਿਆਰਥੀ ਉਨ੍ਹਾਂ ਫ਼ਾਰਮੈਟਾਂ ਦਾ ਅਭਿਆਸ ਕਰਦੇ ਹਨ ਜੋ ਉਨ੍ਹਾਂ ਦਾ ਬੋਰਡ ਵਰਤਦਾ ਹੈ, ਜਿਵੇਂ ਅਣਡਿੱਠੀ ਸਮੱਗਰੀ ਨੂੰ ਸੁਣ ਕੇ ਅਤੇ ਪੜ੍ਹ ਕੇ ਸਮਝਣਾ, ਮਿੱਥੇ ਸਮੇਂ ਵਿੱਚ ਲਿਖਣਾ, ਅਤੇ ਅਣਡਿੱਠੀਆਂ ਤਸਵੀਰਾਂ ਜਾਂ ਰੋਲ-ਪਲੇ ਕਾਰਡਾਂ ਨਾਲ ਬੋਲਣ ਦਾ ਅਭਿਆਸ, ਅਤੇ ਨਾਲ ਹੀ ਉਹ ਸਮਝ ਵਿਕਸਿਤ ਕਰਦੇ ਹਨ ਜਿਸ ਲਈ ਇਹ ਪ੍ਰੀਖਿਆਵਾਂ ਅੰਕ ਦਿੰਦੀਆਂ ਹਨ। ਅਸੀਂ ਨਾ ਤਾਂ ਕਦੇ ਅਸਲ ਪ੍ਰੀਖਿਆ ਸਮੱਗਰੀ ਵਰਤਦੇ ਹਾਂ ਅਤੇ ਨਾ ਹੀ ਇਹ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦੇ ਹਾਂ ਕਿ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੀ ਆਵੇਗਾ, ਅਤੇ ਕੋਈ ਵੀ ਗ੍ਰੇਡ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦੇ ਸਕਦਾ।",
+  "Do you offer DELE exam preparation?":
+    "ਕੀ ਤੁਸੀਂ DELE ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ ਕਰਵਾਉਂਦੇ ਹੋ?",
+  "Yes, for senior students (14+). The DELE diplomas are official Spanish qualifications from Instituto Cervantes, and Astha holds the DELE C1 and B1 herself.":
+    "ਹਾਂ, ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀਆਂ (14+) ਲਈ। DELE ਡਿਪਲੋਮੇ Instituto Cervantes ਦੀਆਂ ਅਧਿਕਾਰਤ ਸਪੈਨਿਸ਼ ਯੋਗਤਾਵਾਂ ਹਨ, ਅਤੇ ਆਸਥਾ ਕੋਲ ਖ਼ੁਦ DELE C1 ਅਤੇ B1 ਹਨ।",
   "Is there a trial class?":
     "ਕੀ ਕੋਈ ਟ੍ਰਾਇਲ ਕਲਾਸ ਹੈ?",
   "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
@@ -842,8 +864,8 @@ const dictionary: Dictionary = {
     "ਆਪਣੇ ਬੱਚੇ ਲਈ ਸਹੀ ਕਲਾਸ ਲੱਭੋ",
   "Tell us about your child's curriculum and level, and we will suggest the best way to start.":
     "ਸਾਨੂੰ ਆਪਣੇ ਬੱਚੇ ਦੇ ਪਾਠਕ੍ਰਮ ਅਤੇ ਪੱਧਰ ਬਾਰੇ ਦੱਸੋ, ਅਤੇ ਅਸੀਂ ਸ਼ੁਰੂਆਤ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਸੁਝਾਵਾਂਗੇ।",
-  "Enquire about Online Classes":
-    "ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਬਾਰੇ ਪੁੱਛਗਿੱਛ ਕਰੋ",
+  "Book a free trial class":
+    "ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਬੁੱਕ ਕਰੋ",
   "Holiday camps":
     "ਛੁੱਟੀਆਂ ਦੇ ਕੈਂਪ",
   "About Astha Sachdeva & Espanoria Learning":
@@ -886,60 +908,84 @@ const dictionary: Dictionary = {
     "DELE C1, Instituto Cervantes, ਨਵੀਂ ਦਿੱਲੀ",
   "Qualifications and experience":
     "ਯੋਗਤਾਵਾਂ ਅਤੇ ਤਜਰਬਾ",
-  "Qualifications":
-    "ਯੋਗਤਾਵਾਂ",
+  "Spanish qualifications":
+    "ਸਪੈਨਿਸ਼ ਦੀਆਂ ਯੋਗਤਾਵਾਂ",
   "DELE C1, Instituto Cervantes, New Delhi (2023)":
     "DELE C1, Instituto Cervantes, ਨਵੀਂ ਦਿੱਲੀ (2023)",
   "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)":
     "ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾਂ ਲਈ _Curso de Formación Inicial_, Instituto Cervantes, ਨਵੀਂ ਦਿੱਲੀ (2023)",
   "DELE B1, Instituto Cervantes, New Delhi (2019)":
     "DELE B1, Instituto Cervantes, ਨਵੀਂ ਦਿੱਲੀ (2019)",
-  "Diploma in Spanish (150 hours) and Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
-    "Diploma in Spanish (150 ਘੰਟੇ) ਅਤੇ Spanish Certification Course (120 ਘੰਟੇ), Manav Rachna Centre of Foreign Languages, ਫ਼ਰੀਦਾਬਾਦ (2017–2019)",
-  "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)":
-    "B.Ed. ਅਤੇ M.Ed., Chaudhary Ranbir Singh University (CRSU), ਜੀਂਦ, ਹਰਿਆਣਾ (2023–2025)",
-  "B.Tech in Mechatronics, GGSIPU, New Delhi (2017–2021)":
-    "ਮੈਕਾਟ੍ਰੋਨਿਕਸ ਵਿੱਚ B.Tech, GGSIPU, ਨਵੀਂ ਦਿੱਲੀ (2017–2021)",
-  "Professional development":
-    "ਪੇਸ਼ੇਵਰ ਵਿਕਾਸ",
-  "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025)":
-    "IB ਪੇਸ਼ੇਵਰ ਵਿਕਾਸ: MYP Language Acquisition (Category 2) ਆਨਲਾਈਨ ਵਰਕਸ਼ਾਪ (2024–2025)",
-  "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)":
-    "ECIS (Educational Collaborative for International Schools) ਤੋਂ ਪੇਸ਼ੇਵਰ ਵਿਕਾਸ ਸਰਟੀਫ਼ਿਕੇਟ: Developing critical global perspectives (2026)",
-  "Workshop on metacognitive approaches to teaching and learning (2026)":
-    "ਪੜ੍ਹਾਉਣ ਅਤੇ ਸਿੱਖਣ ਵਿੱਚ ਮੈਟਾਕੌਗਨਿਟਿਵ ਤਰੀਕਿਆਂ ਬਾਰੇ ਵਰਕਸ਼ਾਪ (2026)",
-  "Teaching experience":
-    "ਪੜ੍ਹਾਉਣ ਦਾ ਤਜਰਬਾ",
+  "Diploma in Spanish (150 hours), with the highest score in the programme, Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
+    "Diploma in Spanish (150 ਘੰਟੇ), ਉਸ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਅੰਕਾਂ ਨਾਲ, Manav Rachna Centre of Foreign Languages, ਫ਼ਰੀਦਾਬਾਦ (2017–2019)",
+  "Spanish Certification Course (120 hours), Manav Rachna Centre of Foreign Languages, Faridabad (2017–2019)":
+    "Spanish Certification Course (120 ਘੰਟੇ), Manav Rachna Centre of Foreign Languages, ਫ਼ਰੀਦਾਬਾਦ (2017–2019)",
+  "Spanish teaching and work experience":
+    "ਸਪੈਨਿਸ਼ ਪੜ੍ਹਾਉਣ ਅਤੇ ਕੰਮ ਦਾ ਤਜਰਬਾ",
   "From 2024":
     "2024 ਤੋਂ",
-  "Spanish teacher at an IB school: MYP 1–5 and Diploma Programme; supervisor for MYP Personal Projects and interdisciplinary units; IB exam invigilation":
-    "ਇੱਕ IB ਸਕੂਲ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ: MYP 1–5 ਅਤੇ Diploma Programme; MYP Personal Projects ਅਤੇ ਅੰਤਰ-ਅਨੁਸ਼ਾਸਨੀ ਯੂਨਿਟਾਂ ਲਈ ਸੁਪਰਵਾਈਜ਼ਰ; IB ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਨਿਗਰਾਨੀ ਡਿਊਟੀ",
+  "Spanish teacher at an IB school: MYP 1–5, the Diploma Programme and the Career-related Programme; supervisor for MYP Personal Projects and interdisciplinary units; Toddle and Veracross records; IB exam invigilation; sharing resources for online learning":
+    "ਇੱਕ IB ਸਕੂਲ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ: MYP 1–5, Diploma Programme ਅਤੇ Career-related Programme; MYP Personal Projects ਅਤੇ ਅੰਤਰ-ਅਨੁਸ਼ਾਸਨੀ ਯੂਨਿਟਾਂ ਲਈ ਸੁਪਰਵਾਈਜ਼ਰ; Toddle ਅਤੇ Veracross 'ਤੇ ਰਿਕਾਰਡ; IB ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਨਿਗਰਾਨੀ ਡਿਊਟੀ; ਆਨਲਾਈਨ ਪੜ੍ਹਾਈ ਲਈ ਸਰੋਤ ਸਾਂਝੇ ਕਰਨਾ",
   "Visiting Spanish teacher for grades 5 to 10 at a school in Gurugram, including exam marking and orientation sessions for parents and students":
     "ਗੁਰੂਗ੍ਰਾਮ ਦੇ ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਜਮਾਤ 5 ਤੋਂ 10 ਲਈ ਵਿਜ਼ਿਟਿੰਗ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ, ਜਿਸ ਵਿੱਚ ਪ੍ਰੀਖਿਆ ਦੀਆਂ ਉੱਤਰ-ਪੱਤਰੀਆਂ ਦੀ ਜਾਂਚ ਅਤੇ ਮਾਪਿਆਂ ਤੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਓਰੀਐਂਟੇਸ਼ਨ ਸੈਸ਼ਨ ਵੀ ਸ਼ਾਮਲ ਸਨ",
   "Language and culture assistant for eight months at a secondary school in Castilla-La Mancha, Spain, on a Spanish government programme":
     "ਸਪੇਨ ਸਰਕਾਰ ਦੇ ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਤਹਿਤ, Castilla-La Mancha, ਸਪੇਨ ਦੇ ਇੱਕ ਸੈਕੰਡਰੀ ਸਕੂਲ ਵਿੱਚ ਅੱਠ ਮਹੀਨਿਆਂ ਲਈ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਸਹਾਇਕ",
   "Visiting Spanish trainer at an institute in Faridabad, teaching school and university students online and on campus":
     "ਫ਼ਰੀਦਾਬਾਦ ਦੇ ਇੱਕ ਇੰਸਟੀਚਿਊਟ ਵਿੱਚ ਵਿਜ਼ਿਟਿੰਗ ਸਪੈਨਿਸ਼ ਟ੍ਰੇਨਰ, ਜਿੱਥੇ ਸਕੂਲ ਅਤੇ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਆਨਲਾਈਨ ਅਤੇ ਕੈਂਪਸ ਵਿੱਚ ਪੜ੍ਹਾਇਆ",
-  "Online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries":
-    "ਸਪੇਨ, ਭਾਰਤ, ਚੀਨ, ਅਮਰੀਕਾ ਅਤੇ ਹੋਰ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਹਰ ਉਮਰ ਅਤੇ ਹਰ ਪੱਧਰ ਦੇ ਸਿੱਖਣ ਵਾਲਿਆਂ ਲਈ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ",
-  "Recognition and events":
-    "ਸਨਮਾਨ ਅਤੇ ਸਮਾਗਮ",
+  "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
+    "ਸਪੇਨ, ਭਾਰਤ, ਚੀਨ, ਅਮਰੀਕਾ ਅਤੇ ਹੋਰ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਹਰ ਉਮਰ ਅਤੇ ਹਰ ਪੱਧਰ ਦੇ ਸਿੱਖਣ ਵਾਲਿਆਂ ਲਈ ਫ੍ਰੀਲਾਂਸ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ, Fluent Fast Academy (ਨੋਇਡਾ), SpanishBOLO (ਹੈਦਰਾਬਾਦ) ਅਤੇ Lingo JR (ਜੈਪੁਰ) ਨਾਲ",
+  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
+    "ਫ਼ਰੀਦਾਬਾਦ ਵਿੱਚ ਇੱਕ ਗਲੋਬਲ ਕੰਪਨੀ ਲਈ ਸਪੈਨਿਸ਼ ਭਾਸ਼ਾ ਵਿੱਚ ਕਲਾਇੰਟਾਂ ਨਾਲ ਸੰਚਾਰ, ਆਨਲਾਈਨ ਬਿਜ਼ਨਸ ਮੀਟਿੰਗਾਂ ਦੇ ਅਨੁਵਾਦ ਸਮੇਤ",
+  "Awards, recognition and events":
+    "ਪੁਰਸਕਾਰ, ਸਨਮਾਨ ਅਤੇ ਸਮਾਗਮ",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
     "Achievers Trophy, Manav Rachna Centre of Foreign Languages — Diploma in Spanish ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਅੰਕਾਂ ਲਈ (ਲਗਭਗ ਪੂਰੇ ਅੰਕ)",
-  "Two staff awards at the IB school: a year-end award for outstanding contributions, and an award for leading a middle-school session at the school's learning festival":
-    "IB ਸਕੂਲ ਵਿੱਚ ਸਟਾਫ਼ ਦੇ ਦੋ ਪੁਰਸਕਾਰ: ਸ਼ਾਨਦਾਰ ਯੋਗਦਾਨ ਲਈ ਸਾਲ ਦੇ ਅੰਤ ਦਾ ਪੁਰਸਕਾਰ, ਅਤੇ ਸਕੂਲ ਦੇ ਲਰਨਿੰਗ ਫ਼ੈਸਟੀਵਲ ਵਿੱਚ ਮਿਡਲ ਸਕੂਲ ਦੇ ਇੱਕ ਸੈਸ਼ਨ ਦੀ ਅਗਵਾਈ ਕਰਨ ਲਈ ਪੁਰਸਕਾਰ",
-  "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi":
-    "ਮੁੰਬਈ ਅਤੇ ਦਿੱਲੀ ਵਿੱਚ Spanish Olympiad India ਦੇ ਸਮਾਗਮਾਂ ਦੀ ਇੱਕ ਲੜੀ ਦੀ ਐਂਕਰਿੰਗ ਲਈ ਪ੍ਰਸ਼ੰਸਾ ਸ਼ੀਲਡਾਂ",
+  "All Smiles Award, a year-end staff award at the IB school for outstanding contributions":
+    "All Smiles Award, IB ਸਕੂਲ ਵਿੱਚ ਸ਼ਾਨਦਾਰ ਯੋਗਦਾਨ ਲਈ ਸਟਾਫ਼ ਨੂੰ ਸਾਲ ਦੇ ਅੰਤ ਵਿੱਚ ਦਿੱਤਾ ਜਾਣ ਵਾਲਾ ਪੁਰਸਕਾਰ",
+  "Bravo Recognition Award at the IB school, for leading a middle-school session at the school's learning festival":
+    "Bravo Recognition Award, IB ਸਕੂਲ ਵਿੱਚ, ਸਕੂਲ ਦੇ ਲਰਨਿੰਗ ਫ਼ੈਸਟੀਵਲ ਵਿੱਚ ਮਿਡਲ ਸਕੂਲ ਦੇ ਇੱਕ ਸੈਸ਼ਨ ਦੀ ਅਗਵਾਈ ਕਰਨ ਲਈ",
+  "Appreciation shields for anchoring a series of Spanish Olympiad India events in Mumbai and Delhi, sponsored from Madrid":
+    "Spanish Olympiad India ਦੇ, ਮੁੰਬਈ ਅਤੇ ਦਿੱਲੀ ਵਿੱਚ ਹੋਏ ਅਤੇ ਮੈਡ੍ਰਿਡ ਤੋਂ ਸਪਾਂਸਰ ਕੀਤੇ ਗਏ ਸਮਾਗਮਾਂ ਦੀ ਇੱਕ ਲੜੀ ਦੀ ਐਂਕਰਿੰਗ ਲਈ ਪ੍ਰਸ਼ੰਸਾ ਸ਼ੀਲਡਾਂ",
   "Anchor and host of the Spanish Olympiad India quiz at Instituto Cervantes, New Delhi (twice)":
     "ਨਵੀਂ ਦਿੱਲੀ ਦੇ Instituto Cervantes ਵਿੱਚ Spanish Olympiad India ਕੁਇਜ਼ ਦੀ ਐਂਕਰ ਅਤੇ ਹੋਸਟ (ਦੋ ਵਾਰ)",
   "Translator at the World Book Fair in New Delhi with the National Book Trust, working with Spanish and Indian authors on the translation and transliteration of literature from several countries":
     "ਨਵੀਂ ਦਿੱਲੀ ਵਿਸ਼ਵ ਪੁਸਤਕ ਮੇਲੇ ਵਿੱਚ National Book Trust ਨਾਲ ਅਨੁਵਾਦਕ, ਜਿੱਥੇ ਸਪੈਨਿਸ਼ ਅਤੇ ਭਾਰਤੀ ਲੇਖਕਾਂ ਨਾਲ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਸਾਹਿਤ ਦੇ ਅਨੁਵਾਦ ਅਤੇ ਲਿਪੀਅੰਤਰਨ 'ਤੇ ਕੰਮ ਕੀਤਾ",
   "Spanish–English interpreter for teachers from Romania, Italy and Spain on an Erasmus project in Caudete, Spain":
     "ਸਪੇਨ ਦੇ Caudete ਵਿੱਚ ਇੱਕ Erasmus ਪ੍ਰੋਜੈਕਟ ਦੌਰਾਨ ਰੋਮਾਨੀਆ, ਇਟਲੀ ਅਤੇ ਸਪੇਨ ਦੇ ਅਧਿਆਪਕਾਂ ਲਈ ਸਪੈਨਿਸ਼–ਅੰਗਰੇਜ਼ੀ ਦੁਭਾਸ਼ੀਆ",
-  "Attended a round-table conference for teachers of Spanish at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi":
-    "_Congreso de los profesores de español_, Instituto Cervantes, ਨਵੀਂ ਦਿੱਲੀ ਵਿਖੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾਂ ਲਈ ਇੱਕ ਗੋਲਮੇਜ਼ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਈ",
+  "Attended a round-table conference of Spanish trainers from schools and universities such as DPS, JNU, Jamia Millia Islamia and IGNOU, at the _Congreso de los profesores de español_, Instituto Cervantes, New Delhi":
+    "_Congreso de los profesores de español_, Instituto Cervantes, ਨਵੀਂ ਦਿੱਲੀ ਵਿਖੇ DPS, JNU, Jamia Millia Islamia ਅਤੇ IGNOU ਵਰਗੇ ਸਕੂਲਾਂ ਅਤੇ ਯੂਨੀਵਰਸਿਟੀਆਂ ਦੇ ਸਪੈਨਿਸ਼ ਟ੍ਰੇਨਰਾਂ ਦੀ ਇੱਕ ਗੋਲਮੇਜ਼ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਈ",
   "Language-choice guidance sessions for parents and for students, and a Spanish awareness seminar for students in grades 4 to 6":
     "ਭਾਸ਼ਾ ਚੁਣਨ ਬਾਰੇ ਮਾਪਿਆਂ ਲਈ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਮਾਰਗਦਰਸ਼ਨ ਸੈਸ਼ਨ, ਅਤੇ ਜਮਾਤ 4 ਤੋਂ 6 ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਪੈਨਿਸ਼ ਜਾਗਰੂਕਤਾ ਸੈਮੀਨਾਰ",
+  "Teaching qualifications and training":
+    "ਪੜ੍ਹਾਉਣ ਦੀਆਂ ਯੋਗਤਾਵਾਂ ਅਤੇ ਸਿਖਲਾਈ",
+  "B.Ed. and M.Ed., Chaudhary Ranbir Singh University (CRSU), Jind, Haryana (2023–2025)":
+    "B.Ed. ਅਤੇ M.Ed., Chaudhary Ranbir Singh University (CRSU), ਜੀਂਦ, ਹਰਿਆਣਾ (2023–2025)",
+  "IB professional development: MYP Language Acquisition (Category 2) online workshop (2024–2025; results awaited)":
+    "IB ਪੇਸ਼ੇਵਰ ਵਿਕਾਸ: MYP Language Acquisition (Category 2) ਆਨਲਾਈਨ ਵਰਕਸ਼ਾਪ (2024–2025; ਨਤੀਜਿਆਂ ਦੀ ਉਡੀਕ)",
+  "Professional development certificate from ECIS (Educational Collaborative for International Schools): Developing critical global perspectives (2026)":
+    "ECIS (Educational Collaborative for International Schools) ਤੋਂ ਪੇਸ਼ੇਵਰ ਵਿਕਾਸ ਸਰਟੀਫ਼ਿਕੇਟ: Developing critical global perspectives (2026)",
+  "Workshop by Leo Thompson on metacognitive approaches to teaching and learning (2026)":
+    "Leo Thompson ਵੱਲੋਂ ਪੜ੍ਹਾਉਣ ਅਤੇ ਸਿੱਖਣ ਵਿੱਚ ਮੈਟਾਕੌਗਨਿਟਿਵ ਤਰੀਕਿਆਂ ਬਾਰੇ ਵਰਕਸ਼ਾਪ (2026)",
+  "Engineering, English and school":
+    "ਇੰਜੀਨੀਅਰਿੰਗ, ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਸਕੂਲ",
+  "B.Tech in Mechatronics, Robotics and Automation Engineering, GGSIPU, New Delhi (2017–2021): CGPA 8.1":
+    "ਮੈਕਾਟ੍ਰੋਨਿਕਸ, ਰੋਬੋਟਿਕਸ ਅਤੇ ਆਟੋਮੇਸ਼ਨ ਇੰਜੀਨੀਅਰਿੰਗ ਵਿੱਚ B.Tech, GGSIPU, ਨਵੀਂ ਦਿੱਲੀ (2017–2021): CGPA 8.1",
+  "AutoCAD with SolidWorks (160 hours) and GD&T (2 weeks), National Small Industries Corporation, New Delhi (2019)":
+    "SolidWorks ਦੇ ਨਾਲ AutoCAD (160 ਘੰਟੇ) ਅਤੇ GD&T (2 ਹਫ਼ਤੇ), National Small Industries Corporation, ਨਵੀਂ ਦਿੱਲੀ (2019)",
+  "IELTS: Band 7":
+    "IELTS: ਬੈਂਡ 7",
+  "CBSE Class 12 (Non-Medical Science): 82%":
+    "CBSE 12ਵੀਂ ਜਮਾਤ (ਨਾਨ-ਮੈਡੀਕਲ ਸਾਇੰਸ): 82%",
+  "CBSE Class 10: CGPA 9.0":
+    "CBSE 10ਵੀਂ ਜਮਾਤ: CGPA 9.0",
+  "Skills":
+    "ਹੁਨਰ",
+  "Group and one-to-one coaching and mentoring in language learning":
+    "ਭਾਸ਼ਾ ਸਿੱਖਣ ਵਿੱਚ ਗਰੁੱਪ ਅਤੇ ਵਨ-ਟੂ-ਵਨ ਕੋਚਿੰਗ ਤੇ ਮੈਂਟਰਿੰਗ",
+  "School systems: ERP, Toddle and Veracross":
+    "ਸਕੂਲ ਸਿਸਟਮ: ERP, Toddle ਅਤੇ Veracross",
+  "Computers: Mac, Windows and Debian-based Linux":
+    "ਕੰਪਿਊਟਰ: Mac, Windows ਅਤੇ Debian-ਆਧਾਰਿਤ Linux",
   "What ESPAÑORIA means":
     "ESPAÑORIA ਦਾ ਅਰਥ",
   "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
@@ -992,16 +1038,14 @@ const dictionary: Dictionary = {
     "ਮੈਨੂੰ ਆਪਣੇ ਬੱਚੇ ਬਾਰੇ ਅਤੇ ਤੁਸੀਂ ਕੀ ਲੱਭ ਰਹੇ ਹੋ, ਇਸ ਬਾਰੇ ਥੋੜ੍ਹਾ ਦੱਸੋ। ਮੈਂ ਜਵਾਬ ਵਿੱਚ ਇਮਾਨਦਾਰ ਸਲਾਹ ਦੇਵਾਂਗੀ ਕਿ ਸ਼ੁਰੂਆਤ ਕਿੱਥੋਂ ਕਰਨੀ ਸਭ ਤੋਂ ਵਧੀਆ ਰਹੇਗੀ।",
   "Contact Us — Spanish Classes & Camps Enquiry":
     "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ — ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ ਅਤੇ ਕੈਂਪਾਂ ਬਾਰੇ ਪੁੱਛਗਿੱਛ",
-  "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning, or send the enquiry form.":
-    "ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪਾਂ, ਵਿੰਟਰ ਕੈਂਪਾਂ ਅਤੇ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ ਬਾਰੇ ਪੁੱਛਗਿੱਛ ਕਰੋ। Espanoria Learning ਨੂੰ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਕਰੋ, ਜਾਂ ਪੁੱਛਗਿੱਛ ਫ਼ਾਰਮ ਭੇਜੋ।",
+  "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning.":
+    "ਸਪੈਨਿਸ਼ ਸਮਰ ਕੈਂਪਾਂ, ਵਿੰਟਰ ਕੈਂਪਾਂ ਅਤੇ ਲਾਈਵ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਕਲਾਸਾਂ ਬਾਰੇ ਪੁੱਛਗਿੱਛ ਕਰੋ। Espanoria Learning ਨੂੰ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਕਰੋ।",
   "Let's talk Spanish":
     "ਆਓ, ਸਪੈਨਿਸ਼ ਦੀਆਂ ਗੱਲਾਂ ਕਰੀਏ",
-  "Tell us about your child and what you are looking for, and we will reply with the right next step. Prefer to chat? Email, call or WhatsApp us.":
-    "ਸਾਨੂੰ ਆਪਣੇ ਬੱਚੇ ਬਾਰੇ ਅਤੇ ਤੁਸੀਂ ਕੀ ਲੱਭ ਰਹੇ ਹੋ, ਇਸ ਬਾਰੇ ਦੱਸੋ, ਅਤੇ ਅਸੀਂ ਜਵਾਬ ਵਿੱਚ ਸਹੀ ਅਗਲਾ ਕਦਮ ਦੱਸਾਂਗੇ। ਸਿੱਧੀ ਗੱਲ ਕਰਨਾ ਪਸੰਦ ਕਰੋਗੇ? ਸਾਨੂੰ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਕਰੋ।",
-  "It takes about two minutes. We use your details only to reply to you.":
-    "ਇਸ ਵਿੱਚ ਲਗਭਗ ਦੋ ਮਿੰਟ ਲੱਗਦੇ ਹਨ। ਅਸੀਂ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ ਤੁਹਾਨੂੰ ਜਵਾਬ ਦੇਣ ਲਈ ਵਰਤਦੇ ਹਾਂ।",
-  "Or reach us directly":
-    "ਜਾਂ ਸਾਡੇ ਨਾਲ ਸਿੱਧਾ ਸੰਪਰਕ ਕਰੋ",
+  "Tell us about your child and what you are looking for, and we will reply with the right next step. Email, call or WhatsApp us.":
+    "ਸਾਨੂੰ ਆਪਣੇ ਬੱਚੇ ਬਾਰੇ ਅਤੇ ਤੁਸੀਂ ਕੀ ਲੱਭ ਰਹੇ ਹੋ, ਇਸ ਬਾਰੇ ਦੱਸੋ, ਅਤੇ ਅਸੀਂ ਜਵਾਬ ਵਿੱਚ ਸਹੀ ਅਗਲਾ ਕਦਮ ਦੱਸਾਂਗੇ। ਸਾਨੂੰ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਕਰੋ।",
+  "Get in touch":
+    "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",
   "Email":
     "ਈਮੇਲ",
   "Phone":
@@ -1016,138 +1060,28 @@ const dictionary: Dictionary = {
     "ਅੱਗੇ ਕੀ ਹੁੰਦਾ ਹੈ?",
   "We read every enquiry personally.":
     "ਅਸੀਂ ਹਰ ਪੁੱਛਗਿੱਛ ਖ਼ੁਦ ਪੜ੍ਹਦੇ ਹਾਂ।",
-  "We reply by email or phone to understand your child's level, curriculum and goals.":
-    "ਅਸੀਂ ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਪੱਧਰ, ਪਾਠਕ੍ਰਮ ਅਤੇ ਟੀਚਿਆਂ ਨੂੰ ਸਮਝਣ ਲਈ ਈਮੇਲ ਜਾਂ ਫ਼ੋਨ ਰਾਹੀਂ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।",
+  "We reply by email, phone or WhatsApp to understand your child's level, curriculum and goals.":
+    "ਅਸੀਂ ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਪੱਧਰ, ਪਾਠਕ੍ਰਮ ਅਤੇ ਟੀਚਿਆਂ ਨੂੰ ਸਮਝਣ ਲਈ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਰਾਹੀਂ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।",
   "We suggest the camp or class that fits best. There is no obligation.":
     "ਅਸੀਂ ਉਸ ਕੈਂਪ ਜਾਂ ਕਲਾਸ ਦਾ ਸੁਝਾਅ ਦਿੰਦੇ ਹਾਂ ਜੋ ਸਭ ਤੋਂ ਵੱਧ ਢੁਕਵੀਂ ਹੋਵੇ। ਕੋਈ ਮਜਬੂਰੀ ਨਹੀਂ ਹੈ।",
-  "All fields are required unless marked optional.":
-    "ਸਾਰੇ ਖ਼ਾਨੇ ਭਰਨੇ ਜ਼ਰੂਰੀ ਹਨ, ਸਿਵਾਏ ਉਨ੍ਹਾਂ ਦੇ ਜਿਨ੍ਹਾਂ 'ਤੇ ਵਿਕਲਪਿਕ ਲਿਖਿਆ ਹੈ।",
-  "(optional)":
-    "(ਵਿਕਲਪਿਕ)",
-  "Parent or student name":
-    "ਮਾਤਾ/ਪਿਤਾ ਜਾਂ ਵਿਦਿਆਰਥੀ ਦਾ ਨਾਂ",
-  "Mobile number":
-    "ਮੋਬਾਈਲ ਨੰਬਰ",
-  "Indian mobile, e.g. +91 98765 43210":
-    "ਭਾਰਤੀ ਮੋਬਾਈਲ ਨੰਬਰ, ਜਿਵੇਂ +91 98765 43210",
-  "Student's grade":
-    "ਵਿਦਿਆਰਥੀ ਦੀ ਜਮਾਤ",
-  "Choose a grade":
-    "ਜਮਾਤ ਚੁਣੋ",
-  "School curriculum":
-    "ਸਕੂਲ ਦਾ ਪਾਠਕ੍ਰਮ",
-  "Which education board?":
-    "ਕਿਹੜਾ ਸਿੱਖਿਆ ਬੋਰਡ?",
-  "e.g. CBSE, IB PYP, state board":
-    "ਜਿਵੇਂ CBSE, IB PYP, ਸਟੇਟ ਬੋਰਡ",
-  "Interested in":
-    "ਕਿਸ ਵਿੱਚ ਦਿਲਚਸਪੀ ਹੈ",
-  "(choose one or more)":
-    "(ਇੱਕ ਜਾਂ ਵੱਧ ਚੁਣੋ)",
-  "Message":
-    "ਸੁਨੇਹਾ",
-  "Tell us about the student, their level of Spanish and what you are looking for.":
-    "ਸਾਨੂੰ ਵਿਦਿਆਰਥੀ ਬਾਰੇ, ਉਸ ਦੇ ਸਪੈਨਿਸ਼ ਦੇ ਪੱਧਰ ਬਾਰੇ ਅਤੇ ਤੁਸੀਂ ਕੀ ਲੱਭ ਰਹੇ ਹੋ, ਇਸ ਬਾਰੇ ਦੱਸੋ।",
-  "I am a parent or guardian (or a student aged 18 or over), and I agree that Espanoria Learning may use these details to reply to this enquiry, as described in the {link}.":
-    "ਮੈਂ ਮਾਤਾ/ਪਿਤਾ ਜਾਂ ਸਰਪ੍ਰਸਤ ਹਾਂ (ਜਾਂ 18 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦਾ/ਦੀ ਵਿਦਿਆਰਥੀ ਹਾਂ), ਅਤੇ ਮੈਂ ਸਹਿਮਤ ਹਾਂ ਕਿ Espanoria Learning ਇਸ ਪੁੱਛਗਿੱਛ ਦਾ ਜਵਾਬ ਦੇਣ ਲਈ ਇਹ ਜਾਣਕਾਰੀ ਵਰਤ ਸਕਦਾ ਹੈ, ਜਿਵੇਂ {link} ਵਿੱਚ ਦੱਸਿਆ ਗਿਆ ਹੈ।",
-  "privacy notice":
-    "ਪ੍ਰਾਈਵੇਸੀ ਨੋਟਿਸ",
-  "Leave this field empty":
-    "ਇਹ ਖ਼ਾਨਾ ਖ਼ਾਲੀ ਛੱਡੋ",
-  "Below Grade 1":
-    "ਜਮਾਤ 1 ਤੋਂ ਹੇਠਾਂ",
-  "Grade 1":
-    "ਜਮਾਤ 1",
-  "Grade 2":
-    "ਜਮਾਤ 2",
-  "Grade 3":
-    "ਜਮਾਤ 3",
-  "Grade 4":
-    "ਜਮਾਤ 4",
-  "Grade 5":
-    "ਜਮਾਤ 5",
-  "Grade 6":
-    "ਜਮਾਤ 6",
-  "Grade 7":
-    "ਜਮਾਤ 7",
-  "Grade 8":
-    "ਜਮਾਤ 8",
-  "Grade 9":
-    "ਜਮਾਤ 9",
-  "Grade 10":
-    "ਜਮਾਤ 10",
-  "Grade 11":
-    "ਜਮਾਤ 11",
-  "Grade 12":
-    "ਜਮਾਤ 12",
-  "University / adult learner":
-    "ਯੂਨੀਵਰਸਿਟੀ / ਬਾਲਗ ਵਿਦਿਆਰਥੀ",
-  "IB (PYP / MYP / DP)":
-    "IB (PYP / MYP / DP)",
-  "Cambridge (IGCSE / A Level)":
-    "Cambridge (IGCSE / A Level)",
-  "ICSE / ISC":
-    "ICSE / ISC",
-  "Other":
-    "ਹੋਰ",
-  "Send enquiry":
-    "ਪੁੱਛਗਿੱਛ ਭੇਜੋ",
-  "Sending…":
-    "ਭੇਜੀ ਜਾ ਰਹੀ ਹੈ…",
-  "We usually reply by email or phone.":
-    "ਅਸੀਂ ਆਮ ਤੌਰ 'ਤੇ ਈਮੇਲ ਜਾਂ ਫ਼ੋਨ ਰਾਹੀਂ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।",
-  "Please check the highlighted field.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਹਾਈਲਾਈਟ ਕੀਤਾ ਖ਼ਾਨਾ ਜਾਂਚੋ।",
-  "Please check the {count} highlighted fields.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਹਾਈਲਾਈਟ ਕੀਤੇ {count} ਖ਼ਾਨੇ ਜਾਂਚੋ।",
-  "Please enter your name.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਂ ਲਿਖੋ।",
-  "Please keep the name under 80 characters.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਨਾਂ 80 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਰੱਖੋ।",
-  "Please use letters only for the name (no numbers or links).":
-    "ਕਿਰਪਾ ਕਰਕੇ ਨਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਅੱਖਰ ਵਰਤੋ (ਕੋਈ ਨੰਬਰ ਜਾਂ ਲਿੰਕ ਨਹੀਂ)।",
-  "Please enter a valid email address, e.g. name@example.com.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਈਮੇਲ ਪਤਾ ਲਿਖੋ, ਜਿਵੇਂ name@example.com।",
-  "Please check the email address.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਈਮੇਲ ਪਤਾ ਜਾਂਚੋ।",
-  "Please enter a valid Indian mobile number, e.g. +91 98765 43210.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਭਾਰਤੀ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ, ਜਿਵੇਂ +91 98765 43210।",
-  "Please choose the student's grade.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਵਿਦਿਆਰਥੀ ਦੀ ਜਮਾਤ ਚੁਣੋ।",
-  "Please choose the school curriculum.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਸਕੂਲ ਦਾ ਪਾਠਕ੍ਰਮ ਚੁਣੋ।",
-  "Please tell us the name of the education board.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਸਾਨੂੰ ਸਿੱਖਿਆ ਬੋਰਡ ਦਾ ਨਾਂ ਦੱਸੋ।",
-  "Please keep this under 80 characters.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਨੂੰ 80 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਰੱਖੋ।",
-  "Please enter the board's name only.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਸਿਰਫ਼ ਬੋਰਡ ਦਾ ਨਾਂ ਲਿਖੋ।",
-  "Please choose at least one programme.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਚੁਣੋ।",
-  "Please keep your message under 1,500 characters.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਸੁਨੇਹਾ 1,500 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਰੱਖੋ।",
-  "Your message contains invalid characters.":
-    "ਤੁਹਾਡੇ ਸੁਨੇਹੇ ਵਿੱਚ ਕੁਝ ਅਜਿਹੇ ਅੱਖਰ ਜਾਂ ਚਿੰਨ੍ਹ ਹਨ ਜੋ ਵਰਤੇ ਨਹੀਂ ਜਾ ਸਕਦੇ।",
-  "Please confirm you are a parent or guardian, or a student aged 18 or over.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਤੁਸੀਂ ਮਾਤਾ/ਪਿਤਾ ਜਾਂ ਸਰਪ੍ਰਸਤ ਹੋ, ਜਾਂ 18 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਵਿਦਿਆਰਥੀ ਹੋ।",
-  "Please check this answer.":
-    "ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਜਵਾਬ ਜਾਂਚੋ।",
-  "Sorry, your enquiry could not be sent just now. Please try again in a few minutes, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
-    "ਮਾਫ਼ ਕਰਨਾ, ਇਸ ਵੇਲੇ ਤੁਹਾਡੀ ਪੁੱਛਗਿੱਛ ਭੇਜੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਕਿਰਪਾ ਕਰਕੇ ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਸਾਡੇ ਨਾਲ ਸਿੱਧਾ {contact.email} 'ਤੇ ਜਾਂ WhatsApp ({contact.phone}) 'ਤੇ ਸੰਪਰਕ ਕਰੋ।",
-  "Too many enquiries have been sent in a short time. Please wait a few minutes and try again, or reach us directly at {contact.email} or on WhatsApp ({contact.phone}).":
-    "ਥੋੜ੍ਹੇ ਸਮੇਂ ਵਿੱਚ ਬਹੁਤ ਸਾਰੀਆਂ ਪੁੱਛਗਿੱਛਾਂ ਭੇਜੀਆਂ ਗਈਆਂ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਕੁਝ ਮਿੰਟ ਉਡੀਕ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਸਾਡੇ ਨਾਲ ਸਿੱਧਾ {contact.email} 'ਤੇ ਜਾਂ WhatsApp ({contact.phone}) 'ਤੇ ਸੰਪਰਕ ਕਰੋ।",
-  "We couldn't reach the server. Please check your connection and try again, or contact us at {contact.email} or on WhatsApp ({contact.phone}).":
-    "ਸਰਵਰ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ {contact.email} 'ਤੇ ਜਾਂ WhatsApp ({contact.phone}) 'ਤੇ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
-  "_¡Gracias!_ Your enquiry has been sent.":
-    "_¡Gracias!_ ਤੁਹਾਡੀ ਪੁੱਛਗਿੱਛ ਭੇਜ ਦਿੱਤੀ ਗਈ ਹੈ।",
-  "Thank you for getting in touch. We will reply by email or phone soon. If your question is urgent, message us on WhatsApp.":
-    "ਸੰਪਰਕ ਕਰਨ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ। ਅਸੀਂ ਜਲਦੀ ਹੀ ਈਮੇਲ ਜਾਂ ਫ਼ੋਨ ਰਾਹੀਂ ਜਵਾਬ ਦੇਵਾਂਗੇ। ਜੇ ਤੁਹਾਡਾ ਸਵਾਲ ਜ਼ਰੂਰੀ ਹੈ, ਤਾਂ ਸਾਨੂੰ WhatsApp 'ਤੇ ਮੈਸੇਜ ਕਰੋ।",
-  "Send another enquiry":
-    "ਇੱਕ ਹੋਰ ਪੁੱਛਗਿੱਛ ਭੇਜੋ",
+  "Why families choose us":
+    "ਪਰਿਵਾਰ ਸਾਨੂੰ ਕਿਉਂ ਚੁਣਦੇ ਹਨ",
+  "Every class is taught by Astha herself.":
+    "ਹਰ ਕਲਾਸ ਆਸਥਾ ਖ਼ੁਦ ਪੜ੍ਹਾਉਂਦੇ ਹਨ।",
+  "A qualified Spanish teacher: DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "ਯੋਗਤਾ-ਪ੍ਰਾਪਤ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ: Instituto Cervantes ਤੋਂ DELE C1, ਨਾਲ ਹੀ B.Ed. ਅਤੇ M.Ed.",
+  "Lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE.":
+    "IB, Cambridge IGCSE, OxfordAQA ਅਤੇ ICSE ਮੁਤਾਬਕ ਕਲਾਸਾਂ।",
+  "One-to-one classes or small groups, so every student gets to speak.":
+    "ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ ਜਾਂ ਛੋਟੇ ਗਰੁੱਪ, ਤਾਂ ਜੋ ਹਰ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੋਲਣ ਦਾ ਮੌਕਾ ਮਿਲੇ।",
+  "Online classes start with a free trial class.":
+    "ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਦੀ ਸ਼ੁਰੂਆਤ ਇੱਕ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਨਾਲ ਹੁੰਦੀ ਹੈ।",
+  "Taught in English, or in Hindi if your child is more comfortable in it.":
+    "ਪੜ੍ਹਾਈ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ, ਜਾਂ ਜੇ ਤੁਹਾਡਾ ਬੱਚਾ ਹਿੰਦੀ ਵਿੱਚ ਵਧੇਰੇ ਸਹਿਜ ਹੈ ਤਾਂ ਹਿੰਦੀ ਵਿੱਚ।",
   "Privacy Notice":
     "ਪ੍ਰਾਈਵੇਸੀ ਨੋਟਿਸ",
-  "How Espanoria Learning uses the details you share through the enquiry form, and your choices.":
-    "Espanoria Learning ਪੁੱਛਗਿੱਛ ਫ਼ਾਰਮ ਰਾਹੀਂ ਤੁਹਾਡੇ ਵੱਲੋਂ ਸਾਂਝੀ ਕੀਤੀ ਜਾਣਕਾਰੀ ਨੂੰ ਕਿਵੇਂ ਵਰਤਦਾ ਹੈ, ਅਤੇ ਤੁਹਾਡੇ ਕੋਲ ਕਿਹੜੇ ਵਿਕਲਪ ਹਨ।",
+  "How Espanoria Learning uses the details you share when you contact us, and your choices.":
+    "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਵੇਲੇ ਤੁਸੀਂ ਜੋ ਜਾਣਕਾਰੀ ਸਾਂਝੀ ਕਰਦੇ ਹੋ, Espanoria Learning ਉਸ ਨੂੰ ਕਿਵੇਂ ਵਰਤਦਾ ਹੈ, ਅਤੇ ਤੁਹਾਡੇ ਕੋਲ ਕਿਹੜੇ ਵਿਕਲਪ ਹਨ।",
   "Privacy notice":
     "ਪ੍ਰਾਈਵੇਸੀ ਨੋਟਿਸ",
   "We collect as little information as possible, and use it only to reply to you and to provide the classes or camps you ask about.":
@@ -1160,8 +1094,8 @@ const dictionary: Dictionary = {
     "10 ਅਕਤੂਬਰ 2026",
   "What we collect":
     "ਅਸੀਂ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਲੈਂਦੇ ਹਾਂ",
-  "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
-    "ਜਦੋਂ ਤੁਸੀਂ ਪੁੱਛਗਿੱਛ ਭੇਜਦੇ ਹੋ, ਤਾਂ ਸਾਨੂੰ ਉਹ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ ਜੋ ਤੁਸੀਂ ਫ਼ਾਰਮ ਵਿੱਚ ਭਰਦੇ ਹੋ: ਤੁਹਾਡਾ ਨਾਂ, ਈਮੇਲ ਪਤਾ, ਮੋਬਾਈਲ ਨੰਬਰ, ਵਿਦਿਆਰਥੀ ਦੀ ਜਮਾਤ, ਸਕੂਲ ਦਾ ਪਾਠਕ੍ਰਮ, ਜਿਨ੍ਹਾਂ ਪ੍ਰੋਗਰਾਮਾਂ ਵਿੱਚ ਤੁਹਾਡੀ ਦਿਲਚਸਪੀ ਹੈ, ਅਤੇ ਤੁਹਾਡਾ ਸੁਨੇਹਾ।",
+  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "ਇਸ ਵੈੱਬਸਾਈਟ 'ਤੇ ਕੋਈ ਫ਼ਾਰਮ ਨਹੀਂ ਹਨ ਅਤੇ ਇਹ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਨਹੀਂ ਕਰਦੀ। ਜਦੋਂ ਤੁਸੀਂ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਰਾਹੀਂ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹੋ, ਤਾਂ ਸਾਨੂੰ ਸਿਰਫ਼ ਉਹੀ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ ਜੋ ਤੁਸੀਂ ਸਾਡੇ ਨਾਲ ਸਾਂਝੀ ਕਰਨਾ ਚੁਣਦੇ ਹੋ, ਜਿਵੇਂ ਤੁਹਾਡਾ ਨਾਂ, ਸੰਪਰਕ ਵੇਰਵੇ ਅਤੇ ਵਿਦਿਆਰਥੀ ਬਾਰੇ ਜਾਣਕਾਰੀ।",
   "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
     "ਇਹ ਵੈੱਬਸਾਈਟ ਟ੍ਰੈਕਿੰਗ ਜਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਲਈ ਕੁਕੀਜ਼ ਨਹੀਂ ਵਰਤਦੀ, ਅਤੇ ਨਾ ਹੀ ਇਸ 'ਤੇ ਕੋਈ ਐਨਾਲਿਟਿਕਸ ਜਾਂ ਇਸ਼ਤਿਹਾਰੀ ਟ੍ਰੈਕਰ ਚੱਲਦੇ ਹਨ।",
   "How we use it":
@@ -1170,16 +1104,16 @@ const dictionary: Dictionary = {
     "ਅਸੀਂ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ ਤੁਹਾਡੀ ਪੁੱਛਗਿੱਛ ਦਾ ਜਵਾਬ ਦੇਣ ਲਈ ਵਰਤਦੇ ਹਾਂ, ਅਤੇ ਜੇ ਤੁਸੀਂ ਕਿਸੇ ਕੈਂਪ ਜਾਂ ਕਲਾਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਦਾ ਫ਼ੈਸਲਾ ਕਰਦੇ ਹੋ, ਤਾਂ ਤੁਹਾਡੇ ਨਾਲ ਮਿਲ ਕੇ ਉਸ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨ ਲਈ। ਅਸੀਂ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਨਾ ਵੇਚਦੇ ਹਾਂ ਅਤੇ ਨਾ ਹੀ ਮਾਰਕੀਟਿੰਗ ਲਈ ਕਿਸੇ ਨਾਲ ਸਾਂਝੀ ਕਰਦੇ ਹਾਂ।",
   "Where it goes":
     "ਇਹ ਜਾਣਕਾਰੀ ਕਿੱਥੇ ਜਾਂਦੀ ਹੈ",
-  "Enquiries are sent by email to our inbox. They are not stored in a database on this website. Our email provider and our website host process this information on our behalf, only to deliver the email and run the site.":
-    "ਪੁੱਛਗਿੱਛਾਂ ਈਮੇਲ ਰਾਹੀਂ ਸਾਡੇ ਇਨਬਾਕਸ ਵਿੱਚ ਭੇਜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇਹ ਇਸ ਵੈੱਬਸਾਈਟ 'ਤੇ ਕਿਸੇ ਡਾਟਾਬੇਸ ਵਿੱਚ ਸਟੋਰ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ। ਸਾਡਾ ਈਮੇਲ ਪ੍ਰੋਵਾਈਡਰ ਅਤੇ ਸਾਡਾ ਵੈੱਬਸਾਈਟ ਹੋਸਟ ਇਹ ਜਾਣਕਾਰੀ ਸਾਡੇ ਵੱਲੋਂ, ਸਿਰਫ਼ ਈਮੇਲ ਪਹੁੰਚਾਉਣ ਅਤੇ ਸਾਈਟ ਚਲਾਉਣ ਲਈ, ਪ੍ਰੋਸੈੱਸ ਕਰਦੇ ਹਨ।",
+  "Messages you send us reach us through the email, phone or WhatsApp service you use. Nothing you send us is stored on this website.":
+    "ਤੁਹਾਡੇ ਵੱਲੋਂ ਭੇਜੇ ਗਏ ਸੁਨੇਹੇ ਸਾਡੇ ਤੱਕ ਉਸੇ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਸੇਵਾ ਰਾਹੀਂ ਪਹੁੰਚਦੇ ਹਨ ਜੋ ਤੁਸੀਂ ਵਰਤਦੇ ਹੋ। ਤੁਸੀਂ ਸਾਨੂੰ ਜੋ ਕੁਝ ਵੀ ਭੇਜਦੇ ਹੋ, ਉਹ ਇਸ ਵੈੱਬਸਾਈਟ 'ਤੇ ਸਟੋਰ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।",
   "Children":
     "ਬੱਚੇ",
-  "Our classes and camps are for school students, so we ask a parent or guardian to send the enquiry for anyone under 18.":
-    "ਸਾਡੀਆਂ ਕਲਾਸਾਂ ਅਤੇ ਕੈਂਪ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਹਨ, ਇਸ ਲਈ 18 ਸਾਲ ਤੋਂ ਘੱਟ ਉਮਰ ਦੇ ਕਿਸੇ ਵੀ ਵਿਅਕਤੀ ਲਈ ਅਸੀਂ ਮਾਤਾ/ਪਿਤਾ ਜਾਂ ਸਰਪ੍ਰਸਤ ਨੂੰ ਪੁੱਛਗਿੱਛ ਭੇਜਣ ਲਈ ਕਹਿੰਦੇ ਹਾਂ।",
+  "Our classes and camps are for school students, so we ask a parent or guardian to contact us for anyone under 18.":
+    "ਸਾਡੀਆਂ ਕਲਾਸਾਂ ਅਤੇ ਕੈਂਪ ਸਕੂਲੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਹਨ, ਇਸ ਲਈ 18 ਸਾਲ ਤੋਂ ਘੱਟ ਉਮਰ ਦੇ ਕਿਸੇ ਵੀ ਵਿਅਕਤੀ ਲਈ ਅਸੀਂ ਮਾਤਾ/ਪਿਤਾ ਜਾਂ ਸਰਪ੍ਰਸਤ ਨੂੰ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਲਈ ਕਹਿੰਦੇ ਹਾਂ।",
   "How long we keep it":
     "ਅਸੀਂ ਇਹ ਕਿੰਨੇ ਸਮੇਂ ਤੱਕ ਰੱਖਦੇ ਹਾਂ",
-  "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
-    "ਪੁੱਛਗਿੱਛ ਵਾਲੀਆਂ ਈਮੇਲਾਂ ਰੱਖਣ ਦੀ ਕੋਈ ਤੈਅ ਸਮਾਂ-ਸੀਮਾ ਨਹੀਂ ਹੈ, ਪਰ ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਸਮੇਂ ਸਾਨੂੰ ਆਪਣੀਆਂ ਈਮੇਲਾਂ ਮਿਟਾਉਣ ਲਈ ਕਹਿ ਸਕਦੇ ਹੋ।",
+  "There is no fixed time limit for how long we keep enquiry messages, but you can ask us to delete yours at any time.":
+    "ਅਸੀਂ ਪੁੱਛਗਿੱਛ ਵਾਲੇ ਸੁਨੇਹੇ ਕਿੰਨੇ ਸਮੇਂ ਤੱਕ ਰੱਖਦੇ ਹਾਂ, ਇਸ ਦੀ ਕੋਈ ਤੈਅ ਸਮਾਂ-ਸੀਮਾ ਨਹੀਂ ਹੈ, ਪਰ ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਸਮੇਂ ਸਾਨੂੰ ਆਪਣੇ ਸੁਨੇਹੇ ਮਿਟਾਉਣ ਲਈ ਕਹਿ ਸਕਦੇ ਹੋ।",
   "Your choices":
     "ਤੁਹਾਡੇ ਵਿਕਲਪ",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":
@@ -1220,6 +1154,120 @@ const dictionary: Dictionary = {
     "1-ਆਨ-1 ਅਤੇ ਛੋਟੇ ਗਰੁੱਪ · A1–B2 · {onlineClasses.platform}",
   "Explore Online Classes":
     "ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਬਾਰੇ ਜਾਣੋ",
+  "Why families choose Espanoria":
+    "ਪਰਿਵਾਰ Espanoria ਨੂੰ ਕਿਉਂ ਚੁਣਦੇ ਹਨ",
+  "What your child gets with us, at a glance.":
+    "ਸਾਡੇ ਨਾਲ ਤੁਹਾਡੇ ਬੱਚੇ ਨੂੰ ਕੀ-ਕੀ ਮਿਲਦਾ ਹੈ, ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ।",
+  "A qualified, specialist teacher":
+    "ਯੋਗਤਾ-ਪ੍ਰਾਪਤ, ਸਪੈਸ਼ਲਿਸਟ ਅਧਿਆਪਕਾ",
+  "Astha holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed., has {teacher.yearsOfExperience} years of teaching experience, and has taught Spanish full-time at an IB school.":
+    "ਆਸਥਾ ਕੋਲ Instituto Cervantes ਤੋਂ DELE C1 ਹੈ, B.Ed. ਅਤੇ M.Ed. ਦੀਆਂ ਡਿਗਰੀਆਂ ਹਨ, ਪੜ੍ਹਾਉਣ ਦਾ {teacher.yearsOfExperience} ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ ਹੈ, ਅਤੇ ਉਨ੍ਹਾਂ ਨੇ ਇੱਕ IB ਸਕੂਲ ਵਿੱਚ ਫੁੱਲ-ਟਾਈਮ ਸਪੈਨਿਸ਼ ਪੜ੍ਹਾਈ ਹੈ।",
+  "Matched to your child's board":
+    "ਤੁਹਾਡੇ ਬੱਚੇ ਦੇ ਬੋਰਡ ਮੁਤਾਬਕ",
+  "Lessons follow what IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE actually assess, so class time builds towards school assessments and exams.":
+    "ਕਲਾਸਾਂ ਉਸੇ ਮੁਤਾਬਕ ਚੱਲਦੀਆਂ ਹਨ ਜਿਸ ਦਾ ਮੁਲਾਂਕਣ IB MYP ਅਤੇ DP, Cambridge IGCSE, OxfordAQA ਅਤੇ ICSE ਅਸਲ ਵਿੱਚ ਕਰਦੇ ਹਨ, ਤਾਂ ਜੋ ਕਲਾਸ ਦਾ ਸਮਾਂ ਸਕੂਲ ਦੇ ਮੁਲਾਂਕਣਾਂ ਅਤੇ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਵਿੱਚ ਕੰਮ ਆਵੇ।",
+  "Small groups, so every child speaks":
+    "ਛੋਟੇ ਗਰੁੱਪ, ਤਾਂ ਜੋ ਹਰ ਬੱਚਾ ਬੋਲੇ",
+  "Online, choose one-to-one classes, groups of 2 or 3, or groups of 4 to 6. Camps are taught in small groups, sorted by age.":
+    "ਆਨਲਾਈਨ ਪੜ੍ਹਾਈ ਲਈ ਵਨ-ਟੂ-ਵਨ ਕਲਾਸਾਂ, 2 ਜਾਂ 3 ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ, ਜਾਂ 4 ਤੋਂ 6 ਜਣਿਆਂ ਦੇ ਗਰੁੱਪ ਵਿੱਚੋਂ ਚੁਣੋ। ਕੈਂਪਾਂ ਵਿੱਚ ਪੜ੍ਹਾਈ ਛੋਟੇ ਗਰੁੱਪਾਂ ਵਿੱਚ ਹੁੰਦੀ ਹੈ, ਜੋ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।",
+  "Start with a free trial class":
+    "ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਨਾਲ ਸ਼ੁਰੂਆਤ ਕਰੋ",
+  "Online classes begin with a free trial class. Your child gets a feel for the lessons, and Astha finds their level, so they start in the right place.":
+    "ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਇੱਕ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਕਲਾਸ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ। ਇਸ ਨਾਲ ਤੁਹਾਡੇ ਬੱਚੇ ਨੂੰ ਕਲਾਸਾਂ ਦਾ ਅੰਦਾਜ਼ਾ ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਆਸਥਾ ਉਸ ਦਾ ਪੱਧਰ ਪਛਾਣ ਲੈਂਦੇ ਹਨ, ਤਾਂ ਜੋ ਬੱਚਾ ਸਹੀ ਥਾਂ ਤੋਂ ਸ਼ੁਰੂਆਤ ਕਰੇ।",
+  "You always know how it's going":
+    "ਤੁਹਾਨੂੰ ਹਮੇਸ਼ਾ ਪਤਾ ਰਹਿੰਦਾ ਹੈ ਕਿ ਪੜ੍ਹਾਈ ਕਿਵੇਂ ਚੱਲ ਰਹੀ ਹੈ",
+  "In online classes, you hear about your child's progress every month, in a parent–teacher meeting (PTM) and in conversations with Astha.":
+    "ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਵਿੱਚ, ਹਰ ਮਹੀਨੇ ਮਾਪੇ–ਅਧਿਆਪਕ ਮੀਟਿੰਗ (PTM) ਵਿੱਚ ਅਤੇ ਆਸਥਾ ਨਾਲ ਗੱਲਬਾਤ ਵਿੱਚ ਤੁਹਾਨੂੰ ਆਪਣੇ ਬੱਚੇ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਪਤਾ ਲੱਗਦਾ ਹੈ।",
+  "Taught in English, or in Hindi":
+    "ਪੜ੍ਹਾਈ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ, ਜਾਂ ਹਿੰਦੀ ਵਿੱਚ",
+  "Astha mainly teaches in English, and can teach in Hindi if your child is more comfortable in it.":
+    "ਆਸਥਾ ਮੁੱਖ ਤੌਰ 'ਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੜ੍ਹਾਉਂਦੇ ਹਨ, ਅਤੇ ਜੇ ਤੁਹਾਡਾ ਬੱਚਾ ਹਿੰਦੀ ਵਿੱਚ ਵਧੇਰੇ ਸਹਿਜ ਹੈ ਤਾਂ ਉਹ ਹਿੰਦੀ ਵਿੱਚ ਪੜ੍ਹਾ ਸਕਦੇ ਹਨ।",
+  "What makes Espanoria different":
+    "Espanoria ਨੂੰ ਕਿਹੜੀ ਗੱਲ ਵੱਖਰਾ ਬਣਾਉਂਦੀ ਹੈ",
+  "Teaching for understanding instead of rote learning is only the start. This is what else your child gets with us.":
+    "ਰੱਟੇ ਦੀ ਥਾਂ ਸਮਝ ਲਈ ਪੜ੍ਹਾਉਣਾ ਤਾਂ ਸਿਰਫ਼ ਸ਼ੁਰੂਆਤ ਹੈ। ਇਸ ਤੋਂ ਇਲਾਵਾ ਸਾਡੇ ਨਾਲ ਤੁਹਾਡੇ ਬੱਚੇ ਨੂੰ ਇਹ ਸਭ ਵੀ ਮਿਲਦਾ ਹੈ।",
+  "Every class is taught by Astha herself":
+    "ਹਰ ਕਲਾਸ ਆਸਥਾ ਖ਼ੁਦ ਪੜ੍ਹਾਉਂਦੇ ਹਨ",
+  "There are no rotating tutors. The teacher your child meets on the first day is the teacher who teaches them, and she gets to know how they learn.":
+    "ਇੱਥੇ ਟਿਊਟਰ ਬਦਲੇ ਨਹੀਂ ਜਾਂਦੇ। ਤੁਹਾਡਾ ਬੱਚਾ ਪਹਿਲੇ ਦਿਨ ਜਿਸ ਅਧਿਆਪਕਾ ਨੂੰ ਮਿਲਦਾ ਹੈ, ਉਹੀ ਉਸ ਨੂੰ ਪੜ੍ਹਾਉਂਦੇ ਹਨ, ਅਤੇ ਉਹ ਜਾਣਨ ਲੱਗਦੇ ਹਨ ਕਿ ਬੱਚਾ ਕਿਵੇਂ ਸਿੱਖਦਾ ਹੈ।",
+  "She knows school exams from the inside":
+    "ਉਹ ਸਕੂਲੀ ਪ੍ਰੀਖਿਆਵਾਂ ਨੂੰ ਅੰਦਰੋਂ ਜਾਣਦੇ ਹਨ",
+  "Astha has taught IB MYP and DP Spanish full-time and invigilated IB exams, and she teaches students of the IB, Cambridge, OxfordAQA and ICSE curricula. She knows what each board asks of students.":
+    "ਆਸਥਾ ਨੇ IB MYP ਅਤੇ DP ਸਪੈਨਿਸ਼ ਫੁੱਲ-ਟਾਈਮ ਪੜ੍ਹਾਈ ਹੈ ਅਤੇ IB ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਨਿਗਰਾਨੀ ਡਿਊਟੀ ਕੀਤੀ ਹੈ, ਅਤੇ ਉਹ IB, Cambridge, OxfordAQA ਅਤੇ ICSE ਪਾਠਕ੍ਰਮਾਂ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪੜ੍ਹਾਉਂਦੇ ਹਨ। ਉਹ ਜਾਣਦੇ ਹਨ ਕਿ ਹਰ ਬੋਰਡ ਵਿਦਿਆਰਥੀਆਂ ਤੋਂ ਕੀ ਮੰਗਦਾ ਹੈ।",
+  "She learned Spanish the way your child is learning it":
+    "ਉਨ੍ਹਾਂ ਨੇ ਸਪੈਨਿਸ਼ ਉਸੇ ਤਰ੍ਹਾਂ ਸਿੱਖੀ, ਜਿਵੇਂ ਤੁਹਾਡਾ ਬੱਚਾ ਸਿੱਖ ਰਿਹਾ ਹੈ",
+  "Astha first learned Spanish as a foreign language in India, step by step, and worked her way up to the DELE C1. She knows the path your child is on, and uses what they already know, including Hindi, as an anchor for new Spanish.":
+    "ਆਸਥਾ ਨੇ ਪਹਿਲਾਂ ਭਾਰਤ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਇੱਕ ਵਿਦੇਸ਼ੀ ਭਾਸ਼ਾ ਵਜੋਂ, ਕਦਮ-ਦਰ-ਕਦਮ ਸਿੱਖੀ, ਅਤੇ ਅੱਗੇ ਵਧਦੇ-ਵਧਦੇ DELE C1 ਤੱਕ ਪਹੁੰਚੇ। ਉਹ ਜਾਣਦੇ ਹਨ ਕਿ ਤੁਹਾਡਾ ਬੱਚਾ ਕਿਸ ਰਾਹ 'ਤੇ ਹੈ, ਅਤੇ ਬੱਚਾ ਜੋ ਪਹਿਲਾਂ ਤੋਂ ਜਾਣਦਾ ਹੈ — ਹਿੰਦੀ ਸਮੇਤ — ਉਸ ਨੂੰ ਨਵੀਂ ਸਪੈਨਿਸ਼ ਲਈ ਆਧਾਰ ਵਜੋਂ ਵਰਤਦੇ ਹਨ।",
+  "Real experience of Spain":
+    "ਸਪੇਨ ਦਾ ਅਸਲ ਤਜਰਬਾ",
+  "She spent eight months as a language and culture assistant in a secondary school in Spain, on a Spanish government programme, and brings that everyday Spanish and culture into class.":
+    "ਉਨ੍ਹਾਂ ਨੇ ਸਪੇਨ ਸਰਕਾਰ ਦੇ ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਤਹਿਤ ਸਪੇਨ ਦੇ ਇੱਕ ਸੈਕੰਡਰੀ ਸਕੂਲ ਵਿੱਚ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਸਹਾਇਕ ਵਜੋਂ ਅੱਠ ਮਹੀਨੇ ਬਿਤਾਏ, ਅਤੇ ਉੱਥੋਂ ਦੀ ਰੋਜ਼ਮੱਰਾ ਦੀ ਸਪੈਨਿਸ਼ ਅਤੇ ਸੱਭਿਆਚਾਰ ਨੂੰ ਕਲਾਸ ਵਿੱਚ ਲੈ ਕੇ ਆਉਂਦੇ ਹਨ।",
+  "Official diplomas, and DELE preparation":
+    "ਅਧਿਕਾਰਤ ਡਿਪਲੋਮੇ, ਅਤੇ DELE ਦੀ ਤਿਆਰੀ",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
+    "ਆਸਥਾ ਕੋਲ Instituto Cervantes ਤੋਂ DELE C1 ਅਤੇ DELE B1 ਹਨ, ਅਤੇ ਉਨ੍ਹਾਂ ਨੇ ਉੱਥੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਵਜੋਂ ਸਿਖਲਾਈ ਲਈ ਹੈ। ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) ਉਨ੍ਹਾਂ ਨਾਲ DELE ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਕਰ ਸਕਦੇ ਹਨ।",
+  "A method you can check":
+    "ਇੱਕ ਤਰੀਕਾ, ਜਿਸ ਦੀ ਤੁਸੀਂ ਜਾਂਚ ਕਰ ਸਕਦੇ ਹੋ",
+  "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
+    "ਸਾਡੀਆਂ ਕਲਾਸਾਂ ਦੇ ਪਿੱਛੇ ਦੇ ਹਰ ਸਿਧਾਂਤ ਨੂੰ ਇਸ ਵੈੱਬਸਾਈਟ 'ਤੇ ਉਸ ਖੋਜ ਨਾਲ ਲਿੰਕ ਕੀਤਾ ਗਿਆ ਹੈ ਜਿਸ 'ਤੇ ਉਹ ਆਧਾਰਿਤ ਹੈ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਸਬੂਤ ਖ਼ੁਦ ਪੜ੍ਹ ਸਕੋ।",
+  "What makes us different":
+    "ਸਾਨੂੰ ਕਿਹੜੀ ਗੱਲ ਵੱਖਰਾ ਬਣਾਉਂਦੀ ਹੈ",
+  "She has taught IB MYP and DP Spanish full-time, and invigilated IB exams.":
+    "ਉਨ੍ਹਾਂ ਨੇ IB MYP ਅਤੇ DP ਸਪੈਨਿਸ਼ ਫੁੱਲ-ਟਾਈਮ ਪੜ੍ਹਾਈ ਹੈ, ਅਤੇ IB ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਨਿਗਰਾਨੀ ਡਿਊਟੀ ਕੀਤੀ ਹੈ।",
+  "She learned Spanish as a foreign language in India, the way your child is learning it.":
+    "ਉਨ੍ਹਾਂ ਨੇ ਭਾਰਤ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਇੱਕ ਵਿਦੇਸ਼ੀ ਭਾਸ਼ਾ ਵਜੋਂ ਸਿੱਖੀ, ਉਸੇ ਤਰ੍ਹਾਂ ਜਿਵੇਂ ਤੁਹਾਡਾ ਬੱਚਾ ਸਿੱਖ ਰਿਹਾ ਹੈ।",
+  "She spent eight months as a language and culture assistant in a secondary school in Spain.":
+    "ਉਨ੍ਹਾਂ ਨੇ ਸਪੇਨ ਦੇ ਇੱਕ ਸੈਕੰਡਰੀ ਸਕੂਲ ਵਿੱਚ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਸਹਾਇਕ ਵਜੋਂ ਅੱਠ ਮਹੀਨੇ ਬਿਤਾਏ।",
+  "DELE exam preparation is available for senior students (14+).":
+    "ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀਆਂ (14+) ਲਈ DELE ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ ਉਪਲਬਧ ਹੈ।",
+  "Why families choose our camps":
+    "ਪਰਿਵਾਰ ਸਾਡੇ ਕੈਂਪ ਕਿਉਂ ਚੁਣਦੇ ਹਨ",
+  "Taught by Astha herself":
+    "ਆਸਥਾ ਖ਼ੁਦ ਪੜ੍ਹਾਉਂਦੇ ਹਨ",
+  "Every session is taught by Astha, a qualified Spanish teacher with the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "ਹਰ ਸੈਸ਼ਨ ਆਸਥਾ ਪੜ੍ਹਾਉਂਦੇ ਹਨ, ਜੋ ਇੱਕ ਯੋਗਤਾ-ਪ੍ਰਾਪਤ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਕੋਲ Instituto Cervantes ਤੋਂ DELE C1 ਹੈ, ਨਾਲ ਹੀ B.Ed. ਅਤੇ M.Ed. ਵੀ।",
+  "In person or online":
+    "ਆਫ਼ਲਾਈਨ ਜਾਂ ਆਨਲਾਈਨ",
+  "Join the camp in person, or take part online from home.":
+    "ਕੈਂਪ ਵਿੱਚ ਆਫ਼ਲਾਈਨ ਸ਼ਾਮਲ ਹੋਵੋ, ਜਾਂ ਘਰ ਬੈਠੇ ਆਨਲਾਈਨ ਹਿੱਸਾ ਲਓ।",
+  "Small groups, by age":
+    "ਉਮਰ ਮੁਤਾਬਕ ਛੋਟੇ ਗਰੁੱਪ",
+  "Students learn with others their own age, in a junior (6–9), middle (10–14) or senior (14+) group, so every child gets plenty of chances to speak.":
+    "ਵਿਦਿਆਰਥੀ ਆਪਣੀ ਹੀ ਉਮਰ ਦੇ ਹੋਰ ਵਿਦਿਆਰਥੀਆਂ ਨਾਲ ਜੂਨੀਅਰ (6–9), ਮਿਡਲ (10–14) ਜਾਂ ਸੀਨੀਅਰ (14+) ਗਰੁੱਪ ਵਿੱਚ ਸਿੱਖਦੇ ਹਨ, ਤਾਂ ਜੋ ਹਰ ਬੱਚੇ ਨੂੰ ਬੋਲਣ ਦੇ ਭਰਪੂਰ ਮੌਕੇ ਮਿਲਣ।",
+  "Planned around memory":
+    "ਯਾਦਦਾਸ਼ਤ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਈ ਯੋਜਨਾ",
+  "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
+    "ਹਰ ਦਿਨ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪਹਿਲਾਂ ਸਿੱਖੀਆਂ ਗੱਲਾਂ ਮੁੜ ਯਾਦ ਕਰਵਾਉਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਕੈਂਪ ਤੋਂ ਬਾਅਦ ਵੀ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਇਨ੍ਹਾਂ ਗੱਲਾਂ ਦੇ ਯਾਦ ਰਹਿਣ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਭਾਵਨਾ ਹੋਵੇ।",
+  "DELE preparation for seniors":
+    "ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀਆਂ ਲਈ DELE ਦੀ ਤਿਆਰੀ",
+  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
+    "ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) DELE — Instituto Cervantes ਦੇ ਅਧਿਕਾਰਤ ਸਪੈਨਿਸ਼ ਡਿਪਲੋਮਿਆਂ — ਦੀ ਤਿਆਰੀ ਕਰ ਸਕਦੇ ਹਨ।",
+  "_Para ti_ · For students":
+    "_Para ti_ · ਵਿਦਿਆਰਥੀਆਂ ਲਈ",
+  "What your classes will feel like":
+    "ਤੁਹਾਡੀਆਂ ਕਲਾਸਾਂ ਕਿਹੋ ਜਿਹੀਆਂ ਹੋਣਗੀਆਂ",
+  "You speak Spanish from your very first class.":
+    "ਤੁਸੀਂ ਆਪਣੀ ਪਹਿਲੀ ਕਲਾਸ ਤੋਂ ਹੀ ਸਪੈਨਿਸ਼ ਬੋਲਦੇ ਹੋ।",
+  "You learn through real conversations, not just tables to copy.":
+    "ਤੁਸੀਂ ਅਸਲ ਗੱਲਬਾਤ ਰਾਹੀਂ ਸਿੱਖਦੇ ਹੋ, ਸਿਰਫ਼ ਟੇਬਲ ਨਕਲ ਕਰ ਕੇ ਨਹੀਂ।",
+  "You understand why Spanish works the way it does, so you can build your own sentences.":
+    "ਤੁਸੀਂ ਸਮਝਦੇ ਹੋ ਕਿ ਸਪੈਨਿਸ਼ ਇਸ ਤਰ੍ਹਾਂ ਕਿਉਂ ਕੰਮ ਕਰਦੀ ਹੈ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਆਪਣੇ ਵਾਕ ਖ਼ੁਦ ਬਣਾ ਸਕੋ।",
+  "Mistakes are welcome. They are how everyone learns, and nobody is put on the spot.":
+    "ਗ਼ਲਤੀਆਂ ਦਾ ਸਵਾਗਤ ਹੈ। ਹਰ ਕੋਈ ਗ਼ਲਤੀਆਂ ਕਰ ਕੇ ਹੀ ਸਿੱਖਦਾ ਹੈ, ਅਤੇ ਕਿਸੇ ਨੂੰ ਵੀ ਅਚਾਨਕ ਸਭ ਦੇ ਸਾਹਮਣੇ ਜਵਾਬ ਦੇਣ ਲਈ ਮਜਬੂਰ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।",
+  "You get plenty of time to speak, one-to-one or in a small group.":
+    "ਤੁਹਾਨੂੰ ਬੋਲਣ ਲਈ ਭਰਪੂਰ ਸਮਾਂ ਮਿਲਦਾ ਹੈ, ਵਨ-ਟੂ-ਵਨ ਜਾਂ ਛੋਟੇ ਗਰੁੱਪ ਵਿੱਚ।",
+  "You practise the kinds of tasks your exams use, so your speaking test feels familiar.":
+    "ਤੁਸੀਂ ਉਸੇ ਕਿਸਮ ਦੇ ਕੰਮਾਂ ਦਾ ਅਭਿਆਸ ਕਰਦੇ ਹੋ ਜੋ ਤੁਹਾਡੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ, ਤਾਂ ਜੋ ਤੁਹਾਡਾ ਸਪੀਕਿੰਗ ਟੈਸਟ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਲੱਗੇ।",
+  "What camp will feel like":
+    "ਕੈਂਪ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇਗਾ",
+  "You speak Spanish from day one.":
+    "ਤੁਸੀਂ ਪਹਿਲੇ ਦਿਨ ਤੋਂ ਹੀ ਸਪੈਨਿਸ਼ ਬੋਲਦੇ ਹੋ।",
+  "You learn through games, songs and stories, not just tables to copy.":
+    "ਤੁਸੀਂ ਖੇਡਾਂ, ਗੀਤਾਂ ਅਤੇ ਕਹਾਣੀਆਂ ਰਾਹੀਂ ਸਿੱਖਦੇ ਹੋ, ਸਿਰਫ਼ ਟੇਬਲ ਨਕਲ ਕਰ ਕੇ ਨਹੀਂ।",
+  "You learn with students your own age.":
+    "ਤੁਸੀਂ ਆਪਣੀ ਹੀ ਉਮਰ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨਾਲ ਸਿੱਖਦੇ ਹੋ।",
+  "You make something to share, like a comic or a mini travel guide.":
+    "ਤੁਸੀਂ ਦੂਜਿਆਂ ਨਾਲ ਸਾਂਝਾ ਕਰਨ ਲਈ ਕੁਝ ਬਣਾਉਂਦੇ ਹੋ, ਜਿਵੇਂ ਕੋਈ ਕਾਮਿਕ ਜਾਂ ਇੱਕ ਛੋਟੀ ਟ੍ਰੈਵਲ ਗਾਈਡ।",
 };
 
 export default dictionary;

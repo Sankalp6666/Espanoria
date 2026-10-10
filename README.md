@@ -8,7 +8,7 @@ The website for Espanoria Learning: Spanish summer camps, winter camps and live 
 - **Pages:** Home, Summer Camp, Winter Camp, Online Classes, About, Contact, Privacy, custom 404
 - **13 languages:** English (the original) plus Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese and Urdu (right-to-left), each at its own address (`/hi`, `/ta/about`, …) with a language menu on every page — see §3
 - **Light and dark mode:** follows the visitor's device setting, with a switch in the header; no flash of the wrong colours on load
-- **Enquiries:** form validated in the browser and on the server (zod), sent by email through a Next.js Server Action (SMTP via Nodemailer)
+- **Enquiries:** no forms. The Contact page and every call-to-action send parents to email, phone, WhatsApp or LinkedIn, so the site collects no personal data
 - **SEO:** per-page metadata and keywords, canonical URLs, Open Graph/Twitter cards with generated share images, JSON-LD structured data, `sitemap.xml`, `robots.txt`, web manifest, favicons — all driven by two environment variables
 - **No JavaScript source files:** every source and config file is `.ts`/`.tsx`. Tailwind runs through its Turbopack loader configured in `next.config.ts`, so no PostCSS config file is needed, and ESLint uses `eslint.config.ts`.
 
@@ -34,8 +34,6 @@ Other commands:
 | `npm run typecheck` | Generates route types and runs `tsc --noEmit` |
 | `npm run translations:check` | Lists sentences that are missing or out of date in each language, and fails if a translation damaged a placeholder or Spanish word (§3) |
 
-The enquiry form needs the `SMTP_*` variables (see §6) to actually send email. Without them the form still validates, and shows visitors a friendly message with your email and WhatsApp instead.
-
 ---
 
 ## 2. Editing the wording
@@ -51,7 +49,7 @@ All text lives in **`src/content/`** — you never need to touch the components 
 | `summer-camp.ts`, `winter-camp.ts` | The two camp pages (they share one layout) |
 | `online-classes.ts` | Online Classes page |
 | `about.ts` | About page (your story) |
-| `contact.ts` | Contact page wording and everything the enquiry form says (labels, options, error messages) |
+| `contact.ts` | Contact page wording (contact details live in `site.ts`) |
 | `privacy.ts` | Privacy notice |
 | `programmes.ts` | The three programme cards used across the site |
 | `coming-soon.ts` | Books, YouTube and Instagram (see §10) |
@@ -67,8 +65,6 @@ All text lives in **`src/content/`** — you never need to touch the components 
 | `~तुम~` | Hindi, read aloud in Hindi by screen readers |
 | `{summerCamp.fees}` | A detail from `facts.ts`, filled in automatically |
 | `{count}`, `{link}`, `{year}` | Filled in by the website itself — leave these as they are |
-
-The form's rules (which grades, curricula and programmes exist) are in `src/lib/enquiry-schema.ts`; their wording is in `contact.ts`.
 
 ---
 
@@ -148,27 +144,11 @@ They were cut from the image you supplied as a circle, so its background (includ
 
 ---
 
-## 6. Enquiry emails (Gmail App Password)
+## 6. Enquiries
 
-Enquiries are emailed to `ENQUIRY_TO_EMAIL` (asthaesp@gmail.com), always in English, whichever language the parent used — each email says which language version of the site they wrote from, so you can reply in a language they are comfortable with. Replying to the email answers the parent directly, and each email includes a one-click WhatsApp link to their number.
+The website has no form. Parents contact you directly by email, phone, WhatsApp or LinkedIn, from the Contact page and from the buttons on every page, so no email account or password needs to be connected to the site.
 
-To send from Gmail:
-
-1. Go to your Google Account → **Security** → turn on **2-Step Verification**.
-2. Open <https://myaccount.google.com/apppasswords>, create an App Password named e.g. "Espanoria website", and copy the 16-character password.
-3. Set these environment variables (locally in `.env.local`, and on your host — see §7):
-   ```
-   SMTP_HOST=smtp.gmail.com
-   SMTP_PORT=465
-   SMTP_USER=asthaesp@gmail.com
-   SMTP_PASS=<the 16-character app password>
-   ENQUIRY_TO_EMAIL=asthaesp@gmail.com
-   ```
-4. Send a test enquiry from the Contact page and check your inbox (and the spam folder the first time — mark it "Not spam").
-
-Any other SMTP provider (Zoho Mail, Google Workspace on your domain, Brevo, Resend, Amazon SES…) works by changing the same variables — no code changes. If your provider's login is not an email address, also set `ENQUIRY_FROM_EMAIL`.
-
-**Spam protection** is built in: a hidden "honeypot" field, server-side validation, and rate limits (5 enquiries per visitor and 30 in total per 10 minutes).
+The contact details themselves (email address, phone number, WhatsApp link and LinkedIn profile) are set once in `src/content/site.ts`.
 
 ---
 
@@ -183,18 +163,13 @@ Any other SMTP provider (Zoho Mail, Google Workspace on your domain, Brevo, Rese
    | --- | --- | --- |
    | `NEXT_PUBLIC_SITE_URL` | `https://<your-project>.vercel.app` | Your production address. You can leave it empty for the very first deploy: the site then uses Vercel's production URL automatically. |
    | `NEXT_PUBLIC_ALLOW_INDEXING` | `false` | Keeps search engines away from the temporary address |
-   | `SMTP_HOST` | `smtp.gmail.com` | |
-   | `SMTP_PORT` | `465` | |
-   | `SMTP_USER` | `asthaesp@gmail.com` | |
-   | `SMTP_PASS` | your App Password | Mark as **Sensitive** |
-   | `ENQUIRY_TO_EMAIL` | `asthaesp@gmail.com` | |
    | `GOOGLE_SITE_VERIFICATION` | *(optional)* | From Google Search Console, later |
    | `BING_SITE_VERIFICATION` | *(optional)* | From Bing Webmaster Tools, later |
 
-   Apply them to **Production** (and **Preview** if you want previews to send email too).
+   Apply them to **Production** (and **Preview** if you use preview deployments).
 5. Click **Deploy**. When it finishes, open the `*.vercel.app` URL.
 6. Copy the exact production URL into `NEXT_PUBLIC_SITE_URL` (Settings → Environment Variables) and **Redeploy** (Deployments → ⋯ → Redeploy). `NEXT_PUBLIC_*` values are built into the site, so **every change to them needs a redeploy**.
-7. Check: `https://<your-project>.vercel.app/robots.txt` should say `Disallow: /`, and the enquiry form should deliver a test email.
+7. Check: `https://<your-project>.vercel.app/robots.txt` should say `Disallow: /`.
 
 > While `NEXT_PUBLIC_ALLOW_INDEXING=false`, robots.txt blocks all crawlers, every page carries `noindex`, and the sitemap is empty. Some link-preview services that respect robots.txt (e.g. LinkedIn) may not show previews until indexing is switched on; WhatsApp previews normally still work.
 
@@ -214,7 +189,7 @@ No code changes are needed.
 6. Recommended: in Vercel → Domains, redirect the old `<your-project>.vercel.app` address to `espanoria.com` (or leave it — every page's canonical URL already points to espanoria.com).
 7. Register the site in **Google Search Console** (Domain property for `espanoria.com`, verified by DNS) and submit `https://espanoria.com/sitemap.xml`. Optionally do the same in **Bing Webmaster Tools**. If you verify with an HTML meta tag instead, paste the code into `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` and redeploy.
 
-**Hosting somewhere other than Vercel** (any Node.js host, a VPS, a `.in` domain…): run `npm ci && npm run build`, then `npm start` (set `PORT` if needed) behind HTTPS, with the same environment variables. Nothing in the code depends on Vercel. Put a reverse proxy (nginx, Caddy…) in front rather than exposing `npm start` directly, and make it **replace** the visitor-address headers instead of passing on what the browser sent — in nginx, `proxy_set_header X-Real-IP $remote_addr;` and `proxy_set_header X-Forwarded-For $remote_addr;`. The enquiry rate limiter uses `X-Real-IP` first; otherwise it takes the `X-Forwarded-For` entry added by your own proxies, counted from the right (set `TRUSTED_PROXY_HOPS` to the number of proxies in front of the site; default 1). Vercel already does this for you.
+**Hosting somewhere other than Vercel** (any Node.js host, a VPS, a `.in` domain…): run `npm ci && npm run build`, then `npm start` (set `PORT` if needed) behind HTTPS, with the same environment variables. Nothing in the code depends on Vercel. Put a reverse proxy (nginx, Caddy…) in front rather than exposing `npm start` directly.
 
 ---
 
@@ -254,7 +229,7 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
 - **Research claims on the home page** come with visible sources (`src/content/references.ts`), as the ASCI Code requires for research-based claims. Every source was checked against its publisher's record (DOI/abstract or official page) in October 2026. Wording deliberately avoids over-claiming (no guaranteed grades, no "scientifically proven", no "best in India").
 - **Bilingual "brain benefits"**: the home page explains honestly that current research does not support claims that bilingualism makes children smarter or prevents dementia. If you want to change this section, keep to verified wording — such claims are health claims under advertising rules.
 - **Exam boards**: the site describes curricula in plain text only and states that Espanoria is independent (no logos, no "approved" or "partner" claims).
-- **Children's data**: the form asks a parent/guardian (or an adult student) to confirm consent, collects only what is needed, and the privacy notice explains how it is used. Have the privacy notice reviewed professionally as the Digital Personal Data Protection Rules come into force.
+- **Children's data**: the site has no forms and collects no personal data. The privacy notice explains how details sent by email, phone or WhatsApp are used, and asks a parent or guardian to get in touch for anyone under 18. Have the privacy notice reviewed professionally as the Digital Personal Data Protection Rules come into force.
 - **Testimonials**: add only real ones, with written consent, and do not publish results claims unless they are documented and current.
 - **Re-check these date-sensitive facts each year** (in `src/content/home.ts`): Spanish speaker numbers (Instituto Cervantes publishes a new yearbook each October), the Nobel Prize count, university admission recommendations, the India–Spain figures, and exam-board syllabuses (the IB's new Language B and ab initio courses start in August 2027).
 
@@ -279,7 +254,6 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
     ├── assets/fonts/       # fonts for share images and Urdu (SIL Open Font License)
     ├── components/
     │   ├── brand/          # Logo, Wordmark, Portrait
-    │   ├── forms/          # EnquiryForm (client component)
     │   ├── home/           # home-page sections
     │   ├── layout/         # page shell, Header, menus, language list, theme switch, Footer…
     │   ├── pages/          # one component per page, shared by every language
@@ -289,8 +263,7 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
     │   └── ui/             # buttons, icons, containers, headings, rich text
     ├── content/            # ALL editable wording, in English (see §2)
     ├── i18n/               # languages, translation files, translation lookup
-    └── lib/                # site config (env vars), SEO, structured data, form schema,
-                            # enquiry Server Action, mailer, rate limit, fonts
+    └── lib/                # site config (env vars), SEO, structured data, fonts
 ```
 
 ### Technical notes
@@ -298,7 +271,6 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
 - **Gradients and motion** are defined once in `globals.css`: brand and programme gradients (`--gradient-*`), the drifting colour lights (`Glow` component), gradient buttons (`.btn-*`), lifting cards with a multicolour border (`.card-premium`) and six accent colours that card grids take in turn (`.accent-cycle`). Every animation is switched off for visitors who ask their device for reduced motion, and the drifting lights only move on tablets and larger screens.
 - **Dark mode** follows the device setting. The header switch stores the visitor's choice in their browser (`localStorage`, key `espanoria-theme`); a tiny inline script applies it before the page paints.
 - **Languages**: two root layouts — `(en)` for English and `[locale]` for the rest (all pre-built; unknown prefixes return 404). Each Indian script has its own Noto font from Google Fonts, served from this website and downloaded only on pages in that script. Urdu's Noto Nastaliq Urdu is set up in `globals.css` (limited to Arabic-script letters and placed ahead of the Latin fonts), because the automatic Times New Roman/Arial stand-ins that `next/font` adds for the Latin fonts contain Arabic letters on Windows and macOS.
-- **Contact page** is pre-built like every other page; a link such as `/contact?interest=summer-camp` pre-ticks that programme in the browser.
 - **ESLint 9** is used because the plugins bundled with `eslint-config-next` 16.4 support ESLint up to 9.
 - `npm audit` reports advisories only in development tooling (the `braces` package inside the Next.js ESLint plugin, for which no fixed version exists yet). It is not part of the website that visitors load; production dependencies report **0 vulnerabilities** (`npm audit --omit=dev`).
 - `next build` uses Turbopack (the Next.js 16 default). Building with `--webpack` would need a PostCSS config for Tailwind.

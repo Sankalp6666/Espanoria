@@ -5,7 +5,7 @@
  */
 import { about } from "./about";
 import { comingSoon } from "./coming-soon";
-import { contactPage, enquiryForm } from "./contact";
+import { contactPage } from "./contact";
 import { home } from "./home";
 import { onlineClasses } from "./online-classes";
 import { privacy } from "./privacy";
@@ -13,6 +13,7 @@ import { programmes } from "./programmes";
 import { navigation, site } from "./site";
 import { summerCamp } from "./summer-camp";
 import { ui } from "./ui";
+import { whyEspanoria } from "./why-espanoria";
 import { winterCamp } from "./winter-camp";
 
 export const content = {
@@ -25,10 +26,10 @@ export const content = {
   onlineClasses,
   about,
   contactPage,
-  enquiryForm,
   privacy,
   comingSoon,
   programmes,
+  whyEspanoria,
 } as const;
 
 export type Content = typeof content;

@@ -7,6 +7,7 @@ import { CheckList } from "@/components/sections/check-list";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { FactsGrid } from "@/components/sections/facts-grid";
 import { FaqList } from "@/components/sections/faq-list";
+import { ForStudents } from "@/components/sections/for-students";
 import { PageHero } from "@/components/sections/page-hero";
 import { ProgramCards } from "@/components/sections/program-cards";
 import { Schedule } from "@/components/sections/schedule";
@@ -36,6 +37,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
   const t = await getContent(locale);
   const content = t[camp];
   const labels = t.ui.camp;
+  const why = t.whyEspanoria;
   const breadcrumbs = [
     { name: t.ui.home, path: localizeHref(locale, "/") },
     { name: content.shortName, path: localizeHref(locale, content.path) },
@@ -76,6 +78,13 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
             </p>
             <CheckList items={content.audience.points} className="mt-5" />
           </div>
+        </Container>
+      </Section>
+
+      <Section tone="navy" labelledBy="camp-why-title">
+        <Container>
+          <SectionHeading id="camp-why-title" eyebrow={why.camp.eyebrow} title={why.camp.title} />
+          <CardGrid items={why.camp.items} variant="dark" className="mt-12" />
         </Container>
       </Section>
 
@@ -123,6 +132,13 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         </Container>
       </Section>
 
+      <ForStudents
+        id="camp-students-title"
+        eyebrow={why.forStudents.eyebrow}
+        title={why.forStudents.camp.title}
+        items={why.forStudents.camp.items}
+      />
+
       <Section tone="sand" labelledBy="faq-title">
         <Container size="narrow">
           <SectionHeading id="faq-title" eyebrow={labels.faqEyebrow} title={t.ui.faqTitle} />
@@ -139,6 +155,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         text={content.cta.text}
         primary={cta}
         labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
+        note={t.ui.ctaNote}
       />
 
       <Section labelledBy="more-programmes-title">
