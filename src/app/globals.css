@@ -108,15 +108,15 @@
   --color-whatsapp: #075e54;
 
   /* Semantic colours (light mode values; dark mode values are further down). */
-  --color-paper: #fbf7ef;
-  --color-paper-alt: #f4ebdb;
+  --color-paper: #fffcf8;
+  --color-paper-alt: #fdf3f3;
   --color-card: #ffffff;
-  --color-line: #eadcc3;
-  --color-line-strong: #dcc9a8;
+  --color-line: #efe0e4;
+  --color-line-strong: #e0c9d2;
   --color-field: #9c8a6a;
   --color-heading: #13213f;
   --color-ink: #3a4560;
-  --color-ink-muted: #5b6480;
+  --color-ink-muted: #515a75;
   --color-accent: #8f3f20;
   --color-accent-strong: #7e3519;
   --color-accent-soft: #f8e8de;
@@ -125,8 +125,8 @@
   --color-error: #a3271c;
   --color-error-soft: #fff8f6;
 
-  --shadow-card: 0 1px 2px rgb(19 33 63 / 0.06), 0 8px 24px -12px rgb(19 33 63 / 0.18);
-  --shadow-lift: 0 2px 4px rgb(19 33 63 / 0.08), 0 18px 40px -16px rgb(19 33 63 / 0.28);
+  --shadow-card: 0 1px 2px rgb(19 33 63 / 0.05), 0 12px 30px -16px rgb(180 35 95 / 0.24);
+  --shadow-lift: 0 2px 4px rgb(19 33 63 / 0.07), 0 20px 44px -18px rgb(109 63 209 / 0.3);
 
   --breakpoint-xs: 23rem;
 
@@ -172,6 +172,36 @@
     --gradient-night: linear-gradient(160deg, #13213f 0%, #17204d 55%, #1d1145 100%);
     --gradient-sand: linear-gradient(180deg, #f4ebdb 0%, #f6e6dc 100%);
 
+    /*
+     * Light mode's coloured section washes: warm (saffron, coral, rose),
+     * berry (rose, lavender) and cool (sea teal, sky, lavender). Body, muted
+     * and accent text keep AA contrast even where all the glows overlap.
+     */
+    --wash-warm:
+      radial-gradient(48rem 30rem at 0% 0%, rgb(252 213 129 / 0.34), transparent 70%),
+      radial-gradient(40rem 28rem at 100% 30%, rgb(246 160 126 / 0.16), transparent 70%),
+      radial-gradient(44rem 30rem at 35% 100%, rgb(245 158 194 / 0.18), transparent 70%),
+      linear-gradient(180deg, #fff7ee 0%, #fff1f4 100%);
+    --wash-berry:
+      radial-gradient(46rem 30rem at 100% 0%, rgb(245 158 194 / 0.24), transparent 70%),
+      radial-gradient(48rem 32rem at 0% 100%, rgb(196 181 253 / 0.28), transparent 70%),
+      radial-gradient(36rem 24rem at 0% 0%, rgb(252 213 129 / 0.16), transparent 70%),
+      linear-gradient(180deg, #fdf2f8 0%, #f6f2ff 100%);
+    --wash-cool:
+      radial-gradient(46rem 30rem at 0% 0%, rgb(127 220 208 / 0.26), transparent 70%),
+      radial-gradient(44rem 30rem at 100% 45%, rgb(169 196 255 / 0.28), transparent 70%),
+      radial-gradient(40rem 28rem at 40% 100%, rgb(196 181 253 / 0.2), transparent 70%),
+      linear-gradient(180deg, #effaf8 0%, #f1f4ff 100%);
+    --gradient-velocity: linear-gradient(100deg, #e5603f 0%, #d6407f 40%, #8b5cf6 75%, #14a497 100%);
+    /* A whisper of colour in the corners of white sections. */
+    --wash-paper:
+      radial-gradient(38rem 26rem at 100% 0%, rgb(252 213 129 / 0.14), transparent 70%),
+      radial-gradient(36rem 24rem at 0% 100%, rgb(245 158 194 / 0.1), transparent 70%);
+
+    /* Section labels in the brand gradient (light mode only). */
+    --eyebrow-fill: var(--gradient-text);
+    --eyebrow-text: transparent;
+
     /* Soft glows behind heroes and dark sections. */
     --glow-saffron: rgb(247 181 56 / 0.42);
     --glow-rose: rgb(214 64 127 / 0.24);
@@ -215,6 +245,13 @@
       --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -16px rgb(0 0 0 / 0.6);
       --gradient-text: linear-gradient(100deg, #f6a07e 0%, #f59ec2 52%, #c4b5fd 100%);
       --gradient-sand: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+      --wash-warm: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+      --wash-berry: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+      --wash-cool: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+      --wash-paper: none;
+      --gradient-velocity: linear-gradient(100deg, #f6a07e 0%, #f59ec2 52%, #c4b5fd 100%);
+      --eyebrow-fill: none;
+      --eyebrow-text: var(--color-accent);
       --glow-saffron: rgb(247 181 56 / 0.12);
       --glow-rose: rgb(214 64 127 / 0.16);
       --glow-teal: rgb(20 164 151 / 0.14);
@@ -247,6 +284,13 @@
     --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -16px rgb(0 0 0 / 0.6);
     --gradient-text: linear-gradient(100deg, #f6a07e 0%, #f59ec2 52%, #c4b5fd 100%);
     --gradient-sand: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+    --wash-warm: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+    --wash-berry: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+    --wash-cool: linear-gradient(180deg, #121c33 0%, #171a37 100%);
+    --wash-paper: none;
+    --gradient-velocity: linear-gradient(100deg, #f6a07e 0%, #f59ec2 52%, #c4b5fd 100%);
+    --eyebrow-fill: none;
+    --eyebrow-text: var(--color-accent);
     --glow-saffron: rgb(247 181 56 / 0.12);
     --glow-rose: rgb(214 64 127 / 0.16);
     --glow-teal: rgb(20 164 151 / 0.14);
@@ -425,6 +469,27 @@ html:lang(ur) {
     color: var(--color-gold-400);
   }
 
+  .section-eyebrow {
+    background-image: var(--eyebrow-fill);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: var(--eyebrow-text);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .theme-dark {
+    --eyebrow-fill: none;
+    --eyebrow-text: var(--color-gold-400);
+  }
+
+  @media (forced-colors: active) {
+    .section-eyebrow {
+      background: none;
+      color: CanvasText;
+    }
+  }
+
   /* A visible marker for text you still need to fill in, e.g. [CAMP DATES]. */
   .placeholder-token {
     display: inline;
@@ -510,9 +575,22 @@ html:lang(ur) {
       auto;
   }
 
-  /* Warm "sand" sections fade gently towards blush. */
+  /* Coloured sections take turns between the warm, berry and cool washes
+     (in dark mode all three are the same deep navy gradient). */
   .bg-sand {
-    background-image: var(--gradient-sand);
+    background-image: var(--wash-warm);
+  }
+
+  .bg-paper-glow {
+    background-image: var(--wash-paper);
+  }
+
+  .bg-sand:nth-of-type(3n + 1) {
+    background-image: var(--wash-berry);
+  }
+
+  .bg-sand:nth-of-type(3n) {
+    background-image: var(--wash-cool);
   }
 
   /* The three programmes each have their own colours. */
@@ -741,36 +819,42 @@ html:lang(ur) {
    * on cards in both light and dark mode.
    */
   .accent-cycle > :nth-child(6n + 1) {
+    --card-tint: #fff2ea;
     --card-accent: linear-gradient(90deg, #a84b2a, #e99a1c);
     --card-accent-text: #8f3f20;
     --card-accent-text-dark: #f6a07e;
   }
 
   .accent-cycle > :nth-child(6n + 2) {
+    --card-tint: #fdeff6;
     --card-accent: linear-gradient(90deg, #b4235f, #8b5cf6);
     --card-accent-text: #9b1c53;
     --card-accent-text-dark: #f59ec2;
   }
 
   .accent-cycle > :nth-child(6n + 3) {
+    --card-tint: #f4f0ff;
     --card-accent: linear-gradient(90deg, #6d3fd1, #1f4fa8);
     --card-accent-text: #5b31b5;
     --card-accent-text-dark: #c4b5fd;
   }
 
   .accent-cycle > :nth-child(6n + 4) {
+    --card-tint: #ebf9f6;
     --card-accent: linear-gradient(90deg, #0f6b66, #14a497);
     --card-accent-text: #0f6b66;
     --card-accent-text-dark: #7fdcd0;
   }
 
   .accent-cycle > :nth-child(6n + 5) {
+    --card-tint: #eef3ff;
     --card-accent: linear-gradient(90deg, #1f4fa8, #6d3fd1);
     --card-accent-text: #1f4fa8;
     --card-accent-text-dark: #a9c4ff;
   }
 
   .accent-cycle > :nth-child(6n) {
+    --card-tint: #fff7e3;
     --card-accent: linear-gradient(90deg, #e99a1c, #e5603f);
     --card-accent-text: #9a5b06;
     --card-accent-text-dark: #fcd581;
@@ -793,6 +877,21 @@ html:lang(ur) {
 
   .accent-cycle .eyebrow {
     color: var(--card-accent-text);
+  }
+
+  /* Tiles tinted with their accent colour (light mode). */
+  .tile-tint {
+    background-color: var(--card-tint, var(--color-paper-alt));
+  }
+
+  :root[data-theme="dark"] .tile-tint {
+    background-color: var(--color-paper-alt);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .tile-tint {
+      background-color: var(--color-paper-alt);
+    }
   }
 
   :root[data-theme="dark"] .accent-cycle .eyebrow {
@@ -920,7 +1019,7 @@ html:lang(ur) {
 
   /* The big drifting Spanish words (decorative). */
   .velocity-text {
-    background-image: var(--gradient-text);
+    background-image: var(--gradient-velocity);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;

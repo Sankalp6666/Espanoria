@@ -50,7 +50,7 @@ export async function AboutPage({ locale }: { locale: Locale }) {
             />
           </div>
           <div>
-            <p className="eyebrow">{t.site.founderRole}</p>
+            <p className="eyebrow section-eyebrow">{t.site.founderRole}</p>
             <h2 id="story-title" className="mt-3 text-3xl font-semibold sm:text-4xl">
               {about.story.title}
             </h2>

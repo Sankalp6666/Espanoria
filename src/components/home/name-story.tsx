@@ -28,7 +28,7 @@ export function NameStory({ content, sourceLabels }: NameStoryProps) {
           </p>
         </div>
         <div className="min-w-0">
-          <p className="eyebrow">
+          <p className="eyebrow section-eyebrow">
             <RichText text={content.eyebrow} />
           </p>
           <h2 id="name-story-title" className="mt-3 text-3xl font-semibold sm:text-4xl lg:text-[2.6rem]">

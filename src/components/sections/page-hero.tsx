@@ -45,7 +45,7 @@ export function PageHero({ eyebrow, title, lead, breadcrumbs, breadcrumbLabel, c
           </ol>
         </nav>
 
-        <p className="eyebrow mt-8">
+        <p className="eyebrow section-eyebrow mt-8">
           <RichText text={eyebrow} />
         </p>
         <h1 id="page-title" className="mt-3 max-w-3xl text-4xl font-semibold sm:text-5xl lg:text-[3.6rem]">

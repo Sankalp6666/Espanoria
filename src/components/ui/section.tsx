@@ -4,7 +4,7 @@ import { cn } from "@/lib/cn";
 export type SectionTone = "paper" | "sand" | "navy";
 
 const toneClasses: Record<SectionTone, string> = {
-  paper: "bg-paper",
+  paper: "bg-paper bg-paper-glow",
   sand: "bg-paper-alt bg-sand",
   navy: "theme-dark bg-night",
 };

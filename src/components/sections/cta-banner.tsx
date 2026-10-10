@@ -25,7 +25,7 @@ export function CtaBanner({ id, eyebrow, title, text, primary, labels }: CtaBann
       <Glow variant="night" />
       <BackgroundBeams />
       <Container className="relative py-16 text-center sm:py-20">
-        <p className="eyebrow">
+        <p className="eyebrow section-eyebrow">
           <RichText text={eyebrow} />
         </p>
         <h2 id={id} className="mx-auto mt-3 max-w-3xl text-3xl font-semibold sm:text-4xl lg:text-5xl">

@@ -22,7 +22,7 @@ export function SectionHeading({
   return (
     <div data-reveal className={cn("max-w-3xl", align === "center" && "mx-auto text-center", className)}>
       {eyebrow ? (
-        <p className="eyebrow">
+        <p className="eyebrow section-eyebrow">
           <RichText text={eyebrow} />
         </p>
       ) : null}

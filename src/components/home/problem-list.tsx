@@ -9,11 +9,11 @@ export function ProblemList({ content }: { content: SiteContent["home"]["problem
     <Section labelledBy="problems-title">
       <Container>
         <SectionHeading id="problems-title" eyebrow={content.eyebrow} title={content.title} />
-        <ul className="mt-10 grid gap-4 md:grid-cols-2">
+        <ul className="accent-cycle mt-10 grid gap-4 md:grid-cols-2">
           {content.items.map((item) => (
             <li
               key={item}
-              className="reveal flex gap-4 rounded-2xl border border-line bg-paper-alt p-6 text-lg text-heading"
+              className="tile-tint reveal flex gap-4 rounded-2xl border border-line p-6 text-lg text-heading"
             >
               <span aria-hidden="true" className="font-serif text-4xl leading-none text-terracotta-500">
                 “
