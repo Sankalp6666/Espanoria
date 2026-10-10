@@ -114,7 +114,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 
 **About you** (`about.ts`)
 - Your story, qualifications, teaching experience and awards are written from your CV. Please read them once and correct anything that is not exactly right. Your current school is deliberately not named anywhere.
-- Your photo — add it (see §5)
+- Your photo — added (see §5 to change it)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
 - The dates, duration, daily timings, in-person venue, fees, what the fee includes and the times in the sample day are shown as "To be finalised soon". When they are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the "Dates to be finalised soon" line in `programmes.ts`); the sample-day slots accept an optional `time`.
@@ -140,7 +140,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 
 They were cut from the image you supplied as a circle, so its background (including the small mark in the corner) is not shown. To update the logo later, replace these files with new versions of the same names and sizes; if the logo's size changes, update `brand.logo` in `src/content/site.ts`.
 
-**Photo:** put it in `public/images/` (portrait, ideally 4:5, at least 1200 × 1500 px) and set `brand.founder.photo` in `src/content/site.ts`, e.g. `photo: { src: "/images/astha-sachdeva.jpg", width: 1200, height: 1500 }`.
+**Photo:** `public/images/astha-sachdeva.jpg` (720 × 900, cropped to 4:5 for the arch frame on the home and About pages), set in `brand.founder.photo` in `src/content/site.ts`. To change it, replace the file with another portrait (ideally 4:5 and at least 1200 × 1500 px for the sharpest result) and update the width and height there.
 
 ---
 
