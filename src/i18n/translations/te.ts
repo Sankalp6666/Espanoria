@@ -496,8 +496,6 @@ const dictionary: Dictionary = {
     "మాట్లాడటానికి సిగ్గుపడే పిల్లలు: కార్యకలాపాలు అంచెలంచెలుగా ఆత్మవిశ్వాసాన్ని పెంచుతాయి",
   "Students preparing to start Spanish in the new school year":
     "కొత్త విద్యా సంవత్సరంలో స్పానిష్ మొదలుపెట్టడానికి సిద్ధమవుతున్న విద్యార్థులు",
-  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
-    "Instituto Cervantes అందించే అధికారిక స్పానిష్ డిప్లొమాలైన DELE కు సిద్ధం కావాలనుకునే సీనియర్ విద్యార్థులు (14+)",
   "What your child will do":
     "మీ పిల్లలు ఏం చేస్తారు",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -934,8 +932,8 @@ const dictionary: Dictionary = {
     "ఫరీదాబాద్‌లోని ఒక ఇన్‌స్టిట్యూట్‌లో విజిటింగ్ స్పానిష్ ట్రైనర్; స్కూల్, యూనివర్సిటీ విద్యార్థులకు ఆన్‌లైన్‌లోనూ, క్యాంపస్‌లో నేరుగానూ బోధన",
   "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
     "స్పెయిన్, భారతదేశం, చైనా, అమెరికాతో పాటు మరెన్నో దేశాలకు చెందిన అన్ని వయసుల, అన్ని స్థాయిల వారికి ఫ్రీలాన్స్ ఆన్‌లైన్ స్పానిష్ టీచర్ — Fluent Fast Academy (నోయిడా), SpanishBOLO (హైదరాబాద్), Lingo JR (జైపూర్) లతో",
-  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
-    "ఫరీదాబాద్‌లోని ఒక గ్లోబల్ కంపెనీ కోసం స్పానిష్ భాషలో క్లయింట్లతో కమ్యూనికేషన్; ఆన్‌లైన్ బిజినెస్ మీటింగ్‌లను అనువదించడం సహా",
+  "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings":
+    "ఫరీదాబాద్‌లోని ఒక గ్లోబల్ కంపెనీ అయిన NetMaximsలో స్పానిష్ భాషలో క్లయింట్లతో కమ్యూనికేషన్; ఆన్‌లైన్ బిజినెస్ మీటింగ్‌లను అనువదించడం సహా",
   "Awards, recognition and events":
     "అవార్డులు, గుర్తింపు, కార్యక్రమాలు",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
@@ -1204,8 +1202,8 @@ const dictionary: Dictionary = {
     "స్పెయిన్ ప్రభుత్వానికి చెందిన ఒక కార్యక్రమం కింద, స్పెయిన్‌లోని ఒక సెకండరీ స్కూల్‌లో ఆమె ఎనిమిది నెలలు భాషా-సంస్కృతి సహాయకురాలిగా పనిచేశారు; ఆ రోజువారీ స్పానిష్‌ను, సంస్కృతిని క్లాస్‌లోకి తీసుకొస్తారు.",
   "Official diplomas, and DELE preparation":
     "అధికారిక డిప్లొమాలు, DELE ప్రిపరేషన్",
-  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
-    "ఆస్థా Instituto Cervantes నుంచి DELE C1, DELE B1 సాధించారు; అక్కడే స్పానిష్ టీచర్‌గా శిక్షణ కూడా పొందారు. సీనియర్ విద్యార్థులు (14+) ఆమె దగ్గర DELE పరీక్షలకు సిద్ధం కావచ్చు.",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.":
+    "ఆస్థా Instituto Cervantes నుంచి DELE C1, DELE B1 సాధించారు; అక్కడే స్పానిష్ టీచర్‌గా శిక్షణ కూడా పొందారు. ఆన్‌లైన్ క్లాసుల్లో, సీనియర్ విద్యార్థులు (14+) ఆమె దగ్గర DELE పరీక్షలకు సిద్ధం కావచ్చు.",
   "A method you can check":
     "మీరే సరిచూసుకోగలిగే పద్ధతి",
   "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
@@ -1238,10 +1236,6 @@ const dictionary: Dictionary = {
     "జ్ఞాపకశక్తి ఆధారంగా ప్రణాళిక",
   "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
     "విద్యార్థులు అంతకు ముందు నేర్చుకున్నదాన్ని ప్రతి రోజూ మళ్లీ గుర్తుచేస్తాం; అలా అది క్యాంప్ ముగిసిన తర్వాత కూడా చాలా కాలం నిలిచి ఉండేందుకు ఉత్తమ అవకాశం ఉంటుంది.",
-  "DELE preparation for seniors":
-    "సీనియర్లకు DELE ప్రిపరేషన్",
-  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
-    "సీనియర్ విద్యార్థులు (14+) Instituto Cervantes అందించే అధికారిక స్పానిష్ డిప్లొమాలైన DELE కు సిద్ధం కావచ్చు.",
   "_Para ti_ · For students":
     "_Para ti_ · విద్యార్థుల కోసం",
   "What your classes will feel like":

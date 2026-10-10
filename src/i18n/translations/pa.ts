@@ -496,8 +496,6 @@ const dictionary: Dictionary = {
     "ਉਹ ਬੱਚੇ ਜੋ ਬੋਲਣ ਤੋਂ ਸੰਗਦੇ ਹਨ: ਗਤੀਵਿਧੀਆਂ ਕਦਮ-ਦਰ-ਕਦਮ ਆਤਮਵਿਸ਼ਵਾਸ ਵਧਾਉਂਦੀਆਂ ਹਨ",
   "Students preparing to start Spanish in the new school year":
     "ਉਹ ਵਿਦਿਆਰਥੀ ਜੋ ਨਵੇਂ ਸਕੂਲੀ ਸਾਲ ਵਿੱਚ ਸਪੈਨਿਸ਼ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਨ",
-  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
-    "ਉਹ ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) ਜੋ DELE — Instituto Cervantes ਦੇ ਅਧਿਕਾਰਤ ਸਪੈਨਿਸ਼ ਡਿਪਲੋਮਿਆਂ — ਦੀ ਤਿਆਰੀ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹਨ",
   "What your child will do":
     "ਤੁਹਾਡਾ ਬੱਚਾ ਕੀ-ਕੀ ਕਰੇਗਾ",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -934,8 +932,8 @@ const dictionary: Dictionary = {
     "ਫ਼ਰੀਦਾਬਾਦ ਦੇ ਇੱਕ ਇੰਸਟੀਚਿਊਟ ਵਿੱਚ ਵਿਜ਼ਿਟਿੰਗ ਸਪੈਨਿਸ਼ ਟ੍ਰੇਨਰ, ਜਿੱਥੇ ਸਕੂਲ ਅਤੇ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਆਨਲਾਈਨ ਅਤੇ ਕੈਂਪਸ ਵਿੱਚ ਪੜ੍ਹਾਇਆ",
   "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
     "ਸਪੇਨ, ਭਾਰਤ, ਚੀਨ, ਅਮਰੀਕਾ ਅਤੇ ਹੋਰ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਹਰ ਉਮਰ ਅਤੇ ਹਰ ਪੱਧਰ ਦੇ ਸਿੱਖਣ ਵਾਲਿਆਂ ਲਈ ਫ੍ਰੀਲਾਂਸ ਆਨਲਾਈਨ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ, Fluent Fast Academy (ਨੋਇਡਾ), SpanishBOLO (ਹੈਦਰਾਬਾਦ) ਅਤੇ Lingo JR (ਜੈਪੁਰ) ਨਾਲ",
-  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
-    "ਫ਼ਰੀਦਾਬਾਦ ਵਿੱਚ ਇੱਕ ਗਲੋਬਲ ਕੰਪਨੀ ਲਈ ਸਪੈਨਿਸ਼ ਭਾਸ਼ਾ ਵਿੱਚ ਕਲਾਇੰਟਾਂ ਨਾਲ ਸੰਚਾਰ, ਆਨਲਾਈਨ ਬਿਜ਼ਨਸ ਮੀਟਿੰਗਾਂ ਦੇ ਅਨੁਵਾਦ ਸਮੇਤ",
+  "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings":
+    "ਫ਼ਰੀਦਾਬਾਦ ਦੀ ਇੱਕ ਗਲੋਬਲ ਕੰਪਨੀ NetMaxims ਵਿਖੇ ਸਪੈਨਿਸ਼ ਭਾਸ਼ਾ ਵਿੱਚ ਕਲਾਇੰਟਾਂ ਨਾਲ ਸੰਚਾਰ, ਆਨਲਾਈਨ ਬਿਜ਼ਨਸ ਮੀਟਿੰਗਾਂ ਦੇ ਅਨੁਵਾਦ ਸਮੇਤ",
   "Awards, recognition and events":
     "ਪੁਰਸਕਾਰ, ਸਨਮਾਨ ਅਤੇ ਸਮਾਗਮ",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
@@ -1204,8 +1202,8 @@ const dictionary: Dictionary = {
     "ਉਨ੍ਹਾਂ ਨੇ ਸਪੇਨ ਸਰਕਾਰ ਦੇ ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਤਹਿਤ ਸਪੇਨ ਦੇ ਇੱਕ ਸੈਕੰਡਰੀ ਸਕੂਲ ਵਿੱਚ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਸਹਾਇਕ ਵਜੋਂ ਅੱਠ ਮਹੀਨੇ ਬਿਤਾਏ, ਅਤੇ ਉੱਥੋਂ ਦੀ ਰੋਜ਼ਮੱਰਾ ਦੀ ਸਪੈਨਿਸ਼ ਅਤੇ ਸੱਭਿਆਚਾਰ ਨੂੰ ਕਲਾਸ ਵਿੱਚ ਲੈ ਕੇ ਆਉਂਦੇ ਹਨ।",
   "Official diplomas, and DELE preparation":
     "ਅਧਿਕਾਰਤ ਡਿਪਲੋਮੇ, ਅਤੇ DELE ਦੀ ਤਿਆਰੀ",
-  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
-    "ਆਸਥਾ ਕੋਲ Instituto Cervantes ਤੋਂ DELE C1 ਅਤੇ DELE B1 ਹਨ, ਅਤੇ ਉਨ੍ਹਾਂ ਨੇ ਉੱਥੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਵਜੋਂ ਸਿਖਲਾਈ ਲਈ ਹੈ। ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) ਉਨ੍ਹਾਂ ਨਾਲ DELE ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਕਰ ਸਕਦੇ ਹਨ।",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.":
+    "ਆਸਥਾ ਕੋਲ Instituto Cervantes ਤੋਂ DELE C1 ਅਤੇ DELE B1 ਹਨ, ਅਤੇ ਉਨ੍ਹਾਂ ਨੇ ਉੱਥੇ ਸਪੈਨਿਸ਼ ਅਧਿਆਪਕਾ ਵਜੋਂ ਸਿਖਲਾਈ ਲਈ ਹੈ। ਆਨਲਾਈਨ ਕਲਾਸਾਂ ਵਿੱਚ, ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) ਉਨ੍ਹਾਂ ਨਾਲ DELE ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ ਕਰ ਸਕਦੇ ਹਨ।",
   "A method you can check":
     "ਇੱਕ ਤਰੀਕਾ, ਜਿਸ ਦੀ ਤੁਸੀਂ ਜਾਂਚ ਕਰ ਸਕਦੇ ਹੋ",
   "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
@@ -1238,10 +1236,6 @@ const dictionary: Dictionary = {
     "ਯਾਦਦਾਸ਼ਤ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਈ ਯੋਜਨਾ",
   "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
     "ਹਰ ਦਿਨ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪਹਿਲਾਂ ਸਿੱਖੀਆਂ ਗੱਲਾਂ ਮੁੜ ਯਾਦ ਕਰਵਾਉਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਕੈਂਪ ਤੋਂ ਬਾਅਦ ਵੀ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਇਨ੍ਹਾਂ ਗੱਲਾਂ ਦੇ ਯਾਦ ਰਹਿਣ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਭਾਵਨਾ ਹੋਵੇ।",
-  "DELE preparation for seniors":
-    "ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀਆਂ ਲਈ DELE ਦੀ ਤਿਆਰੀ",
-  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
-    "ਸੀਨੀਅਰ ਵਿਦਿਆਰਥੀ (14+) DELE — Instituto Cervantes ਦੇ ਅਧਿਕਾਰਤ ਸਪੈਨਿਸ਼ ਡਿਪਲੋਮਿਆਂ — ਦੀ ਤਿਆਰੀ ਕਰ ਸਕਦੇ ਹਨ।",
   "_Para ti_ · For students":
     "_Para ti_ · ਵਿਦਿਆਰਥੀਆਂ ਲਈ",
   "What your classes will feel like":

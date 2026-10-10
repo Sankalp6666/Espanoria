@@ -496,8 +496,6 @@ const dictionary: Dictionary = {
     "बोलायला लाजणारी मुले: उपक्रमांमुळे टप्प्याटप्प्याने आत्मविश्वास वाढतो",
   "Students preparing to start Spanish in the new school year":
     "नवीन शैक्षणिक वर्षात स्पॅनिश सुरू करण्याची तयारी करणारे विद्यार्थी",
-  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
-    "Instituto Cervantes चे अधिकृत स्पॅनिश डिप्लोमा, म्हणजेच DELE, यांची तयारी करू इच्छिणारे सीनियर विद्यार्थी (14+)",
   "What your child will do":
     "तुमचे मूल काय करेल",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -934,8 +932,8 @@ const dictionary: Dictionary = {
     "फरीदाबादमधील एका संस्थेत व्हिजिटिंग स्पॅनिश ट्रेनर, जिथे शाळा आणि विद्यापीठातील विद्यार्थ्यांना ऑनलाइन तसेच कॅम्पसमध्ये शिकवले",
   "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
     "Fluent Fast Academy (नोएडा), SpanishBOLO (हैदराबाद) आणि Lingo JR (जयपूर) यांच्यासोबत, स्पेन, भारत, चीन, अमेरिका आणि इतर अनेक देशांतील सर्व वयोगटांच्या आणि सर्व पातळ्यांवरील विद्यार्थ्यांसाठी फ्रीलान्स ऑनलाइन स्पॅनिश शिक्षिका",
-  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
-    "फरीदाबादमधील एका ग्लोबल कंपनीसाठी, ऑनलाइन बिझनेस मीटिंग्जमधील भाषांतरासह, क्लायंट्सशी स्पॅनिश भाषेतून संवाद",
+  "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings":
+    "फरीदाबादमधील NetMaxims या ग्लोबल कंपनीत, ऑनलाइन बिझनेस मीटिंग्जमधील भाषांतरासह, क्लायंट्सशी स्पॅनिश भाषेतून संवाद",
   "Awards, recognition and events":
     "पुरस्कार, सन्मान आणि कार्यक्रम",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
@@ -1204,8 +1202,8 @@ const dictionary: Dictionary = {
     "स्पेन सरकारच्या एका उपक्रमांतर्गत त्यांनी स्पेनमधील एका माध्यमिक शाळेत भाषा आणि संस्कृती सहाय्यक म्हणून आठ महिने घालवले, आणि तिथली रोजच्या वापरातील स्पॅनिश आणि संस्कृती त्या क्लासमध्ये आणतात.",
   "Official diplomas, and DELE preparation":
     "अधिकृत डिप्लोमा, आणि DELE ची तयारी",
-  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
-    "आस्था यांनी Instituto Cervantes येथून DELE C1 आणि DELE B1 मिळवले आहेत आणि तिथेच स्पॅनिश शिकवण्याचे प्रशिक्षण घेतले आहे. सीनियर विद्यार्थी (14+) त्यांच्याकडे DELE परीक्षांची तयारी करू शकतात.",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.":
+    "आस्था यांनी Instituto Cervantes येथून DELE C1 आणि DELE B1 मिळवले आहेत आणि तिथेच स्पॅनिश शिकवण्याचे प्रशिक्षण घेतले आहे. ऑनलाइन क्लासेसमध्ये, सीनियर विद्यार्थी (14+) त्यांच्याकडे DELE परीक्षांची तयारी करू शकतात.",
   "A method you can check":
     "तुम्ही तपासून पाहू शकता अशी पद्धत",
   "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
@@ -1238,10 +1236,6 @@ const dictionary: Dictionary = {
     "स्मृतीचा विचार करून केलेली आखणी",
   "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
     "विद्यार्थ्यांनी आधी जे शिकले, ते प्रत्येक दिवशी पुन्हा समोर येते, त्यामुळे ते कॅम्प संपल्यानंतरही दीर्घकाळ टिकून राहण्याची सर्वोत्तम शक्यता असते.",
-  "DELE preparation for seniors":
-    "सीनियर विद्यार्थ्यांसाठी DELE ची तयारी",
-  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
-    "सीनियर विद्यार्थी (14+) DELE ची, म्हणजेच Instituto Cervantes च्या अधिकृत स्पॅनिश डिप्लोमांची तयारी करू शकतात.",
   "_Para ti_ · For students":
     "_Para ti_ · विद्यार्थ्यांसाठी",
   "What your classes will feel like":

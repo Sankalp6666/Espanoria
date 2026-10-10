@@ -496,8 +496,6 @@ const dictionary: Dictionary = {
     "ಮಾತನಾಡಲು ಸಂಕೋಚಪಡುವ ಮಕ್ಕಳು: ಚಟುವಟಿಕೆಗಳು ಹಂತ ಹಂತವಾಗಿ ಆತ್ಮವಿಶ್ವಾಸ ಬೆಳೆಸುತ್ತವೆ",
   "Students preparing to start Spanish in the new school year":
     "ಹೊಸ ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಕೆ ಆರಂಭಿಸಲು ತಯಾರಾಗುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು",
-  "Senior students (14+) who want to prepare for the DELE, the official Spanish diplomas from Instituto Cervantes":
-    "Instituto Cervantes ನೀಡುವ ಅಧಿಕೃತ ಸ್ಪ್ಯಾನಿಷ್ ಡಿಪ್ಲೊಮಾಗಳಾದ DELEಗೆ ತಯಾರಿ ನಡೆಸಲು ಬಯಸುವ ಸೀನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳು (14+)",
   "What your child will do":
     "ನಿಮ್ಮ ಮಗು ಏನು ಮಾಡುತ್ತದೆ",
   "Every day mixes play with purposeful practice. A typical camp includes:":
@@ -934,8 +932,8 @@ const dictionary: Dictionary = {
     "ಫರೀದಾಬಾದ್‌ನ ಒಂದು ಸಂಸ್ಥೆಯಲ್ಲಿ ಅತಿಥಿ ಸ್ಪ್ಯಾನಿಷ್ ಟ್ರೈನರ್; ಶಾಲಾ ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಆನ್‌ಲೈನ್‌ನಲ್ಲೂ ಕ್ಯಾಂಪಸ್‌ನಲ್ಲೂ ಬೋಧನೆ",
   "Freelance online Spanish teacher for learners of all ages and levels from Spain, India, China, the USA and many other countries, with Fluent Fast Academy (Noida), SpanishBOLO (Hyderabad) and Lingo JR (Jaipur)":
     "Fluent Fast Academy (ನೋಯ್ಡಾ), SpanishBOLO (ಹೈದರಾಬಾದ್) ಮತ್ತು Lingo JR (ಜೈಪುರ) ಜೊತೆ, ಸ್ಪೇನ್, ಭಾರತ, ಚೀನಾ, ಅಮೆರಿಕ ಮತ್ತು ಇನ್ನೂ ಅನೇಕ ದೇಶಗಳ ಎಲ್ಲ ವಯಸ್ಸಿನ ಮತ್ತು ಎಲ್ಲ ಮಟ್ಟಗಳ ಕಲಿಯುವವರಿಗೆ ಫ್ರೀಲ್ಯಾನ್ಸ್ ಆನ್‌ಲೈನ್ ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕಿ",
-  "Spanish-language client communication for a global company in Faridabad, including translating online business meetings":
-    "ಆನ್‌ಲೈನ್ ಬಿಸಿನೆಸ್ ಮೀಟಿಂಗ್‌ಗಳ ಅನುವಾದವೂ ಸೇರಿದಂತೆ, ಫರೀದಾಬಾದ್‌ನ ಒಂದು ಜಾಗತಿಕ ಕಂಪನಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಭಾಷೆಯಲ್ಲಿ ಕ್ಲೈಂಟ್‌ಗಳೊಂದಿಗೆ ಸಂವಹನ",
+  "Spanish-language client communication at NetMaxims, a global company in Faridabad, including translating online business meetings":
+    "ಆನ್‌ಲೈನ್ ಬಿಸಿನೆಸ್ ಮೀಟಿಂಗ್‌ಗಳ ಅನುವಾದವೂ ಸೇರಿದಂತೆ, ಫರೀದಾಬಾದ್‌ನ ಒಂದು ಜಾಗತಿಕ ಕಂಪನಿಯಾದ NetMaximsನಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಭಾಷೆಯಲ್ಲಿ ಕ್ಲೈಂಟ್‌ಗಳೊಂದಿಗೆ ಸಂವಹನ",
   "Awards, recognition and events":
     "ಪ್ರಶಸ್ತಿಗಳು, ಮನ್ನಣೆ ಮತ್ತು ಕಾರ್ಯಕ್ರಮಗಳು",
   "Achievers Trophy, Manav Rachna Centre of Foreign Languages, for the top score in the Diploma in Spanish (a near-perfect score)":
@@ -1204,8 +1202,8 @@ const dictionary: Dictionary = {
     "ಸ್ಪೇನ್ ಸರ್ಕಾರದ ಒಂದು ಕಾರ್ಯಕ್ರಮದಡಿ ಅವರು ಸ್ಪೇನ್‌ನ ಒಂದು ಮಾಧ್ಯಮಿಕ ಶಾಲೆಯಲ್ಲಿ ಭಾಷೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಹಾಯಕಿಯಾಗಿ ಎಂಟು ತಿಂಗಳು ಕಳೆದಿದ್ದಾರೆ, ಮತ್ತು ಆ ದಿನನಿತ್ಯದ ಸ್ಪ್ಯಾನಿಷ್ ಹಾಗೂ ಸಂಸ್ಕೃತಿಯನ್ನು ತರಗತಿಗೆ ತರುತ್ತಾರೆ.",
   "Official diplomas, and DELE preparation":
     "ಅಧಿಕೃತ ಡಿಪ್ಲೊಮಾಗಳು ಮತ್ತು DELE ತಯಾರಿ",
-  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. Senior students (14+) can prepare with her for the DELE exams.":
-    "ಆಸ್ಥಾ ಅವರು Instituto Cervantesನಿಂದ DELE C1 ಮತ್ತು DELE B1 ಪಡೆದಿದ್ದಾರೆ, ಮತ್ತು ಅಲ್ಲಿಯೇ ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕಿಯಾಗಿ ತರಬೇತಿ ಪಡೆದಿದ್ದಾರೆ. ಸೀನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳು (14+) ಅವರೊಂದಿಗೆ DELE ಪರೀಕ್ಷೆಗಳಿಗೆ ತಯಾರಿ ನಡೆಸಬಹುದು.",
+  "Astha holds the DELE C1 and DELE B1 from Instituto Cervantes and trained there as a teacher of Spanish. In online classes, senior students (14+) can prepare with her for the DELE exams.":
+    "ಆಸ್ಥಾ ಅವರು Instituto Cervantesನಿಂದ DELE C1 ಮತ್ತು DELE B1 ಪಡೆದಿದ್ದಾರೆ, ಮತ್ತು ಅಲ್ಲಿಯೇ ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕಿಯಾಗಿ ತರಬೇತಿ ಪಡೆದಿದ್ದಾರೆ. ಆನ್‌ಲೈನ್ ತರಗತಿಗಳಲ್ಲಿ, ಸೀನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳು (14+) ಅವರೊಂದಿಗೆ DELE ಪರೀಕ್ಷೆಗಳಿಗೆ ತಯಾರಿ ನಡೆಸಬಹುದು.",
   "A method you can check":
     "ನೀವು ಪರಿಶೀಲಿಸಬಹುದಾದ ವಿಧಾನ",
   "Every principle behind our lessons is linked on this website to the research it comes from, so you can read the evidence for yourself.":
@@ -1238,10 +1236,6 @@ const dictionary: Dictionary = {
     "ನೆನಪನ್ನು ಗಮನದಲ್ಲಿಟ್ಟು ಯೋಜಿಸಲಾಗಿದೆ",
   "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.":
     "ಪ್ರತಿದಿನವೂ ವಿದ್ಯಾರ್ಥಿಗಳು ಹಿಂದೆ ಕಲಿತದ್ದನ್ನು ಮತ್ತೆ ನೆನಪಿಗೆ ತರುತ್ತದೆ; ಹೀಗಾಗಿ ಅದು ಕ್ಯಾಂಪ್ ಮುಗಿದು ಬಹಳ ಕಾಲದ ನಂತರವೂ ಉಳಿಯುವ ಅತ್ಯುತ್ತಮ ಅವಕಾಶವಿರುತ್ತದೆ.",
-  "DELE preparation for seniors":
-    "ಸೀನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ DELE ತಯಾರಿ",
-  "Senior students (14+) can prepare for the DELE, the official Spanish diplomas from Instituto Cervantes.":
-    "ಸೀನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳು (14+) Instituto Cervantes ನೀಡುವ ಅಧಿಕೃತ ಸ್ಪ್ಯಾನಿಷ್ ಡಿಪ್ಲೊಮಾಗಳಾದ DELEಗೆ ತಯಾರಿ ನಡೆಸಬಹುದು.",
   "_Para ti_ · For students":
     "_Para ti_ · ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ",
   "What your classes will feel like":
