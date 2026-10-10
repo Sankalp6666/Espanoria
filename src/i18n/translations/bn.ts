@@ -390,8 +390,8 @@ const dictionary: Dictionary = {
     "আনন্দের সঙ্গে এক ধাপ এগিয়ে থাকার জন্য ছুটির ক্যাম্প, আর সারা বছর ধারাবাহিক অগ্রগতির জন্য লাইভ অনলাইন ক্লাস।",
   "Meet your teacher":
     "শিক্ষিকার সঙ্গে পরিচিত হোন",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "আস্থার {teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতা রয়েছে, এবং তিনি IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের স্প্যানিশ পড়ান। তিনি একটি IB স্কুলে ফুল-টাইম স্প্যানিশ পড়িয়েছেন, নয়াদিল্লির Instituto Cervantes থেকে C1 স্তরের স্প্যানিশ অর্জন করেছেন, এবং তাঁর B.Ed. ও M.Ed. ডিগ্রি রয়েছে। এ ছাড়া তিনি স্পেনের একটি মাধ্যমিক স্কুলে ভাষা ও সংস্কৃতি সহকারী হিসেবে আট মাস কাটিয়েছেন। ছাত্রছাত্রীরা যাতে এমন স্প্যানিশ শেখে, যা তারা বোঝে, ব্যবহার করে এবং মনে রাখে — সেই উদ্দেশ্যেই তিনি Espanoria Learning প্রতিষ্ঠা করেছেন।",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has the DELE C1 from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "আস্থার {teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতা রয়েছে, এবং তিনি IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের স্প্যানিশ পড়ান। তিনি একটি IB স্কুলে ফুল-টাইম স্প্যানিশ পড়িয়েছেন, নয়াদিল্লির Instituto Cervantes থেকে DELE C1 অর্জন করেছেন, এবং তাঁর B.Ed. ও M.Ed. ডিগ্রি রয়েছে। এ ছাড়া তিনি স্পেনের একটি মাধ্যমিক স্কুলে ভাষা ও সংস্কৃতি সহকারী হিসেবে আট মাস কাটিয়েছেন। ছাত্রছাত্রীরা যাতে এমন স্প্যানিশ শেখে, যা তারা বোঝে, ব্যবহার করে এবং মনে রাখে — সেই উদ্দেশ্যেই তিনি Espanoria Learning প্রতিষ্ঠা করেছেন।",
   "Read Astha’s story":
     "আস্থার গল্প পড়ুন",
   "Questions parents ask":
@@ -414,8 +414,8 @@ const dictionary: Dictionary = {
     "একেবারেই না। ভাষা শিক্ষার্থীদের মধ্যে কথা বলার সময় নার্ভাস লাগা সাধারণ ব্যাপার, এবং এ বিষয়ে যথেষ্ট তথ্যপ্রমাণ রয়েছে (Horwitz et al., 1986)। ছাত্রছাত্রীরা প্রথমে জোড়ায় ও ছোট গ্রুপে অনুশীলন করে, ভুলকে শেখারই অংশ হিসেবে দেখা হয়, আর কথা বলা গড়ে ওঠে ধাপে ধাপে।",
   "Is online learning worth the screen time?":
     "অনলাইনে শেখার জন্য স্ক্রিন টাইম দেওয়া কি সার্থক?",
-  "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last {onlineClasses.sessionLength}, with short practice tasks to do away from the screen.":
-    "আমাদের অনলাইন ক্লাস লাইভ ও ইন্টারঅ্যাক্টিভ: ছাত্রছাত্রীরা চুপচাপ বসে শুধু দেখে না, বরং কথা বলে, উত্তর দেয় এবং অন্যদের সঙ্গে মিলে কাজ করে। প্রতিটি সেশন চলে {onlineClasses.sessionLength}, সঙ্গে থাকে স্ক্রিন থেকে দূরে করার মতো ছোট ছোট অনুশীলনের কাজ।",
+  "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last 1 hour or 1½ hours (1 hour 45 minutes to 2 hours for groups of 6), with short practice tasks to do away from the screen.":
+    "আমাদের অনলাইন ক্লাস লাইভ ও ইন্টারঅ্যাক্টিভ: ছাত্রছাত্রীরা চুপচাপ বসে শুধু দেখে না, বরং কথা বলে, উত্তর দেয় এবং অন্যদের সঙ্গে মিলে কাজ করে। প্রতিটি সেশন চলে 1 ঘণ্টা বা 1½ ঘণ্টা (6 জনের গ্রুপের জন্য 1 ঘণ্টা 45 মিনিট থেকে 2 ঘণ্টা), সঙ্গে থাকে স্ক্রিন থেকে দূরে করার মতো ছোট ছোট অনুশীলনের কাজ।",
   "Is my child too young — or too old — to start?":
     "শুরু করার পক্ষে আমার সন্তান কি খুব ছোট — বা খুব বড়?",
   "Neither. Research suggests the ability to learn grammar stays strong through the school years, and in classrooms older starters often make faster progress at first (Hartshorne et al., 2018; Muñoz, 2006). What matters most is regular, well-taught practice.":
@@ -436,8 +436,8 @@ const dictionary: Dictionary = {
     "এনকোয়ারি পাঠান",
   "Spanish Summer Camp for School Students":
     "স্কুলের ছাত্রছাত্রীদের জন্য স্প্যানিশ সামার ক্যাম্প",
-  "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See dates, timings, fees and how to register.":
-    "ভারতের স্কুলের ছাত্রছাত্রীদের জন্য স্প্যানিশ সামার ক্যাম্প: খেলা, গান, গল্প ও সংস্কৃতি — সত্যিকারের বোঝার জন্য পড়ানো। তারিখ, সময়, ফি এবং কীভাবে রেজিস্টার করবেন, দেখে নিন।",
+  "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See what your child will do and how to register.":
+    "ভারতের স্কুলের ছাত্রছাত্রীদের জন্য স্প্যানিশ সামার ক্যাম্প: খেলা, গান, গল্প ও সংস্কৃতি — সত্যিকারের বোঝার জন্য পড়ানো। আপনার সন্তান কী কী করবে এবং কীভাবে রেজিস্টার করবেন, দেখে নিন।",
   "Spanish Summer Camp":
     "স্প্যানিশ সামার ক্যাম্প",
   "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
@@ -456,6 +456,8 @@ const dictionary: Dictionary = {
     "জুনিয়র 6–9 · মিডল 10–14 · সিনিয়র 14+",
   "Dates":
     "তারিখ",
+  "To be finalised soon":
+    "শীঘ্রই চূড়ান্ত করা হবে",
   "Duration":
     "সময়কাল",
   "Daily timings":
@@ -526,8 +528,8 @@ const dictionary: Dictionary = {
     "ক্যাম্প শেষ হওয়ার পরেও অনুশীলন চালিয়ে যাওয়ার একটি সহজ পরিকল্পনা",
   "A day at camp":
     "ক্যাম্পের একটি দিন",
-  "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
-    "ক্যাম্পের একটি দিন কীভাবে সাজানো হয়, তার একটি উদাহরণ। সঠিক সময় ({summerCamp.dailyTimings}) ক্যাম্পের তারিখের সঙ্গেই নিশ্চিত করে জানানো হয়।",
+  "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.":
+    "ক্যাম্পের একটি দিন কীভাবে সাজানো হয়, তার একটি উদাহরণ। প্রতিদিনের সময় এবং দিনের প্রতিটি অংশের সময় শীঘ্রই চূড়ান্ত করা হবে।",
   "_¡Hola!_ Welcome circle":
     "_¡Hola!_ স্বাগত পর্ব",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
@@ -562,12 +564,12 @@ const dictionary: Dictionary = {
     "না। নতুনদের সাদর স্বাগত। ছাত্রছাত্রীদের বয়স অনুযায়ী গ্রুপে ভাগ করা হয়, আর অ্যাক্টিভিটিগুলি এমনভাবে পরিকল্পনা করা হয়, যাতে যারা ইতিমধ্যেই স্কুলে স্প্যানিশ শেখে, তারাও নিজেদের উপযুক্ত স্তরে কাজ করতে পারে।",
   "When and where is the camp?":
     "ক্যাম্প কবে এবং কোথায়?",
-  "The camp runs {summerCamp.dates}, both in person and online. In-person venue: {summerCamp.venue}. Daily timings: {summerCamp.dailyTimings}.":
-    "ক্যাম্প চলবে {summerCamp.dates}, অফলাইন ও অনলাইন দুইভাবেই। অফলাইন ক্যাম্পের স্থান: {summerCamp.venue}। প্রতিদিনের সময়: {summerCamp.dailyTimings}।",
+  "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.":
+    "ক্যাম্পটি অফলাইন ও অনলাইন দুইভাবেই হয়। তারিখ, প্রতিদিনের সময় এবং অফলাইন ক্যাম্পের স্থান শীঘ্রই চূড়ান্ত করা হবে।",
   "How much does it cost?":
     "খরচ কত?",
-  "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
-    "ফি: {summerCamp.fees}। [WHAT THE FEE INCLUDES]।",
+  "The fee, and what it includes, will be finalised soon.":
+    "ফি, এবং তাতে কী কী অন্তর্ভুক্ত থাকবে, তা শীঘ্রই চূড়ান্ত করা হবে।",
   "How many students are in each group?":
     "প্রতিটি গ্রুপে কতজন ছাত্রছাত্রী থাকে?",
   "Students learn in groups of {summerCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
@@ -650,8 +652,6 @@ const dictionary: Dictionary = {
     "স্প্যানিশভাষী বিশ্বের নানা প্রান্তের শীতকালীন ঐতিহ্যকে চেনা ও তার কদর করা",
   "A simple plan to keep practising when school starts again":
     "স্কুল আবার খুললেও অনুশীলন চালিয়ে যাওয়ার একটি সহজ পরিকল্পনা",
-  "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.":
-    "ক্যাম্পের একটি দিন কীভাবে সাজানো হয়, তার একটি উদাহরণ। সঠিক সময় ({winterCamp.dailyTimings}) ক্যাম্পের তারিখের সঙ্গেই নিশ্চিত করে জানানো হয়।",
   "_¡Buenos días!_ Welcome circle":
     "_¡Buenos días!_ স্বাগত পর্ব",
   "Greetings, the plan for the day and a quick recall game from yesterday.":
@@ -668,10 +668,6 @@ const dictionary: Dictionary = {
     "ক্যাম্পের প্রজেক্টে কাজ, স্প্যানিশ ভাষাতেই।",
   "A quick recap from memory before going home.":
     "বাড়ি ফেরার আগে স্মৃতি থেকে ঝটপট একবার ঝালিয়ে নেওয়া।",
-  "The camp runs {winterCamp.dates}, both in person and online. In-person venue: {winterCamp.venue}. Daily timings: {winterCamp.dailyTimings}.":
-    "ক্যাম্প চলবে {winterCamp.dates}, অফলাইন ও অনলাইন দুইভাবেই। অফলাইন ক্যাম্পের স্থান: {winterCamp.venue}। প্রতিদিনের সময়: {winterCamp.dailyTimings}।",
-  "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
-    "ফি: {winterCamp.fees}। [WHAT THE FEE INCLUDES]।",
   "Students learn in groups of {winterCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
     "ছাত্রছাত্রীরা {winterCamp.groupSize} জনের গ্রুপে শেখে, আর গ্রুপ ভাগ হয় বয়স অনুযায়ী: জুনিয়র (6–9), মিডল (10–14) এবং সিনিয়র (14+)। ছোট গ্রুপ মানে প্রত্যেক শিশু কথা বলার প্রচুর সুযোগ পায়।",
   "Save a place at the Winter Camp":
@@ -778,6 +774,8 @@ const dictionary: Dictionary = {
     "প্রত্যেক ছাত্রছাত্রীর জন্য আলাদাভাবে, অভিভাবক ও শিক্ষিকা মিলে ঠিক করেন",
   "Session length":
     "সেশনের সময়কাল",
+  "1 hour or 1½ hours; for groups of 6, 1 hour 45 minutes to 2 hours":
+    "1 ঘণ্টা বা 1½ ঘণ্টা; 6 জনের গ্রুপের জন্য 1 ঘণ্টা 45 মিনিট থেকে 2 ঘণ্টা",
   "Platform":
     "প্ল্যাটফর্ম",
   "Taught in":
@@ -828,6 +826,10 @@ const dictionary: Dictionary = {
     "আমরা কোন কোন ধরনের ক্লাস বেছে নিতে পারি?",
   "One-to-one classes, groups of 2 or 3 students, or groups of 4 to 6 students.":
     "ওয়ান-টু-ওয়ান ক্লাস, 2 বা 3 জন ছাত্রছাত্রীর গ্রুপ, অথবা 4 থেকে 6 জন ছাত্রছাত্রীর গ্রুপ।",
+  "How long is each class?":
+    "প্রতিটি ক্লাস কতক্ষণের হয়?",
+  "Classes last 1 hour or 1½ hours. Classes for groups of 6 last 1 hour 45 minutes to 2 hours.":
+    "ক্লাস চলে 1 ঘণ্টা বা 1½ ঘণ্টা। 6 জনের গ্রুপের ক্লাস চলে 1 ঘণ্টা 45 মিনিট থেকে 2 ঘণ্টা।",
   "How are class days decided?":
     "ক্লাসের দিন কীভাবে ঠিক হয়?",
   "Class days are customised for each student, and finalised in a conversation between parents and Astha.":
@@ -846,8 +848,8 @@ const dictionary: Dictionary = {
     "ছুটির ক্যাম্প",
   "About Astha Sachdeva & Espanoria Learning":
     "আস্থা সচদেবা ও Espanoria Learning সম্পর্কে",
-  "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students, with C1-level Spanish from Instituto Cervantes, a B.Ed. and an M.Ed.":
-    "আস্থা সচদেবার সঙ্গে পরিচিত হোন — তিনি IB, Cambridge, OxfordAQA ও ICSE-র ছাত্রছাত্রীদের স্প্যানিশ পড়ান, আর তাঁর রয়েছে Instituto Cervantes থেকে C1 স্তরের স্প্যানিশ এবং B.Ed. ও M.Ed. ডিগ্রি।",
+  "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students and holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "আস্থা সচদেবার সঙ্গে পরিচিত হোন — তিনি IB, Cambridge, OxfordAQA ও ICSE-র ছাত্রছাত্রীদের স্প্যানিশ পড়ান, আর তাঁর রয়েছে Instituto Cervantes থেকে DELE C1 এবং B.Ed. ও M.Ed. ডিগ্রি।",
   "_¡Hola!_ I'm Astha.":
     "_¡Hola!_ আমি আস্থা।",
   "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.":
@@ -856,14 +858,14 @@ const dictionary: Dictionary = {
     "আমার গল্প",
   "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. At an IB school, I have taught Spanish full-time across MYP 1 to 5 and the Diploma Programme, and supervised MYP Personal Projects and interdisciplinary units.":
     "আমি {teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতাসম্পন্ন একজন স্প্যানিশ শিক্ষিকা, এবং IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের পড়াই। আমি একটি IB স্কুলে ফুল-টাইম স্প্যানিশ পড়িয়েছি — MYP 1 থেকে 5 এবং Diploma Programme জুড়ে — আর MYP Personal Projects ও আন্তঃবিষয়ক ইউনিটগুলির তত্ত্বাবধান করেছি।",
-  "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
-    "2017 সাল থেকে মেকাট্রনিক্সে B.Tech-এর পাশাপাশি আমি Manav Rachna Centre of Foreign Languages-এ স্প্যানিশ পড়েছি, এবং সেখানকার Diploma in Spanish শেষ করেছি প্রোগ্রামের সর্বোচ্চ নম্বর পেয়ে। এরপর আমি নয়াদিল্লির Instituto Cervantes-এ C1 স্তর পর্যন্ত পৌঁছেছি, সেখানেই স্প্যানিশ শিক্ষিকা হিসেবে প্রশিক্ষণও নিয়েছি, আর তারপর B.Ed. ও M.Ed.-ও সম্পন্ন করেছি। আমার ছাত্রছাত্রীদের মতোই আমিও স্প্যানিশ শিখেছি একটি বিদেশি ভাষা হিসেবে, ধাপে ধাপে — তাই তারা যে পথ ধরে এগোচ্ছে, সেই পথ আমি চিনি।",
+  "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to earn the DELE C1 at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
+    "2017 সাল থেকে মেকাট্রনিক্সে B.Tech-এর পাশাপাশি আমি Manav Rachna Centre of Foreign Languages-এ স্প্যানিশ পড়েছি, এবং সেখানকার Diploma in Spanish শেষ করেছি প্রোগ্রামের সর্বোচ্চ নম্বর পেয়ে। এরপর আমি নয়াদিল্লির Instituto Cervantes-এ DELE C1 অর্জন করেছি, সেখানেই স্প্যানিশ শিক্ষিকা হিসেবে প্রশিক্ষণও নিয়েছি, আর তারপর B.Ed. ও M.Ed.-ও সম্পন্ন করেছি। আমার ছাত্রছাত্রীদের মতোই আমিও স্প্যানিশ শিখেছি একটি বিদেশি ভাষা হিসেবে, ধাপে ধাপে — তাই তারা যে পথ ধরে এগোচ্ছে, সেই পথ আমি চিনি।",
   "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
     "আমি স্পেন, ভারত, চীন, মার্কিন যুক্তরাষ্ট্র এবং আরও অনেক দেশের সব বয়সের ও সব স্তরের শিক্ষার্থীদের অনলাইনে স্প্যানিশ পড়িয়েছি; স্কুল ও বিশ্ববিদ্যালয়ের ছাত্রছাত্রীদের পড়িয়েছি অনলাইনে এবং ক্যাম্পাসে; আর গুরুগ্রামের একটি স্কুলে ভিজিটিং ফ্যাকাল্টি হিসেবে গ্রেড 5 থেকে 10-এর ছাত্রছাত্রীদের পড়িয়েছি। এ ছাড়া আমি স্পেনের Castilla-La Mancha-র একটি মাধ্যমিক স্কুলে ভাষা ও সংস্কৃতি সহকারী হিসেবে আট মাস কাটিয়েছি।",
   "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
     "Espanoria Learning সেই অভিজ্ঞতাকে সরাসরি পরিবারগুলির কাছে পৌঁছে দেয় — ছুটির ক্যাম্প, ছোট গ্রুপ ও ওয়ান-টু-ওয়ান ক্লাসের মাধ্যমে, প্রতিটি ক্লাসে একই লক্ষ্য নিয়ে: এমন স্প্যানিশ, যা বোঝা যায়, ব্যবহার করা যায় এবং মনে থাকে।",
-  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has C1-level Spanish from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
-    "আস্থা সচদেবা IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের স্প্যানিশ পড়ান। তাঁর রয়েছে নয়াদিল্লির Instituto Cervantes থেকে C1 স্তরের স্প্যানিশ এবং B.Ed. ও M.Ed. ডিগ্রি, আর তিনি Espanoria Learning-এর প্রতিষ্ঠাতা।",
+  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She holds the DELE C1 from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
+    "আস্থা সচদেবা IB, Cambridge, OxfordAQA ও ICSE কারিকুলামের ছাত্রছাত্রীদের স্প্যানিশ পড়ান। তাঁর রয়েছে নয়াদিল্লির Instituto Cervantes থেকে DELE C1 এবং B.Ed. ও M.Ed. ডিগ্রি, আর তিনি Espanoria Learning-এর প্রতিষ্ঠাতা।",
   "Curricula I teach":
     "আমি যে কারিকুলামগুলি পড়াই",
   "IB Middle Years Programme (Language acquisition)":
@@ -880,14 +882,14 @@ const dictionary: Dictionary = {
     "{teacher.yearsOfExperience} বছরের শিক্ষকতার অভিজ্ঞতা",
   "Spanish level":
     "স্প্যানিশের স্তর",
-  "C1, Instituto Cervantes, New Delhi":
-    "C1, Instituto Cervantes, নয়াদিল্লি",
+  "DELE C1, Instituto Cervantes, New Delhi":
+    "DELE C1, Instituto Cervantes, নয়াদিল্লি",
   "Qualifications and experience":
     "যোগ্যতা ও অভিজ্ঞতা",
   "Qualifications":
     "যোগ্যতা",
-  "Spanish at C1 level, Instituto Cervantes, New Delhi (2023)":
-    "C1 স্তরের স্প্যানিশ, Instituto Cervantes, নয়াদিল্লি (2023)",
+  "DELE C1, Instituto Cervantes, New Delhi (2023)":
+    "DELE C1, Instituto Cervantes, নয়াদিল্লি (2023)",
   "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)":
     "স্প্যানিশ শিক্ষকদের জন্য _Curso de Formación Inicial_, Instituto Cervantes, নয়াদিল্লি (2023)",
   "DELE B1, Instituto Cervantes, New Delhi (2019)":
@@ -1202,14 +1204,14 @@ const dictionary: Dictionary = {
     "{name}-এ যান",
   "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
     "গরমের ছুটিতে আনন্দের সঙ্গে এক ধাপ এগিয়ে থাকা: খেলা, গান, গল্প ও সংস্কৃতি, আর প্রতিদিনের পরিকল্পনাতেই থাকে সত্যিকারের অগ্রগতি।",
-  "Ages {summerCamp.ages} · {summerCamp.dates}":
-    "বয়স {summerCamp.ages} · {summerCamp.dates}",
+  "Ages {summerCamp.ages} · Dates to be finalised soon":
+    "বয়স {summerCamp.ages} · তারিখ শীঘ্রই চূড়ান্ত করা হবে",
   "Explore the Summer Camp":
     "সামার ক্যাম্প সম্পর্কে জানুন",
   "Spanish winter traditions, from _Navidad_ to _los Reyes Magos_, explored through stories, songs and games.":
     "_Navidad_ থেকে _los Reyes Magos_ পর্যন্ত স্প্যানিশ শীতকালীন ঐতিহ্য — গল্প, গান ও খেলার মধ্য দিয়ে।",
-  "Ages {winterCamp.ages} · {winterCamp.dates}":
-    "বয়স {winterCamp.ages} · {winterCamp.dates}",
+  "Ages {winterCamp.ages} · Dates to be finalised soon":
+    "বয়স {winterCamp.ages} · তারিখ শীঘ্রই চূড়ান্ত করা হবে",
   "Explore the Winter Camp":
     "উইন্টার ক্যাম্প সম্পর্কে জানুন",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":

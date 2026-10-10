@@ -1,6 +1,6 @@
 /**
  * Online Classes page wording.
- * Session length, fees and the platform are filled in once in facts.ts.
+ * Fees and the platform are filled in once in facts.ts.
  * Replace the remaining [PLACEHOLDERS] here with your own wording.
  */
 import type { Route } from "next";
@@ -143,7 +143,7 @@ const practicalities = {
     { label: "Levels", value: "A1, A2, B1 and B2" },
     { label: "Trial class", value: "Free, before regular classes begin" },
     { label: "Class days", value: "Customised, and agreed between parents and the teacher" },
-    { label: "Session length", value: "{onlineClasses.sessionLength}" },
+    { label: "Session length", value: "1 hour or 1½ hours; for groups of 6, 1 hour 45 minutes to 2 hours" },
     { label: "Platform", value: "{onlineClasses.platform}" },
     { label: "Taught in", value: "Mainly English, or Hindi if your child is more comfortable in it" },
     { label: "Group class fees", value: "{onlineClasses.groupFees}" },
@@ -203,6 +203,10 @@ const onlineFaq: readonly FaqItem[] = [
     answer: "One-to-one classes, groups of 2 or 3 students, or groups of 4 to 6 students.",
   },
   {
+    question: "How long is each class?",
+    answer: "Classes last 1 hour or 1½ hours. Classes for groups of 6 last 1 hour 45 minutes to 2 hours.",
+  },
+  {
     question: "How are class days decided?",
     answer: "Class days are customised for each student, and finalised in a conversation between parents and Astha.",
   },
@@ -214,10 +218,6 @@ const onlineFaq: readonly FaqItem[] = [
   {
     question: "How will I know how my child is doing?",
     answer: "Every month, you hear about your child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.",
-  },
-  {
-    question: "What is the cancellation and refund policy?",
-    answer: "[REFUND POLICY]",
   },
 ];
 

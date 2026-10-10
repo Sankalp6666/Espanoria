@@ -1,8 +1,9 @@
 /**
  * Summer Camp page wording.
- * Dates, fees and other details are filled in once in facts.ts. Replace the
- * remaining [PLACEHOLDERS] here with your own wording. The activity, schedule
- * and outcome lists are draft suggestions — edit them to match your plan.
+ * Ages and group size are filled in once in facts.ts. Dates, duration, timings,
+ * the venue and fees are marked "To be finalised soon" until they are decided.
+ * The activity, schedule and outcome lists are draft suggestions — edit them
+ * to match your plan.
  */
 import type { CampPageContent } from "./types";
 
@@ -12,7 +13,7 @@ export const summerCamp: CampPageContent = {
   seo: {
     title: "Spanish Summer Camp for School Students",
     description:
-      "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See dates, timings, fees and how to register.",
+      "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See what your child will do and how to register.",
     keywords: [
       "Spanish summer camp",
       "Spanish summer camp India",
@@ -43,13 +44,13 @@ export const summerCamp: CampPageContent = {
   facts: [
     { label: "Ages", value: "{summerCamp.ages}" },
     { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
-    { label: "Dates", value: "{summerCamp.dates}" },
-    { label: "Duration", value: "{summerCamp.duration}" },
-    { label: "Daily timings", value: "{summerCamp.dailyTimings}" },
+    { label: "Dates", value: "To be finalised soon" },
+    { label: "Duration", value: "To be finalised soon" },
+    { label: "Daily timings", value: "To be finalised soon" },
     { label: "Mode", value: "In person and online" },
-    { label: "In-person venue", value: "{summerCamp.venue}" },
+    { label: "In-person venue", value: "To be finalised soon" },
     { label: "Group size", value: "Groups of {summerCamp.groupSize}" },
-    { label: "Fees", value: "{summerCamp.fees}" },
+    { label: "Fees", value: "To be finalised soon" },
   ],
   audience: {
     title: "Who it is for",
@@ -109,36 +110,30 @@ export const summerCamp: CampPageContent = {
   },
   schedule: {
     title: "A day at camp",
-    intro: "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.",
+    intro: "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.",
     slots: [
       {
-        time: "[TIME]",
         title: "_¡Hola!_ Welcome circle",
         text: "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.",
       },
       {
-        time: "[TIME]",
         title: "Pattern of the day",
         text: "One short, clear explanation, followed by guided practice.",
       },
       {
-        time: "[TIME]",
         title: "Games and songs",
         text: "Active games and music using the day's language.",
       },
-      { time: "[TIME]", title: "Break", text: "A short rest." },
+      { title: "Break", text: "A short rest." },
       {
-        time: "[TIME]",
         title: "Speaking challenge",
         text: "Role-plays and partner tasks that use the new language for real.",
       },
       {
-        time: "[TIME]",
         title: "Culture and project time",
         text: "Explore a festival, a story or a place, or work on the camp project.",
       },
       {
-        time: "[TIME]",
         title: "_¡Hasta mañana!_",
         text: "A quick recap from memory, and one thing to tell the family at home.",
       },
@@ -153,12 +148,11 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer:
-        "The camp runs {summerCamp.dates}, both in person and online. In-person venue: {summerCamp.venue}. Daily timings: {summerCamp.dailyTimings}.",
+      answer: "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.",
     },
     {
       question: "How much does it cost?",
-      answer: "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].",
+      answer: "The fee, and what it includes, will be finalised soon.",
     },
     {
       question: "How many students are in each group?",

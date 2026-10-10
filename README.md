@@ -108,9 +108,9 @@ These details appear in several places and in all 13 languages. Replace the brac
 | In `facts.ts` | What to write |
 | --- | --- |
 | `teacher.yearsOfExperience` | Already filled in: `5+` (from your CV). Update it as the years go by |
-| `summerCamp.dates`, `.duration`, `.dailyTimings`, `.venue`, `.fees` | Summer Camp details still to fill in. Already filled in: `ages` (`6+`) and `groupSize` (`9`). `venue` is where the in-person camp takes place (the camp also runs online) |
+| `summerCamp.ages`, `.groupSize` | Already filled in: `6+` and `9` |
 | `winterCamp.…` | The same for the Winter Camp |
-| `onlineClasses.sessionLength`, `.groupFees`, `.oneToOneFees` | Online class details still to fill in. Already filled in: `platform` (`Google Meet`) |
+| `onlineClasses.groupFees`, `.oneToOneFees` | Online class fees still to fill in. Already filled in: `platform` (`Google Meet`) |
 | `privacy.retentionPeriod` | How long you keep enquiry emails, e.g. `12 months` |
 
 If a value contains English words (e.g. `10 days`), you can add its translation to each language file like any other sentence; otherwise it shows as written.
@@ -122,17 +122,16 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 - Your photo — add it (see §5)
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
-- `[WHAT THE FEE INCLUDES]`
-- `[TIME]` — the times in the sample day schedule
+- The dates, duration, daily timings, in-person venue, fees, what the fee includes and the times in the sample day are shown as "To be finalised soon". When they are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the "Dates to be finalised soon" line in `programmes.ts`); the sample-day slots accept an optional `time`.
 - Winter Camp only: `[REFUND POLICY]` (the Summer Camp policy is already written)
 - Already written: in person and online, groups of 9, and the junior (6–9), middle (10–14) and senior (14+) age groups.
 - The camp **activities, outcomes and sample day** are draft suggestions — edit them to match your plan.
 
 **Online Classes** (`online-classes.ts`)
-- `[REFUND POLICY]`
-- Already written: one-to-one classes and groups of 2–3 or 4–6, levels A1–B2, the free trial class (which also finds the starting level), class days agreed with parents, Google Meet, monthly PTMs, and lessons mainly in English or in Hindi when a student is more comfortable in it.
+- Fees only (in `facts.ts`, above). Online classes have no refund policy, and the website does not mention one.
+- Already written: session length (1 hour or 1½ hours; 1 hour 45 minutes to 2 hours for groups of 6), one-to-one classes and groups of 2–3 or 4–6, levels A1–B2, the free trial class (which also finds the starting level), class days agreed with parents, Google Meet, monthly PTMs, and lessons mainly in English or in Hindi when a student is more comfortable in it.
 
-**Fees tip:** show the full price including all taxes and mandatory charges, and publish your refund policy — Indian advertising rules treat hidden or "from" pricing as misleading.
+**Fees tip:** show the full price including all taxes and mandatory charges — Indian advertising rules treat hidden or "from" pricing as misleading.
 
 ---
 
