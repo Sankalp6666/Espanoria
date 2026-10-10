@@ -109,6 +109,11 @@ const camp = {
   title: "Why families choose our camps",
   items: [
     {
+      eyebrow: "_El idioma primero_",
+      title: "Learning Spanish comes first",
+      text: "The main focus is the Spanish language: understanding it, speaking it and using it with confidence. Culture from the Spanish-speaking world is part of the camp too.",
+    },
+    {
       eyebrow: "_Siempre con Astha_",
       title: "Taught by Astha herself",
       text: "Every session is taught by Astha, a qualified Spanish teacher with the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.",
@@ -128,7 +133,6 @@ const camp = {
       title: "Planned around memory",
       text: "Every day brings back what students learned before, so it has the best chance of lasting well beyond the camp.",
     },
-    spainCard,
     {
       eyebrow: "_Inglés o hindi_",
       title: "Taught in English, or in Hindi",

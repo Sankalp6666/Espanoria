@@ -90,6 +90,8 @@ const dictionary: Dictionary = {
     "ఆస్థా సచ్‌దేవా, Espanoria Learning వ్యవస్థాపకురాలు, స్పానిష్ టీచర్",
   "Dates, timings & fees":
     "తేదీలు, సమయాలు & ఫీజు",
+  "Registration opens soon":
+    "రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
   "_De un vistazo_ · At a glance":
     "_De un vistazo_ · ఒక్క చూపులో",
   "Camp details":
@@ -446,16 +448,18 @@ const dictionary: Dictionary = {
     "ఎంక్వైరీ పంపండి",
   "Spanish Summer Camp for School Students":
     "స్కూల్ విద్యార్థుల కోసం స్పానిష్ సమ్మర్ క్యాంప్",
-  "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See what your child will do and how to register.":
-    "భారతదేశంలోని స్కూల్ విద్యార్థుల కోసం స్పానిష్ సమ్మర్ క్యాంప్: ఆటలు, పాటలు, కథలు, సంస్కృతి — నిజమైన అవగాహన కోసం బోధన. మీ పిల్లలు ఏం చేస్తారో, రిజిస్టర్ ఎలా చేసుకోవాలో చూడండి.",
+  "A Spanish summer camp for school students in India: learn to understand and speak Spanish through games, songs and stories, with a taste of culture.":
+    "భారతదేశంలోని స్కూల్ విద్యార్థుల కోసం స్పానిష్ సమ్మర్ క్యాంప్: ఆటలు, పాటలు, కథల ద్వారా స్పానిష్ అర్థం చేసుకోవడం, మాట్లాడటం నేర్చుకోండి — సంస్కృతితో కొంత పరిచయం కూడా ఉంటుంది.",
   "Spanish Summer Camp":
     "స్పానిష్ సమ్మర్ క్యాంప్",
-  "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
-    "మీ పిల్లలు నిజంగా గుర్తుంచుకునే స్పానిష్ వేసవి: ఆటలు, పాటలు, కథలు, సంస్కృతి — ప్రతి రోజులోనూ నిజమైన పురోగతి ఉండేలా ప్రణాళిక. _¡Vamos!_",
+  "A summer of learning Spanish your child will actually remember: speaking, words and grammar through games, songs and stories, with a taste of culture and real progress built into every day. _¡Vamos!_":
+    "మీ పిల్లలు నిజంగా గుర్తుంచుకునే, స్పానిష్ నేర్చుకునే వేసవి: ఆటలు, పాటలు, కథల ద్వారా మాట్లాడటం, పదాలు, వ్యాకరణం — సంస్కృతితో కొంత పరిచయం కూడా; ప్రతి రోజులోనూ నిజమైన పురోగతి ఉండేలా ప్రణాళిక. _¡Vamos!_",
   "A summer camp that builds real Spanish":
     "నిజమైన స్పానిష్‌ను పెంపొందించే సమ్మర్ క్యాంప్",
-  "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
-    "మా స్పానిష్ సమ్మర్ క్యాంప్ సుదీర్ఘ సెలవులను ఆనందంగా ముందడుగు వేసే అవకాశంగా మారుస్తుంది. విద్యార్థులు ఆటలు, సంభాషణలు, సృజనాత్మక ప్రాజెక్టుల ద్వారా నేర్చుకుంటారు; ప్రతి కార్యకలాపాన్నీ జ్ఞాపకశక్తి ఎలా పనిచేస్తుందో దాని ఆధారంగా ప్లాన్ చేశాం: నేర్చుకున్నదాన్ని రోజురోజుకూ మళ్లీ గుర్తుచేసుకుంటూ, దానిపై ఇంకా నిర్మిస్తూ వెళ్తారు — అలా అది క్యాంప్ ముగిసిన తర్వాత కూడా చాలా కాలం నిలిచి ఉండేందుకు ఉత్తమ అవకాశం ఉంటుంది.",
+  "Our Spanish Summer Camp turns the long holiday into a joyful head start in the Spanish language. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.":
+    "మా స్పానిష్ సమ్మర్ క్యాంప్ సుదీర్ఘ సెలవులను స్పానిష్ భాషలో ఆనందమైన ముందడుగుగా మారుస్తుంది. విద్యార్థులు ఆటలు, సంభాషణలు, సృజనాత్మక ప్రాజెక్టుల ద్వారా నేర్చుకుంటారు; ప్రతి కార్యకలాపాన్నీ జ్ఞాపకశక్తి ఎలా పనిచేస్తుందో దాని ఆధారంగా ప్లాన్ చేశాం: నేర్చుకున్నదాన్ని రోజురోజుకూ మళ్లీ గుర్తుచేసుకుంటూ, దానిపై ఇంకా నిర్మిస్తూ వెళ్తారు — అలా అది క్యాంప్ ముగిసిన తర్వాత కూడా చాలా కాలం నిలిచి ఉండేందుకు ఉత్తమ అవకాశం ఉంటుంది.",
+  "The main focus is learning the language itself: understanding Spanish, speaking it and using it with confidence. Culture from the Spanish-speaking world is part of the camp too, explored in Spanish.":
+    "ప్రధాన దృష్టి భాషను నేర్చుకోవడంపైనే ఉంటుంది: స్పానిష్‌ను అర్థం చేసుకోవడం, మాట్లాడటం, దాన్ని ఆత్మవిశ్వాసంతో ఉపయోగించడం. స్పానిష్ మాట్లాడే ప్రపంచపు సంస్కృతి కూడా క్యాంప్‌లో ఒక భాగం; దాన్ని కూడా స్పానిష్‌లోనే తెలుసుకుంటారు.",
   "Complete beginners and students who already learn Spanish at school are both welcome, in person or online. Students are grouped by age, in groups of {summerCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
     "పూర్తిగా కొత్తగా మొదలుపెట్టేవారికీ, ఇప్పటికే స్కూల్‌లో స్పానిష్ నేర్చుకుంటున్న విద్యార్థులకీ స్వాగతం — ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా. విద్యార్థులను వయసు ప్రకారం {summerCamp.groupSize} మంది చొప్పున గ్రూపులుగా విభజిస్తాం: జూనియర్ గ్రూప్ (వయసు 6–9), మిడిల్ గ్రూప్ (10–14), సీనియర్ గ్రూప్ (14+).",
   "Ages":
@@ -466,10 +470,12 @@ const dictionary: Dictionary = {
     "జూనియర్ 6–9 · మిడిల్ 10–14 · సీనియర్ 14+",
   "Dates":
     "తేదీలు",
-  "To be finalised soon":
-    "త్వరలో ఖరారు చేస్తాం",
+  "To be announced soon":
+    "త్వరలో ప్రకటిస్తాం",
   "Duration":
     "వ్యవధి",
+  "To be finalised soon":
+    "త్వరలో ఖరారు చేస్తాం",
   "Daily timings":
     "రోజువారీ సమయాలు",
   "Mode":
@@ -500,14 +506,6 @@ const dictionary: Dictionary = {
     "మీ పిల్లలు ఏం చేస్తారు",
   "Every day mixes play with purposeful practice. A typical camp includes:":
     "ప్రతి రోజూ ఆటతో పాటు ఒక లక్ష్యంతో కూడిన సాధన ఉంటుంది. సాధారణంగా ఒక క్యాంప్‌లో ఇవి ఉంటాయి:",
-  "Language games":
-    "భాషా ఆటలు",
-  "Fast, fun games that bring back yesterday's words and patterns: the kind of no-pressure recall that strengthens memory.":
-    "నిన్నటి పదాలనూ, ప్యాటర్న్‌లనూ మళ్లీ గుర్తుకు తెచ్చే వేగవంతమైన, సరదా ఆటలు — జ్ఞాపకాన్ని బలపరిచే, ఒత్తిడి లేని రకమైన గుర్తుచేసుకునే సాధన.",
-  "Songs and stories":
-    "పాటలు, కథలు",
-  "Songs, rhymes and short stories that make new language easy to remember and fun to repeat.":
-    "కొత్త మాటలు సులువుగా గుర్తుండేలా, మళ్లీ మళ్లీ చెప్పుకోవడానికి సరదాగా ఉండేలా చేసే పాటలు, రైమ్స్, చిన్న కథలు.",
   "Speaking every day":
     "ప్రతిరోజూ మాట్లాడటం",
   "Role-plays and partner activities, such as ordering food, asking for directions or interviewing a friend.":
@@ -516,6 +514,14 @@ const dictionary: Dictionary = {
     "స్పానిష్ ఎలా పనిచేస్తుంది",
   "Short, clear explanations of one pattern at a time, so students understand what they are saying, not just repeat it.":
     "ఒకసారి ఒక్క ప్యాటర్న్ చొప్పున చిన్న, స్పష్టమైన వివరణలు — దాంతో విద్యార్థులు కేవలం తిరిగి చెప్పడం కాకుండా, తాము ఏం చెబుతున్నారో అర్థం చేసుకుంటారు.",
+  "Language games":
+    "భాషా ఆటలు",
+  "Fast, fun games that bring back yesterday's words and patterns: the kind of no-pressure recall that strengthens memory.":
+    "నిన్నటి పదాలనూ, ప్యాటర్న్‌లనూ మళ్లీ గుర్తుకు తెచ్చే వేగవంతమైన, సరదా ఆటలు — జ్ఞాపకాన్ని బలపరిచే, ఒత్తిడి లేని రకమైన గుర్తుచేసుకునే సాధన.",
+  "Songs and stories":
+    "పాటలు, కథలు",
+  "Songs, rhymes and short stories that make new language easy to remember and fun to repeat.":
+    "కొత్త మాటలు సులువుగా గుర్తుండేలా, మళ్లీ మళ్లీ చెప్పుకోవడానికి సరదాగా ఉండేలా చేసే పాటలు, రైమ్స్, చిన్న కథలు.",
   "The Spanish-speaking world":
     "స్పానిష్ మాట్లాడే ప్రపంచం",
   "Summer festivals, music, art and food from Spain and Latin America, explored in Spanish.":
@@ -538,8 +544,8 @@ const dictionary: Dictionary = {
     "క్యాంప్ ముగిసిన తర్వాత కూడా సాధన కొనసాగించడానికి ఒక సులువైన ప్లాన్",
   "A day at camp":
     "క్యాంప్‌లో ఒక రోజు",
-  "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.":
-    "క్యాంప్‌లో ఒక రోజు ఎలా సాగుతుందో చెప్పే ఉదాహరణ ఇది. రోజువారీ సమయాలు, రోజులోని ఒక్కో భాగానికి సమయం త్వరలో ఖరారు చేస్తాం.",
+  "An example of how a camp day is structured. The daily timings and the time of each part of the day will be announced soon.":
+    "క్యాంప్‌లో ఒక రోజు ఎలా సాగుతుందో చెప్పే ఉదాహరణ ఇది. రోజువారీ సమయాలు, రోజులోని ఒక్కో భాగానికి సమయం త్వరలో ప్రకటిస్తాం.",
   "_¡Hola!_ Welcome circle":
     "_¡Hola!_ స్వాగత సర్కిల్",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
@@ -574,8 +580,8 @@ const dictionary: Dictionary = {
     "అవసరం లేదు. కొత్తగా మొదలుపెట్టేవారికి సాదర స్వాగతం. విద్యార్థులను వయసు ప్రకారం గ్రూపులుగా విభజిస్తాం; ఇప్పటికే స్కూల్‌లో స్పానిష్ నేర్చుకుంటున్న విద్యార్థులు కూడా తమకు తగిన స్థాయిలో నేర్చుకునేలా కార్యకలాపాలను ప్లాన్ చేస్తాం.",
   "When and where is the camp?":
     "క్యాంప్ ఎప్పుడు, ఎక్కడ జరుగుతుంది?",
-  "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.":
-    "క్యాంప్ ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. తేదీలు, రోజువారీ సమయాలు, ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో ఖరారు చేస్తాం.",
+  "The camp runs both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.":
+    "క్యాంప్ ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. తేదీలు, రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో ఖరారు చేస్తాం.",
   "How much does it cost?":
     "ఫీజు ఎంత?",
   "The fee, and what it includes, will be finalised soon.":
@@ -594,32 +600,34 @@ const dictionary: Dictionary = {
     "ఆస్థా ముఖ్యంగా ఇంగ్లీష్‌లో బోధిస్తారు. మీ పిల్లలకు ఇంగ్లీష్ రాకపోతే లేదా వారు హిందీలో ఎక్కువ సౌకర్యంగా ఉంటే, ఆమె హిందీలో బోధించగలరు.",
   "How do I register?":
     "రిజిస్టర్ ఎలా చేసుకోవాలి?",
-  "Email, call or message us on WhatsApp. We will confirm availability and share the next steps.":
-    "మాకు ఈమెయిల్ చేయండి, ఫోన్ చేయండి, లేదా WhatsAppలో మెసేజ్ చేయండి. ఖాళీలు ఉన్నాయో లేదో నిర్ధారించి, తదుపరి దశలను మీకు తెలియజేస్తాం.",
+  "Registration opens soon. In the meantime, email, call or message us on WhatsApp, and we will share the next steps as soon as it opens.":
+    "రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది. ఈలోగా మాకు ఈమెయిల్ చేయండి, ఫోన్ చేయండి, లేదా WhatsAppలో మెసేజ్ చేయండి; రిజిస్ట్రేషన్ ప్రారంభం కాగానే తదుపరి దశలను మీకు తెలియజేస్తాం.",
   "What is the cancellation and refund policy?":
     "క్యాన్సిలేషన్, రీఫండ్ పాలసీ ఏమిటి?",
   "Cancellations are accepted if you let us know at least one week before the camp starts. Refunds are given when a valid reason is provided.":
     "క్యాంప్ మొదలవడానికి కనీసం ఒక వారం ముందే తెలియజేస్తే క్యాన్సిలేషన్‌ను అంగీకరిస్తాం. సరైన కారణం తెలిపితే రీఫండ్ ఇస్తాం.",
-  "Save a place at the Summer Camp":
-    "సమ్మర్ క్యాంప్‌లో సీటు రిజర్వ్ చేసుకోండి",
-  "Tell us about your child and we will confirm dates, availability and the next steps.":
-    "మీ పిల్లల గురించి మాకు చెప్పండి; తేదీలు, ఖాళీల వివరాలను నిర్ధారించి, తదుపరి దశలను తెలియజేస్తాం.",
+  "Registration for the Summer Camp opens soon":
+    "సమ్మర్ క్యాంప్ రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
+  "Tell us about your child now, and we will let you know as soon as registration opens.":
+    "మీ పిల్లల గురించి ఇప్పుడే మాకు చెప్పండి; రిజిస్ట్రేషన్ ప్రారంభం కాగానే మీకు తెలియజేస్తాం.",
   "Enquire about Summer Camp":
     "సమ్మర్ క్యాంప్ గురించి ఎంక్వైరీ చేయండి",
   "Spanish Winter Camp for School Students":
     "స్కూల్ విద్యార్థుల కోసం స్పానిష్ వింటర్ క్యాంప్",
-  "A festive Spanish winter camp for school students in India: Spanish and Latin American winter traditions, stories, songs and games, taught for real understanding.":
-    "భారతదేశంలోని స్కూల్ విద్యార్థుల కోసం పండుగ వాతావరణంలో స్పానిష్ వింటర్ క్యాంప్: స్పెయిన్, లాటిన్ అమెరికాల శీతాకాల సంప్రదాయాలు, కథలు, పాటలు, ఆటలు — నిజమైన అవగాహన కోసం బోధన.",
+  "A Spanish winter camp for school students in India: learn to understand and speak Spanish through stories, songs and games, with festive traditions.":
+    "భారతదేశంలోని స్కూల్ విద్యార్థుల కోసం స్పానిష్ వింటర్ క్యాంప్: కథలు, పాటలు, ఆటల ద్వారా స్పానిష్ అర్థం చేసుకోవడం, మాట్లాడటం నేర్చుకోండి — పండుగ సంప్రదాయాలు కూడా ఉంటాయి.",
   "Spanish Winter Camp":
     "స్పానిష్ వింటర్ క్యాంప్",
-  "Spend the winter break with Spanish: festive traditions, stories, songs and games, with real learning built into every day. _¡Felices fiestas!_":
-    "శీతాకాల సెలవులను స్పానిష్‌తో గడపండి: పండుగ సంప్రదాయాలు, కథలు, పాటలు, ఆటలు — ప్రతి రోజులోనూ నిజమైన అభ్యాసం ఉండేలా ప్రణాళిక. _¡Felices fiestas!_",
-  "A festive way to keep Spanish alive":
-    "పండుగ వాతావరణంలో స్పానిష్‌ను సజీవంగా ఉంచే మార్గం",
-  "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.":
-    "స్పానిష్ మాట్లాడే ప్రపంచం పండుగలను ఎలా జరుపుకుంటుందో తెలుసుకోవడానికి శీతాకాల సెలవులు ఎంతో అనువైన సమయం. మా వింటర్ క్యాంప్ _Navidad_, _Nochevieja_, _el Día de Reyes_ సంప్రదాయాలను కథలు, పాటలు, ఆటలు, సృజనాత్మక ప్రాజెక్టుల ద్వారా పరిచయం చేస్తుంది.",
+  "Spend the winter break learning Spanish: speaking, words and grammar through stories, songs and games, with a taste of the season's traditions and real learning built into every day. _¡Felices fiestas!_":
+    "శీతాకాల సెలవులను స్పానిష్ నేర్చుకుంటూ గడపండి: కథలు, పాటలు, ఆటల ద్వారా మాట్లాడటం, పదాలు, వ్యాకరణం — ఈ పండుగ సీజన్ సంప్రదాయాలతో కొంత పరిచయం కూడా; ప్రతి రోజులోనూ నిజమైన అభ్యాసం ఉండేలా ప్రణాళిక. _¡Felices fiestas!_",
+  "A winter break that builds real Spanish":
+    "నిజమైన స్పానిష్‌ను పెంపొందించే శీతాకాల సెలవులు",
+  "Our Winter Camp keeps students learning Spanish over the break. The main focus is the language itself: understanding Spanish, speaking it and using it with confidence, through stories, songs, games and creative projects.":
+    "మా వింటర్ క్యాంప్‌తో విద్యార్థులు సెలవుల్లోనూ స్పానిష్ నేర్చుకోవడం కొనసాగిస్తారు. ప్రధాన దృష్టి భాషపైనే ఉంటుంది: కథలు, పాటలు, ఆటలు, సృజనాత్మక ప్రాజెక్టుల ద్వారా స్పానిష్‌ను అర్థం చేసుకోవడం, మాట్లాడటం, దాన్ని ఆత్మవిశ్వాసంతో ఉపయోగించడం.",
   "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome, in person or online.":
     "ఈ సరదా వెనుక ఒక స్పష్టమైన ప్రణాళిక ఉంది: ప్రతి రోజూ అంతకు ముందు నేర్చుకున్నదాన్ని మళ్లీ గుర్తుచేసి, దానిపై ఇంకా నిర్మిస్తుంది — దాంతో సెలవుల్లో మీ పిల్లలు నేర్చుకునే స్పానిష్ స్కూల్ మళ్లీ మొదలయ్యే సమయానికి కూడా గుర్తుండేందుకు ఉత్తమ అవకాశం ఉంటుంది. కొత్తగా మొదలుపెట్టేవారికీ, ఇప్పటికే స్పానిష్ నేర్చుకుంటున్న విద్యార్థులకీ స్వాగతం — ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా.",
+  "Culture is part of the camp too: students discover how the Spanish-speaking world celebrates _Navidad_, _Nochevieja_ and _el Día de Reyes_, and use these traditions to practise their Spanish.":
+    "సంస్కృతి కూడా క్యాంప్‌లో ఒక భాగం: స్పానిష్ మాట్లాడే ప్రపంచం _Navidad_, _Nochevieja_, _el Día de Reyes_ పండుగలను ఎలా జరుపుకుంటుందో విద్యార్థులు తెలుసుకుంటారు; ఈ సంప్రదాయాలను ఉపయోగించుకుని తమ స్పానిష్‌ను సాధన చేస్తారు.",
   "Students are grouped by age, in groups of {winterCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
     "విద్యార్థులను వయసు ప్రకారం {winterCamp.groupSize} మంది చొప్పున గ్రూపులుగా విభజిస్తాం: జూనియర్ గ్రూప్ (వయసు 6–9), మిడిల్ గ్రూప్ (10–14), సీనియర్ గ్రూప్ (14+).",
   "Groups of {winterCamp.groupSize}":
@@ -634,22 +642,22 @@ const dictionary: Dictionary = {
     "వచ్చే టర్మ్ స్పానిష్ పాఠాలకు లేదా అసెస్‌మెంట్లకు సిద్ధమవుతున్న విద్యార్థులు",
   "Children who love stories, music, games and festivals":
     "కథలు, సంగీతం, ఆటలు, పండుగలను ఇష్టపడే పిల్లలు",
-  "Every day combines winter traditions with purposeful Spanish practice. A typical camp includes:":
-    "ప్రతి రోజూ శీతాకాల సంప్రదాయాలతో పాటు ఒక లక్ష్యంతో కూడిన స్పానిష్ సాధన ఉంటుంది. సాధారణంగా ఒక క్యాంప్‌లో ఇవి ఉంటాయి:",
-  "Winter traditions":
-    "శీతాకాల సంప్రదాయాలు",
-  "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.":
-    "స్పెయిన్, లాటిన్ అమెరికాల్లో ఈ పండుగ సీజన్‌ను ఎలా జరుపుకుంటారు — కొత్త సంవత్సరానికి ముందు రోజు అర్ధరాత్రి _las doce uvas_ నుంచి, జనవరి 6న _los Reyes Magos_ వరకు.",
-  "Carols and stories":
-    "క్యారల్ పాటలు, కథలు",
-  "Seasonal songs and short stories that make new words and phrases easy to remember.":
-    "కొత్త పదాలు, వాక్యాలు సులువుగా గుర్తుండేలా చేసే పండుగ సీజన్ పాటలు, చిన్న కథలు.",
-  "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.":
-    "ఇంతకు ముందు నేర్చుకున్న పదాలు, ప్యాటర్న్‌లను మళ్లీ గుర్తుకు తెచ్చే చిన్న చిన్న ఆటలు — అవి దీర్ఘకాలిక జ్ఞాపకంలో నిలిచి ఉండేలా.",
+  "Every day is built around purposeful Spanish practice, with winter traditions to bring it to life. A typical camp includes:":
+    "ప్రతి రోజూ ఒక లక్ష్యంతో కూడిన స్పానిష్ సాధనే కేంద్రంగా సాగుతుంది; దానికి జీవం పోసేలా శీతాకాల సంప్రదాయాలు తోడుంటాయి. సాధారణంగా ఒక క్యాంప్‌లో ఇవి ఉంటాయి:",
   "Role-plays and partner tasks, such as planning a celebration, describing gifts or talking about the holidays.":
     "రోల్-ప్లేలు, జంటగా చేసే టాస్క్‌లు — ఉదాహరణకు ఒక వేడుకను ప్లాన్ చేయడం, బహుమతులను వర్ణించడం, లేదా సెలవుల గురించి మాట్లాడటం.",
   "One clear pattern at a time, with plenty of practice, so students understand what they are saying.":
     "ఒకసారి ఒక్క స్పష్టమైన ప్యాటర్న్, దానితో పాటు బోలెడంత సాధన — దాంతో విద్యార్థులు తాము ఏం చెబుతున్నారో అర్థం చేసుకుంటారు.",
+  "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.":
+    "ఇంతకు ముందు నేర్చుకున్న పదాలు, ప్యాటర్న్‌లను మళ్లీ గుర్తుకు తెచ్చే చిన్న చిన్న ఆటలు — అవి దీర్ఘకాలిక జ్ఞాపకంలో నిలిచి ఉండేలా.",
+  "Carols and stories":
+    "క్యారల్ పాటలు, కథలు",
+  "Seasonal songs and short stories that make new words and phrases easy to remember.":
+    "కొత్త పదాలు, వాక్యాలు సులువుగా గుర్తుండేలా చేసే పండుగ సీజన్ పాటలు, చిన్న కథలు.",
+  "Winter traditions":
+    "శీతాకాల సంప్రదాయాలు",
+  "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.":
+    "స్పెయిన్, లాటిన్ అమెరికాల్లో ఈ పండుగ సీజన్‌ను ఎలా జరుపుకుంటారు — కొత్త సంవత్సరానికి ముందు రోజు అర్ధరాత్రి _las doce uvas_ నుంచి, జనవరి 6న _los Reyes Magos_ వరకు.",
   "Students make something to share, such as a greetings card, a festive recipe card or a short presentation.":
     "విద్యార్థులు అందరితో పంచుకోవడానికి ఏదైనా తయారుచేస్తారు — ఉదాహరణకు ఒక గ్రీటింగ్ కార్డ్, పండుగ వంటకం రెసిపీ కార్డ్, లేదా ఒక చిన్న ప్రెజెంటేషన్.",
   "Words and phrases for celebrations, family, food, weather and the holidays":
@@ -668,8 +676,8 @@ const dictionary: Dictionary = {
     "పలకరింపులు, ఆ రోజు ప్లాన్, నిన్న నేర్చుకున్నది గుర్తుచేసుకునే ఒక చిన్న ఆట.",
   "Traditions and stories":
     "సంప్రదాయాలు, కథలు",
-  "Discover a winter celebration from the Spanish-speaking world.":
-    "స్పానిష్ మాట్లాడే ప్రపంచంలోని ఒక శీతాకాల వేడుక గురించి తెలుసుకోవడం.",
+  "A story or a winter celebration from the Spanish-speaking world, explored in Spanish.":
+    "స్పానిష్ మాట్లాడే ప్రపంచంలోని ఒక కథ లేదా ఒక శీతాకాల వేడుక గురించి స్పానిష్‌లోనే తెలుసుకోవడం.",
   "Role-plays and partner tasks using the new language.":
     "కొత్తగా నేర్చుకున్న మాటలను వాడుతూ రోల్-ప్లేలు, జంటగా చేసే టాస్క్‌లు.",
   "Project time":
@@ -680,8 +688,8 @@ const dictionary: Dictionary = {
     "ఇంటికి వెళ్లే ముందు, నేర్చుకున్నదాన్ని జ్ఞాపకం నుంచి త్వరగా ఒకసారి గుర్తుచేసుకోవడం.",
   "Students learn in groups of {winterCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
     "విద్యార్థులు {winterCamp.groupSize} మంది చొప్పున గ్రూపుల్లో నేర్చుకుంటారు; గ్రూపులు వయసు ప్రకారం ఉంటాయి: జూనియర్ (6–9), మిడిల్ (10–14), సీనియర్ (14+). చిన్న గ్రూపుల వల్ల ప్రతి చిన్నారికీ మాట్లాడటానికి చాలా అవకాశాలు దొరుకుతాయి.",
-  "Save a place at the Winter Camp":
-    "వింటర్ క్యాంప్‌లో సీటు రిజర్వ్ చేసుకోండి",
+  "Registration for the Winter Camp opens soon":
+    "వింటర్ క్యాంప్ రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
   "Enquire about Winter Camp":
     "వింటర్ క్యాంప్ గురించి ఎంక్వైరీ చేయండి",
   "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE":
@@ -1134,16 +1142,16 @@ const dictionary: Dictionary = {
     "మీ ఫీడ్‌లో రోజువారీ స్పానిష్, సంస్కృతి, కాస్త స్ఫూర్తి.",
   "Visit {name}":
     "{name} చూడండి",
-  "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
-    "వేసవిలో ఆనందంగా ముందడుగు: ఆటలు, పాటలు, కథలు, సంస్కృతి — ప్రతి రోజులోనూ నిజమైన పురోగతి ఉండేలా ప్రణాళిక.",
-  "Ages {summerCamp.ages} · Dates to be finalised soon":
-    "వయసు {summerCamp.ages} · తేదీలు త్వరలో ఖరారు చేస్తాం",
+  "A joyful summer head start in the Spanish language: speaking, words and grammar through games, songs and stories, with a taste of culture.":
+    "వేసవిలో స్పానిష్ భాషలో ఆనందంగా ముందడుగు: ఆటలు, పాటలు, కథల ద్వారా మాట్లాడటం, పదాలు, వ్యాకరణం — సంస్కృతితో కొంత పరిచయం కూడా.",
+  "Ages {summerCamp.ages} · Registration opens soon":
+    "వయసు {summerCamp.ages} · రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
   "Explore the Summer Camp":
     "సమ్మర్ క్యాంప్ వివరాలు చూడండి",
-  "Spanish winter traditions, from _Navidad_ to _los Reyes Magos_, explored through stories, songs and games.":
-    "_Navidad_ నుంచి _los Reyes Magos_ వరకు స్పానిష్ శీతాకాల సంప్రదాయాలు — కథలు, పాటలు, ఆటల ద్వారా.",
-  "Ages {winterCamp.ages} · Dates to be finalised soon":
-    "వయసు {winterCamp.ages} · తేదీలు త్వరలో ఖరారు చేస్తాం",
+  "Learn Spanish over the winter break through stories, songs and games, with festive traditions from _Navidad_ to _los Reyes Magos_.":
+    "శీతాకాల సెలవుల్లో కథలు, పాటలు, ఆటల ద్వారా స్పానిష్ నేర్చుకోండి — _Navidad_ నుంచి _los Reyes Magos_ వరకు పండుగ సంప్రదాయాలతో పాటు.",
+  "Ages {winterCamp.ages} · Registration opens soon":
+    "వయసు {winterCamp.ages} · రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
   "Explore the Winter Camp":
     "వింటర్ క్యాంప్ వివరాలు చూడండి",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
@@ -1220,6 +1228,10 @@ const dictionary: Dictionary = {
     "సీనియర్ విద్యార్థులకు (14+) DELE పరీక్ష ప్రిపరేషన్ అందుబాటులో ఉంది.",
   "Why families choose our camps":
     "కుటుంబాలు మా క్యాంప్‌లను ఎందుకు ఎంచుకుంటాయి",
+  "Learning Spanish comes first":
+    "స్పానిష్ నేర్చుకోవడానికే మొదటి ప్రాధాన్యం",
+  "The main focus is the Spanish language: understanding it, speaking it and using it with confidence. Culture from the Spanish-speaking world is part of the camp too.":
+    "ప్రధాన దృష్టి స్పానిష్ భాషపై ఉంటుంది: దాన్ని అర్థం చేసుకోవడం, మాట్లాడటం, ఆత్మవిశ్వాసంతో ఉపయోగించడం. స్పానిష్ మాట్లాడే ప్రపంచపు సంస్కృతి కూడా క్యాంప్‌లో ఒక భాగం.",
   "Taught by Astha herself":
     "ఆస్థా స్వయంగా బోధిస్తారు",
   "Every session is taught by Astha, a qualified Spanish teacher with the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":

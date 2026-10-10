@@ -1,9 +1,15 @@
 /**
  * Summer Camp page wording.
- * Ages and group size are filled in once in facts.ts. Dates, duration, timings,
- * the venue and fees are marked "To be finalised soon" until they are decided.
+ * Ages and group size are filled in once in facts.ts. Registration opens soon.
+ * The dates, daily timings and sample-day times are "To be announced soon".
+ * The duration (number of days), in-person venue and fees (and what the fee
+ * includes) are "To be finalised soon" until Astha sends them.
  * The activity, schedule and outcome lists are draft suggestions — edit them
  * to match your plan.
+ *
+ * The camps' main focus is learning the Spanish language (understanding it,
+ * speaking it and using it). Culture from the Spanish-speaking world is one
+ * part of the camp, never the main focus: keep the wording that way.
  */
 import type { CampPageContent } from "./types";
 
@@ -13,7 +19,7 @@ export const summerCamp: CampPageContent = {
   seo: {
     title: "Spanish Summer Camp for School Students",
     description:
-      "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See what your child will do and how to register.",
+      "A Spanish summer camp for school students in India: learn to understand and speak Spanish through games, songs and stories, with a taste of culture.",
     keywords: [
       "Spanish summer camp",
       "Spanish summer camp India",
@@ -25,28 +31,29 @@ export const summerCamp: CampPageContent = {
     ],
     shareImage: {
       title: "Spanish Summer Camp",
-      subtitle: "Games, songs, stories and culture, taught for real understanding",
+      subtitle: "Learn Spanish this summer through games, songs and stories",
       alt: "Spanish Summer Camp by Espanoria Learning",
     },
   },
   hero: {
     eyebrow: "_Campamento de verano_",
     title: "Spanish Summer Camp",
-    lead: "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_",
+    lead: "A summer of learning Spanish your child will actually remember: speaking, words and grammar through games, songs and stories, with a taste of culture and real progress built into every day. _¡Vamos!_",
   },
   overview: {
     title: "A summer camp that builds real Spanish",
     paragraphs: [
-      "Our Spanish Summer Camp turns the long holiday into a joyful head start. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.",
+      "Our Spanish Summer Camp turns the long holiday into a joyful head start in the Spanish language. Students learn through play, conversation and creative projects, and every activity is planned around how memory works: what they learn is revisited and built on day by day, so it has the best chance of lasting well beyond the camp.",
+      "The main focus is learning the language itself: understanding Spanish, speaking it and using it with confidence. Culture from the Spanish-speaking world is part of the camp too, explored in Spanish.",
       "Complete beginners and students who already learn Spanish at school are both welcome, in person or online. Students are grouped by age, in groups of {summerCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).",
     ],
   },
   facts: [
     { label: "Ages", value: "{summerCamp.ages}" },
     { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
-    { label: "Dates", value: "To be finalised soon" },
+    { label: "Dates", value: "To be announced soon" },
     { label: "Duration", value: "To be finalised soon" },
-    { label: "Daily timings", value: "To be finalised soon" },
+    { label: "Daily timings", value: "To be announced soon" },
     { label: "Mode", value: "In person and online" },
     { label: "In-person venue", value: "To be finalised soon" },
     { label: "Group size", value: "Groups of {summerCamp.groupSize}" },
@@ -67,16 +74,6 @@ export const summerCamp: CampPageContent = {
     intro: "Every day mixes play with purposeful practice. A typical camp includes:",
     items: [
       {
-        eyebrow: "_Juegos_",
-        title: "Language games",
-        text: "Fast, fun games that bring back yesterday's words and patterns: the kind of no-pressure recall that strengthens memory.",
-      },
-      {
-        eyebrow: "_Canciones y cuentos_",
-        title: "Songs and stories",
-        text: "Songs, rhymes and short stories that make new language easy to remember and fun to repeat.",
-      },
-      {
         eyebrow: "_Conversación_",
         title: "Speaking every day",
         text: "Role-plays and partner activities, such as ordering food, asking for directions or interviewing a friend.",
@@ -85,6 +82,16 @@ export const summerCamp: CampPageContent = {
         eyebrow: "_Patrones_",
         title: "How Spanish works",
         text: "Short, clear explanations of one pattern at a time, so students understand what they are saying, not just repeat it.",
+      },
+      {
+        eyebrow: "_Juegos_",
+        title: "Language games",
+        text: "Fast, fun games that bring back yesterday's words and patterns: the kind of no-pressure recall that strengthens memory.",
+      },
+      {
+        eyebrow: "_Canciones y cuentos_",
+        title: "Songs and stories",
+        text: "Songs, rhymes and short stories that make new language easy to remember and fun to repeat.",
       },
       {
         eyebrow: "_Cultura_",
@@ -110,7 +117,7 @@ export const summerCamp: CampPageContent = {
   },
   schedule: {
     title: "A day at camp",
-    intro: "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.",
+    intro: "An example of how a camp day is structured. The daily timings and the time of each part of the day will be announced soon.",
     slots: [
       {
         title: "_¡Hola!_ Welcome circle",
@@ -148,7 +155,7 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.",
+      answer: "The camp runs both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.",
     },
     {
       question: "How much does it cost?",
@@ -171,7 +178,7 @@ export const summerCamp: CampPageContent = {
     {
       question: "How do I register?",
       answer:
-        "Email, call or message us on WhatsApp. We will confirm availability and share the next steps.",
+        "Registration opens soon. In the meantime, email, call or message us on WhatsApp, and we will share the next steps as soon as it opens.",
     },
     {
       question: "What is the cancellation and refund policy?",
@@ -180,9 +187,9 @@ export const summerCamp: CampPageContent = {
     },
   ],
   cta: {
-    eyebrow: "_¡Inscríbete!_",
-    title: "Save a place at the Summer Camp",
-    text: "Tell us about your child and we will confirm dates, availability and the next steps.",
+    eyebrow: "_¡Muy pronto!_",
+    title: "Registration for the Summer Camp opens soon",
+    text: "Tell us about your child now, and we will let you know as soon as registration opens.",
     primary: { label: "Enquire about Summer Camp", href: "/contact" },
   },
 };
