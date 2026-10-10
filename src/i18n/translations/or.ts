@@ -1156,8 +1156,8 @@ const dictionary: Dictionary = {
     "ଶେଷ ଅପଡେଟ: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "ଆପଣଙ୍କ ତଥ୍ୟ ବିଷୟରେ ପ୍ରଶ୍ନ ଅଛି କି? {email}କୁ ଇମେଲ କରନ୍ତୁ କିମ୍ବା {phone}ରେ କଲ କରନ୍ତୁ।",
-  "7 October 2026":
-    "7 ଅକ୍ଟୋବର 2026",
+  "10 October 2026":
+    "10 ଅକ୍ଟୋବର 2026",
   "What we collect":
     "ଆମେ କ'ଣ ସଂଗ୍ରହ କରୁ",
   "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
@@ -1178,8 +1178,8 @@ const dictionary: Dictionary = {
     "ଆମ କ୍ଲାସ ଓ କ୍ୟାମ୍ପ ସ୍କୁଲ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ, ତେଣୁ 18 ବର୍ଷରୁ କମ ବୟସର ଯେକୌଣସି ପିଲା ପାଇଁ ଆମେ ବାପା, ମାଆ ବା ଅଭିଭାବକଙ୍କୁ ଏନକ୍ୱାରି ପଠାଇବାକୁ ଅନୁରୋଧ କରୁ।",
   "How long we keep it":
     "ଆମେ ଏହାକୁ କେତେ ଦିନ ରଖୁ",
-  "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.":
-    "ଉତ୍ତର ଦେବା ପାଇଁ ଓ ଆପଣ ସାଇନ ଅପ କରୁଥିବା ଯେକୌଣସି ସେବା ପ୍ରଦାନ କରିବା ପାଇଁ ଯେତେ ଦିନ ଆବଶ୍ୟକ, କେବଳ ସେତେ ଦିନ ଆମେ ଏନକ୍ୱାରି ଇମେଲ ରଖୁ: {privacy.retentionPeriod}।",
+  "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
+    "ଏନକ୍ୱାରି ଇମେଲ କେତେ ଦିନ ରଖାଯିବ, ସେଥିପାଇଁ କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟସୀମା ନାହିଁ, କିନ୍ତୁ ଆପଣ ଯେକୌଣସି ସମୟରେ ଆପଣଙ୍କ ଇମେଲ ଡିଲିଟ କରିବାକୁ ଆମକୁ କହିପାରିବେ।",
   "Your choices":
     "ଆପଣଙ୍କ ବିକଳ୍ପ",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":

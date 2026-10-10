@@ -1156,8 +1156,8 @@ const dictionary: Dictionary = {
     "अंतिम अपडेट: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "अपने डेटा के बारे में कोई सवाल है? {email} पर ईमेल करें या {phone} पर कॉल करें।",
-  "7 October 2026":
-    "7 अक्टूबर 2026",
+  "10 October 2026":
+    "10 अक्टूबर 2026",
   "What we collect":
     "हम क्या जानकारी लेते हैं",
   "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
@@ -1178,8 +1178,8 @@ const dictionary: Dictionary = {
     "हमारी क्लासेज़ और कैंप स्कूली छात्रों के लिए हैं, इसलिए 18 साल से कम उम्र के किसी भी व्यक्ति के लिए हम माता-पिता या अभिभावक से पूछताछ भेजने का अनुरोध करते हैं।",
   "How long we keep it":
     "हम इसे कितने समय तक रखते हैं",
-  "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.":
-    "हम पूछताछ वाले ईमेल सिर्फ़ तब तक रखते हैं, जब तक हमें जवाब देने और आपकी ली गई किसी भी सेवा को उपलब्ध कराने के लिए उनकी ज़रूरत होती है: {privacy.retentionPeriod}।",
+  "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
+    "पूछताछ वाले ईमेल रखने की कोई तय समय-सीमा नहीं है, लेकिन आप कभी भी हमसे अपने ईमेल डिलीट करने के लिए कह सकते हैं।",
   "Your choices":
     "आपके विकल्प",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":

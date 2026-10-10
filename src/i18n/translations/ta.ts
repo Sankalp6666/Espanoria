@@ -1156,8 +1156,8 @@ const dictionary: Dictionary = {
     "கடைசியாகப் புதுப்பிக்கப்பட்டது: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "உங்கள் தரவு பற்றிக் கேள்விகள் உள்ளனவா? {email} என்ற முகவரிக்கு மின்னஞ்சல் அனுப்புங்கள் அல்லது {phone} என்ற எண்ணில் அழையுங்கள்.",
-  "7 October 2026":
-    "7 அக்டோபர் 2026",
+  "10 October 2026":
+    "10 அக்டோபர் 2026",
   "What we collect":
     "நாங்கள் எதைச் சேகரிக்கிறோம்",
   "When you send an enquiry, we receive the details you type into the form: your name, email address, mobile number, the student's grade, the school curriculum, the programmes you are interested in and your message.":
@@ -1178,8 +1178,8 @@ const dictionary: Dictionary = {
     "எங்கள் வகுப்புகளும் கேம்ப்களும் பள்ளி மாணவர்களுக்கானவை; எனவே 18 வயதுக்குட்பட்ட எவருக்காகவும் பெற்றோர் அல்லது பாதுகாவலரே விசாரணையை அனுப்ப வேண்டும் என்று கேட்டுக்கொள்கிறோம்.",
   "How long we keep it":
     "நாங்கள் அதை எவ்வளவு காலம் வைத்திருக்கிறோம்",
-  "We keep enquiry emails only for as long as we need them to respond and to provide any service you sign up for: {privacy.retentionPeriod}.":
-    "உங்களுக்குப் பதிலளிக்கவும், நீங்கள் பதிவுசெய்யும் சேவையை வழங்கவும் தேவைப்படும் காலம் வரை மட்டுமே விசாரணை மின்னஞ்சல்களை வைத்திருக்கிறோம்: {privacy.retentionPeriod}.",
+  "There is no fixed time limit for how long we keep enquiry emails, but you can ask us to delete yours at any time.":
+    "விசாரணை மின்னஞ்சல்களை எவ்வளவு காலம் வைத்திருப்போம் என்பதற்கு நிர்ணயிக்கப்பட்ட கால வரம்பு எதுவும் இல்லை; ஆனால் உங்கள் மின்னஞ்சல்களை நீக்குமாறு எந்த நேரத்திலும் எங்களிடம் கேட்கலாம்.",
   "Your choices":
     "உங்கள் விருப்பங்கள்",
   "You can ask us at any time to show you, correct or delete the details you have sent us. Just email us and we will respond promptly.":
