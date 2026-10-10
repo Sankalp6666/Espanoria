@@ -585,11 +585,12 @@ html:lang(ur) {
     background-image: var(--wash-paper);
   }
 
-  .bg-sand:nth-of-type(3n + 1) {
+  /* Counted among the coloured sections only, so the three washes rotate evenly. */
+  .bg-sand:nth-child(3n + 2 of .bg-sand) {
     background-image: var(--wash-berry);
   }
 
-  .bg-sand:nth-of-type(3n) {
+  .bg-sand:nth-child(3n of .bg-sand) {
     background-image: var(--wash-cool);
   }
 
