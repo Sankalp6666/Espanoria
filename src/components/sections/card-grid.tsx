@@ -1,3 +1,4 @@
+import { CardSpotlight } from "@/components/motion/card-spotlight";
 import type { ReferenceId } from "@/content/references";
 import { RichText } from "@/components/ui/rich-text";
 import { cn } from "@/lib/cn";
@@ -41,6 +42,7 @@ export function CardGrid({ items, columns = 3, variant = "light", sourceLabels, 
               : "border border-white/10 bg-white/5",
           )}
         >
+          {variant === "light" ? <CardSpotlight /> : null}
           {item.eyebrow ? (
             <p className="eyebrow">
               <RichText text={item.eyebrow} />

@@ -11,6 +11,7 @@ import { ReferenceList } from "@/components/home/reference-list";
 import { StatGrid } from "@/components/home/stat-grid";
 import { TeacherTeaser } from "@/components/home/teacher-teaser";
 import { CardGrid } from "@/components/sections/card-grid";
+import { VelocityText } from "@/components/motion/velocity-text";
 import { ComingSoon } from "@/components/sections/coming-soon";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { FaqList } from "@/components/sections/faq-list";
@@ -71,6 +72,10 @@ export async function HomePage({ locale }: { locale: Locale }) {
           </div>
         </Container>
       </Section>
+
+      <div aria-hidden="true" className="overflow-hidden bg-paper py-6 sm:py-10">
+        <VelocityText text="¡Hola! · Español · Memoria · Aprender · Hablar · Recordar · ¡Vamos! ·" />
+      </div>
 
       <ProblemList content={home.problems} />
       <Comparison content={home.comparison} />

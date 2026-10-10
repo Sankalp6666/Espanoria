@@ -8,7 +8,8 @@ import { SectionHeading } from "@/components/ui/section-heading";
 /** "The rote route" vs "The ESPAÑORIA way", row by row. */
 export function Comparison({ content }: { content: SiteContent["home"]["comparison"] }) {
   return (
-    <Section id="method" tone="navy" labelledBy="comparison-title">
+    // Clip sideways so the rows' slide-in (see gsap-effects.tsx) never adds a horizontal scroll.
+    <Section id="method" tone="navy" labelledBy="comparison-title" className="overflow-x-clip">
       <Container>
         <SectionHeading id="comparison-title" eyebrow={content.eyebrow} title={content.title} intro={content.intro} />
 
@@ -17,7 +18,7 @@ export function Comparison({ content }: { content: SiteContent["home"]["comparis
           <p className="text-sm font-semibold tracking-[0.16em] text-gold-400 uppercase">{content.ourLabel}</p>
         </div>
 
-        <ol className="mt-6 grid gap-3 md:mt-3">
+        <ol data-gsap-compare className="mt-6 grid gap-3 md:mt-3">
           {content.rows.map((row) => (
             <li
               key={row.rote}

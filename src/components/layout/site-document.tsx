@@ -9,6 +9,8 @@ import { manifestPath } from "@/lib/manifest";
 import { robotsDirectives } from "@/lib/seo";
 import { siteUrl } from "@/lib/site-config";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/structured-data";
+import { GsapEffects } from "@/components/motion/gsap-effects";
+import { MotionProvider } from "@/components/motion/motion-provider";
 import { Footer } from "./footer";
 import { Header } from "./header";
 import { SkipLink } from "./skip-link";
@@ -72,6 +74,7 @@ export async function SiteDocument({ locale, children }: { locale: Locale; child
     >
       <body className="flex min-h-dvh flex-col bg-paper text-ink">
         <ThemeScript />
+        <MotionProvider>
         <SkipLink label={ui.skipLink} />
         <Header locale={locale} />
         <main id="main" tabIndex={-1} className="flex-1 focus:outline-none">
@@ -90,6 +93,8 @@ export async function SiteDocument({ locale, children }: { locale: Locale; child
           }}
         />
         <JsonLd data={[organizationJsonLd(locale, site), websiteJsonLd(locale)]} />
+        <GsapEffects />
+        </MotionProvider>
       </body>
     </html>
   );

@@ -1,3 +1,4 @@
+import { ScrollProgress } from "@/components/motion/scroll-progress";
 import Link from "next/link";
 import { getContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
@@ -54,6 +55,7 @@ export async function Header({ locale }: { locale: Locale }) {
           />
         </div>
       </Container>
+      <ScrollProgress />
     </header>
   );
 }

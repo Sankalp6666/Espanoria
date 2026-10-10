@@ -3,6 +3,7 @@ import type { Programme } from "@/content/programmes";
 import type { SiteContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
 import { IconArrowRight, IconLaptop, IconSnowflake, IconSun } from "@/components/ui/icons";
+import { CardSpotlight } from "@/components/motion/card-spotlight";
 import { RichText } from "@/components/ui/rich-text";
 
 const programmeIcons: Record<Programme["id"], typeof IconSun> = {
@@ -30,6 +31,7 @@ export function ProgramCards({ locale, programmes, exclude }: ProgramCardsProps)
             key={programme.id}
             className="reveal card-premium group flex flex-col rounded-[1.75rem] border border-line bg-card shadow-card has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-focus"
           >
+            <CardSpotlight />
             <div
               className={`bg-programme-${programme.id} flex items-center justify-between rounded-t-[calc(1.75rem-1px)] px-6 py-5 text-white`}
             >

@@ -15,7 +15,7 @@ export function PatternDemo({ content }: { content: SiteContent["home"]["pattern
 
         <div className="mt-12 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="reveal self-start overflow-hidden rounded-[1.75rem] border border-line bg-card shadow-card">
-            <table className="w-full border-collapse text-start">
+            <table data-gsap-endings className="w-full border-collapse text-start">
               <caption className="bg-navy-900 px-6 py-4 text-start font-serif text-lg text-cream-50">
                 <span lang="es" className="font-semibold">
                   {verb.infinitive}

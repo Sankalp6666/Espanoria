@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
 import { Portrait } from "@/components/brand/portrait";
+import { TracingLine } from "@/components/motion/tracing-line";
 import { CardGrid } from "@/components/sections/card-grid";
 import { CheckList } from "@/components/sections/check-list";
 import { CtaBanner } from "@/components/sections/cta-banner";
@@ -97,7 +98,8 @@ export async function AboutPage({ locale }: { locale: Locale }) {
             </div>
             <div className="min-w-0">
               <h3 className="text-2xl font-semibold">{about.background.experience.title}</h3>
-              <ol className="mt-6 grid gap-7 border-s-2 border-line-strong ps-6">
+              <ol className="relative mt-6 grid gap-7 border-s-2 border-line-strong ps-6">
+                <TracingLine className="-start-0.5 w-0.5" />
                 {about.background.experience.items.map((item) => (
                   <li key={item.text} className="relative">
                     <span
