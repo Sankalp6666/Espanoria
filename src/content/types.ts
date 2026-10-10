@@ -59,7 +59,8 @@ export type Fact = {
 };
 
 export type ScheduleSlot = {
-  time: string;
+  /** Optional: leave out until the times are decided. */
+  time?: string;
   title: string;
   text: string;
 };

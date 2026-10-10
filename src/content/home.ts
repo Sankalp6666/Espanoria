@@ -330,7 +330,7 @@ const programmesSection = {
 const teacher = {
   eyebrow: "_Tu profesora_",
   title: "Meet your teacher",
-  text: "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.",
+  text: "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has the DELE C1 from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.",
   cta: "Read Astha’s story",
 } as const;
 
@@ -361,7 +361,7 @@ const parentQuestions = {
     {
       question: "Is online learning worth the screen time?",
       answer:
-        "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last {onlineClasses.sessionLength}, with short practice tasks to do away from the screen.",
+        "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last 1 hour or 1½ hours (1 hour 45 minutes to 2 hours for groups of 6), with short practice tasks to do away from the screen.",
     },
     {
       question: "Is my child too young — or too old — to start?",

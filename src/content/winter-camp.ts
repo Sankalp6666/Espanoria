@@ -1,8 +1,9 @@
 /**
  * Winter Camp page wording.
- * Dates, fees and other details are filled in once in facts.ts. Replace the
- * remaining [PLACEHOLDERS] here with your own wording. The activity, schedule
- * and outcome lists are draft suggestions — edit them to match your plan.
+ * Ages and group size are filled in once in facts.ts. Dates, duration, timings,
+ * the venue and fees are marked "To be finalised soon" until they are decided.
+ * The activity, schedule and outcome lists are draft suggestions — edit them
+ * to match your plan.
  */
 import type { CampPageContent } from "./types";
 
@@ -44,13 +45,13 @@ export const winterCamp: CampPageContent = {
   facts: [
     { label: "Ages", value: "{winterCamp.ages}" },
     { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
-    { label: "Dates", value: "{winterCamp.dates}" },
-    { label: "Duration", value: "{winterCamp.duration}" },
-    { label: "Daily timings", value: "{winterCamp.dailyTimings}" },
+    { label: "Dates", value: "To be finalised soon" },
+    { label: "Duration", value: "To be finalised soon" },
+    { label: "Daily timings", value: "To be finalised soon" },
     { label: "Mode", value: "In person and online" },
-    { label: "In-person venue", value: "{winterCamp.venue}" },
+    { label: "In-person venue", value: "To be finalised soon" },
     { label: "Group size", value: "Groups of {winterCamp.groupSize}" },
-    { label: "Fees", value: "{winterCamp.fees}" },
+    { label: "Fees", value: "To be finalised soon" },
   ],
   audience: {
     title: "Who it is for",
@@ -110,36 +111,30 @@ export const winterCamp: CampPageContent = {
   },
   schedule: {
     title: "A day at camp",
-    intro: "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.",
+    intro: "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.",
     slots: [
       {
-        time: "[TIME]",
         title: "_¡Buenos días!_ Welcome circle",
         text: "Greetings, the plan for the day and a quick recall game from yesterday.",
       },
       {
-        time: "[TIME]",
         title: "Pattern of the day",
         text: "One short, clear explanation, followed by guided practice.",
       },
       {
-        time: "[TIME]",
         title: "Traditions and stories",
         text: "Discover a winter celebration from the Spanish-speaking world.",
       },
-      { time: "[TIME]", title: "Break", text: "A short rest." },
+      { title: "Break", text: "A short rest." },
       {
-        time: "[TIME]",
         title: "Speaking challenge",
         text: "Role-plays and partner tasks using the new language.",
       },
       {
-        time: "[TIME]",
         title: "Project time",
         text: "Work on the camp project, in Spanish.",
       },
       {
-        time: "[TIME]",
         title: "_¡Hasta mañana!_",
         text: "A quick recap from memory before going home.",
       },
@@ -154,12 +149,11 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer:
-        "The camp runs {winterCamp.dates}, both in person and online. In-person venue: {winterCamp.venue}. Daily timings: {winterCamp.dailyTimings}.",
+      answer: "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.",
     },
     {
       question: "How much does it cost?",
-      answer: "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].",
+      answer: "The fee, and what it includes, will be finalised soon.",
     },
     {
       question: "How many students are in each group?",

@@ -390,8 +390,8 @@ const dictionary: Dictionary = {
     "ಖುಷಿಯಾದ ಮುನ್ನಡೆಗಾಗಿ ರಜಾ ಕ್ಯಾಂಪ್‌ಗಳು, ಮತ್ತು ವರ್ಷವಿಡೀ ಸ್ಥಿರ ಪ್ರಗತಿಗಾಗಿ ಲೈವ್ ಆನ್‌ಲೈನ್ ತರಗತಿಗಳು.",
   "Meet your teacher":
     "ನಿಮ್ಮ ಶಿಕ್ಷಕಿಯನ್ನು ಭೇಟಿಯಾಗಿ",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has C1-level Spanish from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "ಆಸ್ಥಾ ಅವರಿಗೆ {teacher.yearsOfExperience} ವರ್ಷಗಳ ಬೋಧನಾ ಅನುಭವವಿದೆ; ಅವರು IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಪಠ್ಯಕ್ರಮಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತಾರೆ. ಅವರು ಒಂದು IB ಶಾಲೆಯಲ್ಲಿ ಪೂರ್ಣಾವಧಿಯಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸಿದ್ದಾರೆ, ನವದೆಹಲಿಯ Instituto Cervantesನಿಂದ ಸ್ಪ್ಯಾನಿಷ್‌ನಲ್ಲಿ C1 ಮಟ್ಟವನ್ನು ಪಡೆದಿದ್ದಾರೆ ಮತ್ತು B.Ed. ಹಾಗೂ M.Ed. ಪದವಿಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ. ಜೊತೆಗೆ, ಅವರು ಸ್ಪೇನ್‌ನ ಒಂದು ಮಾಧ್ಯಮಿಕ ಶಾಲೆಯಲ್ಲಿ ಭಾಷೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಹಾಯಕಿಯಾಗಿ ಎಂಟು ತಿಂಗಳು ಕಳೆದಿದ್ದಾರೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ತಾವು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ, ಬಳಸುವ ಮತ್ತು ನೆನಪಿನಲ್ಲಿಟ್ಟುಕೊಳ್ಳುವ ಸ್ಪ್ಯಾನಿಷ್ ಅನ್ನು ಕಲಿಯಲಿ ಎಂಬ ಉದ್ದೇಶದಿಂದ ಅವರು Espanoria Learning ಅನ್ನು ಸ್ಥಾಪಿಸಿದರು.",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school, has the DELE C1 from Instituto Cervantes, New Delhi, and holds a B.Ed. and an M.Ed. She also spent eight months at a secondary school in Spain as a language and culture assistant. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
+    "ಆಸ್ಥಾ ಅವರಿಗೆ {teacher.yearsOfExperience} ವರ್ಷಗಳ ಬೋಧನಾ ಅನುಭವವಿದೆ; ಅವರು IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಪಠ್ಯಕ್ರಮಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತಾರೆ. ಅವರು ಒಂದು IB ಶಾಲೆಯಲ್ಲಿ ಪೂರ್ಣಾವಧಿಯಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸಿದ್ದಾರೆ, ನವದೆಹಲಿಯ Instituto Cervantesನಿಂದ DELE C1 ಪಡೆದಿದ್ದಾರೆ ಮತ್ತು B.Ed. ಹಾಗೂ M.Ed. ಪದವಿಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ. ಜೊತೆಗೆ, ಅವರು ಸ್ಪೇನ್‌ನ ಒಂದು ಮಾಧ್ಯಮಿಕ ಶಾಲೆಯಲ್ಲಿ ಭಾಷೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಹಾಯಕಿಯಾಗಿ ಎಂಟು ತಿಂಗಳು ಕಳೆದಿದ್ದಾರೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ತಾವು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ, ಬಳಸುವ ಮತ್ತು ನೆನಪಿನಲ್ಲಿಟ್ಟುಕೊಳ್ಳುವ ಸ್ಪ್ಯಾನಿಷ್ ಅನ್ನು ಕಲಿಯಲಿ ಎಂಬ ಉದ್ದೇಶದಿಂದ ಅವರು Espanoria Learning ಅನ್ನು ಸ್ಥಾಪಿಸಿದರು.",
   "Read Astha’s story":
     "ಆಸ್ಥಾ ಅವರ ಕಥೆ ಓದಿ",
   "Questions parents ask":
@@ -414,8 +414,8 @@ const dictionary: Dictionary = {
     "ಖಂಡಿತ ಇಲ್ಲ. ಮಾತನಾಡುವಾಗಿನ ಆತಂಕ ಭಾಷೆ ಕಲಿಯುವವರಲ್ಲಿ ಸಾಮಾನ್ಯ, ಮತ್ತು ಇದು ಚೆನ್ನಾಗಿ ದಾಖಲಾಗಿರುವ ವಿಷಯ (Horwitz et al., 1986). ವಿದ್ಯಾರ್ಥಿಗಳು ಮೊದಲು ಜೋಡಿಗಳಲ್ಲಿ ಮತ್ತು ಸಣ್ಣ ಗುಂಪುಗಳಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡುತ್ತಾರೆ, ತಪ್ಪುಗಳನ್ನು ಕಲಿಕೆಯ ಭಾಗವೆಂದೇ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ, ಮತ್ತು ಮಾತನಾಡುವ ಸಾಮರ್ಥ್ಯ ಹಂತ ಹಂತವಾಗಿ ಬೆಳೆಯುತ್ತದೆ.",
   "Is online learning worth the screen time?":
     "ಆನ್‌ಲೈನ್ ಕಲಿಕೆಗಾಗಿ ಸ್ಕ್ರೀನ್ ಮುಂದೆ ಸಮಯ ಕಳೆಯುವುದು ಸಾರ್ಥಕವೇ?",
-  "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last {onlineClasses.sessionLength}, with short practice tasks to do away from the screen.":
-    "ನಮ್ಮ ಆನ್‌ಲೈನ್ ತರಗತಿಗಳು ಲೈವ್ ಮತ್ತು ಸಂವಾದಾತ್ಮಕವಾಗಿರುತ್ತವೆ: ವಿದ್ಯಾರ್ಥಿಗಳು ಸುಮ್ಮನೆ ನೋಡುತ್ತ ಕೂರುವ ಬದಲು ಮಾತನಾಡುತ್ತಾರೆ, ಉತ್ತರಿಸುತ್ತಾರೆ ಮತ್ತು ಇತರರೊಂದಿಗೆ ಸೇರಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ. ಪ್ರತಿ ಸೆಷನ್‌ನ ಅವಧಿ {onlineClasses.sessionLength}; ಜೊತೆಗೆ ಸ್ಕ್ರೀನ್‌ನಿಂದ ದೂರವಿದ್ದು ಮಾಡುವ ಕಿರು ಅಭ್ಯಾಸ ಕಾರ್ಯಗಳೂ ಇರುತ್ತವೆ.",
+  "Our online classes are live and interactive: students speak, answer and work with others rather than watching passively. Sessions last 1 hour or 1½ hours (1 hour 45 minutes to 2 hours for groups of 6), with short practice tasks to do away from the screen.":
+    "ನಮ್ಮ ಆನ್‌ಲೈನ್ ತರಗತಿಗಳು ಲೈವ್ ಮತ್ತು ಸಂವಾದಾತ್ಮಕವಾಗಿರುತ್ತವೆ: ವಿದ್ಯಾರ್ಥಿಗಳು ಸುಮ್ಮನೆ ನೋಡುತ್ತ ಕೂರುವ ಬದಲು ಮಾತನಾಡುತ್ತಾರೆ, ಉತ್ತರಿಸುತ್ತಾರೆ ಮತ್ತು ಇತರರೊಂದಿಗೆ ಸೇರಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ. ಪ್ರತಿ ಸೆಷನ್‌ನ ಅವಧಿ 1 ಗಂಟೆ ಅಥವಾ 1½ ಗಂಟೆ (6 ಜನರ ಗುಂಪುಗಳಿಗೆ 1 ಗಂಟೆ 45 ನಿಮಿಷಗಳಿಂದ 2 ಗಂಟೆಗಳು); ಜೊತೆಗೆ ಸ್ಕ್ರೀನ್‌ನಿಂದ ದೂರವಿದ್ದು ಮಾಡುವ ಕಿರು ಅಭ್ಯಾಸ ಕಾರ್ಯಗಳೂ ಇರುತ್ತವೆ.",
   "Is my child too young — or too old — to start?":
     "ನನ್ನ ಮಗುವಿಗೆ ಕಲಿಕೆ ಆರಂಭಿಸಲು ವಯಸ್ಸು ತೀರಾ ಕಡಿಮೆಯೇ — ಅಥವಾ ತೀರಾ ಹೆಚ್ಚೇ?",
   "Neither. Research suggests the ability to learn grammar stays strong through the school years, and in classrooms older starters often make faster progress at first (Hartshorne et al., 2018; Muñoz, 2006). What matters most is regular, well-taught practice.":
@@ -436,8 +436,8 @@ const dictionary: Dictionary = {
     "ವಿಚಾರಣೆ ಕಳುಹಿಸಿ",
   "Spanish Summer Camp for School Students":
     "ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಸಮ್ಮರ್ ಕ್ಯಾಂಪ್",
-  "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See dates, timings, fees and how to register.":
-    "ಭಾರತದ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಸಮ್ಮರ್ ಕ್ಯಾಂಪ್: ಆಟಗಳು, ಹಾಡುಗಳು, ಕಥೆಗಳು ಮತ್ತು ಸಂಸ್ಕೃತಿ — ನಿಜವಾದ ತಿಳುವಳಿಕೆಗಾಗಿ ಕಲಿಸಲಾಗುತ್ತದೆ. ದಿನಾಂಕಗಳು, ಸಮಯ, ಶುಲ್ಕ ಮತ್ತು ನೋಂದಣಿ ವಿಧಾನವನ್ನು ನೋಡಿ.",
+  "A Spanish summer camp for school students in India: games, songs, stories and culture, taught for real understanding. See what your child will do and how to register.":
+    "ಭಾರತದ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಸಮ್ಮರ್ ಕ್ಯಾಂಪ್: ಆಟಗಳು, ಹಾಡುಗಳು, ಕಥೆಗಳು ಮತ್ತು ಸಂಸ್ಕೃತಿ — ನಿಜವಾದ ತಿಳುವಳಿಕೆಗಾಗಿ ಕಲಿಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ಮಗು ಏನು ಮಾಡುತ್ತದೆ ಮತ್ತು ನೋಂದಣಿ ಹೇಗೆ ಮಾಡುವುದು ಎಂಬುದನ್ನು ನೋಡಿ.",
   "Spanish Summer Camp":
     "ಸ್ಪ್ಯಾನಿಷ್ ಸಮ್ಮರ್ ಕ್ಯಾಂಪ್",
   "A summer of Spanish your child will actually remember: games, songs, stories and culture, with real progress built into every day. _¡Vamos!_":
@@ -456,6 +456,8 @@ const dictionary: Dictionary = {
     "ಜೂನಿಯರ್ 6–9 · ಮಿಡಲ್ 10–14 · ಸೀನಿಯರ್ 14+",
   "Dates":
     "ದಿನಾಂಕಗಳು",
+  "To be finalised soon":
+    "ಶೀಘ್ರದಲ್ಲೇ ಅಂತಿಮಗೊಳಿಸಲಾಗುವುದು",
   "Duration":
     "ಅವಧಿ",
   "Daily timings":
@@ -526,8 +528,8 @@ const dictionary: Dictionary = {
     "ಕ್ಯಾಂಪ್ ಮುಗಿದ ನಂತರವೂ ಅಭ್ಯಾಸ ಮುಂದುವರಿಸಲು ಒಂದು ಸರಳ ಯೋಜನೆ",
   "A day at camp":
     "ಕ್ಯಾಂಪ್‌ನಲ್ಲಿ ಒಂದು ದಿನ",
-  "An example of how a camp day is structured. Exact timings ({summerCamp.dailyTimings}) are confirmed with the camp dates.":
-    "ಕ್ಯಾಂಪ್‌ನ ಒಂದು ದಿನ ಹೇಗೆ ರೂಪುಗೊಂಡಿರುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ. ನಿಖರ ಸಮಯವನ್ನು ({summerCamp.dailyTimings}) ಕ್ಯಾಂಪ್ ದಿನಾಂಕಗಳ ಜೊತೆಗೆ ಖಚಿತಪಡಿಸಲಾಗುತ್ತದೆ.",
+  "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.":
+    "ಕ್ಯಾಂಪ್‌ನ ಒಂದು ದಿನ ಹೇಗೆ ರೂಪುಗೊಂಡಿರುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ. ದೈನಂದಿನ ಸಮಯ ಮತ್ತು ದಿನದ ಪ್ರತಿಯೊಂದು ಭಾಗದ ಸಮಯವನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಅಂತಿಮಗೊಳಿಸಲಾಗುವುದು.",
   "_¡Hola!_ Welcome circle":
     "_¡Hola!_ ಸ್ವಾಗತ ಸಮಯ",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
@@ -562,12 +564,12 @@ const dictionary: Dictionary = {
     "ಇಲ್ಲ. ಹೊಸಬರಿಗೆ ಆತ್ಮೀಯ ಸ್ವಾಗತ. ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ವಯಸ್ಸಿನ ಆಧಾರದ ಮೇಲೆ ಗುಂಪುಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗುತ್ತದೆ, ಮತ್ತು ಈಗಾಗಲೇ ಶಾಲೆಯಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಯುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳೂ ತಮಗೆ ಸರಿಯಾದ ಮಟ್ಟದಲ್ಲಿ ಕಲಿಯುವಂತೆ ಚಟುವಟಿಕೆಗಳನ್ನು ಯೋಜಿಸಲಾಗುತ್ತದೆ.",
   "When and where is the camp?":
     "ಕ್ಯಾಂಪ್ ಯಾವಾಗ ಮತ್ತು ಎಲ್ಲಿ ನಡೆಯುತ್ತದೆ?",
-  "The camp runs {summerCamp.dates}, both in person and online. In-person venue: {summerCamp.venue}. Daily timings: {summerCamp.dailyTimings}.":
-    "ಕ್ಯಾಂಪ್ ನಡೆಯುವ ದಿನಾಂಕಗಳು: {summerCamp.dates}, ಆಫ್‌ಲೈನ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ಎರಡೂ ರೀತಿಯಲ್ಲಿ. ಆಫ್‌ಲೈನ್ ಕ್ಯಾಂಪ್ ನಡೆಯುವ ಸ್ಥಳ: {summerCamp.venue}. ದೈನಂದಿನ ಸಮಯ: {summerCamp.dailyTimings}.",
+  "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.":
+    "ಕ್ಯಾಂಪ್ ಆಫ್‌ಲೈನ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ಎರಡೂ ರೀತಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ದಿನಾಂಕಗಳು, ದೈನಂದಿನ ಸಮಯ ಮತ್ತು ಆಫ್‌ಲೈನ್ ಕ್ಯಾಂಪ್ ನಡೆಯುವ ಸ್ಥಳವನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಅಂತಿಮಗೊಳಿಸಲಾಗುವುದು.",
   "How much does it cost?":
     "ಶುಲ್ಕ ಎಷ್ಟು?",
-  "The fee is {summerCamp.fees}. [WHAT THE FEE INCLUDES].":
-    "ಶುಲ್ಕ: {summerCamp.fees}. [WHAT THE FEE INCLUDES].",
+  "The fee, and what it includes, will be finalised soon.":
+    "ಶುಲ್ಕ ಮತ್ತು ಅದರಲ್ಲಿ ಏನೇನು ಸೇರಿದೆ ಎಂಬುದನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಅಂತಿಮಗೊಳಿಸಲಾಗುವುದು.",
   "How many students are in each group?":
     "ಪ್ರತಿ ಗುಂಪಿನಲ್ಲಿ ಎಷ್ಟು ವಿದ್ಯಾರ್ಥಿಗಳಿರುತ್ತಾರೆ?",
   "Students learn in groups of {summerCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
@@ -650,8 +652,6 @@ const dictionary: Dictionary = {
     "ಸ್ಪ್ಯಾನಿಷ್ ಮಾತನಾಡುವ ಜಗತ್ತಿನಾದ್ಯಂತದ ಚಳಿಗಾಲದ ಸಂಪ್ರದಾಯಗಳ ಬಗ್ಗೆ ಮೆಚ್ಚುಗೆ",
   "A simple plan to keep practising when school starts again":
     "ಶಾಲೆ ಮತ್ತೆ ಆರಂಭವಾದಾಗ ಅಭ್ಯಾಸ ಮುಂದುವರಿಸಲು ಒಂದು ಸರಳ ಯೋಜನೆ",
-  "An example of how a camp day is structured. Exact timings ({winterCamp.dailyTimings}) are confirmed with the camp dates.":
-    "ಕ್ಯಾಂಪ್‌ನ ಒಂದು ದಿನ ಹೇಗೆ ರೂಪುಗೊಂಡಿರುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ. ನಿಖರ ಸಮಯವನ್ನು ({winterCamp.dailyTimings}) ಕ್ಯಾಂಪ್ ದಿನಾಂಕಗಳ ಜೊತೆಗೆ ಖಚಿತಪಡಿಸಲಾಗುತ್ತದೆ.",
   "_¡Buenos días!_ Welcome circle":
     "_¡Buenos días!_ ಸ್ವಾಗತ ಸಮಯ",
   "Greetings, the plan for the day and a quick recall game from yesterday.":
@@ -668,10 +668,6 @@ const dictionary: Dictionary = {
     "ಕ್ಯಾಂಪ್ ಪ್ರಾಜೆಕ್ಟ್ ಮೇಲೆ ಕೆಲಸ — ಸ್ಪ್ಯಾನಿಷ್‌ನಲ್ಲೇ.",
   "A quick recap from memory before going home.":
     "ಮನೆಗೆ ಹೊರಡುವ ಮುನ್ನ ನೆನಪಿನಿಂದ ಒಂದು ಚಿಕ್ಕ ಪುನರಾವಲೋಕನ.",
-  "The camp runs {winterCamp.dates}, both in person and online. In-person venue: {winterCamp.venue}. Daily timings: {winterCamp.dailyTimings}.":
-    "ಕ್ಯಾಂಪ್ ನಡೆಯುವ ದಿನಾಂಕಗಳು: {winterCamp.dates}, ಆಫ್‌ಲೈನ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ಎರಡೂ ರೀತಿಯಲ್ಲಿ. ಆಫ್‌ಲೈನ್ ಕ್ಯಾಂಪ್ ನಡೆಯುವ ಸ್ಥಳ: {winterCamp.venue}. ದೈನಂದಿನ ಸಮಯ: {winterCamp.dailyTimings}.",
-  "The fee is {winterCamp.fees}. [WHAT THE FEE INCLUDES].":
-    "ಶುಲ್ಕ: {winterCamp.fees}. [WHAT THE FEE INCLUDES].",
   "Students learn in groups of {winterCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.":
     "ವಿದ್ಯಾರ್ಥಿಗಳು {winterCamp.groupSize} ಜನರ ಗುಂಪುಗಳಲ್ಲಿ ಕಲಿಯುತ್ತಾರೆ; ಗುಂಪುಗಳನ್ನು ವಯಸ್ಸಿನ ಆಧಾರದ ಮೇಲೆ ರಚಿಸಲಾಗುತ್ತದೆ: ಜೂನಿಯರ್ (6–9), ಮಿಡಲ್ (10–14) ಮತ್ತು ಸೀನಿಯರ್ (14+). ಗುಂಪುಗಳು ಸಣ್ಣದಾಗಿರುವುದರಿಂದ ಪ್ರತಿ ಮಗುವಿಗೂ ಮಾತನಾಡಲು ಸಾಕಷ್ಟು ಅವಕಾಶಗಳು ಸಿಗುತ್ತವೆ.",
   "Save a place at the Winter Camp":
@@ -778,6 +774,8 @@ const dictionary: Dictionary = {
     "ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಗೆ ತಕ್ಕಂತೆ, ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕಿ ಒಟ್ಟಾಗಿ ನಿರ್ಧರಿಸುತ್ತಾರೆ",
   "Session length":
     "ಪ್ರತಿ ಸೆಷನ್‌ನ ಅವಧಿ",
+  "1 hour or 1½ hours; for groups of 6, 1 hour 45 minutes to 2 hours":
+    "1 ಗಂಟೆ ಅಥವಾ 1½ ಗಂಟೆ; 6 ಜನರ ಗುಂಪುಗಳಿಗೆ 1 ಗಂಟೆ 45 ನಿಮಿಷಗಳಿಂದ 2 ಗಂಟೆಗಳು",
   "Platform":
     "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್",
   "Taught in":
@@ -828,6 +826,10 @@ const dictionary: Dictionary = {
     "ನಾವು ಯಾವ ತರಗತಿ ಸ್ವರೂಪಗಳಿಂದ ಆಯ್ಕೆ ಮಾಡಬಹುದು?",
   "One-to-one classes, groups of 2 or 3 students, or groups of 4 to 6 students.":
     "ಒನ್-ಟು-ಒನ್ ತರಗತಿಗಳು, 2 ಅಥವಾ 3 ವಿದ್ಯಾರ್ಥಿಗಳ ಗುಂಪುಗಳು, ಅಥವಾ 4 ರಿಂದ 6 ವಿದ್ಯಾರ್ಥಿಗಳ ಗುಂಪುಗಳು.",
+  "How long is each class?":
+    "ಪ್ರತಿ ತರಗತಿ ಎಷ್ಟು ಹೊತ್ತು ನಡೆಯುತ್ತದೆ?",
+  "Classes last 1 hour or 1½ hours. Classes for groups of 6 last 1 hour 45 minutes to 2 hours.":
+    "ತರಗತಿಗಳು 1 ಗಂಟೆ ಅಥವಾ 1½ ಗಂಟೆ ನಡೆಯುತ್ತವೆ. 6 ಜನರ ಗುಂಪುಗಳ ತರಗತಿಗಳು 1 ಗಂಟೆ 45 ನಿಮಿಷಗಳಿಂದ 2 ಗಂಟೆಗಳವರೆಗೆ ನಡೆಯುತ್ತವೆ.",
   "How are class days decided?":
     "ತರಗತಿಯ ದಿನಗಳನ್ನು ಹೇಗೆ ನಿರ್ಧರಿಸಲಾಗುತ್ತದೆ?",
   "Class days are customised for each student, and finalised in a conversation between parents and Astha.":
@@ -846,8 +848,8 @@ const dictionary: Dictionary = {
     "ರಜಾ ಕ್ಯಾಂಪ್‌ಗಳು",
   "About Astha Sachdeva & Espanoria Learning":
     "ಆಸ್ಥಾ ಸಚ್‌ದೇವ ಮತ್ತು Espanoria Learning ಬಗ್ಗೆ",
-  "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students, with C1-level Spanish from Instituto Cervantes, a B.Ed. and an M.Ed.":
-    "IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುವ ಆಸ್ಥಾ ಸಚ್‌ದೇವ ಅವರನ್ನು ಭೇಟಿಯಾಗಿ. ಅವರು Instituto Cervantesನಿಂದ ಸ್ಪ್ಯಾನಿಷ್‌ನಲ್ಲಿ C1 ಮಟ್ಟವನ್ನು ಪಡೆದಿದ್ದಾರೆ ಮತ್ತು B.Ed. ಹಾಗೂ M.Ed. ಪದವಿಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ.",
+  "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students and holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
+    "IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುವ ಆಸ್ಥಾ ಸಚ್‌ದೇವ ಅವರನ್ನು ಭೇಟಿಯಾಗಿ. ಅವರು Instituto Cervantesನಿಂದ DELE C1 ಪಡೆದಿದ್ದಾರೆ ಮತ್ತು B.Ed. ಹಾಗೂ M.Ed. ಪದವಿಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ.",
   "_¡Hola!_ I'm Astha.":
     "_¡Hola!_ ನಾನು ಆಸ್ಥಾ.",
   "I teach Spanish so that it is understood, used and remembered, not just memorised for a test.":
@@ -856,14 +858,14 @@ const dictionary: Dictionary = {
     "ನನ್ನ ಕಥೆ",
   "I am a Spanish teacher with {teacher.yearsOfExperience} years of teaching experience, and I teach students of the IB, Cambridge, OxfordAQA and ICSE curricula. At an IB school, I have taught Spanish full-time across MYP 1 to 5 and the Diploma Programme, and supervised MYP Personal Projects and interdisciplinary units.":
     "ನಾನು {teacher.yearsOfExperience} ವರ್ಷಗಳ ಬೋಧನಾ ಅನುಭವ ಹೊಂದಿರುವ ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕಿ; IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಪಠ್ಯಕ್ರಮಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕಲಿಸುತ್ತೇನೆ. ನಾನು ಒಂದು IB ಶಾಲೆಯಲ್ಲಿ ಪೂರ್ಣಾವಧಿಯಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸಿದ್ದೇನೆ — MYP 1ರಿಂದ 5ರವರೆಗೆ ಮತ್ತು Diploma Programmeನಲ್ಲಿ — ಹಾಗೂ MYP Personal Projects ಮತ್ತು ಅಂತರಶಿಸ್ತೀಯ ಯೂನಿಟ್‌ಗಳ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿದ್ದೇನೆ.",
-  "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to C1 level at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
-    "2017ರಿಂದ, ಮೆಕಾಟ್ರಾನಿಕ್ಸ್‌ನಲ್ಲಿ B.Tech ಓದುತ್ತಿರುವಾಗಲೇ, ನಾನು Manav Rachna Centre of Foreign Languagesನಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿತೆ ಮತ್ತು ಅಲ್ಲಿನ Diploma in Spanish ಅನ್ನು ಆ ಕೋರ್ಸ್‌ನಲ್ಲೇ ಅತಿ ಹೆಚ್ಚು ಅಂಕಗಳೊಂದಿಗೆ ಪೂರ್ಣಗೊಳಿಸಿದೆ. ನಂತರ ನವದೆಹಲಿಯ Instituto Cervantesನಲ್ಲಿ C1 ಮಟ್ಟದವರೆಗೆ ಕಲಿತೆ; ಅಲ್ಲಿಯೇ ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕಿಯಾಗಿ ತರಬೇತಿಯನ್ನೂ ಪಡೆದೆ. ಅದರ ನಂತರ B.Ed. ಮತ್ತು M.Ed. ಪದವಿಗಳನ್ನೂ ಪಡೆದಿದ್ದೇನೆ. ನನ್ನ ವಿದ್ಯಾರ್ಥಿಗಳಂತೆಯೇ ನಾನೂ ಸ್ಪ್ಯಾನಿಷ್ ಅನ್ನು ವಿದೇಶಿ ಭಾಷೆಯಾಗಿ, ಹಂತ ಹಂತವಾಗಿ ಕಲಿತಿದ್ದೇನೆ; ಆದ್ದರಿಂದ ಅವರು ಸಾಗುತ್ತಿರುವ ದಾರಿ ನನಗೆ ಗೊತ್ತು.",
+  "I studied Spanish at Manav Rachna Centre of Foreign Languages from 2017, alongside a B.Tech in Mechatronics, and finished its Diploma in Spanish with the highest score in the programme. I went on to earn the DELE C1 at Instituto Cervantes, New Delhi, where I also trained as a teacher of Spanish, and I have since added a B.Ed. and an M.Ed. Like my students, I learned Spanish as a foreign language, step by step, so I know the path they are on.":
+    "2017ರಿಂದ, ಮೆಕಾಟ್ರಾನಿಕ್ಸ್‌ನಲ್ಲಿ B.Tech ಓದುತ್ತಿರುವಾಗಲೇ, ನಾನು Manav Rachna Centre of Foreign Languagesನಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿತೆ ಮತ್ತು ಅಲ್ಲಿನ Diploma in Spanish ಅನ್ನು ಆ ಕೋರ್ಸ್‌ನಲ್ಲೇ ಅತಿ ಹೆಚ್ಚು ಅಂಕಗಳೊಂದಿಗೆ ಪೂರ್ಣಗೊಳಿಸಿದೆ. ನಂತರ ನವದೆಹಲಿಯ Instituto Cervantesನಲ್ಲಿ DELE C1 ಪಡೆದೆ; ಅಲ್ಲಿಯೇ ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕಿಯಾಗಿ ತರಬೇತಿಯನ್ನೂ ಪಡೆದೆ. ಅದರ ನಂತರ B.Ed. ಮತ್ತು M.Ed. ಪದವಿಗಳನ್ನೂ ಪಡೆದಿದ್ದೇನೆ. ನನ್ನ ವಿದ್ಯಾರ್ಥಿಗಳಂತೆಯೇ ನಾನೂ ಸ್ಪ್ಯಾನಿಷ್ ಅನ್ನು ವಿದೇಶಿ ಭಾಷೆಯಾಗಿ, ಹಂತ ಹಂತವಾಗಿ ಕಲಿತಿದ್ದೇನೆ; ಆದ್ದರಿಂದ ಅವರು ಸಾಗುತ್ತಿರುವ ದಾರಿ ನನಗೆ ಗೊತ್ತು.",
   "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
     "ಸ್ಪೇನ್, ಭಾರತ, ಚೀನಾ, ಅಮೆರಿಕ ಮತ್ತು ಇನ್ನೂ ಅನೇಕ ದೇಶಗಳ ಎಲ್ಲ ವಯಸ್ಸಿನ ಮತ್ತು ಎಲ್ಲ ಮಟ್ಟಗಳ ಕಲಿಯುವವರಿಗೆ ನಾನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸಿದ್ದೇನೆ; ಶಾಲಾ ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಆನ್‌ಲೈನ್‌ನಲ್ಲೂ ಕ್ಯಾಂಪಸ್‌ನಲ್ಲೂ ಕಲಿಸಿದ್ದೇನೆ; ಹಾಗೆಯೇ ಗುರುಗ್ರಾಮದ ಒಂದು ಶಾಲೆಯಲ್ಲಿ ಅತಿಥಿ ಶಿಕ್ಷಕಿಯಾಗಿ ಗ್ರೇಡ್ 5ರಿಂದ 10ರವರೆಗಿನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕಲಿಸಿದ್ದೇನೆ. ಜೊತೆಗೆ, ಸ್ಪೇನ್‌ನಲ್ಲಿ Castilla-La Manchaದ ಒಂದು ಮಾಧ್ಯಮಿಕ ಶಾಲೆಯಲ್ಲಿ ಭಾಷೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಹಾಯಕಿಯಾಗಿ ಎಂಟು ತಿಂಗಳು ಕಳೆದಿದ್ದೇನೆ.",
   "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
     "Espanoria Learning ಈ ಅನುಭವವನ್ನು ರಜಾ ಕ್ಯಾಂಪ್‌ಗಳು, ಸಣ್ಣ ಗುಂಪುಗಳು ಮತ್ತು ಒನ್-ಟು-ಒನ್ ಪಾಠಗಳ ಮೂಲಕ ನೇರವಾಗಿ ಕುಟುಂಬಗಳಿಗೆ ತಲುಪಿಸುತ್ತದೆ; ಪ್ರತಿಯೊಂದು ಪಾಠದಲ್ಲೂ ಗುರಿ ಒಂದೇ: ಅರ್ಥವಾಗುವ, ಬಳಕೆಯಾಗುವ ಮತ್ತು ನೆನಪಿನಲ್ಲಿ ಉಳಿಯುವ ಸ್ಪ್ಯಾನಿಷ್.",
-  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has C1-level Spanish from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
-    "ಆಸ್ಥಾ ಸಚ್‌ದೇವ ಅವರು IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಪಠ್ಯಕ್ರಮಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತಾರೆ. ಅವರು ನವದೆಹಲಿಯ Instituto Cervantesನಿಂದ ಸ್ಪ್ಯಾನಿಷ್‌ನಲ್ಲಿ C1 ಮಟ್ಟವನ್ನು ಪಡೆದಿದ್ದಾರೆ ಮತ್ತು B.Ed. ಹಾಗೂ M.Ed. ಪದವಿಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ. ಅವರು Espanoria Learningನ ಸಂಸ್ಥಾಪಕಿಯೂ ಹೌದು.",
+  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She holds the DELE C1 from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
+    "ಆಸ್ಥಾ ಸಚ್‌ದೇವ ಅವರು IB, Cambridge, OxfordAQA ಮತ್ತು ICSE ಪಠ್ಯಕ್ರಮಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತಾರೆ. ಅವರು ನವದೆಹಲಿಯ Instituto Cervantesನಿಂದ DELE C1 ಪಡೆದಿದ್ದಾರೆ ಮತ್ತು B.Ed. ಹಾಗೂ M.Ed. ಪದವಿಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ. ಅವರು Espanoria Learningನ ಸಂಸ್ಥಾಪಕಿಯೂ ಹೌದು.",
   "Curricula I teach":
     "ನಾನು ಕಲಿಸುವ ಪಠ್ಯಕ್ರಮಗಳು",
   "IB Middle Years Programme (Language acquisition)":
@@ -880,14 +882,14 @@ const dictionary: Dictionary = {
     "{teacher.yearsOfExperience} ವರ್ಷಗಳ ಬೋಧನಾ ಅನುಭವ",
   "Spanish level":
     "ಸ್ಪ್ಯಾನಿಷ್ ಮಟ್ಟ",
-  "C1, Instituto Cervantes, New Delhi":
-    "C1, Instituto Cervantes, ನವದೆಹಲಿ",
+  "DELE C1, Instituto Cervantes, New Delhi":
+    "DELE C1, Instituto Cervantes, ನವದೆಹಲಿ",
   "Qualifications and experience":
     "ವಿದ್ಯಾರ್ಹತೆಗಳು ಮತ್ತು ಅನುಭವ",
   "Qualifications":
     "ವಿದ್ಯಾರ್ಹತೆಗಳು",
-  "Spanish at C1 level, Instituto Cervantes, New Delhi (2023)":
-    "C1 ಮಟ್ಟದ ಸ್ಪ್ಯಾನಿಷ್, Instituto Cervantes, ನವದೆಹಲಿ (2023)",
+  "DELE C1, Instituto Cervantes, New Delhi (2023)":
+    "DELE C1, Instituto Cervantes, ನವದೆಹಲಿ (2023)",
   "_Curso de Formación Inicial_ for teachers of Spanish, Instituto Cervantes, New Delhi (2023)":
     "ಸ್ಪ್ಯಾನಿಷ್ ಶಿಕ್ಷಕರಿಗಾಗಿ _Curso de Formación Inicial_, Instituto Cervantes, ನವದೆಹಲಿ (2023)",
   "DELE B1, Instituto Cervantes, New Delhi (2019)":
@@ -1202,14 +1204,14 @@ const dictionary: Dictionary = {
     "{name}ಗೆ ಭೇಟಿ ನೀಡಿ",
   "A joyful summer head start: games, songs, stories and culture, with real progress built into every day.":
     "ಬೇಸಿಗೆಯಲ್ಲಿ ಖುಷಿಯಾದ ಮುನ್ನಡೆ: ಆಟಗಳು, ಹಾಡುಗಳು, ಕಥೆಗಳು ಮತ್ತು ಸಂಸ್ಕೃತಿ — ಪ್ರತಿ ದಿನದಲ್ಲೂ ನಿಜವಾದ ಪ್ರಗತಿಯನ್ನು ಅಳವಡಿಸಲಾಗಿದೆ.",
-  "Ages {summerCamp.ages} · {summerCamp.dates}":
-    "ವಯಸ್ಸು {summerCamp.ages} · {summerCamp.dates}",
+  "Ages {summerCamp.ages} · Dates to be finalised soon":
+    "ವಯಸ್ಸು {summerCamp.ages} · ದಿನಾಂಕಗಳನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಅಂತಿಮಗೊಳಿಸಲಾಗುವುದು",
   "Explore the Summer Camp":
     "ಸಮ್ಮರ್ ಕ್ಯಾಂಪ್ ನೋಡಿ",
   "Spanish winter traditions, from _Navidad_ to _los Reyes Magos_, explored through stories, songs and games.":
     "_Navidad_ನಿಂದ _los Reyes Magos_ವರೆಗಿನ ಸ್ಪ್ಯಾನಿಷ್ ಚಳಿಗಾಲದ ಸಂಪ್ರದಾಯಗಳು — ಕಥೆಗಳು, ಹಾಡುಗಳು ಮತ್ತು ಆಟಗಳ ಮೂಲಕ.",
-  "Ages {winterCamp.ages} · {winterCamp.dates}":
-    "ವಯಸ್ಸು {winterCamp.ages} · {winterCamp.dates}",
+  "Ages {winterCamp.ages} · Dates to be finalised soon":
+    "ವಯಸ್ಸು {winterCamp.ages} · ದಿನಾಂಕಗಳನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಅಂತಿಮಗೊಳಿಸಲಾಗುವುದು",
   "Explore the Winter Camp":
     "ವಿಂಟರ್ ಕ್ಯಾಂಪ್ ನೋಡಿ",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
