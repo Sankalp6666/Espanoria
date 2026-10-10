@@ -140,7 +140,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 
 They were cut from the image you supplied as a circle, so its background (including the small mark in the corner) is not shown. To update the logo later, replace these files with new versions of the same names and sizes; if the logo's size changes, update `brand.logo` in `src/content/site.ts`.
 
-**Photo:** `public/images/astha-sachdeva.jpg` (720 × 900, cropped to 4:5 for the arch frame on the home and About pages), set in `brand.founder.photo` in `src/content/site.ts`. To change it, replace the file with another portrait (ideally 4:5 and at least 1200 × 1500 px for the sharpest result) and update the width and height there.
+**Photo:** `public/images/astha-sachdeva.png` (360 × 450, cropped to 4:5 from the original at full resolution for the arch frame on the home and About pages), set in `brand.founder.photo` in `src/content/site.ts`. It is served exactly as it is, with no resizing or re-compression. To change it, replace the file with another portrait (ideally 4:5; a larger original, e.g. 1200 × 1500 px, looks sharper on high-resolution screens) and update the width and height there.
 
 ---
 

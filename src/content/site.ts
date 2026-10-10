@@ -26,11 +26,12 @@ export const brand = {
   founder: {
     name: "Astha Sachdeva",
     /**
-     * Your photo, in /public/images/ (portrait, 4:5). To change it, replace
-     * the file and update the width and height here; set it to null to show
-     * a labelled placeholder instead.
+     * Your photo, in /public/images/ (portrait, 4:5), cropped from the original
+     * at full resolution and served exactly as it is (no resizing or
+     * re-compression). To change it, replace the file and update the width
+     * and height here; set it to null to show a labelled placeholder instead.
      */
-    photo: { src: "/images/astha-sachdeva.jpg", width: 720, height: 900 } as ImageAsset | null,
+    photo: { src: "/images/astha-sachdeva.png", width: 360, height: 450 } as ImageAsset | null,
   },
 } as const;
 
