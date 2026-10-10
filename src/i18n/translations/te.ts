@@ -865,7 +865,7 @@ const dictionary: Dictionary = {
   "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
     "ఆ అనుభవాన్ని Espanoria Learning నేరుగా కుటుంబాలకు అందిస్తుంది — సెలవుల క్యాంప్‌లు, చిన్న గ్రూపులు, వన్-టు-వన్ క్లాసుల ద్వారా. ప్రతి పాఠంలోనూ లక్ష్యం ఒక్కటే: విద్యార్థులు అర్థం చేసుకునే, వాడే, గుర్తుంచుకునే స్పానిష్.",
   "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She holds the DELE C1 from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
-    "ఆస్థా సచ్‌దేవా IB, Cambridge, OxfordAQA, ICSE కరికులమ్‌ల విద్యార్థులకు స్పానిష్ బోధిస్తారు. న్యూఢిల్లీలోని Instituto Cervantes నుంచి DELE C1, B.Ed., M.Ed. ఉన్న ఆమె Espanoria Learning వ్యవస్థాపకురాలు.",
+    "ఆస్థా సచ్‌దేవా IB, Cambridge, OxfordAQA, ICSE కరికులమ్‌ల విద్యార్థులకు స్పానిష్ బోధిస్తారు. ఆమె న్యూఢిల్లీలోని Instituto Cervantes నుంచి DELE C1 సాధించారు; ఆమెకు B.Ed., M.Ed. కూడా ఉన్నాయి. ఆమె Espanoria Learning వ్యవస్థాపకురాలు.",
   "Curricula I teach":
     "నేను బోధించే కరికులమ్‌లు",
   "IB Middle Years Programme (Language acquisition)":

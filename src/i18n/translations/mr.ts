@@ -529,7 +529,7 @@ const dictionary: Dictionary = {
   "A day at camp":
     "कॅम्पमधील एक दिवस",
   "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.":
-    "कॅम्पमधील दिवस कसा आखलेला असतो याचे एक उदाहरण. रोजच्या वेळा आणि दिवसातील प्रत्येक भागाची वेळ लवकरच निश्चित केली जाईल.",
+    "कॅम्पमधील दिवस कसा आखलेला असतो याचे एक उदाहरण. रोजच्या वेळा आणि दिवसातील प्रत्येक भागाची वेळ लवकरच निश्चित केल्या जातील.",
   "_¡Hola!_ Welcome circle":
     "_¡Hola!_ स्वागत सत्र",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
@@ -565,7 +565,7 @@ const dictionary: Dictionary = {
   "When and where is the camp?":
     "कॅम्प कधी आणि कुठे आहे?",
   "The camp runs both in person and online. The dates, daily timings and in-person venue will be finalised soon.":
-    "कॅम्प ऑफलाइन आणि ऑनलाइन अशा दोन्ही पद्धतींनी होतो. तारखा, रोजच्या वेळा आणि ऑफलाइन कॅम्पचे ठिकाण लवकरच निश्चित केले जाईल.",
+    "कॅम्प ऑफलाइन आणि ऑनलाइन अशा दोन्ही पद्धतींनी होतो. तारखा, रोजच्या वेळा आणि ऑफलाइन कॅम्पचे ठिकाण हे सर्व लवकरच निश्चित केले जाईल.",
   "How much does it cost?":
     "फी किती आहे?",
   "The fee, and what it includes, will be finalised soon.":

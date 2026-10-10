@@ -529,7 +529,7 @@ const dictionary: Dictionary = {
   "A day at camp":
     "ਕੈਂਪ ਵਿੱਚ ਇੱਕ ਦਿਨ",
   "An example of how a camp day is structured. The daily timings and the time of each part of the day will be finalised soon.":
-    "ਕੈਂਪ ਦਾ ਇੱਕ ਦਿਨ ਕਿਵੇਂ ਵੰਡਿਆ ਹੁੰਦਾ ਹੈ, ਇਸ ਦੀ ਇੱਕ ਮਿਸਾਲ। ਰੋਜ਼ਾਨਾ ਸਮਾਂ ਅਤੇ ਦਿਨ ਦੇ ਹਰ ਹਿੱਸੇ ਦਾ ਸਮਾਂ ਜਲਦੀ ਹੀ ਤੈਅ ਕੀਤਾ ਜਾਵੇਗਾ।",
+    "ਕੈਂਪ ਦਾ ਇੱਕ ਦਿਨ ਕਿਵੇਂ ਵੰਡਿਆ ਹੁੰਦਾ ਹੈ, ਇਸ ਦੀ ਇੱਕ ਮਿਸਾਲ। ਰੋਜ਼ਾਨਾ ਸਮਾਂ ਅਤੇ ਦਿਨ ਦੇ ਹਰ ਹਿੱਸੇ ਦਾ ਸਮਾਂ ਜਲਦੀ ਹੀ ਤੈਅ ਕੀਤੇ ਜਾਣਗੇ।",
   "_¡Hola!_ Welcome circle":
     "_¡Hola!_ ਸਵਾਗਤ ਸਰਕਲ",
   "Greetings, the plan for the day and a quick game that brings back yesterday's Spanish.":
