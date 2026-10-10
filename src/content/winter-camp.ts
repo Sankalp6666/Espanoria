@@ -4,6 +4,10 @@
  * the venue and fees are marked "To be finalised soon" until they are decided.
  * The activity, schedule and outcome lists are draft suggestions — edit them
  * to match your plan.
+ *
+ * The camps' main focus is learning the Spanish language (understanding it,
+ * speaking it and using it). Culture from the Spanish-speaking world is one
+ * part of the camp, never the main focus: keep the wording that way.
  */
 import type { CampPageContent } from "./types";
 
@@ -13,7 +17,7 @@ export const winterCamp: CampPageContent = {
   seo: {
     title: "Spanish Winter Camp for School Students",
     description:
-      "A festive Spanish winter camp for school students in India: Spanish and Latin American winter traditions, stories, songs and games, taught for real understanding.",
+      "A Spanish winter camp for school students in India: learn to understand and speak Spanish through stories, songs and games, with festive traditions.",
     keywords: [
       "Spanish winter camp",
       "Spanish winter camp India",
@@ -25,20 +29,21 @@ export const winterCamp: CampPageContent = {
     ],
     shareImage: {
       title: "Spanish Winter Camp",
-      subtitle: "Festive traditions, stories, songs and games in Spanish",
+      subtitle: "Learn Spanish this winter through stories, songs and games",
       alt: "Spanish Winter Camp by Espanoria Learning",
     },
   },
   hero: {
     eyebrow: "_Campamento de invierno_",
     title: "Spanish Winter Camp",
-    lead: "Spend the winter break with Spanish: festive traditions, stories, songs and games, with real learning built into every day. _¡Felices fiestas!_",
+    lead: "Spend the winter break learning Spanish: speaking, words and grammar through stories, songs and games, with a taste of the season's traditions and real learning built into every day. _¡Felices fiestas!_",
   },
   overview: {
-    title: "A festive way to keep Spanish alive",
+    title: "A winter break that builds real Spanish",
     paragraphs: [
-      "The winter break is the perfect moment to discover how the Spanish-speaking world celebrates. Our Winter Camp explores the traditions of _Navidad_, _Nochevieja_ and _el Día de Reyes_ through stories, songs, games and creative projects.",
+      "Our Winter Camp keeps students learning Spanish over the break. The main focus is the language itself: understanding Spanish, speaking it and using it with confidence, through stories, songs, games and creative projects.",
       "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome, in person or online.",
+      "Culture is part of the camp too: students discover how the Spanish-speaking world celebrates _Navidad_, _Nochevieja_ and _el Día de Reyes_, and use these traditions to practise their Spanish.",
       "Students are grouped by age, in groups of {winterCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).",
     ],
   },
@@ -65,23 +70,8 @@ export const winterCamp: CampPageContent = {
   },
   activities: {
     title: "What your child will do",
-    intro: "Every day combines winter traditions with purposeful Spanish practice. A typical camp includes:",
+    intro: "Every day is built around purposeful Spanish practice, with winter traditions to bring it to life. A typical camp includes:",
     items: [
-      {
-        eyebrow: "_Tradiciones_",
-        title: "Winter traditions",
-        text: "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.",
-      },
-      {
-        eyebrow: "_Villancicos y cuentos_",
-        title: "Carols and stories",
-        text: "Seasonal songs and short stories that make new words and phrases easy to remember.",
-      },
-      {
-        eyebrow: "_Juegos_",
-        title: "Language games",
-        text: "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.",
-      },
       {
         eyebrow: "_Conversación_",
         title: "Speaking every day",
@@ -91,6 +81,21 @@ export const winterCamp: CampPageContent = {
         eyebrow: "_Patrones_",
         title: "How Spanish works",
         text: "One clear pattern at a time, with plenty of practice, so students understand what they are saying.",
+      },
+      {
+        eyebrow: "_Juegos_",
+        title: "Language games",
+        text: "Quick recall games that bring back earlier words and patterns, so they stay in long-term memory.",
+      },
+      {
+        eyebrow: "_Villancicos y cuentos_",
+        title: "Carols and stories",
+        text: "Seasonal songs and short stories that make new words and phrases easy to remember.",
+      },
+      {
+        eyebrow: "_Tradiciones_",
+        title: "Winter traditions",
+        text: "How Spain and Latin America celebrate the season, from _las doce uvas_ at midnight on New Year's Eve to _los Reyes Magos_ on 6 January.",
       },
       {
         eyebrow: "_Proyectos_",
@@ -123,7 +128,7 @@ export const winterCamp: CampPageContent = {
       },
       {
         title: "Traditions and stories",
-        text: "Discover a winter celebration from the Spanish-speaking world.",
+        text: "A story or a winter celebration from the Spanish-speaking world, explored in Spanish.",
       },
       { title: "Break", text: "A short rest." },
       {

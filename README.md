@@ -121,6 +121,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 - Already written for both camps: the cancellation and refund policy (one week's notice; refunds for a valid reason).
 - Already written: in person and online, groups of 9, and the junior (6–9), middle (10–14) and senior (14+) age groups.
 - The camp **activities, outcomes and sample day** are draft suggestions — edit them to match your plan.
+- The camps' **main focus is learning the Spanish language**; culture from the Spanish-speaking world is one part of the camp, never the main focus. Keep new camp wording that way.
 
 **Online Classes** (`online-classes.ts`)
 - Fees only (in `facts.ts`, above). Online classes have no refund policy, and the website does not mention one.
