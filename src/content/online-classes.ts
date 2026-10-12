@@ -150,9 +150,9 @@ const practicalities = {
     { label: "Session length", value: "1 hour or 1½ hours; for groups of 6, 1 hour 45 minutes to 2 hours" },
     { label: "Platform", value: "{onlineClasses.platform}" },
     { label: "Taught in", value: "Mainly English, or Hindi if your child is more comfortable in it" },
-    { label: "Fees: one-to-one", value: "{onlineClasses.oneToOneFees} for 16 classes" },
-    { label: "Fees: groups of 2 or 3", value: "{onlineClasses.smallGroupFees} per student, for 16 classes" },
-    { label: "Fees: groups of 4 to 6", value: "{onlineClasses.groupFees} per student, for 16 classes" },
+    { label: "Fees: one-to-one", value: "{onlineClasses.oneToOneFees} for 16 classes, including taxes" },
+    { label: "Fees: groups of 2 or 3", value: "{onlineClasses.smallGroupFees} per student, for 16 classes, including taxes" },
+    { label: "Fees: groups of 4 to 6", value: "{onlineClasses.groupFees} per student, for 16 classes, including taxes" },
   ],
 } as const;
 
@@ -206,7 +206,7 @@ const onlineFaq: readonly FaqItem[] = [
   {
     question: "How much do online classes cost?",
     answer:
-      "Fees are for 16 classes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.",
+      "Fees are for 16 classes and include taxes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.",
   },
   {
     question: "Is there a trial class?",

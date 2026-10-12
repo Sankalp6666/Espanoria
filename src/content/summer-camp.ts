@@ -2,8 +2,8 @@
  * Summer Camp page wording.
  * Ages, seats and fees are filled in once in facts.ts. Registration opens soon.
  * The daily timings and sample-day times are "To be announced soon". The
- * in-person venue and what the fee includes are "To be finalised soon" until
- * Astha sends them.
+ * in-person venue is "To be shared soon". What else the fee includes is "To be
+ * finalised soon". All fees include taxes.
  * The activity, schedule and outcome lists are draft suggestions — edit them
  * to match your plan.
  *
@@ -55,9 +55,9 @@ export const summerCamp: CampPageContent = {
     { label: "Duration", value: "20 days" },
     { label: "Daily timings", value: "To be announced soon" },
     { label: "Mode", value: "In person and online" },
-    { label: "In-person venue", value: "To be finalised soon" },
+    { label: "In-person venue", value: "To be shared soon" },
     { label: "Seats", value: "{summerCamp.seats} in each age group" },
-    { label: "Fees", value: "{summerCamp.fees} per student, for the full camp" },
+    { label: "Fees", value: "{summerCamp.fees} per student, for the full camp, including taxes" },
   ],
   audience: {
     title: "Who it is for",
@@ -155,11 +155,11 @@ export const summerCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be finalised soon.",
+      answer: "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.",
     },
     {
       question: "How much does it cost?",
-      answer: "The fee is {summerCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.",
+      answer: "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.",
     },
     {
       question: "How many seats are there?",

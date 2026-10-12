@@ -33,7 +33,7 @@ export const programmes: readonly Programme[] = [
     spanishName: "Campamento de invierno",
     summary:
       "Learn Spanish over the winter break through stories, songs and games, with festive traditions from _Navidad_ to _los Reyes Magos_.",
-    details: "Ages {winterCamp.ages} · 11 days · Registration opens soon",
+    details: "Ages {winterCamp.ages} · 23 December – 5 January · Registration opens soon",
     href: "/spanish-winter-camp",
     linkLabel: "Explore the Winter Camp",
   },
