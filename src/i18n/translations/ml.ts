@@ -486,16 +486,16 @@ const dictionary: Dictionary = {
     "നേരിട്ടും ഓൺലൈനായും",
   "In-person venue":
     "നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം",
-  "To be finalised soon":
-    "ഉടൻ അന്തിമമാക്കും",
+  "To be shared soon":
+    "ഉടൻ പങ്കുവെക്കും",
   "Seats":
     "സീറ്റുകൾ",
   "{summerCamp.seats} in each age group":
     "ഓരോ പ്രായ ഗ്രൂപ്പിലും {summerCamp.seats}",
   "Fees":
     "ഫീസ്",
-  "{summerCamp.fees} per student, for the full camp":
-    "ഒരു വിദ്യാർത്ഥിക്ക് {summerCamp.fees}, മുഴുവൻ ക്യാമ്പിനും",
+  "{summerCamp.fees} per student, for the full camp, including taxes":
+    "ഒരു വിദ്യാർത്ഥിക്ക് {summerCamp.fees}, മുഴുവൻ ക്യാമ്പിനും, എല്ലാ നികുതികളും ഉൾപ്പെടെ",
   "Who it is for":
     "ആർക്കുവേണ്ടി",
   "The camp is designed for school students aged {summerCamp.ages}. It suits:":
@@ -586,12 +586,12 @@ const dictionary: Dictionary = {
     "ഇല്ല. തുടക്കക്കാർക്ക് ഹൃദ്യമായ സ്വാഗതം. വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു; സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും അനുയോജ്യമായ ലെവലിൽ പ്രവർത്തിക്കാൻ കഴിയുന്ന വിധത്തിലാണ് പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്തിരിക്കുന്നത്.",
   "When and where is the camp?":
     "ക്യാമ്പ് എപ്പോൾ, എവിടെ?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be finalised soon.":
-    "ക്യാമ്പ് 20 ദിവസം, ജൂൺ 1 മുതൽ 20 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും; നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം ഉടൻ അന്തിമമാക്കും.",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
+    "ക്യാമ്പ് 20 ദിവസം, ജൂൺ 1 മുതൽ 20 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും; നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം ഉടൻ പങ്കുവെക്കും.",
   "How much does it cost?":
     "ഫീസ് എത്രയാണ്?",
-  "The fee is {summerCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.":
-    "മുഴുവൻ ക്യാമ്പിനും ഫീസ് ഒരു വിദ്യാർത്ഥിക്ക് {summerCamp.fees} ആണ്; നേരിട്ടായാലും ഓൺലൈനായാലും ഫീസ് ഒന്നുതന്നെയാണ്. ഫീസിൽ എന്തൊക്കെ ഉൾപ്പെടുന്നു എന്നത് ഉടൻ അന്തിമമാക്കും.",
+  "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
+    "മുഴുവൻ ക്യാമ്പിനും ഫീസ് ഒരു വിദ്യാർത്ഥിക്ക് {summerCamp.fees} ആണ്, എല്ലാ നികുതികളും ഉൾപ്പെടെ; നേരിട്ടായാലും ഓൺലൈനായാലും ഫീസ് ഒന്നുതന്നെയാണ്. ഫീസിൽ മറ്റെന്തൊക്കെ ഉൾപ്പെടുന്നു എന്നത് ഉടൻ അന്തിമമാക്കും.",
   "How many seats are there?":
     "എത്ര സീറ്റുകൾ ഉണ്ട്?",
   "Each age group has {summerCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":
@@ -636,12 +636,14 @@ const dictionary: Dictionary = {
     "സംസ്കാരവും ക്യാമ്പിന്റെ ഭാഗമാണ്: സ്പാനിഷ് സംസാരിക്കുന്ന ലോകം _Navidad_, _Nochevieja_, _el Día de Reyes_ എന്നിവ എങ്ങനെ ആഘോഷിക്കുന്നു എന്ന് വിദ്യാർത്ഥികൾ കണ്ടെത്തുന്നു; ഈ പാരമ്പര്യങ്ങൾ ഉപയോഗിച്ച് അവർ തങ്ങളുടെ സ്പാനിഷ് പരിശീലിക്കുകയും ചെയ്യുന്നു.",
   "Students are grouped by age, with {winterCamp.seats} seats in each group: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
     "വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു; ഓരോ ഗ്രൂപ്പിലും {winterCamp.seats} സീറ്റുകൾ ഉണ്ട്: ജൂനിയർ ഗ്രൂപ്പ് (പ്രായം 6–9), മിഡിൽ ഗ്രൂപ്പ് (10–14), സീനിയർ ഗ്രൂപ്പ് (14+).",
-  "11 days":
-    "11 ദിവസം",
+  "23 December – 5 January":
+    "ഡിസംബർ 23 – ജനുവരി 5",
+  "14 days":
+    "14 ദിവസം",
   "{winterCamp.seats} in each age group":
     "ഓരോ പ്രായ ഗ്രൂപ്പിലും {winterCamp.seats}",
-  "{winterCamp.fees} per student, for the full camp":
-    "ഒരു വിദ്യാർത്ഥിക്ക് {winterCamp.fees}, മുഴുവൻ ക്യാമ്പിനും",
+  "{winterCamp.fees} per student, for the full camp, including taxes":
+    "ഒരു വിദ്യാർത്ഥിക്ക് {winterCamp.fees}, മുഴുവൻ ക്യാമ്പിനും, എല്ലാ നികുതികളും ഉൾപ്പെടെ",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "{winterCamp.ages} വയസ്സ് പ്രായമുള്ള സ്കൂൾ വിദ്യാർത്ഥികൾക്കായാണ് ഈ ക്യാമ്പ് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്. ഇത് അനുയോജ്യമായത്:",
   "Beginners who want a friendly first taste of Spanish":
@@ -696,10 +698,10 @@ const dictionary: Dictionary = {
     "ക്യാമ്പ് പ്രോജക്ടിൽ സ്പാനിഷിൽ തന്നെ പ്രവർത്തിക്കാം.",
   "A quick recap from memory before going home.":
     "വീട്ടിലേക്ക് പോകുന്നതിനു മുമ്പ് ഓർമ്മയിൽ നിന്ന് ഒരു ചെറിയ റിവിഷൻ.",
-  "The camp runs for 11 days, both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.":
-    "ക്യാമ്പ് 11 ദിവസം, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. തീയതികളും ദിവസേനയുള്ള സമയവും ഉടൻ പ്രഖ്യാപിക്കും; നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം ഉടൻ അന്തിമമാക്കും.",
-  "The fee is {winterCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.":
-    "മുഴുവൻ ക്യാമ്പിനും ഫീസ് ഒരു വിദ്യാർത്ഥിക്ക് {winterCamp.fees} ആണ്; നേരിട്ടായാലും ഓൺലൈനായാലും ഫീസ് ഒന്നുതന്നെയാണ്. ഫീസിൽ എന്തൊക്കെ ഉൾപ്പെടുന്നു എന്നത് ഉടൻ അന്തിമമാക്കും.",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
+    "ക്യാമ്പ് 14 ദിവസം, ഡിസംബർ 23 മുതൽ ജനുവരി 5 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും; നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം ഉടൻ പങ്കുവെക്കും.",
+  "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
+    "മുഴുവൻ ക്യാമ്പിനും ഫീസ് ഒരു വിദ്യാർത്ഥിക്ക് {winterCamp.fees} ആണ്, എല്ലാ നികുതികളും ഉൾപ്പെടെ; നേരിട്ടായാലും ഓൺലൈനായാലും ഫീസ് ഒന്നുതന്നെയാണ്. ഫീസിൽ മറ്റെന്തൊക്കെ ഉൾപ്പെടുന്നു എന്നത് ഉടൻ അന്തിമമാക്കും.",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":
     "ഓരോ പ്രായ ഗ്രൂപ്പിലും {winterCamp.seats} സീറ്റുകൾ ഉണ്ട്: ജൂനിയർ (6–9), മിഡിൽ (10–14), സീനിയർ (14+). വിദ്യാർത്ഥികൾ സമപ്രായക്കാരോടൊപ്പമാണ് പഠിക്കുന്നത്.",
   "Registration for the Winter Camp opens soon":
@@ -820,16 +822,16 @@ const dictionary: Dictionary = {
     "പ്രധാനമായും ഇംഗ്ലീഷ്; നിങ്ങളുടെ കുട്ടിക്ക് ഹിന്ദിയിൽ കൂടുതൽ സൗകര്യമുണ്ടെങ്കിൽ ഹിന്ദി",
   "Fees: one-to-one":
     "ഫീസ്: വൺ-ടു-വൺ",
-  "{onlineClasses.oneToOneFees} for 16 classes":
-    "16 ക്ലാസുകൾക്ക് {onlineClasses.oneToOneFees}",
+  "{onlineClasses.oneToOneFees} for 16 classes, including taxes":
+    "16 ക്ലാസുകൾക്ക് {onlineClasses.oneToOneFees}, എല്ലാ നികുതികളും ഉൾപ്പെടെ",
   "Fees: groups of 2 or 3":
     "ഫീസ്: 2 അല്ലെങ്കിൽ 3 പേരുള്ള ഗ്രൂപ്പുകൾ",
-  "{onlineClasses.smallGroupFees} per student, for 16 classes":
-    "ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.smallGroupFees}, 16 ക്ലാസുകൾക്ക്",
+  "{onlineClasses.smallGroupFees} per student, for 16 classes, including taxes":
+    "ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.smallGroupFees}, 16 ക്ലാസുകൾക്ക്, എല്ലാ നികുതികളും ഉൾപ്പെടെ",
   "Fees: groups of 4 to 6":
     "ഫീസ്: 4 മുതൽ 6 വരെ പേരുള്ള ഗ്രൂപ്പുകൾ",
-  "{onlineClasses.groupFees} per student, for 16 classes":
-    "ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.groupFees}, 16 ക്ലാസുകൾക്ക്",
+  "{onlineClasses.groupFees} per student, for 16 classes, including taxes":
+    "ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.groupFees}, 16 ക്ലാസുകൾക്ക്, എല്ലാ നികുതികളും ഉൾപ്പെടെ",
   "How to start":
     "എങ്ങനെ തുടങ്ങാം",
   "Email, call or WhatsApp us to tell us about your child, their curriculum and their Spanish so far.":
@@ -868,8 +870,8 @@ const dictionary: Dictionary = {
     "അതെ, സീനിയർ വിദ്യാർത്ഥികൾക്ക് (14+). DELE ഡിപ്ലോമകൾ Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് യോഗ്യതകളാണ്; ആസ്ഥ തന്നെ DELE C1-ഉം B1-ഉം നേടിയിട്ടുണ്ട്.",
   "How much do online classes cost?":
     "ഓൺലൈൻ ക്ലാസുകൾക്ക് ഫീസ് എത്രയാണ്?",
-  "Fees are for 16 classes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.":
-    "ഫീസ് 16 ക്ലാസുകൾക്കാണ്: വൺ-ടു-വൺ ക്ലാസുകൾക്ക് {onlineClasses.oneToOneFees}; 2 അല്ലെങ്കിൽ 3 പേരുള്ള ഗ്രൂപ്പുകളിൽ ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.smallGroupFees}, 4 മുതൽ 6 വരെ പേരുള്ള ഗ്രൂപ്പുകളിൽ ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.groupFees}.",
+  "Fees are for 16 classes and include taxes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.":
+    "ഫീസ് 16 ക്ലാസുകൾക്കാണ്, എല്ലാ നികുതികളും ഉൾപ്പെടെ: വൺ-ടു-വൺ ക്ലാസുകൾക്ക് {onlineClasses.oneToOneFees}; 2 അല്ലെങ്കിൽ 3 പേരുള്ള ഗ്രൂപ്പുകളിൽ ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.smallGroupFees}, 4 മുതൽ 6 വരെ പേരുള്ള ഗ്രൂപ്പുകളിൽ ഒരു വിദ്യാർത്ഥിക്ക് {onlineClasses.groupFees}.",
   "Is there a trial class?":
     "ട്രയൽ ക്ലാസ് ഉണ്ടോ?",
   "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
@@ -1174,8 +1176,8 @@ const dictionary: Dictionary = {
     "സമ്മർ ക്യാമ്പ് അടുത്തറിയൂ",
   "Learn Spanish over the winter break through stories, songs and games, with festive traditions from _Navidad_ to _los Reyes Magos_.":
     "ശൈത്യകാല അവധിയിൽ കഥകളിലൂടെയും പാട്ടുകളിലൂടെയും കളികളിലൂടെയും സ്പാനിഷ് പഠിക്കാം — ഒപ്പം _Navidad_ മുതൽ _los Reyes Magos_ വരെയുള്ള ആഘോഷ പാരമ്പര്യങ്ങളും.",
-  "Ages {winterCamp.ages} · 11 days · Registration opens soon":
-    "പ്രായം {winterCamp.ages} · 11 ദിവസം · രജിസ്ട്രേഷൻ ഉടൻ ആരംഭിക്കും",
+  "Ages {winterCamp.ages} · 23 December – 5 January · Registration opens soon":
+    "പ്രായം {winterCamp.ages} · ഡിസംബർ 23 – ജനുവരി 5 · രജിസ്ട്രേഷൻ ഉടൻ ആരംഭിക്കും",
   "Explore the Winter Camp":
     "വിന്റർ ക്യാമ്പ് അടുത്തറിയൂ",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":

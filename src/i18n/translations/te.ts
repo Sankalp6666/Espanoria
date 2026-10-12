@@ -486,16 +486,16 @@ const dictionary: Dictionary = {
     "ఆఫ్‌లైన్, ఆన్‌లైన్",
   "In-person venue":
     "ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం",
-  "To be finalised soon":
-    "త్వరలో ఖరారు చేస్తాం",
+  "To be shared soon":
+    "త్వరలో తెలియజేస్తాం",
   "Seats":
     "సీట్లు",
   "{summerCamp.seats} in each age group":
     "ప్రతి వయసు గ్రూప్‌లో {summerCamp.seats}",
   "Fees":
     "ఫీజు",
-  "{summerCamp.fees} per student, for the full camp":
-    "ఒక్కో విద్యార్థికి {summerCamp.fees}, పూర్తి క్యాంప్‌కు",
+  "{summerCamp.fees} per student, for the full camp, including taxes":
+    "ఒక్కో విద్యార్థికి {summerCamp.fees}, పూర్తి క్యాంప్‌కు, అన్ని పన్నులతో కలిపి",
   "Who it is for":
     "ఇది ఎవరి కోసం",
   "The camp is designed for school students aged {summerCamp.ages}. It suits:":
@@ -586,12 +586,12 @@ const dictionary: Dictionary = {
     "అవసరం లేదు. కొత్తగా మొదలుపెట్టేవారికి సాదర స్వాగతం. విద్యార్థులను వయసు ప్రకారం గ్రూపులుగా విభజిస్తాం; ఇప్పటికే స్కూల్‌లో స్పానిష్ నేర్చుకుంటున్న విద్యార్థులు కూడా తమకు తగిన స్థాయిలో నేర్చుకునేలా కార్యకలాపాలను ప్లాన్ చేస్తాం.",
   "When and where is the camp?":
     "క్యాంప్ ఎప్పుడు, ఎక్కడ జరుగుతుంది?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be finalised soon.":
-    "క్యాంప్ 20 రోజుల పాటు, జూన్ 1 నుంచి 20 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో ఖరారు చేస్తాం.",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
+    "క్యాంప్ 20 రోజుల పాటు, జూన్ 1 నుంచి 20 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో తెలియజేస్తాం.",
   "How much does it cost?":
     "ఫీజు ఎంత?",
-  "The fee is {summerCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.":
-    "పూర్తి క్యాంప్‌కు ఫీజు ఒక్కో విద్యార్థికి {summerCamp.fees}; ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా ఇదే ఫీజు. ఫీజులో ఏమేం ఉంటాయో త్వరలో ఖరారు చేస్తాం.",
+  "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
+    "పూర్తి క్యాంప్‌కు ఫీజు ఒక్కో విద్యార్థికి {summerCamp.fees}, అన్ని పన్నులతో కలిపి; ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా ఇదే ఫీజు. ఫీజులో ఇంకా ఏమేం ఉంటాయో త్వరలో ఖరారు చేస్తాం.",
   "How many seats are there?":
     "ఎన్ని సీట్లు ఉన్నాయి?",
   "Each age group has {summerCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":
@@ -636,12 +636,14 @@ const dictionary: Dictionary = {
     "సంస్కృతి కూడా క్యాంప్‌లో ఒక భాగం: స్పానిష్ మాట్లాడే ప్రపంచం _Navidad_, _Nochevieja_, _el Día de Reyes_ పండుగలను ఎలా జరుపుకుంటుందో విద్యార్థులు తెలుసుకుంటారు; ఈ సంప్రదాయాలను ఉపయోగించుకుని తమ స్పానిష్‌ను సాధన చేస్తారు.",
   "Students are grouped by age, with {winterCamp.seats} seats in each group: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
     "విద్యార్థులను వయసు ప్రకారం గ్రూపులుగా విభజిస్తాం, ప్రతి గ్రూప్‌లో {winterCamp.seats} సీట్లు ఉంటాయి: జూనియర్ గ్రూప్ (వయసు 6–9), మిడిల్ గ్రూప్ (10–14), సీనియర్ గ్రూప్ (14+).",
-  "11 days":
-    "11 రోజులు",
+  "23 December – 5 January":
+    "డిసెంబర్ 23 – జనవరి 5",
+  "14 days":
+    "14 రోజులు",
   "{winterCamp.seats} in each age group":
     "ప్రతి వయసు గ్రూప్‌లో {winterCamp.seats}",
-  "{winterCamp.fees} per student, for the full camp":
-    "ఒక్కో విద్యార్థికి {winterCamp.fees}, పూర్తి క్యాంప్‌కు",
+  "{winterCamp.fees} per student, for the full camp, including taxes":
+    "ఒక్కో విద్యార్థికి {winterCamp.fees}, పూర్తి క్యాంప్‌కు, అన్ని పన్నులతో కలిపి",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "ఈ క్యాంప్‌ను {winterCamp.ages} వయసు గల స్కూల్ విద్యార్థుల కోసం రూపొందించాం. ఇది వీరికి సరిపోతుంది:",
   "Beginners who want a friendly first taste of Spanish":
@@ -696,10 +698,10 @@ const dictionary: Dictionary = {
     "స్పానిష్‌లోనే క్యాంప్ ప్రాజెక్ట్‌పై పనిచేయడం.",
   "A quick recap from memory before going home.":
     "ఇంటికి వెళ్లే ముందు, నేర్చుకున్నదాన్ని జ్ఞాపకం నుంచి త్వరగా ఒకసారి గుర్తుచేసుకోవడం.",
-  "The camp runs for 11 days, both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.":
-    "క్యాంప్ 11 రోజుల పాటు ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. తేదీలు, రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో ఖరారు చేస్తాం.",
-  "The fee is {winterCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.":
-    "పూర్తి క్యాంప్‌కు ఫీజు ఒక్కో విద్యార్థికి {winterCamp.fees}; ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా ఇదే ఫీజు. ఫీజులో ఏమేం ఉంటాయో త్వరలో ఖరారు చేస్తాం.",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
+    "క్యాంప్ 14 రోజుల పాటు, డిసెంబర్ 23 నుంచి జనవరి 5 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో తెలియజేస్తాం.",
+  "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
+    "పూర్తి క్యాంప్‌కు ఫీజు ఒక్కో విద్యార్థికి {winterCamp.fees}, అన్ని పన్నులతో కలిపి; ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా ఇదే ఫీజు. ఫీజులో ఇంకా ఏమేం ఉంటాయో త్వరలో ఖరారు చేస్తాం.",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":
     "ప్రతి వయసు గ్రూప్‌లో {winterCamp.seats} సీట్లు ఉంటాయి: జూనియర్ (6–9), మిడిల్ (10–14), సీనియర్ (14+). విద్యార్థులు తమ వయసు వారితో కలిసి నేర్చుకుంటారు.",
   "Registration for the Winter Camp opens soon":
@@ -820,16 +822,16 @@ const dictionary: Dictionary = {
     "ముఖ్యంగా ఇంగ్లీష్; మీ పిల్లలు హిందీలో ఎక్కువ సౌకర్యంగా ఉంటే హిందీ",
   "Fees: one-to-one":
     "ఫీజు: వన్-టు-వన్",
-  "{onlineClasses.oneToOneFees} for 16 classes":
-    "16 క్లాసులకు {onlineClasses.oneToOneFees}",
+  "{onlineClasses.oneToOneFees} for 16 classes, including taxes":
+    "16 క్లాసులకు {onlineClasses.oneToOneFees}, అన్ని పన్నులతో కలిపి",
   "Fees: groups of 2 or 3":
     "ఫీజు: 2 లేదా 3 మంది గ్రూపులు",
-  "{onlineClasses.smallGroupFees} per student, for 16 classes":
-    "ఒక్కో విద్యార్థికి {onlineClasses.smallGroupFees}, 16 క్లాసులకు",
+  "{onlineClasses.smallGroupFees} per student, for 16 classes, including taxes":
+    "ఒక్కో విద్యార్థికి {onlineClasses.smallGroupFees}, 16 క్లాసులకు, అన్ని పన్నులతో కలిపి",
   "Fees: groups of 4 to 6":
     "ఫీజు: 4 నుంచి 6 మంది గ్రూపులు",
-  "{onlineClasses.groupFees} per student, for 16 classes":
-    "ఒక్కో విద్యార్థికి {onlineClasses.groupFees}, 16 క్లాసులకు",
+  "{onlineClasses.groupFees} per student, for 16 classes, including taxes":
+    "ఒక్కో విద్యార్థికి {onlineClasses.groupFees}, 16 క్లాసులకు, అన్ని పన్నులతో కలిపి",
   "How to start":
     "ఎలా మొదలుపెట్టాలి",
   "Email, call or WhatsApp us to tell us about your child, their curriculum and their Spanish so far.":
@@ -868,8 +870,8 @@ const dictionary: Dictionary = {
     "అవును, సీనియర్ విద్యార్థులకు (14+). DELE డిప్లొమాలు Instituto Cervantes అందించే అధికారిక స్పానిష్ అర్హతలు; ఆస్థా స్వయంగా DELE C1, B1 సాధించారు.",
   "How much do online classes cost?":
     "ఆన్‌లైన్ క్లాసుల ఫీజు ఎంత?",
-  "Fees are for 16 classes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.":
-    "ఫీజులు 16 క్లాసులకు: వన్-టు-వన్ క్లాసులకు {onlineClasses.oneToOneFees}; ఒక్కో విద్యార్థికి 2 లేదా 3 మంది గ్రూపుల్లో {onlineClasses.smallGroupFees}, 4 నుంచి 6 మంది గ్రూపుల్లో {onlineClasses.groupFees}.",
+  "Fees are for 16 classes and include taxes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.":
+    "ఫీజులు 16 క్లాసులకు, అన్ని పన్నులతో కలిపి: వన్-టు-వన్ క్లాసులకు {onlineClasses.oneToOneFees}; ఒక్కో విద్యార్థికి 2 లేదా 3 మంది గ్రూపుల్లో {onlineClasses.smallGroupFees}, 4 నుంచి 6 మంది గ్రూపుల్లో {onlineClasses.groupFees}.",
   "Is there a trial class?":
     "ట్రయల్ క్లాస్ ఉందా?",
   "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
@@ -1174,8 +1176,8 @@ const dictionary: Dictionary = {
     "సమ్మర్ క్యాంప్ వివరాలు చూడండి",
   "Learn Spanish over the winter break through stories, songs and games, with festive traditions from _Navidad_ to _los Reyes Magos_.":
     "శీతాకాల సెలవుల్లో కథలు, పాటలు, ఆటల ద్వారా స్పానిష్ నేర్చుకోండి — _Navidad_ నుంచి _los Reyes Magos_ వరకు పండుగ సంప్రదాయాలతో పాటు.",
-  "Ages {winterCamp.ages} · 11 days · Registration opens soon":
-    "వయసు {winterCamp.ages} · 11 రోజులు · రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
+  "Ages {winterCamp.ages} · 23 December – 5 January · Registration opens soon":
+    "వయసు {winterCamp.ages} · డిసెంబర్ 23 – జనవరి 5 · రిజిస్ట్రేషన్ త్వరలో ప్రారంభమవుతుంది",
   "Explore the Winter Camp":
     "వింటర్ క్యాంప్ వివరాలు చూడండి",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
