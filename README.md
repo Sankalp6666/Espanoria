@@ -104,9 +104,9 @@ These details appear in several places and in all 13 languages. Replace the brac
 | In `facts.ts` | What to write |
 | --- | --- |
 | `teacher.yearsOfExperience` | Already filled in: `5+` (from your CV). Update it as the years go by |
-| `summerCamp.ages`, `.groupSize` | Already filled in: `6+` and `9` |
-| `winterCamp.…` | The same for the Winter Camp |
-| `onlineClasses.groupFees`, `.oneToOneFees` | Online class fees still to fill in. Already filled in: `platform` (`Google Meet`) |
+| `summerCamp.ages`, `.seats`, `.fees` | Already filled in: `6+`, `15` seats in each age group, and `₹1,200` per student |
+| `winterCamp.…` | The same for the Winter Camp: `6+`, `15` seats in each age group, `₹850` per student |
+| `onlineClasses.oneToOneFees`, `.smallGroupFees`, `.groupFees` | Already filled in, each for 16 classes: `₹2,100` one-to-one, `₹2,000` per student in groups of 2 or 3, `₹1,700` per student in groups of 4 to 6. Also filled in: `platform` (`Google Meet`) |
 
 If a value contains English words (e.g. `10 days`), you can add its translation to each language file like any other sentence; otherwise it shows as written.
 
@@ -118,16 +118,17 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
 - Registration is shown as "opens soon" (badge at the top of each camp page, the camp cards in `programmes.ts`, the "How do I register?" answer and the closing call to action).
-- The dates, daily timings and the times in the sample day are shown as "To be announced soon".
-- The duration (number of days), in-person venue, fees and what the fee includes are shown as "To be finalised soon" until you send them.
-- When any of these are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and `programmes.ts`); the sample-day slots accept an optional `time`.
+- **Summer Camp:** 1–20 June (20 days), ₹1,200 per student for the full camp, 15 seats in each age group.
+- **Winter Camp:** 11 days, ₹850 per student for the full camp, 15 seats in each age group. Its month and dates are still "To be announced soon".
+- Both camps: the daily timings and the times in the sample day are "To be announced soon". The in-person venue and what the fee includes are "To be finalised soon" until you send them.
+- When any of these are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the card line in `programmes.ts`); the sample-day slots accept an optional `time`. Fees and seats are in `facts.ts`.
 - Already written for both camps: the cancellation and refund policy (one week's notice; refunds for a valid reason).
-- Already written: in person and online, groups of 9, and the junior (6–9), middle (10–14) and senior (14+) age groups.
+- Already written: in person and online, and the junior (6–9), middle (10–14) and senior (14+) age groups.
 - The camp **activities, outcomes and sample day** are draft suggestions — edit them to match your plan.
 - The camps' **main focus is learning the Spanish language**; culture from the Spanish-speaking world is one part of the camp, never the main focus. Keep new camp wording that way.
 
 **Online Classes** (`online-classes.ts`)
-- Fees only (in `facts.ts`, above). Online classes have no refund policy, and the website does not mention one.
+- Fees are filled in (in `facts.ts`, above). Online classes have no refund policy, and the website does not mention one.
 - Already written: session length (1 hour or 1½ hours; 1 hour 45 minutes to 2 hours for groups of 6), one-to-one classes and groups of 2–3 or 4–6, levels A1–B2, the free trial class (which also finds the starting level), class days agreed with parents, Google Meet, monthly PTMs, and lessons mainly in English or in Hindi when a student is more comfortable in it.
 
 **Fees tip:** show the full price including all taxes and mandatory charges — Indian advertising rules treat hidden or "from" pricing as misleading.

@@ -35,7 +35,7 @@ const families = {
     {
       eyebrow: "_Grupos pequeños_",
       title: "Small groups, so every child speaks",
-      text: "Online, choose one-to-one classes, groups of 2 or 3, or groups of 4 to 6. Camps are taught in small groups, sorted by age.",
+      text: "Online, choose one-to-one classes, groups of 2 or 3, or groups of 4 to 6. Camps have {summerCamp.seats} seats in each age group.",
     },
     {
       eyebrow: "_Clase de prueba_",
@@ -125,8 +125,8 @@ const camp = {
     },
     {
       eyebrow: "_Por edades_",
-      title: "Small groups, by age",
-      text: "Students learn with others their own age, in a junior (6–9), middle (10–14) or senior (14+) group, so every child gets plenty of chances to speak.",
+      title: "Limited seats, grouped by age",
+      text: "Students learn with others their own age, in a junior (6–9), middle (10–14) or senior (14+) group, with {summerCamp.seats} seats in each, so every child can take part and speak.",
     },
     {
       eyebrow: "_Memoria_",

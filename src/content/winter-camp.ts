@@ -1,9 +1,9 @@
 /**
  * Winter Camp page wording.
- * Ages and group size are filled in once in facts.ts. Registration opens soon.
+ * Ages, seats and fees are filled in once in facts.ts. Registration opens soon.
  * The dates, daily timings and sample-day times are "To be announced soon".
- * The duration (number of days), in-person venue and fees (and what the fee
- * includes) are "To be finalised soon" until Astha sends them.
+ * The in-person venue and what the fee includes are "To be finalised soon"
+ * until Astha sends them.
  * The activity, schedule and outcome lists are draft suggestions — edit them
  * to match your plan.
  *
@@ -46,19 +46,19 @@ export const winterCamp: CampPageContent = {
       "Our Winter Camp keeps students learning Spanish over the break. The main focus is the language itself: understanding Spanish, speaking it and using it with confidence, through stories, songs, games and creative projects.",
       "Behind the fun is a clear plan: each day brings back and builds on what came before, so the Spanish your child learns over the holidays has the best chance of still being there when school starts again. Beginners and students who already learn Spanish are both welcome, in person or online.",
       "Culture is part of the camp too: students discover how the Spanish-speaking world celebrates _Navidad_, _Nochevieja_ and _el Día de Reyes_, and use these traditions to practise their Spanish.",
-      "Students are grouped by age, in groups of {winterCamp.groupSize}: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).",
+      "Students are grouped by age, with {winterCamp.seats} seats in each group: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).",
     ],
   },
   facts: [
     { label: "Ages", value: "{winterCamp.ages}" },
     { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
     { label: "Dates", value: "To be announced soon" },
-    { label: "Duration", value: "To be finalised soon" },
+    { label: "Duration", value: "11 days" },
     { label: "Daily timings", value: "To be announced soon" },
     { label: "Mode", value: "In person and online" },
     { label: "In-person venue", value: "To be finalised soon" },
-    { label: "Group size", value: "Groups of {winterCamp.groupSize}" },
-    { label: "Fees", value: "To be finalised soon" },
+    { label: "Seats", value: "{winterCamp.seats} in each age group" },
+    { label: "Fees", value: "{winterCamp.fees} per student, for the full camp" },
   ],
   audience: {
     title: "Who it is for",
@@ -156,16 +156,16 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.",
+      answer: "The camp runs for 11 days, both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.",
     },
     {
       question: "How much does it cost?",
-      answer: "The fee, and what it includes, will be finalised soon.",
+      answer: "The fee is {winterCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.",
     },
     {
-      question: "How many students are in each group?",
+      question: "How many seats are there?",
       answer:
-        "Students learn in groups of {winterCamp.groupSize}, grouped by age: junior (6–9), middle (10–14) and senior (14+). Small groups mean every child gets plenty of chances to speak.",
+        "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.",
     },
     {
       question: "Can my child take part online?",
