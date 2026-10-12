@@ -486,16 +486,16 @@ const dictionary: Dictionary = {
     "ऑफ़लाइन और ऑनलाइन",
   "In-person venue":
     "ऑफ़लाइन कैंप का स्थान",
-  "To be finalised soon":
-    "जल्द ही तय किया जाएगा",
+  "To be shared soon":
+    "जल्द ही साझा किया जाएगा",
   "Seats":
     "सीटें",
   "{summerCamp.seats} in each age group":
     "उम्र के हर ग्रुप में {summerCamp.seats} सीटें",
   "Fees":
     "फ़ीस",
-  "{summerCamp.fees} per student, for the full camp":
-    "{summerCamp.fees} प्रति छात्र, पूरे कैंप के लिए",
+  "{summerCamp.fees} per student, for the full camp, including taxes":
+    "{summerCamp.fees} प्रति छात्र, पूरे कैंप के लिए, सभी करों सहित",
   "Who it is for":
     "किसके लिए है",
   "The camp is designed for school students aged {summerCamp.ages}. It suits:":
@@ -586,12 +586,12 @@ const dictionary: Dictionary = {
     "नहीं। शुरुआत करने वालों का दिल से स्वागत है। छात्रों के ग्रुप उम्र के हिसाब से बनाए जाते हैं, और गतिविधियाँ इस तरह बनाई जाती हैं कि स्कूल में पहले से स्पैनिश पढ़ रहे छात्र भी सही स्तर पर काम करें।",
   "When and where is the camp?":
     "कैंप कब और कहाँ है?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be finalised soon.":
-    "कैंप 20 दिन चलता है, 1 से 20 जून तक। यह ऑफ़लाइन और ऑनलाइन दोनों तरह से होता है। रोज़ का समय जल्द ही घोषित किया जाएगा, और ऑफ़लाइन कैंप का स्थान जल्द ही तय किया जाएगा।",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
+    "कैंप 20 दिन चलता है, 1 से 20 जून तक। यह ऑफ़लाइन और ऑनलाइन दोनों तरह से होता है। रोज़ का समय जल्द ही घोषित किया जाएगा, और ऑफ़लाइन कैंप का स्थान जल्द ही साझा किया जाएगा।",
   "How much does it cost?":
     "इसकी फ़ीस कितनी है?",
-  "The fee is {summerCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.":
-    "पूरे कैंप के लिए फ़ीस {summerCamp.fees} प्रति छात्र है, ऑफ़लाइन और ऑनलाइन दोनों में समान। फ़ीस में क्या-क्या शामिल है, यह जल्द ही तय किया जाएगा।",
+  "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
+    "पूरे कैंप के लिए फ़ीस {summerCamp.fees} प्रति छात्र है, सभी करों सहित, और यह ऑफ़लाइन और ऑनलाइन दोनों में समान है। फ़ीस में और क्या-क्या शामिल है, यह जल्द ही तय किया जाएगा।",
   "How many seats are there?":
     "कितनी सीटें हैं?",
   "Each age group has {summerCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":
@@ -636,12 +636,14 @@ const dictionary: Dictionary = {
     "संस्कृति भी कैंप का हिस्सा है: छात्रों को पता चलता है कि स्पैनिश-भाषी दुनिया _Navidad_, _Nochevieja_ और _el Día de Reyes_ कैसे मनाती है, और वे इन परंपराओं के ज़रिए अपनी स्पैनिश का अभ्यास करते हैं।",
   "Students are grouped by age, with {winterCamp.seats} seats in each group: a junior group (ages 6–9), a middle group (10–14) and a senior group (14+).":
     "छात्रों को उम्र के हिसाब से ग्रुप में रखा जाता है, हर ग्रुप में {winterCamp.seats} सीटें हैं: जूनियर ग्रुप (6–9 साल), मिडिल ग्रुप (10–14 साल) और सीनियर ग्रुप (14+ साल)।",
-  "11 days":
-    "11 दिन",
+  "23 December – 5 January":
+    "23 दिसंबर – 5 जनवरी",
+  "14 days":
+    "14 दिन",
   "{winterCamp.seats} in each age group":
     "उम्र के हर ग्रुप में {winterCamp.seats} सीटें",
-  "{winterCamp.fees} per student, for the full camp":
-    "{winterCamp.fees} प्रति छात्र, पूरे कैंप के लिए",
+  "{winterCamp.fees} per student, for the full camp, including taxes":
+    "{winterCamp.fees} प्रति छात्र, पूरे कैंप के लिए, सभी करों सहित",
   "The camp is designed for school students aged {winterCamp.ages}. It suits:":
     "यह कैंप {winterCamp.ages} साल के स्कूली छात्रों के लिए बनाया गया है। यह इनके लिए उपयुक्त है:",
   "Beginners who want a friendly first taste of Spanish":
@@ -696,10 +698,10 @@ const dictionary: Dictionary = {
     "स्पैनिश में कैंप प्रोजेक्ट पर काम।",
   "A quick recap from memory before going home.":
     "घर जाने से पहले याद से एक छोटा-सा दोहराव।",
-  "The camp runs for 11 days, both in person and online. The dates and daily timings will be announced soon, and the in-person venue will be finalised soon.":
-    "कैंप 11 दिन चलता है। यह ऑफ़लाइन और ऑनलाइन दोनों तरह से होता है। तारीखें और रोज़ का समय जल्द ही घोषित किए जाएँगे, और ऑफ़लाइन कैंप का स्थान जल्द ही तय किया जाएगा।",
-  "The fee is {winterCamp.fees} per student for the full camp, the same in person or online. What the fee includes will be finalised soon.":
-    "पूरे कैंप के लिए फ़ीस {winterCamp.fees} प्रति छात्र है, ऑफ़लाइन और ऑनलाइन दोनों में समान। फ़ीस में क्या-क्या शामिल है, यह जल्द ही तय किया जाएगा।",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
+    "कैंप 14 दिन चलता है, 23 दिसंबर से 5 जनवरी तक। यह ऑफ़लाइन और ऑनलाइन दोनों तरह से होता है। रोज़ का समय जल्द ही घोषित किया जाएगा, और ऑफ़लाइन कैंप का स्थान जल्द ही साझा किया जाएगा।",
+  "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
+    "पूरे कैंप के लिए फ़ीस {winterCamp.fees} प्रति छात्र है, सभी करों सहित, और यह ऑफ़लाइन और ऑनलाइन दोनों में समान है। फ़ीस में और क्या-क्या शामिल है, यह जल्द ही तय किया जाएगा।",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":
     "उम्र के हर ग्रुप में {winterCamp.seats} सीटें हैं: जूनियर (6–9), मिडिल (10–14) और सीनियर (14+)। छात्र अपनी उम्र के दूसरे छात्रों के साथ सीखते हैं।",
   "Registration for the Winter Camp opens soon":
@@ -820,16 +822,16 @@ const dictionary: Dictionary = {
     "मुख्य रूप से अंग्रेज़ी, या हिंदी, अगर आपका बच्चा उसमें ज़्यादा सहज है",
   "Fees: one-to-one":
     "फ़ीस: वन-टू-वन",
-  "{onlineClasses.oneToOneFees} for 16 classes":
-    "{onlineClasses.oneToOneFees}, 16 क्लासेज़ के लिए",
+  "{onlineClasses.oneToOneFees} for 16 classes, including taxes":
+    "{onlineClasses.oneToOneFees}, 16 क्लासेज़ के लिए, सभी करों सहित",
   "Fees: groups of 2 or 3":
     "फ़ीस: 2 या 3 छात्रों के ग्रुप",
-  "{onlineClasses.smallGroupFees} per student, for 16 classes":
-    "{onlineClasses.smallGroupFees} प्रति छात्र, 16 क्लासेज़ के लिए",
+  "{onlineClasses.smallGroupFees} per student, for 16 classes, including taxes":
+    "{onlineClasses.smallGroupFees} प्रति छात्र, 16 क्लासेज़ के लिए, सभी करों सहित",
   "Fees: groups of 4 to 6":
     "फ़ीस: 4 से 6 छात्रों के ग्रुप",
-  "{onlineClasses.groupFees} per student, for 16 classes":
-    "{onlineClasses.groupFees} प्रति छात्र, 16 क्लासेज़ के लिए",
+  "{onlineClasses.groupFees} per student, for 16 classes, including taxes":
+    "{onlineClasses.groupFees} प्रति छात्र, 16 क्लासेज़ के लिए, सभी करों सहित",
   "How to start":
     "शुरुआत कैसे करें",
   "Email, call or WhatsApp us to tell us about your child, their curriculum and their Spanish so far.":
@@ -868,8 +870,8 @@ const dictionary: Dictionary = {
     "हाँ, सीनियर छात्रों (14+) के लिए। DELE डिप्लोमा Instituto Cervantes की आधिकारिक स्पैनिश योग्यताएँ हैं, और आस्था के पास खुद DELE C1 और B1 हैं।",
   "How much do online classes cost?":
     "ऑनलाइन क्लासेज़ की फ़ीस कितनी है?",
-  "Fees are for 16 classes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.":
-    "फ़ीस 16 क्लासेज़ के लिए है: वन-टू-वन क्लासेज़ के लिए {onlineClasses.oneToOneFees}, और प्रति छात्र, 2 या 3 छात्रों के ग्रुप में {onlineClasses.smallGroupFees} और 4 से 6 छात्रों के ग्रुप में {onlineClasses.groupFees}।",
+  "Fees are for 16 classes and include taxes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.":
+    "फ़ीस 16 क्लासेज़ के लिए है और इसमें सभी कर शामिल हैं: वन-टू-वन क्लासेज़ के लिए {onlineClasses.oneToOneFees}, और प्रति छात्र, 2 या 3 छात्रों के ग्रुप में {onlineClasses.smallGroupFees} और 4 से 6 छात्रों के ग्रुप में {onlineClasses.groupFees}।",
   "Is there a trial class?":
     "क्या कोई ट्रायल क्लास है?",
   "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.":
@@ -1174,8 +1176,8 @@ const dictionary: Dictionary = {
     "समर कैंप के बारे में जानें",
   "Learn Spanish over the winter break through stories, songs and games, with festive traditions from _Navidad_ to _los Reyes Magos_.":
     "सर्दियों की छुट्टियों में कहानियों, गानों और खेलों के ज़रिए स्पैनिश सीखें, साथ में _Navidad_ से लेकर _los Reyes Magos_ तक त्योहारों की परंपराएँ।",
-  "Ages {winterCamp.ages} · 11 days · Registration opens soon":
-    "उम्र {winterCamp.ages} · 11 दिन · रजिस्ट्रेशन जल्द शुरू होगा",
+  "Ages {winterCamp.ages} · 23 December – 5 January · Registration opens soon":
+    "उम्र {winterCamp.ages} · 23 दिसंबर – 5 जनवरी · रजिस्ट्रेशन जल्द शुरू होगा",
   "Explore the Winter Camp":
     "विंटर कैंप के बारे में जानें",
   "Live, interactive lessons matched to IB, Cambridge IGCSE, OxfordAQA and ICSE Spanish, in small groups or one-to-one.":
