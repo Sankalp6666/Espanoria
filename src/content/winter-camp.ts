@@ -53,7 +53,7 @@ export const winterCamp: CampPageContent = {
     { label: "Ages", value: "{winterCamp.ages}" },
     { label: "Age groups", value: "Junior 6–9 · Middle 10–14 · Senior 14+" },
     { label: "Dates", value: "23 December – 5 January" },
-    { label: "Duration", value: "11 days" },
+    { label: "Duration", value: "14 days" },
     { label: "Daily timings", value: "To be announced soon" },
     { label: "Mode", value: "In person and online" },
     { label: "In-person venue", value: "To be shared soon" },
@@ -156,7 +156,7 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs for 11 days, between 23 December and 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.",
+      answer: "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.",
     },
     {
       question: "How much does it cost?",

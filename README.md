@@ -119,7 +119,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 **Summer Camp and Winter Camp** (`summer-camp.ts`, `winter-camp.ts` — each camp separately)
 - Registration is shown as "opens soon" (badge at the top of each camp page, the camp cards in `programmes.ts`, the "How do I register?" answer and the closing call to action).
 - **Summer Camp:** 1–20 June (20 days), ₹1,200 per student for the full camp, 15 seats in each age group.
-- **Winter Camp:** 23 December – 5 January (11 days within those dates), ₹850 per student for the full camp, 15 seats in each age group.
+- **Winter Camp:** 23 December – 5 January (14 days), ₹850 per student for the full camp, 15 seats in each age group.
 - Both camps: the daily timings and the times in the sample day are "To be announced soon"; the in-person venue is "To be shared soon"; what else the fee includes is "To be finalised soon". No year is shown on any date. All fees (camps and online classes) are shown as including taxes.
 - When any of these are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the card line in `programmes.ts`); the sample-day slots accept an optional `time`. Fees and seats are in `facts.ts`.
 - Already written for both camps: the cancellation and refund policy (one week's notice; refunds for a valid reason).
