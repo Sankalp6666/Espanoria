@@ -1,7 +1,7 @@
 /**
  * Online Classes page wording.
  * Fees and the platform are filled in once in facts.ts.
- * Replace the remaining [PLACEHOLDERS] here with your own wording.
+ * Replace any [PLACEHOLDERS] here with your own wording.
  */
 import type { Route } from "next";
 import type { CardContent, FaqItem, SeoContent } from "./types";
@@ -144,15 +144,15 @@ const formats = {
 const practicalities = {
   title: "Class details and fees",
   facts: [
-    { label: "Class formats", value: "One-to-one, groups of 2 or 3, or groups of 4 to 6" },
     { label: "Levels", value: "A1, A2, B1 and B2" },
     { label: "Trial class", value: "Free, before regular classes begin" },
     { label: "Class days", value: "Customised, and agreed between parents and the teacher" },
     { label: "Session length", value: "1 hour or 1½ hours; for groups of 6, 1 hour 45 minutes to 2 hours" },
     { label: "Platform", value: "{onlineClasses.platform}" },
     { label: "Taught in", value: "Mainly English, or Hindi if your child is more comfortable in it" },
-    { label: "Group class fees", value: "{onlineClasses.groupFees}" },
-    { label: "1-on-1 fees", value: "{onlineClasses.oneToOneFees}" },
+    { label: "Fees: one-to-one", value: "{onlineClasses.oneToOneFees} for 16 classes" },
+    { label: "Fees: groups of 2 or 3", value: "{onlineClasses.smallGroupFees} per student, for 16 classes" },
+    { label: "Fees: groups of 4 to 6", value: "{onlineClasses.groupFees} per student, for 16 classes" },
   ],
 } as const;
 
@@ -202,6 +202,11 @@ const onlineFaq: readonly FaqItem[] = [
     question: "Do you offer DELE exam preparation?",
     answer:
       "Yes, for senior students (14+). The DELE diplomas are official Spanish qualifications from Instituto Cervantes, and Astha holds the DELE C1 and B1 herself.",
+  },
+  {
+    question: "How much do online classes cost?",
+    answer:
+      "Fees are for 16 classes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.",
   },
   {
     question: "Is there a trial class?",
