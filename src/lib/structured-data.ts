@@ -4,6 +4,7 @@
  * are included — no invented prices, dates or ratings.
  */
 import type { Route } from "next";
+import { facts } from "@/content/facts";
 import { brand, contact } from "@/content/site";
 import type { FaqItem } from "@/content/types";
 import type { SiteContent } from "@/i18n/content";
@@ -30,13 +31,13 @@ export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): J
     logo: absoluteUrl(brand.logo.src),
     founder: { "@id": founderId },
     areaServed: { "@type": "Country", name: "India" },
-    knowsLanguage: ["en", "es"],
+    knowsLanguage: ["en", "es", "hi"],
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "enquiries",
       email: contact.email,
       telephone: contact.phone.international,
-      availableLanguage: ["English", "Spanish"],
+      availableLanguage: ["English", "Spanish", "Hindi"],
     },
   };
 }
@@ -56,6 +57,14 @@ export function websiteJsonLd(locale: Locale): JsonLdNode {
 
 type FounderInput = { locale: Locale; description: string; jobTitle: string };
 
+/** Qualifications that are written out on the About page (DELE C1 and B1, Instituto Cervantes). */
+const founderCredentials: readonly JsonLdNode[] = ["DELE C1", "DELE B1"].map((name) => ({
+  "@type": "EducationalOccupationalCredential",
+  name,
+  credentialCategory: "certificate",
+  recognizedBy: { "@type": "Organization", name: "Instituto Cervantes" },
+}));
+
 export function founderJsonLd({ locale, description, jobTitle }: FounderInput): JsonLdNode {
   return {
     "@type": "Person",
@@ -64,21 +73,67 @@ export function founderJsonLd({ locale, description, jobTitle }: FounderInput): 
     jobTitle,
     description: plainText(description),
     url: absoluteUrl(localizeHref(locale, "/about")),
+    ...(brand.founder.photo ? { image: absoluteUrl(brand.founder.photo.src) } : {}),
     worksFor: { "@id": organizationId },
-    knowsLanguage: ["es", "en"],
+    knowsLanguage: ["es", "en", "hi"],
+    hasCredential: founderCredentials,
+    alumniOf: { "@type": "Organization", name: "Manav Rachna Centre of Foreign Languages" },
     sameAs: [contact.linkedin.href],
   };
 }
+
+/** One price, from facts.ts (always shown on the page as including taxes). */
+export type OfferInput = {
+  /** What the price covers, e.g. "Full camp, per student". Machine-readable; kept in English. */
+  name: string;
+  /** The amount as written in facts.ts, e.g. "₹1,200". */
+  amount: string;
+};
+
+/** "₹1,200" → "1200". */
+export function rupeeValue(amount: string): string {
+  return amount.replace(/[^\d.]/g, "");
+}
+
+function offerJsonLd(path: Route, { name, amount }: OfferInput): JsonLdNode {
+  const price = rupeeValue(amount);
+  return {
+    "@type": "Offer",
+    name,
+    url: absoluteUrl(path),
+    price,
+    priceCurrency: "INR",
+    priceSpecification: {
+      "@type": "PriceSpecification",
+      price,
+      priceCurrency: "INR",
+      valueAddedTaxIncluded: true,
+    },
+  };
+}
+
+/** Prices for the camps and online classes, taken from facts.ts so they can never disagree with the page. */
+export const campOffers = {
+  summerCamp: [{ name: "Summer Camp: full camp, per student", amount: facts.summerCamp.fees }],
+  winterCamp: [{ name: "Winter Camp: full camp, per student", amount: facts.winterCamp.fees }],
+} as const satisfies Record<string, readonly OfferInput[]>;
+
+export const onlineClassOffers: readonly OfferInput[] = [
+  { name: "Online classes: one-to-one, 16 classes", amount: facts.onlineClasses.oneToOneFees },
+  { name: "Online classes: groups of 2 or 3, 16 classes, per student", amount: facts.onlineClasses.smallGroupFees },
+  { name: "Online classes: groups of 4 to 6, 16 classes, per student", amount: facts.onlineClasses.groupFees },
+];
 
 type CourseInput = {
   locale: Locale;
   name: string;
   description: string;
   path: Route;
-  courseMode?: "online" | "onsite" | "blended";
+  courseMode?: string | readonly string[];
+  offers?: readonly OfferInput[];
 };
 
-export function courseJsonLd({ locale, name, description, path, courseMode }: CourseInput): JsonLdNode {
+export function courseJsonLd({ locale, name, description, path, courseMode, offers }: CourseInput): JsonLdNode {
   const url = absoluteUrl(localizeHref(locale, path));
   return {
     "@type": "Course",
@@ -90,6 +145,7 @@ export function courseJsonLd({ locale, name, description, path, courseMode }: Co
     inLanguage: ["en", "es"],
     teaches: "Spanish language",
     ...(courseMode ? { courseMode } : {}),
+    ...(offers?.length ? { offers: offers.map((offer) => offerJsonLd(localizeHref(locale, path), offer)) } : {}),
   };
 }
 

@@ -18,7 +18,7 @@ import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
-import { breadcrumbJsonLd, courseJsonLd, faqJsonLd } from "@/lib/structured-data";
+import { breadcrumbJsonLd, campOffers, courseJsonLd, faqJsonLd } from "@/lib/structured-data";
 
 export type CampKey = "summerCamp" | "winterCamp";
 
@@ -175,7 +175,14 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
 
       <JsonLd
         data={[
-          courseJsonLd({ locale, name: content.hero.title, description: content.seo.description, path: content.path }),
+          courseJsonLd({
+            locale,
+            name: content.hero.title,
+            description: content.seo.description,
+            path: content.path,
+            courseMode: ["onsite", "online"],
+            offers: campOffers[camp],
+          }),
           faqJsonLd(content.faq),
           breadcrumbJsonLd(breadcrumbs),
         ]}

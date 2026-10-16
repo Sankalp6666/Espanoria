@@ -9,7 +9,7 @@ import { manifestPath } from "@/lib/manifest";
 import { robotsDirectives } from "@/lib/seo";
 import { siteUrl } from "@/lib/site-config";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/structured-data";
-import { GsapEffects } from "@/components/motion/gsap-effects";
+import { LazyGsapEffects } from "@/components/motion/gsap-effects-lazy";
 import { MotionProvider } from "@/components/motion/motion-provider";
 import { Footer } from "./footer";
 import { Header } from "./header";
@@ -93,7 +93,7 @@ export async function SiteDocument({ locale, children }: { locale: Locale; child
           }}
         />
         <JsonLd data={[organizationJsonLd(locale, site), websiteJsonLd(locale)]} />
-        <GsapEffects />
+        <LazyGsapEffects />
         </MotionProvider>
       </body>
     </html>

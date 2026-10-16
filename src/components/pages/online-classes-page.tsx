@@ -17,7 +17,7 @@ import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
-import { breadcrumbJsonLd, courseJsonLd, faqJsonLd } from "@/lib/structured-data";
+import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers } from "@/lib/structured-data";
 
 export async function onlineClassesMetadata(locale: Locale): Promise<Metadata> {
   const { onlineClasses } = await getContent(locale);
@@ -181,6 +181,7 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
             description: page.seo.description,
             path: page.path,
             courseMode: "online",
+            offers: onlineClassOffers,
           }),
           faqJsonLd(page.faq),
           breadcrumbJsonLd(breadcrumbs),
