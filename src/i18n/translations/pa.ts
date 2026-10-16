@@ -54,6 +54,8 @@ const dictionary: Dictionary = {
     "ਕੋਈ ਮਜਬੂਰੀ ਨਹੀਂ। WhatsApp, ਈਮੇਲ ਜਾਂ ਫ਼ੋਨ ਰਾਹੀਂ ਸਾਨੂੰ ਕੁਝ ਵੀ ਪੁੱਛੋ।",
   "Chat with us":
     "ਸਾਡੇ ਨਾਲ ਚੈਟ ਕਰੋ",
+  "Contact us":
+    "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",
   "Chat with us on WhatsApp":
     "WhatsApp 'ਤੇ ਸਾਡੇ ਨਾਲ ਚੈਟ ਕਰੋ",
   "Quick contact":
@@ -486,8 +488,8 @@ const dictionary: Dictionary = {
     "ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ",
   "In-person venue":
     "ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ",
-  "To be shared soon":
-    "ਜਲਦੀ ਹੀ ਸਾਂਝਾ ਕੀਤਾ ਜਾਵੇਗਾ",
+  "Ask us on WhatsApp or by email":
+    "WhatsApp ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਸਾਨੂੰ ਪੁੱਛੋ",
   "Seats":
     "ਸੀਟਾਂ",
   "{summerCamp.seats} in each age group":
@@ -586,8 +588,8 @@ const dictionary: Dictionary = {
     "ਨਹੀਂ। ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਦਾ ਦਿਲੋਂ ਸਵਾਗਤ ਹੈ। ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਗਰੁੱਪ ਉਮਰ ਦੇ ਹਿਸਾਬ ਨਾਲ ਬਣਾਏ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਗਤੀਵਿਧੀਆਂ ਇਸ ਤਰ੍ਹਾਂ ਤਿਆਰ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਕਿ ਸਕੂਲ ਵਿੱਚ ਪਹਿਲਾਂ ਤੋਂ ਸਪੈਨਿਸ਼ ਪੜ੍ਹ ਰਹੇ ਵਿਦਿਆਰਥੀ ਵੀ ਆਪਣੇ ਸਹੀ ਪੱਧਰ 'ਤੇ ਕੰਮ ਕਰਨ।",
   "When and where is the camp?":
     "ਕੈਂਪ ਕਦੋਂ ਅਤੇ ਕਿੱਥੇ ਹੈ?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "ਕੈਂਪ 20 ਦਿਨਾਂ ਲਈ, 1 ਤੋਂ 20 ਜੂਨ ਤੱਕ, ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਲੱਗਦਾ ਹੈ। ਰੋਜ਼ਾਨਾ ਸਮਾਂ ਜਲਦੀ ਹੀ ਐਲਾਨਿਆ ਜਾਵੇਗਾ, ਅਤੇ ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ ਜਲਦੀ ਹੀ ਸਾਂਝੀ ਕੀਤੀ ਜਾਵੇਗੀ।",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "ਕੈਂਪ 20 ਦਿਨਾਂ ਲਈ, 1 ਤੋਂ 20 ਜੂਨ ਤੱਕ, ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਲੱਗਦਾ ਹੈ। ਰੋਜ਼ਾਨਾ ਸਮਾਂ ਜਲਦੀ ਹੀ ਐਲਾਨਿਆ ਜਾਵੇਗਾ। ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ ਬਾਰੇ ਕਿਰਪਾ ਕਰਕੇ WhatsApp ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਸਾਨੂੰ ਪੁੱਛੋ।",
   "How much does it cost?":
     "ਇਸ ਦੀ ਫ਼ੀਸ ਕਿੰਨੀ ਹੈ?",
   "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
@@ -698,8 +700,8 @@ const dictionary: Dictionary = {
     "ਕੈਂਪ ਦੇ ਪ੍ਰੋਜੈਕਟ 'ਤੇ ਕੰਮ, ਸਪੈਨਿਸ਼ ਵਿੱਚ।",
   "A quick recap from memory before going home.":
     "ਘਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਯਾਦ ਦੇ ਸਹਾਰੇ ਇੱਕ ਝਟਪਟ ਦੁਹਰਾਈ।",
-  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "ਕੈਂਪ 14 ਦਿਨਾਂ ਲਈ, 23 ਦਸੰਬਰ ਤੋਂ 5 ਜਨਵਰੀ ਤੱਕ, ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਲੱਗਦਾ ਹੈ। ਰੋਜ਼ਾਨਾ ਸਮਾਂ ਜਲਦੀ ਹੀ ਐਲਾਨਿਆ ਜਾਵੇਗਾ, ਅਤੇ ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ ਜਲਦੀ ਹੀ ਸਾਂਝੀ ਕੀਤੀ ਜਾਵੇਗੀ।",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "ਕੈਂਪ 14 ਦਿਨਾਂ ਲਈ, 23 ਦਸੰਬਰ ਤੋਂ 5 ਜਨਵਰੀ ਤੱਕ, ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਲੱਗਦਾ ਹੈ। ਰੋਜ਼ਾਨਾ ਸਮਾਂ ਜਲਦੀ ਹੀ ਐਲਾਨਿਆ ਜਾਵੇਗਾ। ਆਫ਼ਲਾਈਨ ਕੈਂਪ ਦੀ ਥਾਂ ਬਾਰੇ ਕਿਰਪਾ ਕਰਕੇ WhatsApp ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਸਾਨੂੰ ਪੁੱਛੋ।",
   "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
     "ਪੂਰੇ ਕੈਂਪ ਲਈ ਫ਼ੀਸ ਪ੍ਰਤੀ ਵਿਦਿਆਰਥੀ, ਸਾਰੇ ਟੈਕਸਾਂ ਸਮੇਤ, {winterCamp.fees} ਹੈ, ਜੋ ਆਫ਼ਲਾਈਨ ਅਤੇ ਆਨਲਾਈਨ ਦੋਵਾਂ ਲਈ ਇੱਕੋ ਜਿਹੀ ਹੈ। ਫ਼ੀਸ ਵਿੱਚ ਹੋਰ ਕੀ-ਕੀ ਸ਼ਾਮਲ ਹੈ, ਇਹ ਜਲਦੀ ਹੀ ਤੈਅ ਕੀਤਾ ਜਾਵੇਗਾ।",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":

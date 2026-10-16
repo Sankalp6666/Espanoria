@@ -19,6 +19,8 @@ export const ui = {
   /** Under the call-to-action buttons near the end of a page. */
   ctaNote: "No obligation. Ask us anything by WhatsApp, email or phone.",
   chatWithUs: "Chat with us",
+  /** Link under an FAQ answer that points to the Contact page. */
+  contactUs: "Contact us",
   chatOnWhatsapp: "Chat with us on WhatsApp",
   quickContact: "Quick contact",
   source: "Source:",

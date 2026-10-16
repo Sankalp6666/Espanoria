@@ -54,6 +54,8 @@ const dictionary: Dictionary = {
     "কোনো বাধ্যবাধকতা নাই। WhatsApp, ইমেইল বা ফোনৰ জৰিয়তে আমাক যিকোনো কথা সোধক।",
   "Chat with us":
     "আমাৰ সৈতে চেট কৰক",
+  "Contact us":
+    "আমাৰ সৈতে যোগাযোগ কৰক",
   "Chat with us on WhatsApp":
     "WhatsApp-ত আমাৰ সৈতে চেট কৰক",
   "Quick contact":
@@ -486,8 +488,8 @@ const dictionary: Dictionary = {
     "অফলাইন আৰু অনলাইন",
   "In-person venue":
     "অফলাইন কেম্পৰ স্থান",
-  "To be shared soon":
-    "সোনকালে জনোৱা হ'ব",
+  "Ask us on WhatsApp or by email":
+    "WhatsApp বা ইমেইলৰ জৰিয়তে আমাক সোধক",
   "Seats":
     "আসন",
   "{summerCamp.seats} in each age group":
@@ -586,8 +588,8 @@ const dictionary: Dictionary = {
     "নালাগে। নতুন শিক্ষাৰ্থীসকলক আন্তৰিকতাৰে আদৰণি জনোৱা হয়। শিক্ষাৰ্থীসকলক বয়স অনুসৰি গোটত ভাগ কৰা হয়, আৰু কাৰ্যকলাপবোৰ এনেদৰে পৰিকল্পনা কৰা হয় যাতে স্কুলত ইতিমধ্যে স্পেনিছ শিকি থকা শিক্ষাৰ্থীসকলেও সঠিক স্তৰত কাম কৰিব পাৰে।",
   "When and where is the camp?":
     "কেম্পটো কেতিয়া আৰু ক'ত হ'ব?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "কেম্পটো 20 দিন ধৰি, 1ৰ পৰা 20 জুনলৈ, অফলাইন আৰু অনলাইন দুয়োটা মাধ্যমতে অনুষ্ঠিত হয়। দৈনিক সময় সোনকালে ঘোষণা কৰা হ'ব, আৰু অফলাইন কেম্পৰ স্থান সোনকালে জনোৱা হ'ব।",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "কেম্পটো 20 দিন ধৰি, 1ৰ পৰা 20 জুনলৈ, অফলাইন আৰু অনলাইন দুয়োটা মাধ্যমতে অনুষ্ঠিত হয়। দৈনিক সময় সোনকালে ঘোষণা কৰা হ'ব। অফলাইন কেম্পৰ স্থান জানিবলৈ অনুগ্ৰহ কৰি WhatsApp বা ইমেইলৰ জৰিয়তে আমাক সোধক।",
   "How much does it cost?":
     "ইয়াৰ মাচুল কিমান?",
   "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
@@ -698,8 +700,8 @@ const dictionary: Dictionary = {
     "স্পেনিছতেই কেম্পৰ প্ৰজেক্টৰ কাম।",
   "A quick recap from memory before going home.":
     "ঘৰলৈ যোৱাৰ আগতে স্মৃতিৰ পৰা এক খৰতকীয়া পুনৰালোচনা।",
-  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "কেম্পটো 14 দিন ধৰি, 23 ডিচেম্বৰৰ পৰা 5 জানুৱাৰীলৈ, অফলাইন আৰু অনলাইন দুয়োটা মাধ্যমতে অনুষ্ঠিত হয়। দৈনিক সময় সোনকালে ঘোষণা কৰা হ'ব, আৰু অফলাইন কেম্পৰ স্থান সোনকালে জনোৱা হ'ব।",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "কেম্পটো 14 দিন ধৰি, 23 ডিচেম্বৰৰ পৰা 5 জানুৱাৰীলৈ, অফলাইন আৰু অনলাইন দুয়োটা মাধ্যমতে অনুষ্ঠিত হয়। দৈনিক সময় সোনকালে ঘোষণা কৰা হ'ব। অফলাইন কেম্পৰ স্থান জানিবলৈ অনুগ্ৰহ কৰি WhatsApp বা ইমেইলৰ জৰিয়তে আমাক সোধক।",
   "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
     "সম্পূৰ্ণ কেম্পৰ বাবে মাচুল প্ৰতিজন শিক্ষাৰ্থী {winterCamp.fees}, সকলো টেক্সসহ, আৰু অফলাইন বা অনলাইন দুয়োটাতে একে। মাচুলত আন কি কি অন্তৰ্ভুক্ত থাকিব, সেয়া সোনকালে চূড়ান্ত কৰা হ'ব।",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":

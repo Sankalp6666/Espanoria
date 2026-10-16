@@ -54,6 +54,8 @@ const dictionary: Dictionary = {
     "எந்தக் கட்டாயமும் இல்லை. WhatsApp, மின்னஞ்சல் அல்லது தொலைபேசி மூலம் எதை வேண்டுமானாலும் எங்களிடம் கேளுங்கள்.",
   "Chat with us":
     "எங்களுடன் சாட் செய்யுங்கள்",
+  "Contact us":
+    "எங்களைத் தொடர்புகொள்ளுங்கள்",
   "Chat with us on WhatsApp":
     "WhatsApp-இல் எங்களுடன் சாட் செய்யுங்கள்",
   "Quick contact":
@@ -486,8 +488,8 @@ const dictionary: Dictionary = {
     "நேரடியாகவும் ஆன்லைனிலும்",
   "In-person venue":
     "நேரடி கேம்ப் நடைபெறும் இடம்",
-  "To be shared soon":
-    "விரைவில் பகிரப்படும்",
+  "Ask us on WhatsApp or by email":
+    "WhatsApp அல்லது மின்னஞ்சல் மூலம் எங்களிடம் கேளுங்கள்",
   "Seats":
     "இடங்கள்",
   "{summerCamp.seats} in each age group":
@@ -586,8 +588,8 @@ const dictionary: Dictionary = {
     "தேவையில்லை. தொடக்க நிலை மாணவர்களை அன்புடன் வரவேற்கிறோம். மாணவர்கள் வயதின் அடிப்படையில் குழுக்களாகப் பிரிக்கப்படுகிறார்கள்; ஏற்கனவே பள்ளியில் ஸ்பானிஷ் கற்கும் மாணவர்களும் தங்களுக்குப் பொருத்தமான நிலையில் பயிற்சி செய்யும் வகையில் செயல்பாடுகள் திட்டமிடப்படுகின்றன.",
   "When and where is the camp?":
     "கேம்ப் எப்போது, எங்கே நடைபெறும்?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "கேம்ப் 20 நாட்கள், ஜூன் 1 முதல் 20 வரை, நேரடியாகவும் ஆன்லைனிலும் நடைபெறுகிறது. தினசரி நேரம் விரைவில் அறிவிக்கப்படும்; நேரடி கேம்ப் நடைபெறும் இடம் விரைவில் பகிரப்படும்.",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "கேம்ப் 20 நாட்கள், ஜூன் 1 முதல் 20 வரை, நேரடியாகவும் ஆன்லைனிலும் நடைபெறுகிறது. தினசரி நேரம் விரைவில் அறிவிக்கப்படும். நேரடி கேம்ப் நடைபெறும் இடம் குறித்து, தயவுசெய்து WhatsApp அல்லது மின்னஞ்சல் மூலம் எங்களிடம் கேளுங்கள்.",
   "How much does it cost?":
     "கட்டணம் எவ்வளவு?",
   "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
@@ -698,8 +700,8 @@ const dictionary: Dictionary = {
     "ஸ்பானிஷிலேயே கேம்ப் ப்ராஜெக்ட்டில் பணியாற்றுதல்.",
   "A quick recap from memory before going home.":
     "வீட்டுக்குப் புறப்படும் முன், நினைவிலிருந்து ஒரு விரைவான மீள்பார்வை.",
-  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "கேம்ப் 14 நாட்கள், டிசம்பர் 23 முதல் ஜனவரி 5 வரை, நேரடியாகவும் ஆன்லைனிலும் நடைபெறுகிறது. தினசரி நேரம் விரைவில் அறிவிக்கப்படும்; நேரடி கேம்ப் நடைபெறும் இடம் விரைவில் பகிரப்படும்.",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "கேம்ப் 14 நாட்கள், டிசம்பர் 23 முதல் ஜனவரி 5 வரை, நேரடியாகவும் ஆன்லைனிலும் நடைபெறுகிறது. தினசரி நேரம் விரைவில் அறிவிக்கப்படும். நேரடி கேம்ப் நடைபெறும் இடம் குறித்து, தயவுசெய்து WhatsApp அல்லது மின்னஞ்சல் மூலம் எங்களிடம் கேளுங்கள்.",
   "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
     "முழு கேம்ப்புக்கும் கட்டணம் ஒரு மாணவருக்கு {winterCamp.fees}, அனைத்து வரிகளும் உட்பட; நேரடியாக இருந்தாலும் ஆன்லைனில் இருந்தாலும் கட்டணம் ஒன்றுதான். கட்டணத்தில் வேறு என்னென்ன அடங்கும் என்பது விரைவில் இறுதி செய்யப்படும்.",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":

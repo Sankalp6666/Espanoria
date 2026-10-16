@@ -1,9 +1,11 @@
 /**
  * Winter Camp page wording.
  * Ages, seats and fees are filled in once in facts.ts. Registration opens soon.
- * The daily timings and sample-day times are "To be announced soon". The
- * in-person venue is "To be shared soon". What else the fee includes is "To be
- * finalised soon". All fees include taxes.
+ * The daily timings and sample-day times are "To be announced soon". For the
+ * in-person venue, families are asked to contact us on WhatsApp or by email
+ * (the venue row and the "When and where" answer link to the Contact page).
+ * What else the fee includes is "will be finalised soon" (in the fee answer).
+ * All fees include taxes.
  * The activity, schedule and outcome lists are draft suggestions — edit them
  * to match your plan.
  *
@@ -56,7 +58,7 @@ export const winterCamp: CampPageContent = {
     { label: "Duration", value: "14 days" },
     { label: "Daily timings", value: "To be announced soon" },
     { label: "Mode", value: "In person and online" },
-    { label: "In-person venue", value: "To be shared soon" },
+    { label: "In-person venue", value: "Ask us on WhatsApp or by email", href: "/contact" },
     { label: "Seats", value: "{winterCamp.seats} in each age group" },
     { label: "Fees", value: "{winterCamp.fees} per student, for the full camp, including taxes" },
   ],
@@ -156,7 +158,8 @@ export const winterCamp: CampPageContent = {
     },
     {
       question: "When and where is the camp?",
-      answer: "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.",
+      answer: "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.",
+      href: "/contact",
     },
     {
       question: "How much does it cost?",

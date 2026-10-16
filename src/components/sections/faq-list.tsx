@@ -1,8 +1,17 @@
+import Link from "next/link";
 import type { FaqItem } from "@/content/types";
+import { localizeHref, type Locale } from "@/i18n/locales";
 import { RichText } from "@/components/ui/rich-text";
 
+type FaqListProps = {
+  items: readonly FaqItem[];
+  /** Needed only when an item has an `href`: the page language and the link's text. */
+  locale?: Locale;
+  linkLabel?: string;
+};
+
 /** Questions and answers using native <details>, so it works without JavaScript. */
-export function FaqList({ items }: { items: readonly FaqItem[] }) {
+export function FaqList({ items, locale, linkLabel }: FaqListProps) {
   return (
     <div className="divide-y divide-line rounded-2xl border border-line bg-card/80 shadow-card">
       {items.map((item) => (
@@ -20,9 +29,21 @@ export function FaqList({ items }: { items: readonly FaqItem[] }) {
               </svg>
             </span>
           </summary>
-          <p className="pb-6 text-ink">
-            <RichText text={item.answer} />
-          </p>
+          <div className="pb-6 text-ink">
+            <p>
+              <RichText text={item.answer} />
+            </p>
+            {item.href && locale && linkLabel ? (
+              <p className="mt-3">
+                <Link
+                  href={localizeHref(locale, item.href)}
+                  className="font-semibold text-accent underline decoration-gold-500/70 decoration-2 underline-offset-4 hover:text-heading"
+                >
+                  {linkLabel}
+                </Link>
+              </p>
+            ) : null}
+          </div>
         </details>
       ))}
     </div>
