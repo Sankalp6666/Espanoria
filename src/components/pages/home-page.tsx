@@ -56,7 +56,7 @@ function citedReferences(home: SiteContent["home"]): ReferenceId[] {
 export async function HomePage({ locale }: { locale: Locale }) {
   const t = await getContent(locale);
   const { home, ui, whyEspanoria } = t;
-  const sourceLabels = { source: ui.source, sources: ui.sources };
+  const sourceLabels = { source: ui.source, sources: ui.sourceList };
   const contactHref = localizeHref(locale, "/contact");
 
   return (

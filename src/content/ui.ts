@@ -24,7 +24,7 @@ export const ui = {
   chatOnWhatsapp: "Chat with us on WhatsApp",
   quickContact: "Quick contact",
   source: "Source:",
-  sources: "Sources:",
+  sourceList: "Sources:",
   logoAlt: "Espanoria Learning logo",
   faqTitle: "Frequently asked questions",
   theme: {

@@ -54,7 +54,7 @@ export async function landingMetadata(locale: Locale, id: LandingPageId): Promis
 export async function LandingPage({ locale, id }: { locale: Locale; id: LandingPageId }) {
   const t = await getContent(locale);
   const page = t.landingPages[id];
-  const sourceLabels = { source: t.ui.source, sources: t.ui.sources };
+  const sourceLabels = { source: t.ui.source, sources: t.ui.sourceList };
   const breadcrumbs = [
     { name: t.ui.home, path: localizeHref(locale, "/") },
     { name: page.labels.breadcrumb, path: localizeHref(locale, page.path) },
