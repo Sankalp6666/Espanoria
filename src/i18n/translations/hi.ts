@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "झटपट संपर्क",
   "Source:":
     "स्रोत:",
+  "Sources:":
+    "स्रोत:",
   "Espanoria Learning logo":
     "Espanoria Learning का लोगो",
   "Frequently asked questions":

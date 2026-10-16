@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "ઝડપી સંપર્ક",
   "Source:":
     "સ્રોત:",
+  "Sources:":
+    "સ્રોતો:",
   "Espanoria Learning logo":
     "Espanoria Learning નો લોગો",
   "Frequently asked questions":

@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "দ্ৰুত যোগাযোগ",
   "Source:":
     "উৎস:",
+  "Sources:":
+    "উৎসসমূহ:",
   "Espanoria Learning logo":
     "Espanoria Learning-ৰ ল'গ'",
   "Frequently asked questions":

@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "فوری رابطہ",
   "Source:":
     "ماخذ:",
+  "Sources:":
+    "مآخذ:",
   "Espanoria Learning logo":
     "Espanoria Learning کا لوگو",
   "Frequently asked questions":

@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "త్వరగా సంప్రదించండి",
   "Source:":
     "మూలం:",
+  "Sources:":
+    "మూలాలు:",
   "Espanoria Learning logo":
     "Espanoria Learning లోగో",
   "Frequently asked questions":

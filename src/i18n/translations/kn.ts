@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "ತ್ವರಿತ ಸಂಪರ್ಕ",
   "Source:":
     "ಮೂಲ:",
+  "Sources:":
+    "ಮೂಲಗಳು:",
   "Espanoria Learning logo":
     "Espanoria Learning ಲೋಗೋ",
   "Frequently asked questions":
