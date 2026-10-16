@@ -132,10 +132,9 @@ export const references = {
     url: "https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf",
   },
   oxfordaqa9269: {
-    short: "OxfordAQA 9269 specification",
-    citation:
-      "OxfordAQA. International GCSE Spanish (9269) Specification, for teaching from September 2023 (exams from May/June 2025).",
-    url: "https://www.oxfordaqa.com/qualifications/international-gcse-spanish/",
+    short: "OxfordAQA 9269 qualification page",
+    citation: "OxfordAQA. International GCSE Spanish (9269): qualification page (accessed October 2026).",
+    url: "https://www.oxfordaqa.com/qualification/international-gcse-spanish-9269/",
   },
   cisceSpanish: {
     short: "CISCE ICSE Spanish syllabus",
@@ -241,22 +240,28 @@ export const references = {
     citation: "Instituto Cervantes. ¿Qué son los DELE? (accessed October 2026).",
     url: "https://examenes.cervantes.es/es/dele/que-es",
   },
+  ibMypGuide: {
+    short: "IB, MYP Language acquisition guide",
+    citation:
+      "International Baccalaureate Organization (2020). MYP: Language acquisition guide, for use from September 2020 or January 2021. Copy hosted on a school website.",
+    url: "https://franklin2017.s3.amazonaws.com/2/ckeditor/Language%20acquisition%20Sept%2020%20Jan%2021_v14yCq_pQG.pdf",
+  },
   ibMypBrief: {
     short: "IB, MYP subject brief: Language acquisition",
     citation:
-      "International Baccalaureate Organization (2020). MYP Subject Brief: Language acquisition (from 2020). Copy hosted by Woodstock School.",
+      "International Baccalaureate Organization (2020). MYP Subject Brief: Language acquisition (from 2020). Copy hosted on a school website.",
     url: "https://www.woodstockschool.in/wp-content/uploads/2021/07/myp-brief-language-acquisition-2020-en.pdf",
   },
   ibLanguageBGuide: {
     short: "IB, DP Language B guide",
     citation:
-      "International Baccalaureate Organization (2018). Diploma Programme: Language B guide, first assessment 2020. Copy hosted by UWC East Africa.",
+      "International Baccalaureate Organization (2018). Diploma Programme: Language B guide, first assessment 2020. Copy hosted on a school website.",
     url: "https://dp.uwcea.org/docs/Language%20B%20Guide.pdf",
   },
   ibAbInitioGuide: {
     short: "IB, DP Language ab initio guide",
     citation:
-      "International Baccalaureate Organization (2018). Diploma Programme: Language ab initio guide, first assessment 2020. Copy hosted by UWC East Africa.",
+      "International Baccalaureate Organization (2018). Diploma Programme: Language ab initio guide, first assessment 2020. Copy hosted on a school website.",
     url: "https://dp.uwcea.org/docs/Language%20ab%20initio%20Guide.pdf",
   },
   cambridge0530New: {

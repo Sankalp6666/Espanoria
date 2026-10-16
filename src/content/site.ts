@@ -70,7 +70,7 @@ export const site = {
   founderRole: "Founder & Spanish teacher",
   /** Shown in the footer so no one mistakes Espanoria for an official provider. */
   independenceNote:
-    "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.",
+    "Espanoria Learning is an independent provider and is not an exam centre. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE or Instituto Cervantes. Their names are used only to describe the curricula and exams our students follow.",
 } as const;
 
 /** Main navigation, in order. */

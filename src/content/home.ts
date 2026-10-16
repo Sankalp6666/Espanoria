@@ -255,7 +255,7 @@ const whyLanguages = {
     },
     {
       title: "A head start for multilingual children",
-      text: "Your child already uses more than one language every day. Research reviews find that people who know several languages tend to pick up new ones more readily.",
+      text: "Children who already use more than one language, such as English and Hindi, are experienced language learners. Research reviews find that people who know several languages tend to pick up new ones more readily.",
       sources: ["cenoz2003", "hirosh2018"],
     },
     {
@@ -292,21 +292,21 @@ const whySpanish = {
     },
     {
       title: "Among the most approachable languages for English speakers",
-      text: "The US Foreign Service Institute places Spanish in its first category, the languages closest to English, alongside French, Italian and Portuguese.",
+      text: "The US Foreign Service Institute places Spanish in its first category, languages close to English, alongside French, Italian and Portuguese.",
       sources: ["fsi"],
     },
     {
       title: "Read it as it is written",
-      text: "Spanish spelling is far more regular than English, so learners can soon read new words aloud with confidence.",
+      text: "Spanish spelling is far more regular than English, so once learners know the letter-sound rules they can sound out almost any new word they see.",
       sources: ["seymour2003"],
     },
     {
       title: "Sounds many Indian learners already know",
-      text: "Spanish ‘t’ and ‘d’ are made with the tongue against the teeth, close to ~त~ in ~तुम~ and ~द~ in ~दो~, and the Spanish single ‘r’ is a light tap. We use these familiar sounds as anchors for pronunciation.",
+      text: "Spanish ‘t’ and ‘d’ are made with the tongue against the teeth, close to ~त~ in ~तुम~ and, at the start of a word, ~द~ in ~दो~, and a single Spanish ‘r’ between vowels is a light tap. We use these familiar sounds as anchors for pronunciation.",
       sources: ["hualde2005"],
     },
     {
-      title: "Many words your child can already guess",
+      title: "Many Spanish words look familiar",
       text: "English and Spanish share a large Latin-based vocabulary, and many look-alike words follow regular patterns: information becomes _información_, university becomes _universidad_. A study of common and academic English word lists found a substantial number of these cognates.",
       sources: ["lubliner2011"],
     },
