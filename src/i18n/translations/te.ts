@@ -54,6 +54,8 @@ const dictionary: Dictionary = {
     "చేరాలన్న నిర్బంధం ఏమీ ఉండదు. WhatsApp, ఈమెయిల్ లేదా ఫోన్ ద్వారా మమ్మల్ని ఏదైనా అడగండి.",
   "Chat with us":
     "మాతో చాట్ చేయండి",
+  "Contact us":
+    "మమ్మల్ని సంప్రదించండి",
   "Chat with us on WhatsApp":
     "WhatsAppలో మాతో చాట్ చేయండి",
   "Quick contact":
@@ -486,8 +488,8 @@ const dictionary: Dictionary = {
     "ఆఫ్‌లైన్, ఆన్‌లైన్",
   "In-person venue":
     "ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం",
-  "To be shared soon":
-    "త్వరలో తెలియజేస్తాం",
+  "Ask us on WhatsApp or by email":
+    "WhatsApp లేదా ఈమెయిల్ ద్వారా మమ్మల్ని అడగండి",
   "Seats":
     "సీట్లు",
   "{summerCamp.seats} in each age group":
@@ -586,8 +588,8 @@ const dictionary: Dictionary = {
     "అవసరం లేదు. కొత్తగా మొదలుపెట్టేవారికి సాదర స్వాగతం. విద్యార్థులను వయసు ప్రకారం గ్రూపులుగా విభజిస్తాం; ఇప్పటికే స్కూల్‌లో స్పానిష్ నేర్చుకుంటున్న విద్యార్థులు కూడా తమకు తగిన స్థాయిలో నేర్చుకునేలా కార్యకలాపాలను ప్లాన్ చేస్తాం.",
   "When and where is the camp?":
     "క్యాంప్ ఎప్పుడు, ఎక్కడ జరుగుతుంది?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "క్యాంప్ 20 రోజుల పాటు, జూన్ 1 నుంచి 20 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో తెలియజేస్తాం.",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "క్యాంప్ 20 రోజుల పాటు, జూన్ 1 నుంచి 20 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం. ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం గురించి దయచేసి WhatsApp లేదా ఈమెయిల్ ద్వారా మమ్మల్ని అడగండి.",
   "How much does it cost?":
     "ఫీజు ఎంత?",
   "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
@@ -698,8 +700,8 @@ const dictionary: Dictionary = {
     "స్పానిష్‌లోనే క్యాంప్ ప్రాజెక్ట్‌పై పనిచేయడం.",
   "A quick recap from memory before going home.":
     "ఇంటికి వెళ్లే ముందు, నేర్చుకున్నదాన్ని జ్ఞాపకం నుంచి త్వరగా ఒకసారి గుర్తుచేసుకోవడం.",
-  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "క్యాంప్ 14 రోజుల పాటు, డిసెంబర్ 23 నుంచి జనవరి 5 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం; ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం త్వరలో తెలియజేస్తాం.",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "క్యాంప్ 14 రోజుల పాటు, డిసెంబర్ 23 నుంచి జనవరి 5 వరకు, ఆఫ్‌లైన్‌లోనూ ఆన్‌లైన్‌లోనూ జరుగుతుంది. రోజువారీ సమయాలు త్వరలో ప్రకటిస్తాం. ఆఫ్‌లైన్ క్యాంప్ జరిగే ప్రదేశం గురించి దయచేసి WhatsApp లేదా ఈమెయిల్ ద్వారా మమ్మల్ని అడగండి.",
   "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
     "పూర్తి క్యాంప్‌కు ఫీజు ఒక్కో విద్యార్థికి {winterCamp.fees}, అన్ని పన్నులతో కలిపి; ఆఫ్‌లైన్‌లో అయినా, ఆన్‌లైన్‌లో అయినా ఇదే ఫీజు. ఫీజులో ఇంకా ఏమేం ఉంటాయో త్వరలో ఖరారు చేస్తాం.",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":

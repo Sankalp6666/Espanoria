@@ -51,11 +51,15 @@ export type CardContent = {
 export type FaqItem = {
   question: string;
   answer: string;
+  /** Optional: shows a "Contact us"-style link to this page under the answer. */
+  href?: Route;
 };
 
 export type Fact = {
   label: string;
   value: string;
+  /** Optional: makes the value a link to this page on the site. */
+  href?: Route;
 };
 
 export type ScheduleSlot = {

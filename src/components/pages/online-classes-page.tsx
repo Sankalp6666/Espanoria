@@ -131,7 +131,7 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
             title={page.practicalities.title}
           />
           <div className="mt-10">
-            <FactsGrid facts={page.practicalities.facts} />
+            <FactsGrid facts={page.practicalities.facts} locale={locale} />
           </div>
         </Container>
       </Section>

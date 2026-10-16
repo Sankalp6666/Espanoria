@@ -54,6 +54,8 @@ const dictionary: Dictionary = {
     "യാതൊരു ബാധ്യതയുമില്ല. WhatsApp, ഇമെയിൽ അല്ലെങ്കിൽ ഫോൺ വഴി എന്തും ഞങ്ങളോട് ചോദിക്കൂ.",
   "Chat with us":
     "ഞങ്ങളുമായി ചാറ്റ് ചെയ്യൂ",
+  "Contact us":
+    "ഞങ്ങളെ ബന്ധപ്പെടൂ",
   "Chat with us on WhatsApp":
     "WhatsApp വഴി ഞങ്ങളുമായി ചാറ്റ് ചെയ്യൂ",
   "Quick contact":
@@ -486,8 +488,8 @@ const dictionary: Dictionary = {
     "നേരിട്ടും ഓൺലൈനായും",
   "In-person venue":
     "നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം",
-  "To be shared soon":
-    "ഉടൻ പങ്കുവെക്കും",
+  "Ask us on WhatsApp or by email":
+    "WhatsApp അല്ലെങ്കിൽ ഇമെയിൽ വഴി ഞങ്ങളോട് ചോദിക്കൂ",
   "Seats":
     "സീറ്റുകൾ",
   "{summerCamp.seats} in each age group":
@@ -586,8 +588,8 @@ const dictionary: Dictionary = {
     "ഇല്ല. തുടക്കക്കാർക്ക് ഹൃദ്യമായ സ്വാഗതം. വിദ്യാർത്ഥികളെ പ്രായമനുസരിച്ച് ഗ്രൂപ്പുകളായി തിരിക്കുന്നു; സ്കൂളിൽ ഇതിനകം സ്പാനിഷ് പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്കും അനുയോജ്യമായ ലെവലിൽ പ്രവർത്തിക്കാൻ കഴിയുന്ന വിധത്തിലാണ് പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്തിരിക്കുന്നത്.",
   "When and where is the camp?":
     "ക്യാമ്പ് എപ്പോൾ, എവിടെ?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "ക്യാമ്പ് 20 ദിവസം, ജൂൺ 1 മുതൽ 20 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും; നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം ഉടൻ പങ്കുവെക്കും.",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "ക്യാമ്പ് 20 ദിവസം, ജൂൺ 1 മുതൽ 20 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും. നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലത്തെക്കുറിച്ച് ദയവായി WhatsApp അല്ലെങ്കിൽ ഇമെയിൽ വഴി ഞങ്ങളോട് ചോദിക്കൂ.",
   "How much does it cost?":
     "ഫീസ് എത്രയാണ്?",
   "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
@@ -698,8 +700,8 @@ const dictionary: Dictionary = {
     "ക്യാമ്പ് പ്രോജക്ടിൽ സ്പാനിഷിൽ തന്നെ പ്രവർത്തിക്കാം.",
   "A quick recap from memory before going home.":
     "വീട്ടിലേക്ക് പോകുന്നതിനു മുമ്പ് ഓർമ്മയിൽ നിന്ന് ഒരു ചെറിയ റിവിഷൻ.",
-  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "ക്യാമ്പ് 14 ദിവസം, ഡിസംബർ 23 മുതൽ ജനുവരി 5 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും; നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലം ഉടൻ പങ്കുവെക്കും.",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "ക്യാമ്പ് 14 ദിവസം, ഡിസംബർ 23 മുതൽ ജനുവരി 5 വരെ, നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. ദിവസേനയുള്ള സമയം ഉടൻ പ്രഖ്യാപിക്കും. നേരിട്ടുള്ള ക്യാമ്പിന്റെ സ്ഥലത്തെക്കുറിച്ച് ദയവായി WhatsApp അല്ലെങ്കിൽ ഇമെയിൽ വഴി ഞങ്ങളോട് ചോദിക്കൂ.",
   "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
     "മുഴുവൻ ക്യാമ്പിനും ഫീസ് ഒരു വിദ്യാർത്ഥിക്ക് {winterCamp.fees} ആണ്, എല്ലാ നികുതികളും ഉൾപ്പെടെ; നേരിട്ടായാലും ഓൺലൈനായാലും ഫീസ് ഒന്നുതന്നെയാണ്. ഫീസിൽ മറ്റെന്തൊക്കെ ഉൾപ്പെടുന്നു എന്നത് ഉടൻ അന്തിമമാക്കും.",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":

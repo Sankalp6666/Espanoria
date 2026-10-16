@@ -120,7 +120,7 @@ If a value contains English words (e.g. `10 days`), you can add its translation 
 - Registration is shown as "opens soon" (badge at the top of each camp page, the camp cards in `programmes.ts`, the "How do I register?" answer and the closing call to action).
 - **Summer Camp:** 1–20 June (20 days), ₹1,200 per student for the full camp, 15 seats in each age group.
 - **Winter Camp:** 23 December – 5 January (14 days), ₹850 per student for the full camp, 15 seats in each age group.
-- Both camps: the daily timings and the times in the sample day are "To be announced soon"; the in-person venue is "To be shared soon"; what else the fee includes is "To be finalised soon". No year is shown on any date. All fees (camps and online classes) are shown as including taxes.
+- Both camps: the daily timings and the times in the sample day are "To be announced soon"; the in-person venue row says "Ask us on WhatsApp or by email" and links to the Contact page (the "When and where" FAQ does the same); what else the fee includes "will be finalised soon" (in the fee FAQ answer). No year is shown on any date. All fees (camps and online classes) are shown as including taxes.
 - When any of these are decided, replace that wording in `summer-camp.ts` / `winter-camp.ts` (and the card line in `programmes.ts`); the sample-day slots accept an optional `time`. Fees and seats are in `facts.ts`.
 - Already written for both camps: the cancellation and refund policy (one week's notice; refunds for a valid reason).
 - Already written: in person and online, and the junior (6–9), middle (10–14) and senior (14+) age groups.
@@ -167,16 +167,16 @@ The contact details themselves (email address, phone number, WhatsApp link and L
    | Name | Value (Phase 1) | Notes |
    | --- | --- | --- |
    | `NEXT_PUBLIC_SITE_URL` | `https://<your-project>.vercel.app` | Your production address. You can leave it empty for the very first deploy: the site then uses Vercel's production URL automatically. |
-   | `NEXT_PUBLIC_ALLOW_INDEXING` | `false` | Keeps search engines away from the temporary address |
+   | `NEXT_PUBLIC_ALLOW_INDEXING` | `true` for production | `false` keeps search engines away (use it for previews and test sites). **Indexing is switched ON for the production site** (decided by the owner on 2026-10-16, while some camp details were still "soon"). |
    | `GOOGLE_SITE_VERIFICATION` | *(optional)* | From Google Search Console, later |
    | `BING_SITE_VERIFICATION` | *(optional)* | From Bing Webmaster Tools, later |
 
    Apply them to **Production** (and **Preview** if you use preview deployments).
 5. Click **Deploy**. When it finishes, open the `*.vercel.app` URL.
 6. Copy the exact production URL into `NEXT_PUBLIC_SITE_URL` (Settings → Environment Variables) and **Redeploy** (Deployments → ⋯ → Redeploy). `NEXT_PUBLIC_*` values are built into the site, so **every change to them needs a redeploy**.
-7. Check: `https://<your-project>.vercel.app/robots.txt` should say `Disallow: /`.
+7. Check: `https://<your-project>.vercel.app/robots.txt` should say `Allow: /` (indexing on) or `Disallow: /` (indexing off).
 
-> While `NEXT_PUBLIC_ALLOW_INDEXING=false`, robots.txt blocks all crawlers, every page carries `noindex`, and the sitemap is empty. Some link-preview services that respect robots.txt (e.g. LinkedIn) may not show previews until indexing is switched on; WhatsApp previews normally still work.
+> **Current setting: `true` (indexing on) in Vercel's Production environment.** While `NEXT_PUBLIC_ALLOW_INDEXING=false`, robots.txt blocks all crawlers, every page carries `noindex`, and the sitemap is empty. Some link-preview services that respect robots.txt (e.g. LinkedIn) may not show previews until indexing is switched on; WhatsApp previews normally still work.
 
 ---
 
@@ -188,7 +188,7 @@ No code changes are needed.
 2. At your domain registrar, add the DNS records Vercel shows (typically an `A` record for `espanoria.com` and a `CNAME` for `www`). Wait until Vercel shows both as **Valid** (HTTPS certificates are issued automatically).
 3. In Settings → Environment Variables, change:
    - `NEXT_PUBLIC_SITE_URL` → `https://espanoria.com`
-   - `NEXT_PUBLIC_ALLOW_INDEXING` → `true` (once all placeholders are filled in)
+   - `NEXT_PUBLIC_ALLOW_INDEXING` stays `true`
 4. **Redeploy** the latest production deployment.
 5. Verify `https://espanoria.com/robots.txt` now shows `Allow: /` and a `Sitemap:` line, and `https://espanoria.com/sitemap.xml` lists all pages in all 13 languages.
 6. Recommended: in Vercel → Domains, redirect the old `<your-project>.vercel.app` address to `espanoria.com` (or leave it — every page's canonical URL already points to espanoria.com).
@@ -210,7 +210,7 @@ Built in:
 - Accessible markup (tested with axe — no violations), which search engines also reward
 
 What actually moves rankings (honest advice):
-1. **Switch indexing on as soon as the placeholders are filled** — Google cannot rank a `noindex` site.
+1. **Indexing is on** (see §7). Google cannot rank a `noindex` site, so keep `NEXT_PUBLIC_ALLOW_INDEXING=true` in Production.
 2. **Create a free Google Business Profile** for Espanoria Learning (it is the biggest lever for searches like "Spanish classes near me").
 3. **Link to the site** from your LinkedIn profile, WhatsApp Business profile, and — when they launch — your YouTube and Instagram.
 4. **Add real content over time**: genuine testimonials (with written permission), photos from camps (with parental consent), and when you start them, short articles or videos.

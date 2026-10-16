@@ -3,9 +3,9 @@
  *
  * Camp registration opens soon. In the camp wording files, both camps' daily
  * timings and the sample-day times are "To be announced soon", the in-person
- * venue is "To be shared soon", and what else the fee includes is "To be
- * finalised soon" until they are decided. All fees include taxes (the wording
- * files say so next to each fee).
+ * venue is asked about by WhatsApp or email (with a link to the Contact page),
+ * and what else the fee includes "will be finalised soon" until it is decided.
+ * All fees include taxes (the wording files say so next to each fee).
  *
  * Fill each one in ONCE here and every language version of the website
  * updates. In the wording files they appear as {tokens}, for example

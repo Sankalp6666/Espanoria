@@ -54,6 +54,8 @@ const dictionary: Dictionary = {
     "कोणतेही बंधन नाही. WhatsApp, ईमेल किंवा फोनद्वारे आम्हाला काहीही विचारा.",
   "Chat with us":
     "आमच्याशी चॅट करा",
+  "Contact us":
+    "आमच्याशी संपर्क साधा",
   "Chat with us on WhatsApp":
     "WhatsApp वर आमच्याशी चॅट करा",
   "Quick contact":
@@ -486,8 +488,8 @@ const dictionary: Dictionary = {
     "ऑफलाइन आणि ऑनलाइन",
   "In-person venue":
     "ऑफलाइन कॅम्पचे ठिकाण",
-  "To be shared soon":
-    "लवकरच कळवले जाईल",
+  "Ask us on WhatsApp or by email":
+    "आम्हाला WhatsApp किंवा ईमेलवर विचारा",
   "Seats":
     "जागा",
   "{summerCamp.seats} in each age group":
@@ -586,8 +588,8 @@ const dictionary: Dictionary = {
     "नाही. नवशिक्यांचे मनापासून स्वागत आहे. विद्यार्थ्यांचे गट वयानुसार केले जातात, आणि शाळेत आधीपासून स्पॅनिश शिकणारे विद्यार्थीही योग्य पातळीवर काम करतील अशा प्रकारे उपक्रम आखले जातात.",
   "When and where is the camp?":
     "कॅम्प कधी आणि कुठे आहे?",
-  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "कॅम्प 20 दिवस चालतो, 1 ते 20 जून या काळात, ऑफलाइन आणि ऑनलाइन अशा दोन्ही पद्धतींनी. रोजच्या वेळा लवकरच जाहीर केल्या जातील, आणि ऑफलाइन कॅम्पचे ठिकाण लवकरच कळवले जाईल.",
+  "The camp runs for 20 days, from 1 to 20 June, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "कॅम्प 20 दिवस चालतो, 1 ते 20 जून या काळात, ऑफलाइन आणि ऑनलाइन अशा दोन्ही पद्धतींनी. रोजच्या वेळा लवकरच जाहीर केल्या जातील. ऑफलाइन कॅम्पच्या ठिकाणाबद्दल कृपया आम्हाला WhatsApp किंवा ईमेलवर विचारा.",
   "How much does it cost?":
     "फी किती आहे?",
   "The fee is {summerCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
@@ -698,8 +700,8 @@ const dictionary: Dictionary = {
     "कॅम्पच्या प्रोजेक्टवर स्पॅनिशमधून काम करणे.",
   "A quick recap from memory before going home.":
     "घरी जाण्यापूर्वी आठवणीतून झटपट उजळणी.",
-  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon, and the in-person venue will be shared soon.":
-    "कॅम्प 14 दिवस चालतो, 23 डिसेंबर ते 5 जानेवारी या काळात, ऑफलाइन आणि ऑनलाइन अशा दोन्ही पद्धतींनी. रोजच्या वेळा लवकरच जाहीर केल्या जातील, आणि ऑफलाइन कॅम्पचे ठिकाण लवकरच कळवले जाईल.",
+  "The camp runs for 14 days, from 23 December to 5 January, both in person and online. The daily timings will be announced soon. For the in-person venue, please ask us on WhatsApp or by email.":
+    "कॅम्प 14 दिवस चालतो, 23 डिसेंबर ते 5 जानेवारी या काळात, ऑफलाइन आणि ऑनलाइन अशा दोन्ही पद्धतींनी. रोजच्या वेळा लवकरच जाहीर केल्या जातील. ऑफलाइन कॅम्पच्या ठिकाणाबद्दल कृपया आम्हाला WhatsApp किंवा ईमेलवर विचारा.",
   "The fee is {winterCamp.fees} per student for the full camp, including taxes, and is the same in person or online. What else the fee includes will be finalised soon.":
     "फी संपूर्ण कॅम्पसाठी प्रति विद्यार्थी {winterCamp.fees} आहे, सर्व करांसह, आणि ऑफलाइन असो वा ऑनलाइन तीच. फीमध्ये आणखी काय समाविष्ट आहे हे लवकरच निश्चित केले जाईल.",
   "Each age group has {winterCamp.seats} seats: junior (6–9), middle (10–14) and senior (14+). Students learn with others their own age.":

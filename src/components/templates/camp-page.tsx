@@ -98,7 +98,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         <Container>
           <SectionHeading id="details-title" eyebrow={labels.detailsEyebrow} title={labels.detailsTitle} />
           <div className="mt-10">
-            <FactsGrid facts={content.facts} />
+            <FactsGrid facts={content.facts} locale={locale} />
           </div>
         </Container>
       </Section>
@@ -149,7 +149,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         <Container size="narrow">
           <SectionHeading id="faq-title" eyebrow={labels.faqEyebrow} title={t.ui.faqTitle} />
           <div className="mt-10">
-            <FaqList items={content.faq} />
+            <FaqList items={content.faq} locale={locale} linkLabel={t.ui.contactUs} />
           </div>
         </Container>
       </Section>
