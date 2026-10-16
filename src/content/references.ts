@@ -241,6 +241,58 @@ export const references = {
     citation: "Instituto Cervantes. ¿Qué son los DELE? (accessed October 2026).",
     url: "https://examenes.cervantes.es/es/dele/que-es",
   },
+  ibMypBrief: {
+    short: "IB, MYP subject brief: Language acquisition",
+    citation:
+      "International Baccalaureate Organization (2020). MYP Subject Brief: Language acquisition (from 2020). Copy hosted by Woodstock School.",
+    url: "https://www.woodstockschool.in/wp-content/uploads/2021/07/myp-brief-language-acquisition-2020-en.pdf",
+  },
+  ibLanguageBGuide: {
+    short: "IB, DP Language B guide",
+    citation:
+      "International Baccalaureate Organization (2018). Diploma Programme: Language B guide, first assessment 2020. Copy hosted by UWC East Africa.",
+    url: "https://dp.uwcea.org/docs/Language%20B%20Guide.pdf",
+  },
+  ibAbInitioGuide: {
+    short: "IB, DP Language ab initio guide",
+    citation:
+      "International Baccalaureate Organization (2018). Diploma Programme: Language ab initio guide, first assessment 2020. Copy hosted by UWC East Africa.",
+    url: "https://dp.uwcea.org/docs/Language%20ab%20initio%20Guide.pdf",
+  },
+  cambridge0530New: {
+    short: "Cambridge IGCSE Spanish 0530, syllabus for 2028–2030",
+    citation:
+      "Cambridge University Press & Assessment (2025). Cambridge IGCSE Spanish 0530: Syllabus for examination in 2028, 2029 and 2030.",
+    url: "https://www.cambridgeinternational.org/Images/743350-2028-2030-syllabus.pdf",
+  },
+  oxfordaqa9269Spec: {
+    short: "OxfordAQA 9269 specification (PDF)",
+    citation: "OxfordAQA. International GCSE Spanish (9269) specification, for exams from May/June 2025.",
+    url: "https://www.oxfordaqa.com/wp-content/uploads/2026/07/oxfordaqa-gcse-spanish-specification.pdf",
+  },
+  deleMinistry: {
+    short: "Spain's Ministry of Education, DELE",
+    citation:
+      "Ministry of Education, Vocational Training and Sports, Spain. DELE: Diplomas de Español como Lengua Extranjera (Instituto Cervantes), UK and Ireland education office (accessed October 2026).",
+    url: "https://www.educacionfpydeportes.gob.es/reinounido/en/dele-ic.html",
+  },
+  deleLaw: {
+    short: "Real Decreto 1137/2002 (DELE)",
+    citation:
+      "Real Decreto 1137/2002, por el que se regulan los diplomas de español como lengua extranjera (DELE). Boletín Oficial del Estado, consolidated text (BOE-A-2002-21672).",
+    url: "https://www.boe.es/buscar/pdf/2002/BOE-A-2002-21672-consolidado.pdf",
+  },
+  deleEscolar: {
+    short: "BOE-A-2021-1902, DELE for school students",
+    citation:
+      "Boletín Oficial del Estado (2021), BOE-A-2021-1902, Annex I: Instituto Cervantes DELE exam-centre rules, including the age range for DELE A1 and A2/B1 for school students.",
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-1902",
+  },
+  deleTerms: {
+    short: "Instituto Cervantes, DELE terms (2024)",
+    citation: "Instituto Cervantes (2024). DELE diploma application form and terms and conditions (English).",
+    url: "https://www.exteriores.gob.es/Embajadas/pretoria/es/Comunicacion/Noticias/Documents/application_form_dele_diploma_2024_instituto_cervantes_eng.pdf",
+  },
 } satisfies Record<string, Reference>;
 
 export type ReferenceId = keyof typeof references;

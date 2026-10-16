@@ -14,6 +14,7 @@
  * languages show the new English sentence until its translation is updated.
  */
 import type { Route } from "next";
+import type { ReferenceId } from "./references";
 
 export type SeoContent = {
   /** Page title shown in the browser tab and search results (keep under ~60 characters). */
@@ -110,4 +111,68 @@ export type CampPageContent = {
   };
   faq: readonly FaqItem[];
   cta: CtaContent;
+};
+
+/** A card that can cite sources (they are listed at the bottom of the page). */
+export type LandingCard = CardContent & {
+  sources?: readonly ReferenceId[];
+};
+
+/** A group of cards with a heading, used for the explainer and "how we help" sections. */
+export type LandingSection = {
+  eyebrow: string;
+  title: string;
+  intro?: string;
+  columns?: 2 | 3 | 4;
+  items: readonly LandingCard[];
+};
+
+/**
+ * Content for the pages that answer one question for one kind of family
+ * (IB Spanish, IGCSE Spanish, DELE preparation, Spanish for kids). They share
+ * one template; each is written only from verified facts, with sources.
+ */
+export type LandingPageContent = {
+  id: string;
+  path: Route;
+  /** Short name used in breadcrumbs, the footer and "related pages" cards. */
+  shortName: string;
+  seo: SeoContent;
+  hero: PageHeroContent;
+  /** Text of the second hero button, which jumps to the explainer section. */
+  explainerButton: string;
+  overview: {
+    title: string;
+    paragraphs: readonly string[];
+    asideTitle: string;
+    aside: readonly string[];
+  };
+  explainer: LandingSection;
+  /** Optional side-by-side guide, e.g. "ab initio or Spanish B?". */
+  compare?: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    columns: readonly { title: string; items: readonly string[] }[];
+    note: string;
+  };
+  /** Optional second group of cited cards (the research-based reasons). */
+  evidence?: LandingSection;
+  help: LandingSection;
+  facts: {
+    eyebrow: string;
+    title: string;
+    items: readonly Fact[];
+  };
+  faq: readonly FaqItem[];
+  sources: {
+    title: string;
+    intro: string;
+    ids: readonly ReferenceId[];
+  };
+  cta: CtaContent;
+  labels: {
+    breadcrumb: string;
+    faqEyebrow: string;
+  };
 };

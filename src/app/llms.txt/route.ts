@@ -21,6 +21,7 @@ export async function GET() {
     { name: t.onlineClasses.hero.title, path: t.onlineClasses.path, summary: t.onlineClasses.seo.description },
     { name: t.summerCamp.hero.title, path: t.summerCamp.path, summary: t.summerCamp.seo.description },
     { name: t.winterCamp.hero.title, path: t.winterCamp.path, summary: t.winterCamp.seo.description },
+    ...Object.values(t.landingPages).map((page) => ({ name: page.hero.title, path: page.path, summary: page.seo.description })),
     { name: "About Astha Sachdeva", path: t.about.path, summary: t.about.seo.description },
     { name: "Contact", path: t.contactPage.path, summary: t.contactPage.seo.description },
   ] as const;

@@ -10,9 +10,9 @@ export type SourcedCard = CardContent & {
 };
 
 const homeSeo: SeoContent = {
-  title: "Spanish Classes for IB, IGCSE & ICSE Students | Espanoria Learning",
+  title: "Spanish Classes for IB, IGCSE & ICSE | Espanoria Learning",
   description:
-    "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India. Spanish taught for understanding, not rote memorisation.",
+    "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
   keywords: [
     "Spanish classes for kids India",
     "online Spanish classes India",
@@ -327,6 +327,13 @@ const programmesSection = {
   intro: "Holiday camps for a joyful head start, and live online classes for steady progress all year.",
 } as const;
 
+/** Links to the pages for each exam and age group (IB, IGCSE, DELE, kids). */
+const examsSection = {
+  eyebrow: "_Para cada examen_",
+  title: "Spanish for your child's exam",
+  intro: "Find the page for your child's course, with plain-English guides to what each exam involves.",
+} as const;
+
 const teacher = {
   eyebrow: "_Tu profesora_",
   title: "Meet your teacher",
@@ -411,6 +418,7 @@ export const home = {
   whyLanguages,
   whySpanish,
   programmesSection,
+  examsSection,
   teacher,
   parentQuestions,
   referencesSection,

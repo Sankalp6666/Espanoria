@@ -16,6 +16,8 @@ import { ComingSoon } from "@/components/sections/coming-soon";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { FaqList } from "@/components/sections/faq-list";
 import { ProgramCards } from "@/components/sections/program-cards";
+import { RelatedPages } from "@/components/sections/related-pages";
+import { relatedPageFor } from "@/components/pages/landing-page";
 import { SourceLinks } from "@/components/sections/source-links";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Container } from "@/components/ui/container";
@@ -23,7 +25,10 @@ import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
-import { faqJsonLd } from "@/lib/structured-data";
+import { courseListJsonLd, faqJsonLd } from "@/lib/structured-data";
+
+/** The pages for each exam and age group, linked from the home page. */
+const examKeys = ["ib", "igcse", "dele", "kids"] as const;
 
 export async function homeMetadata(locale: Locale): Promise<Metadata> {
   const { home } = await getContent(locale);
@@ -69,6 +74,22 @@ export async function HomePage({ locale }: { locale: Locale }) {
           />
           <div className="mt-12">
             <ProgramCards locale={locale} programmes={t.programmes} />
+          </div>
+
+          <div className="mt-20">
+            <SectionHeading
+              id="exams-title"
+              eyebrow={home.examsSection.eyebrow}
+              title={home.examsSection.title}
+              intro={home.examsSection.intro}
+            />
+            <div className="mt-10">
+              <RelatedPages
+                locale={locale}
+                pages={examKeys.map((key) => relatedPageFor(t, key))}
+                linkLabel={ui.related.linkLabel}
+              />
+            </div>
           </div>
         </Container>
       </Section>
@@ -202,7 +223,20 @@ export async function HomePage({ locale }: { locale: Locale }) {
         newTab={ui.newTab}
       />
 
-      <JsonLd data={[faqJsonLd(home.parentQuestions.items)]} />
+      <JsonLd
+        data={[
+          faqJsonLd(home.parentQuestions.items),
+          courseListJsonLd(
+            [
+              ...t.programmes.map((programme) => ({ name: programme.name, path: programme.href })),
+              ...examKeys.map((key) => {
+                const page = t.landingPages[key];
+                return { name: page.hero.title, path: page.path };
+              }),
+            ].map((course) => ({ ...course, path: localizeHref(locale, course.path) })),
+          ),
+        ]}
+      />
     </>
   );
 }

@@ -65,6 +65,12 @@ export const ui = {
     moreEyebrow: "_Más opciones_",
     moreTitle: "Explore our other programmes",
   },
+  /** The "explore more" cards at the bottom of the exam and age pages. */
+  related: {
+    eyebrow: "_Sigue explorando_",
+    title: "Explore more",
+    linkLabel: "Learn more",
+  },
   notFound: {
     title: "Page not found",
     eyebrow: "_Error 404 · Página no encontrada_",

@@ -10,7 +10,7 @@ import type { CardContent, SeoContent } from "./types";
 const aboutPath: Route = "/about";
 
 const aboutSeo: SeoContent = {
-  title: "About Astha Sachdeva & Espanoria Learning",
+  title: "About Astha Sachdeva, Spanish Teacher",
   description:
     "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students and holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.",
   keywords: [
