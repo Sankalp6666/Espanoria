@@ -36,15 +36,15 @@ const sourceSans = Source_Sans_3({
 // Only the current language's script font is attached to the page, and the
 // browser downloads it only when that script's letters appear.
 // (Font options must be written out in full for each font.)
-const devanagari = Noto_Sans_Devanagari({ variable: "--font-script", display: "swap", preload: false });
-const bengali = Noto_Sans_Bengali({ variable: "--font-script", display: "swap", preload: false });
-const telugu = Noto_Sans_Telugu({ variable: "--font-script", display: "swap", preload: false });
-const tamil = Noto_Sans_Tamil({ variable: "--font-script", display: "swap", preload: false });
-const gujarati = Noto_Sans_Gujarati({ variable: "--font-script", display: "swap", preload: false });
-const kannada = Noto_Sans_Kannada({ variable: "--font-script", display: "swap", preload: false });
-const malayalam = Noto_Sans_Malayalam({ variable: "--font-script", display: "swap", preload: false });
-const gurmukhi = Noto_Sans_Gurmukhi({ variable: "--font-script", display: "swap", preload: false });
-const oriya = Noto_Sans_Oriya({ variable: "--font-script", display: "swap", preload: false });
+const devanagari = Noto_Sans_Devanagari({ variable: "--font-script", display: "optional", preload: false });
+const bengali = Noto_Sans_Bengali({ variable: "--font-script", display: "optional", preload: false });
+const telugu = Noto_Sans_Telugu({ variable: "--font-script", display: "optional", preload: false });
+const tamil = Noto_Sans_Tamil({ variable: "--font-script", display: "optional", preload: false });
+const gujarati = Noto_Sans_Gujarati({ variable: "--font-script", display: "optional", preload: false });
+const kannada = Noto_Sans_Kannada({ variable: "--font-script", display: "optional", preload: false });
+const malayalam = Noto_Sans_Malayalam({ variable: "--font-script", display: "optional", preload: false });
+const gurmukhi = Noto_Sans_Gurmukhi({ variable: "--font-script", display: "optional", preload: false });
+const oriya = Noto_Sans_Oriya({ variable: "--font-script", display: "optional", preload: false });
 // Urdu's Nastaliq font is set up in globals.css instead, where it can be
 // limited to Arabic-script letters and placed ahead of the Latin fonts.
 const scriptFonts: Record<Exclude<Locale, "en" | "ur">, { variable: string }> = {

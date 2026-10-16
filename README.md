@@ -204,9 +204,10 @@ Built in:
 - Unique title, description and keywords for every page in every language; canonical URLs; correct `lang`/`dir` on each language version
 - `hreflang` links between the 13 language versions of each page (in the page head and in the sitemap), with English as the default
 - Open Graph and Twitter cards with a branded share image for each page
-- JSON-LD structured data: EducationalOrganization, WebSite, Person (About), Course (camps and classes), FAQPage and BreadcrumbList
+- JSON-LD structured data: EducationalOrganization, WebSite, Person (About, with her DELE credentials and photo), Course with price offers (camps and classes; the prices come from `facts.ts`, so they always match the page), FAQPage and BreadcrumbList. Google no longer shows FAQ or Course rich results (it retired them in 2025–2026), but the markup is still valid and helps other search tools and AI assistants understand the site.
+- `/llms.txt`: a short plain-text summary of the site for AI assistants, generated from the same content and `facts.ts` (served only while indexing is on)
 - `sitemap.xml`, `robots.txt` and a web manifest, all driven by the two environment variables
-- Fast, mostly static pages, self-hosted fonts and almost no client-side JavaScript (good for Core Web Vitals)
+- Fast, mostly static pages and self-hosted fonts (good for Core Web Vitals). The scroll animations (GSAP) load only after the page has appeared, so they never delay the first paint; the Indian-script fonts use `font-display: optional`, so a late-arriving font can never make the page jump (layout shift 0 on every language).
 - Accessible markup (tested with axe — no violations), which search engines also reward
 
 What actually moves rankings (honest advice):

@@ -27,13 +27,15 @@ export function HomeHero({ hero, tagline, logoAlt, enquireHref }: HomeHeroProps)
 
       <Container className="relative grid items-center gap-12 py-12 sm:py-16 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16 lg:py-24">
         <div>
-          <p className="eyebrow section-eyebrow hero-rise">
-            <RichText text={hero.eyebrow} />
-          </p>
-          <h1 id="home-title" className="mt-5">
+          {/* The small line above the name is part of the heading, so the page's main heading says what the site is about. */}
+          <h1 id="home-title">
+            <span className="eyebrow section-eyebrow hero-rise block leading-normal">
+              <RichText text={hero.eyebrow} />
+            </span>
+            <span className="sr-only"> — </span>
             <span
               lang="es"
-              className="hero-rise block font-serif [--d:80ms] text-[clamp(2.1rem,11vw,5rem)] leading-[0.95] font-semibold tracking-[0.06em] text-heading uppercase"
+              className="hero-rise mt-5 block font-serif [--d:80ms] text-[clamp(2.1rem,11vw,5rem)] leading-[0.95] font-semibold tracking-[0.06em] text-heading uppercase"
             >
               {brand.shortName}
             </span>
