@@ -14,8 +14,8 @@ const dictionary: Dictionary = {
     "भारत के IB, Cambridge IGCSE, OxfordAQA और ICSE स्कूलों के छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़ और स्पैनिश समर व विंटर कैंप, जहाँ रटाने के बजाय असली समझ के साथ पढ़ाया जाता है।",
   "Founder & Spanish teacher":
     "संस्थापक और स्पैनिश शिक्षिका",
-  "Espanoria Learning is an independent provider. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE or CBSE. Their names are used only to describe the curricula our students follow.":
-    "Espanoria Learning एक स्वतंत्र शिक्षा-प्रदाता है। यह International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE या CBSE से न तो संबद्ध है, न ही उनके द्वारा अधिकृत या समर्थित है। उनके नामों का उपयोग केवल उन पाठ्यक्रमों की जानकारी देने के लिए किया गया है, जिन्हें हमारे छात्र पढ़ते हैं।",
+  "Espanoria Learning is an independent provider and is not an exam centre. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE or Instituto Cervantes. Their names are used only to describe the curricula and exams our students follow.":
+    "Espanoria Learning एक स्वतंत्र शिक्षा-प्रदाता है और परीक्षा केंद्र नहीं है। यह International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE या Instituto Cervantes से न तो संबद्ध है, न ही उनके द्वारा अधिकृत या समर्थित है। उनके नामों का उपयोग केवल उन पाठ्यक्रमों और परीक्षाओं की जानकारी देने के लिए किया गया है, जिन्हें हमारे छात्र अपनाते हैं।",
   "Summer Camp":
     "समर कैंप",
   "Winter Camp":
@@ -62,6 +62,8 @@ const dictionary: Dictionary = {
     "झटपट संपर्क",
   "Source:":
     "स्रोत:",
+  "Sources:":
+    "स्रोत:",
   "Espanoria Learning logo":
     "Espanoria Learning का लोगो",
   "Frequently asked questions":
@@ -102,6 +104,10 @@ const dictionary: Dictionary = {
     "_El día_ · दिनचर्या",
   "Explore our other programmes":
     "हमारे अन्य प्रोग्राम देखें",
+  "Explore more":
+    "और देखें",
+  "Learn more":
+    "और जानें",
   "Page not found":
     "पेज नहीं मिला",
   "_¡Ups!_ We couldn't find that page.":
@@ -112,10 +118,10 @@ const dictionary: Dictionary = {
     "होम पेज पर वापस जाएँ",
   "Popular pages":
     "लोकप्रिय पेज",
-  "Spanish Classes for IB, IGCSE & ICSE Students | Espanoria Learning":
-    "IB, IGCSE और ICSE छात्रों के लिए स्पैनिश क्लासेज़ | Espanoria Learning",
-  "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India. Spanish taught for understanding, not rote memorisation.":
-    "भारत के IB, Cambridge IGCSE, OxfordAQA और ICSE स्कूलों के छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़ और स्पैनिश समर व विंटर कैंप। स्पैनिश, जो समझ के साथ पढ़ाई जाती है, रटाकर नहीं।",
+  "Spanish Classes for IB, IGCSE & ICSE | Espanoria Learning":
+    "IB, IGCSE और ICSE के लिए स्पैनिश क्लासेज़ | Espanoria Learning",
+  "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
+    "भारत के IB, Cambridge IGCSE, OxfordAQA और ICSE छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़ और समर व विंटर कैंप। समझ के साथ पढ़ाया जाता है, रटाकर नहीं।",
   "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
     "_¡Hola!_ IB, IGCSE, OxfordAQA और ICSE छात्रों के लिए स्पैनिश",
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
@@ -334,8 +340,8 @@ const dictionary: Dictionary = {
     "भारत की राष्ट्रीय शिक्षा नीति 2020 में माध्यमिक स्तर पर दी जाने वाली विदेशी भाषाओं में स्पैनिश का नाम शामिल है, ताकि छात्र दुनिया की संस्कृतियों के बारे में जान सकें।",
   "A head start for multilingual children":
     "बहुभाषी बच्चों को शुरुआती बढ़त",
-  "Your child already uses more than one language every day. Research reviews find that people who know several languages tend to pick up new ones more readily.":
-    "आपका बच्चा पहले से ही हर दिन एक से ज़्यादा भाषाओं का इस्तेमाल करता है। शोध-समीक्षाओं में पाया गया है कि जो लोग कई भाषाएँ जानते हैं, वे अक्सर नई भाषाएँ ज़्यादा आसानी से सीख लेते हैं।",
+  "Children who already use more than one language, such as English and Hindi, are experienced language learners. Research reviews find that people who know several languages tend to pick up new ones more readily.":
+    "जो बच्चे पहले से एक से ज़्यादा भाषाओं का इस्तेमाल करते हैं, जैसे अंग्रेज़ी और हिंदी, उन्हें भाषाएँ सीखने का अनुभव होता है। शोध-समीक्षाओं में पाया गया है कि जो लोग कई भाषाएँ जानते हैं, वे अक्सर नई भाषाएँ ज़्यादा आसानी से सीख लेते हैं।",
   "A sharper sense of how language works":
     "भाषा कैसे काम करती है, इसकी बेहतर समझ",
   "Studies of bilingual children link knowing two languages well with a stronger awareness of how language itself works — the very understanding our teaching sets out to build.":
@@ -370,18 +376,18 @@ const dictionary: Dictionary = {
     "Instituto Cervantes की गणना के अनुसार, सिर्फ़ मंदारिन और हिंदी के मातृभाषी इससे ज़्यादा हैं। अगर आपका बच्चा हिंदी बोलता है, तो वह पहले से दुनिया की एक दिग्गज भाषा जानता है — स्पैनिश उसमें एक और जोड़ देती है।",
   "Among the most approachable languages for English speakers":
     "अंग्रेज़ी बोलने वालों के लिए सबसे सहज भाषाओं में से एक",
-  "The US Foreign Service Institute places Spanish in its first category, the languages closest to English, alongside French, Italian and Portuguese.":
-    "अमेरिका का फ़ॉरेन सर्विस इंस्टीट्यूट स्पैनिश को अपनी पहली श्रेणी में रखता है, यानी अंग्रेज़ी के सबसे करीब की भाषाओं में, फ़्रेंच, इतालवी और पुर्तगाली के साथ।",
+  "The US Foreign Service Institute places Spanish in its first category, languages close to English, alongside French, Italian and Portuguese.":
+    "अमेरिका का फ़ॉरेन सर्विस इंस्टीट्यूट स्पैनिश को अपनी पहली श्रेणी में रखता है, यानी अंग्रेज़ी के करीब की भाषाओं में, फ़्रेंच, इतालवी और पुर्तगाली के साथ।",
   "Read it as it is written":
     "जैसा लिखा है, वैसा पढ़ें",
-  "Spanish spelling is far more regular than English, so learners can soon read new words aloud with confidence.":
-    "स्पैनिश की वर्तनी अंग्रेज़ी से कहीं ज़्यादा नियमित है, इसलिए सीखने वाले जल्द ही नए शब्दों को आत्मविश्वास से बोलकर पढ़ सकते हैं।",
+  "Spanish spelling is far more regular than English, so once learners know the letter-sound rules they can sound out almost any new word they see.":
+    "स्पैनिश की वर्तनी अंग्रेज़ी से कहीं ज़्यादा नियमित है, इसलिए अक्षरों और ध्वनियों के नियम जान लेने के बाद सीखने वाले अपने सामने आने वाले लगभग किसी भी नए शब्द को ध्वनियाँ जोड़कर पढ़ सकते हैं।",
   "Sounds many Indian learners already know":
     "ऐसी ध्वनियाँ, जिन्हें कई भारतीय विद्यार्थी पहले से जानते हैं",
-  "Spanish ‘t’ and ‘d’ are made with the tongue against the teeth, close to ~त~ in ~तुम~ and ~द~ in ~दो~, and the Spanish single ‘r’ is a light tap. We use these familiar sounds as anchors for pronunciation.":
-    "स्पैनिश ‘t’ और ‘d’ जीभ को दाँतों से लगाकर बोले जाते हैं, ~तुम~ के ~त~ और ~दो~ के ~द~ के करीब, और स्पैनिश का एकल ‘r’ जीभ की एक हल्की-सी थपकी है। उच्चारण सिखाने के लिए हम इन्हीं जानी-पहचानी ध्वनियों को आधार बनाते हैं।",
-  "Many words your child can already guess":
-    "कई शब्द, जिनका अंदाज़ा आपका बच्चा पहले से लगा सकता है",
+  "Spanish ‘t’ and ‘d’ are made with the tongue against the teeth, close to ~त~ in ~तुम~ and, at the start of a word, ~द~ in ~दो~, and a single Spanish ‘r’ between vowels is a light tap. We use these familiar sounds as anchors for pronunciation.":
+    "स्पैनिश ‘t’ और ‘d’ जीभ को दाँतों से लगाकर बोले जाते हैं, ~तुम~ के ~त~ के करीब और, शब्द की शुरुआत में, ~दो~ के ~द~ के करीब, और स्वरों के बीच स्पैनिश का एकल ‘r’ जीभ की एक हल्की-सी थपकी है। उच्चारण सिखाने के लिए हम इन्हीं जानी-पहचानी ध्वनियों को आधार बनाते हैं।",
+  "Many Spanish words look familiar":
+    "कई स्पैनिश शब्द जाने-पहचाने लगते हैं",
   "English and Spanish share a large Latin-based vocabulary, and many look-alike words follow regular patterns: information becomes _información_, university becomes _universidad_. A study of common and academic English word lists found a substantial number of these cognates.":
     "अंग्रेज़ी और स्पैनिश की शब्दावली का एक बड़ा हिस्सा साझा है, जो लैटिन से आया है, और कई मिलते-जुलते शब्द नियमित पैटर्न पर चलते हैं: information बन जाता है _información_, university बन जाता है _universidad_। आम और अकादमिक अंग्रेज़ी शब्द-सूचियों पर हुए एक अध्ययन में ऐसे मिलते-जुलते शब्द (कॉग्नेट) अच्छी-खासी संख्या में मिले।",
   "Strong ties with India":
@@ -394,6 +400,10 @@ const dictionary: Dictionary = {
     "चुनें कि आपका बच्चा कैसे सीखे",
   "Holiday camps for a joyful head start, and live online classes for steady progress all year.":
     "खुशियों भरी शुरुआती बढ़त के लिए छुट्टियों के कैंप, और पूरे साल लगातार प्रगति के लिए लाइव ऑनलाइन क्लासेज़।",
+  "Spanish for your child's exam":
+    "आपके बच्चे की परीक्षा के लिए स्पैनिश",
+  "Find the page for your child's course, with plain-English guides to what each exam involves.":
+    "अपने बच्चे के कोर्स का पेज खोजें। उसमें सरल भाषा की गाइड हैं, जो बताती हैं कि हर परीक्षा में क्या शामिल होता है।",
   "Meet your teacher":
     "अपनी शिक्षिका से मिलिए",
   "DELE C1 from Instituto Cervantes, New Delhi":
@@ -710,10 +720,10 @@ const dictionary: Dictionary = {
     "विंटर कैंप का रजिस्ट्रेशन जल्द शुरू होगा",
   "Enquire about Winter Camp":
     "विंटर कैंप के बारे में पूछताछ करें",
-  "Live Online Spanish Classes for IB, IGCSE, OxfordAQA & ICSE":
-    "IB, IGCSE, OxfordAQA और ICSE के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़",
-  "Live online Spanish classes for school students: IB MYP and DP Spanish (B and ab initio), Cambridge IGCSE, OxfordAQA International GCSE and ICSE. One-to-one or in small groups, levels A1 to B2, with a free trial class.":
-    "स्कूली छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़: IB MYP और DP स्पैनिश (B और ab initio), Cambridge IGCSE, OxfordAQA International GCSE और ICSE। वन-टू-वन या छोटे ग्रुप में, A1 से B2 तक के स्तर, और एक फ़्री ट्रायल क्लास।",
+  "Online Spanish Classes: IB, IGCSE, ICSE":
+    "ऑनलाइन स्पैनिश क्लासेज़: IB, IGCSE, ICSE",
+  "Live online Spanish classes for IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE students in India. One-to-one or small groups, A1 to B2, with a free trial class.":
+    "भारत के IB MYP और DP, Cambridge IGCSE, OxfordAQA और ICSE छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़। वन-टू-वन या छोटे ग्रुप में, A1 से B2 तक, और एक फ़्री ट्रायल क्लास।",
   "Class details & fees":
     "क्लास की जानकारी और फ़ीस",
   "Live Online Spanish Classes":
@@ -902,8 +912,484 @@ const dictionary: Dictionary = {
     "फ़्री ट्रायल क्लास बुक करें",
   "Holiday camps":
     "छुट्टियों के कैंप",
-  "About Astha Sachdeva & Espanoria Learning":
-    "आस्था सचदेवा और Espanoria Learning के बारे में",
+  "IB Spanish":
+    "IB स्पैनिश",
+  "IB Spanish Tutor Online India (MYP, DP)":
+    "ऑनलाइन IB स्पैनिश ट्यूटर, भारत (MYP, DP)",
+  "IB Spanish tutor online in India for MYP, DP Spanish B (SL, HL) and ab initio. A clear course guide, one-to-one or small groups, and a free trial class.":
+    "भारत में MYP, DP Spanish B (SL, HL) और ab initio के लिए IB स्पैनिश ट्यूटर ऑनलाइन। एक साफ़ कोर्स गाइड, वन-टू-वन या छोटे ग्रुप में, और एक फ़्री ट्रायल क्लास।",
+  "IB Spanish classes online":
+    "ऑनलाइन IB स्पैनिश क्लासेज़",
+  "Live online Spanish classes for IB students anywhere in India, from the Middle Years Programme (MYP) to Diploma Spanish B and ab initio. Your child learns with Astha Sachdeva, who has taught Spanish full-time at an IB school.":
+    "भारत में कहीं से भी IB छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़, Middle Years Programme (MYP) से लेकर Diploma Spanish B और ab initio तक। आपका बच्चा आस्था सचदेवा के साथ सीखता है, जिन्होंने एक IB स्कूल में फ़ुल-टाइम स्पैनिश पढ़ाई है।",
+  "How the IB courses work":
+    "IB कोर्स कैसे काम करते हैं",
+  "Spanish in the IB, in plain words":
+    "IB में स्पैनिश, आसान शब्दों में",
+  "In the International Baccalaureate (IB) Middle Years Programme (MYP, for students aged 11 to 16), students learn an additional language in a subject called Language Acquisition. It is compulsory in every year, except for bilingual students who study more than one language in the language and literature group. If a school offers Spanish, this is where it is taught. In the two-year Diploma Programme (DP, for students aged 16 to 19), students learning Spanish as an additional language take Spanish B, for students who already have some Spanish, or Spanish ab initio, for complete beginners.":
+    "International Baccalaureate (IB) के Middle Years Programme (MYP, 11 से 16 साल की उम्र के छात्रों के लिए) में छात्र भाषा अर्जन (Language Acquisition) नाम के विषय में एक अतिरिक्त भाषा सीखते हैं। यह हर साल अनिवार्य है, सिवाय उन द्विभाषी छात्रों के जो भाषा और साहित्य समूह में एक से ज़्यादा भाषाएँ पढ़ते हैं। अगर कोई स्कूल स्पैनिश उपलब्ध कराता है, तो वह इसी विषय में पढ़ाई जाती है। दो साल के Diploma Programme (DP, 16 से 19 साल की उम्र के छात्रों के लिए) में, अतिरिक्त भाषा के रूप में स्पैनिश सीखने वाले छात्र Spanish B लेते हैं, जो उन छात्रों के लिए है जिन्हें पहले से कुछ स्पैनिश आती है, या स्पैनिश ab initio लेते हैं, जो बिल्कुल शुरुआती छात्रों के लिए है।",
+  "Whichever course your child follows, the IB assesses the same four skills: listening, reading, speaking and writing. Our classes build all four, in the formats the IB uses, so that students understand the language instead of only memorising it for a test.":
+    "आपका बच्चा जो भी कोर्स पढ़ रहा हो, IB उन्हीं चार कौशलों का मूल्यांकन करता है: सुनना, पढ़ना, बोलना और लिखना। हमारी क्लासेज़ इन चारों कौशलों को उन्हीं फ़ॉर्मैट में विकसित करती हैं जिनका IB इस्तेमाल करता है, ताकि छात्र भाषा को सिर्फ़ टेस्ट के लिए रटने के बजाय सचमुच समझें।",
+  "At a glance":
+    "एक नज़र में",
+  "MYP Language Acquisition (Spanish)":
+    "MYP भाषा अर्जन (स्पैनिश)",
+  "DP Spanish B, Standard Level (SL) and Higher Level (HL)":
+    "DP Spanish B, स्टैंडर्ड लेवल (SL) और हायर लेवल (HL)",
+  "DP Spanish ab initio, Standard Level (SL) only":
+    "DP स्पैनिश ab initio, सिर्फ़ स्टैंडर्ड लेवल (SL)",
+  "Live online, one-to-one or in small groups":
+    "लाइव ऑनलाइन, वन-टू-वन या छोटे ग्रुप में",
+  "A free trial class before you start":
+    "शुरू करने से पहले एक फ़्री ट्रायल क्लास",
+  "How the IB Spanish courses work":
+    "IB स्पैनिश कोर्स कैसे काम करते हैं",
+  "A short guide based on the IB's own course guides: the MYP Language acquisition guide (2020) and the Diploma Programme Language B and ab initio guides (published 2018, first assessed in 2020). Your school confirms exactly which course and level your child follows, and the IB updates its course guides from time to time.":
+    "IB की अपनी कोर्स गाइड पर आधारित एक संक्षिप्त गाइड: MYP की भाषा अर्जन गाइड (2020) और Diploma Programme की Language B और ab initio गाइड (2018 में प्रकाशित, पहला मूल्यांकन 2020 में)। आपका बच्चा ठीक-ठीक कौन-सा कोर्स और किस स्तर पर पढ़ रहा है, इसकी पुष्टि आपका स्कूल करता है, और IB समय-समय पर अपनी कोर्स गाइड अपडेट करता है।",
+  "MYP, ages 11 to 16":
+    "MYP, उम्र 11 से 16 साल",
+  "Language Acquisition":
+    "भाषा अर्जन (Language Acquisition)",
+  "Students learn through six phases, grouped into three levels: emergent (phases 1 and 2), capable (phases 3 and 4) and proficient (phases 5 and 6). Complete beginners start in phase 1, students can join at any phase, and the phases are not tied to a particular age or MYP year.":
+    "छात्र छह फ़ेज़ में सीखते हैं, जिन्हें तीन स्तरों में बाँटा गया है: उभरता (emergent, फ़ेज़ 1 और 2), सक्षम (capable, फ़ेज़ 3 और 4) और कुशल (proficient, फ़ेज़ 5 और 6)। बिल्कुल शुरुआती छात्र फ़ेज़ 1 से शुरू करते हैं, छात्र किसी भी फ़ेज़ में शामिल हो सकते हैं, और फ़ेज़ किसी खास उम्र या MYP के किसी साल से बँधे नहीं हैं।",
+  "MYP assessment":
+    "MYP मूल्यांकन",
+  "Four skills, equal weight":
+    "चार कौशल, बराबर महत्व",
+  "Listening, reading, speaking and writing each have their own criterion, marked out of 8. Some students also work towards MYP course results. This is optional, and the IB offers it in only a limited range of languages, so ask your school whether it covers Spanish. Those students sit an on-screen exam of about 1 hour 45 minutes and a speaking exam of 15 to 17 minutes, which includes preparation time.":
+    "सुनने, पढ़ने, बोलने और लिखने में से हर एक का अपना अलग मानदंड है, जिसके 8 में से अंक दिए जाते हैं। कुछ छात्र MYP कोर्स रिज़ल्ट (course results) के लिए भी तैयारी करते हैं। यह वैकल्पिक है, और IB इसे सिर्फ़ सीमित भाषाओं में ही उपलब्ध कराता है, इसलिए अपने स्कूल से पूछें कि क्या इसमें स्पैनिश शामिल है। ऐसे छात्र लगभग 1 घंटा 45 मिनट की ऑन-स्क्रीन परीक्षा और 15 से 17 मिनट की बोलने की परीक्षा देते हैं, जिसमें तैयारी का समय भी शामिल है।",
+  "DP, ages 16 to 19":
+    "DP, उम्र 16 से 19 साल",
+  "Spanish B (SL and HL)":
+    "Spanish B (SL और HL)",
+  "For students who already have some Spanish. Paper 1 tests writing (25%) and Paper 2 tests listening and reading (50%). The individual oral (25%) is a speaking exam, marked by the student's teacher and then moderated (checked) by the IB. At Higher Level, students also study two literary works originally written in Spanish.":
+    "उन छात्रों के लिए जिन्हें पहले से कुछ स्पैनिश आती है। Paper 1 में लिखने की परीक्षा होती है (25%) और Paper 2 में सुनने और पढ़ने की (50%)। व्यक्तिगत मौखिक परीक्षा (25%) बोलने की परीक्षा है, जिसके अंक छात्र के अपने टीचर देते हैं और फिर IB उसे मॉडरेट (जाँच) करता है। हायर लेवल में छात्र मूल रूप से स्पैनिश में लिखी दो साहित्यिक कृतियाँ भी पढ़ते हैं।",
+  "Spanish ab initio (SL only)":
+    "स्पैनिश ab initio (सिर्फ़ SL)",
+  "For complete beginners, or students with very limited experience of Spanish. It has the same three parts and weights as Spanish B (writing 25%, listening and reading 50%, individual oral 25%), with 20 set topics, four for each of the five themes.":
+    "बिल्कुल शुरुआती छात्रों के लिए, या उन छात्रों के लिए जिन्हें स्पैनिश का बहुत सीमित अनुभव है। इसके तीन हिस्से और उनका वेटेज Spanish B जैसा ही है (लिखना 25%, सुनना और पढ़ना 50%, व्यक्तिगत मौखिक परीक्षा 25%), और 20 तय टॉपिक हैं, यानी पाँचों थीम में से हर एक के चार।",
+  "DP, speaking":
+    "DP, बोलना",
+  "The individual oral":
+    "व्यक्तिगत मौखिक परीक्षा",
+  "At Standard Level, the Spanish B oral lasts 12 to 15 minutes, after 15 minutes of preparation. It is based on a visual prompt, and the student chooses one of two. At Higher Level, the oral also lasts 12 to 15 minutes, after 20 minutes of preparation, and is based on an extract from one of the literary works studied. The ab initio oral lasts 7 to 10 minutes.":
+    "स्टैंडर्ड लेवल में Spanish B की मौखिक परीक्षा 12 से 15 मिनट की होती है, 15 मिनट की तैयारी के बाद। यह एक विज़ुअल प्रॉम्प्ट पर आधारित होती है, और छात्र दो में से एक चुनता है। हायर लेवल में भी मौखिक परीक्षा 12 से 15 मिनट की होती है, 20 मिनट की तैयारी के बाद, और यह पढ़ी जा रही साहित्यिक कृतियों में से किसी एक के अंश पर आधारित होती है। ab initio की मौखिक परीक्षा 7 से 10 मिनट की होती है।",
+  "DP, the five themes":
+    "DP, पाँच थीम",
+  "The five course themes":
+    "कोर्स की पाँच थीम",
+  "Both DP courses are built around the same five themes: identities, experiences, human ingenuity, social organization and sharing the planet.":
+    "DP के दोनों कोर्स इन्हीं पाँच थीम पर बने हैं: पहचान, अनुभव, मानवीय सूझ-बूझ, सामाजिक संगठन और धरती को साझा करना।",
+  "IB Spanish ab initio or Spanish B? How to choose":
+    "IB स्पैनिश ab initio या Spanish B? कैसे चुनें",
+  "The IB's guidance is simple: the right course depends on how much Spanish a student already has.":
+    "IB का मार्गदर्शन सरल है: सही कोर्स इस बात पर निर्भर करता है कि छात्र को पहले से कितनी स्पैनिश आती है।",
+  "Ab initio is a good fit if…":
+    "ab initio तब उपयुक्त है अगर…",
+  "Your child is a complete beginner, or has had very limited contact with Spanish.":
+    "आपका बच्चा बिल्कुल शुरुआती है, या उसका स्पैनिश से बहुत सीमित संपर्क रहा है।",
+  "Your child is happy to study at Standard Level, the only level offered for ab initio.":
+    "आपका बच्चा स्टैंडर्ड लेवल में पढ़ने के लिए खुशी से तैयार है, जो ab initio के लिए उपलब्ध एकमात्र स्तर है।",
+  "Your child likes a clear, set list of topics to prepare.":
+    "आपके बच्चे को तैयारी के लिए टॉपिक की एक साफ़, तय सूची पसंद है।",
+  "Spanish B is a good fit if…":
+    "Spanish B तब उपयुक्त है जब…",
+  "Your child already has some Spanish.":
+    "आपके बच्चे को पहले से कुछ स्पैनिश आती है।",
+  "Your child can already understand and respond to spoken and written Spanish on a range of common topics.":
+    "आपका बच्चा कई तरह के आम विषयों पर बोली जाने वाली और लिखी गई स्पैनिश को पहले से समझ सकता है और उसका जवाब दे सकता है।",
+  "Your child is comfortable with Standard Level or, if the school offers it, Higher Level.":
+    "आपका बच्चा Standard Level में सहज है या, अगर स्कूल में उपलब्ध हो, तो Higher Level में।",
+  "At Higher Level, your child is ready to read two literary works as well.":
+    "Higher Level पर आपका बच्चा दो साहित्यिक कृतियाँ भी पढ़ने के लिए तैयार है।",
+  "Not sure? Our free trial class shows where your child's Spanish stands. Talk it through with your school's IB coordinator too.":
+    "पक्का नहीं पता? हमारी फ़्री ट्रायल क्लास से पता चलता है कि आपके बच्चे की स्पैनिश किस स्तर पर है। अपने स्कूल के IB कोऑर्डिनेटर से भी इस बारे में बात कीजिए।",
+  "How our classes help IB students":
+    "हमारी क्लासेज़ IB छात्रों की कैसे मदद करती हैं",
+  "A teacher who knows the IB":
+    "IB को जानने वाली शिक्षिका",
+  "Astha has taught Spanish full-time across MYP 1 to 5 and the Diploma Programme at an IB school, so she knows how these courses are taught.":
+    "आस्था ने एक IB स्कूल में MYP 1 से 5 और Diploma Programme में फ़ुल-टाइम स्पैनिश पढ़ाई है, इसलिए वे जानती हैं कि इन कोर्सेज़ को कैसे पढ़ाया जाता है।",
+  "Speaking from the first class":
+    "पहली क्लास से बोलना",
+  "Students speak Spanish from day one. Mistakes are welcome: they are how everyone learns, and nobody is put on the spot.":
+    "छात्र पहले दिन से स्पैनिश बोलते हैं। गलतियों का स्वागत है। हर कोई इन्हीं से सीखता है, और किसी को भी अचानक सबके सामने असहज स्थिति में नहीं डाला जाता।",
+  "Practice in the IB's formats":
+    "IB के फ़ॉर्मैट में अभ्यास",
+  "Unseen listening and reading, timed writing, and speaking practice with unseen images. We never use or predict real exam material, and no one can guarantee a grade.":
+    "अपरिचित सामग्री पर सुनना और पढ़ना, तय समय में लिखना, और अपरिचित चित्रों के साथ बोलने का अभ्यास। हम असली परीक्षा सामग्री का न तो कभी इस्तेमाल करते हैं, न ही उसका अनुमान लगाते हैं, और कोई भी ग्रेड की गारंटी नहीं दे सकता।",
+  "Understanding, not just memorising":
+    "सिर्फ़ रटना नहीं, समझना",
+  "We teach how Spanish works, with its sounds, patterns and structure. In the Standard Level Spanish B oral, for example, students choose between two visual prompts during their preparation time, so they need to build their own sentences, not repeat memorised lines.":
+    "हम सिखाते हैं कि स्पैनिश कैसे काम करती है: उसकी ध्वनियाँ, पैटर्न और बनावट। उदाहरण के लिए, Standard Level की Spanish B मौखिक परीक्षा में छात्र अपने तैयारी के समय में दो विज़ुअल प्रॉम्प्ट में से एक चुनते हैं, इसलिए उन्हें रटी हुई पंक्तियाँ दोहराने के बजाय अपने वाक्य खुद बनाने पड़ते हैं।",
+  "A starting point that fits":
+    "सही जगह से शुरुआत",
+  "The free trial class shows Astha your child's level of Spanish on the CEFR scale (the Common European Framework of Reference), from A1 (first steps) to B2 (upper intermediate), so lessons begin in the right place.":
+    "फ़्री ट्रायल क्लास से आस्था को CEFR पैमाने (कॉमन यूरोपियन फ़्रेमवर्क ऑफ़ रेफ़रेंस) पर आपके बच्चे के स्पैनिश के स्तर का पता चलता है, A1 (शुरुआती कदम) से B2 (अपर इंटरमीडिएट) तक, ताकि क्लासेज़ सही जगह से शुरू हों।",
+  "Monthly progress updates":
+    "हर महीने प्रगति की जानकारी",
+  "Every month, parents hear about their child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.":
+    "हर महीने माता-पिता को अपने बच्चे की प्रगति के बारे में पैरेंट–टीचर मीटिंग (PTM) में और आस्था से बातचीत में पता चलता है।",
+  "What is the difference between IB Spanish ab initio and Spanish B?":
+    "IB स्पैनिश ab initio और Spanish B में क्या अंतर है?",
+  "Ab initio is for complete beginners, or students with very limited experience of Spanish, and is offered at Standard Level only. Spanish B is for students who already have some Spanish, and is normally offered at both Standard Level and Higher Level, but your school confirms which levels it offers. Both have three parts (writing 25%, listening and reading 50%, individual oral 25%) and the same five themes, but ab initio has 20 set topics and Spanish B lets teachers choose the topics.":
+    "Ab initio पूरी तरह शुरुआती छात्रों के लिए है, या ऐसे छात्रों के लिए जिनका स्पैनिश का अनुभव बहुत सीमित है, और यह सिर्फ़ Standard Level पर उपलब्ध है। Spanish B उन छात्रों के लिए है जिन्हें पहले से कुछ स्पैनिश आती है, और यह आम तौर पर Standard Level और Higher Level, दोनों पर उपलब्ध होता है, लेकिन आपका स्कूल पुष्टि करता है कि वह कौन-से स्तर उपलब्ध कराता है। दोनों में तीन हिस्से हैं (लिखना 25%, सुनना और पढ़ना 50%, व्यक्तिगत मौखिक परीक्षा 25%) और वही पाँच थीम हैं, लेकिन ab initio में 20 निर्धारित विषय हैं, जबकि Spanish B में शिक्षक विषय खुद चुन सकते हैं।",
+  "What is the difference between Spanish B Standard Level (SL) and Higher Level (HL)?":
+    "Spanish B के Standard Level (SL) और Higher Level (HL) में क्या अंतर है?",
+  "Higher Level (HL) asks for more than Standard Level (SL). HL students study two literary works originally written in Spanish, write a longer Paper 1 task (450 to 600 words instead of 250 to 400) and sit a longer Paper 2 (2 hours instead of 1 hour 45 minutes). The HL individual oral is based on an extract from one of the literary works, with 20 minutes of preparation instead of 15.":
+    "Higher Level (HL) में Standard Level (SL) से ज़्यादा की माँग होती है। HL के छात्र मूल रूप से स्पैनिश में लिखी दो साहित्यिक कृतियाँ पढ़ते हैं, Paper 1 में लंबा लेखन-कार्य लिखते हैं (250 से 400 शब्दों की जगह 450 से 600 शब्द) और लंबा Paper 2 देते हैं (1 घंटा 45 मिनट की जगह 2 घंटे)। HL की व्यक्तिगत मौखिक परीक्षा इन साहित्यिक कृतियों में से किसी एक के अंश पर आधारित होती है, जिसमें 15 मिनट की जगह 20 मिनट की तैयारी का समय मिलता है।",
+  "Can you help with the IB Spanish individual oral?":
+    "क्या आप IB स्पैनिश की व्यक्तिगत मौखिक परीक्षा में मदद कर सकते हैं?",
+  "Yes. Practice for the individual oral is part of our Spanish B classes. The oral is worth 25% of the course and is marked by the student's own teacher. At Standard Level it is based on a visual prompt, and at Higher Level on an extract from a literary work studied in class. Ab initio students also take an individual oral, of 7 to 10 minutes, so tell us which course your child follows.":
+    "हाँ। व्यक्तिगत मौखिक परीक्षा का अभ्यास हमारी Spanish B क्लासेज़ का हिस्सा है। यह मौखिक परीक्षा कोर्स का 25% है और छात्र के अपने ही शिक्षक इसमें अंक देते हैं। Standard Level पर यह एक विज़ुअल प्रॉम्प्ट पर आधारित होती है, और Higher Level पर क्लास में पढ़ी गई किसी साहित्यिक कृति के अंश पर। Ab initio के छात्र भी 7 से 10 मिनट की व्यक्तिगत मौखिक परीक्षा देते हैं, इसलिए हमें बताइए कि आपका बच्चा कौन-सा कोर्स कर रहा है।",
+  "Can you help with Paper 1 and Paper 2 in IB Spanish?":
+    "क्या आप IB स्पैनिश के Paper 1 और Paper 2 में मदद कर सकते हैं?",
+  "Yes. Paper 1 tests writing and Paper 2 tests listening and reading, in both Spanish B and ab initio. Our classes include timed writing and unseen listening and reading practice in the formats the IB uses. We never use or predict real exam material.":
+    "हाँ। Spanish B और ab initio, दोनों में Paper 1 में लिखने की और Paper 2 में सुनने और पढ़ने की परीक्षा होती है। हमारी क्लासेज़ में IB के फ़ॉर्मैट में तय समय में लिखने और अपरिचित सामग्री पर सुनने और पढ़ने का अभ्यास शामिल है। हम असली परीक्षा सामग्री का न तो कभी इस्तेमाल करते हैं, न ही उसका अनुमान लगाते हैं।",
+  "Do you teach both Standard Level and Higher Level Spanish B?":
+    "क्या आप Spanish B के Standard Level और Higher Level, दोनों पढ़ाते हैं?",
+  "Yes. Classes follow the course and level your child studies at school.":
+    "हाँ। क्लासेज़ उसी कोर्स और स्तर के अनुसार चलती हैं जो आपका बच्चा स्कूल में पढ़ता है।",
+  "My child is in the MYP. Which phase should they be in?":
+    "मेरा बच्चा MYP में है। उसे किस चरण में होना चाहिए?",
+  "Your child's school will tell you which phase they follow. Complete beginners start in phase 1, and students can join at any phase, depending on what they already know. The free trial class shows us where your child is in Spanish, so lessons start in the right place.":
+    "आपके बच्चे का स्कूल बताएगा कि वह किस चरण में है। पूरी तरह शुरुआती छात्र चरण 1 से शुरू करते हैं, और छात्र किसी भी चरण में शामिल हो सकते हैं, यह इस पर निर्भर करता है कि वे पहले से क्या जानते हैं। फ़्री ट्रायल क्लास से हमें पता चलता है कि स्पैनिश में आपका बच्चा कहाँ है, ताकि क्लासेज़ सही जगह से शुरू हों।",
+  "Is the MYP on-screen exam compulsory?":
+    "क्या MYP की ऑन-स्क्रीन परीक्षा अनिवार्य है?",
+  "No, it is optional, and the IB offers it in only a limited range of languages. Students who want MYP course results for language acquisition sit an on-screen exam and a speaking exam. Ask your child's school whether it takes part and whether Spanish is included.":
+    "नहीं, यह वैकल्पिक है, और IB इसे सिर्फ़ सीमित भाषाओं में ही देता है। जो छात्र भाषा अर्जन में MYP कोर्स के नतीजे चाहते हैं, वे एक ऑन-स्क्रीन परीक्षा और एक बोलने की परीक्षा देते हैं। अपने बच्चे के स्कूल से पूछिए कि क्या वह इसमें हिस्सा लेता है और क्या इसमें स्पैनिश शामिल है।",
+  "Can my child switch between Spanish ab initio and Spanish B?":
+    "क्या मेरा बच्चा स्पैनिश ab initio और Spanish B के बीच बदल सकता है?",
+  "That is for your child and their school to decide, so please speak to your child's IB coordinator first. If you want a clearer picture of your child's Spanish before that conversation, the free trial class shows where they stand.":
+    "यह फ़ैसला आपके बच्चे और उसके स्कूल को करना है, इसलिए कृपया पहले अपने बच्चे के IB कोऑर्डिनेटर से बात करें। अगर आप उस बातचीत से पहले अपने बच्चे की स्पैनिश की स्थिति को और साफ़ तौर पर जानना चाहते हैं, तो फ़्री ट्रायल क्लास से पता चलता है कि वह कहाँ है।",
+  "Do you use real IB exam papers?":
+    "क्या आप IB के असली प्रश्न-पत्र इस्तेमाल करते हैं?",
+  "No. We build practice around the formats the IB uses, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.":
+    "नहीं। हम IB द्वारा इस्तेमाल किए जाने वाले फ़ॉर्मैट के आधार पर अभ्यास तैयार करते हैं, और हम असली परीक्षा सामग्री का न तो कभी इस्तेमाल करते हैं, न ही उसका अनुमान लगाते हैं। कोई भी ईमानदारी से ग्रेड की गारंटी नहीं दे सकता, लेकिन हम यह पक्का कर सकते हैं कि छात्र सही कौशलों का अभ्यास करें।",
+  "Find the right IB Spanish class for your child":
+    "अपने बच्चे के लिए सही IB स्पैनिश क्लास ढूँढें",
+  "Tell us your child's IB course and level, and we will suggest the right way to start.":
+    "हमें अपने बच्चे का IB कोर्स और स्तर बताइए, और हम शुरुआत का सही तरीका सुझाएँगे।",
+  "IGCSE Spanish":
+    "IGCSE स्पैनिश",
+  "IGCSE Spanish Classes Online in India":
+    "भारत में ऑनलाइन IGCSE स्पैनिश क्लासेज़",
+  "Live online IGCSE Spanish classes in India for Cambridge (0530) and OxfordAQA International GCSE (9269). One-to-one or small groups, with a free trial class.":
+    "भारत में Cambridge (0530) और OxfordAQA International GCSE (9269) के लिए लाइव ऑनलाइन IGCSE स्पैनिश क्लासेज़। वन-टू-वन या छोटे ग्रुप में, और एक फ़्री ट्रायल क्लास।",
+  "IGCSE Spanish classes online":
+    "ऑनलाइन IGCSE स्पैनिश क्लासेज़",
+  "Live online Spanish classes in India for students taking Cambridge IGCSE Spanish or OxfordAQA International GCSE Spanish. Every lesson is built around the four skills the exam tests: listening, speaking, reading and writing.":
+    "भारत में Cambridge IGCSE स्पैनिश या OxfordAQA International GCSE स्पैनिश पढ़ रहे छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़। हर क्लास उन चार कौशलों के इर्द-गिर्द तैयार की गई है जिन्हें परीक्षा परखती है: सुनना, बोलना, पढ़ना और लिखना।",
+  "How the two exams work":
+    "दोनों परीक्षाएँ कैसे काम करती हैं",
+  "Cambridge IGCSE and OxfordAQA Spanish: two exams, four skills":
+    "Cambridge IGCSE और OxfordAQA स्पैनिश: दो परीक्षाएँ, चार कौशल",
+  "Cambridge IGCSE Spanish (Foreign Language, 0530) and OxfordAQA International GCSE Spanish (9269) are two Spanish exams that international schools offer. Both test listening, speaking, reading and writing, and each skill is worth 25% of the grade.":
+    "Cambridge IGCSE स्पैनिश (विदेशी भाषा, 0530) और OxfordAQA International GCSE स्पैनिश (9269) स्पैनिश की दो परीक्षाएँ हैं, जो इंटरनेशनल स्कूल उपलब्ध कराते हैं। दोनों में सुनना, बोलना, पढ़ना और लिखना परखा जाता है, और हर कौशल ग्रेड का 25% है।",
+  "They differ in how they are graded and examined, so it helps to know which one your child's school uses. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online, and plans each class around the skills the board assesses. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "दोनों में ग्रेडिंग और परीक्षा लेने का तरीका अलग-अलग है, इसलिए यह जानना काम आता है कि आपके बच्चे का स्कूल इनमें से कौन-सी परीक्षा अपनाता है। Espanoria Learning की संस्थापक आस्था सचदेवा हर क्लास खुद पढ़ाती हैं, लाइव ऑनलाइन, और हर क्लास की योजना उन कौशलों के इर्द-गिर्द बनाती हैं जिन्हें बोर्ड परखता है। आप वन-टू-वन क्लासेज़ या 6 छात्रों तक के छोटे ग्रुप में से चुन सकते हैं।",
+  "Cambridge IGCSE Spanish (0530), graded A* (highest) to G":
+    "Cambridge IGCSE स्पैनिश (0530), ग्रेड A* (सबसे ऊँचा) से G तक",
+  "OxfordAQA International GCSE Spanish (9269), graded 9 (highest) to 1":
+    "OxfordAQA International GCSE स्पैनिश (9269), ग्रेड 9 (सबसे ऊँचा) से 1 तक",
+  "Four skills, 25% each, in both exams":
+    "दोनों परीक्षाओं में चार कौशल, हर एक 25%",
+  "How each exam works":
+    "हर परीक्षा कैसे काम करती है",
+  "A short guide based on each board's own syllabus. Exam boards update their syllabuses from time to time, so ask your child's school which version applies.":
+    "हर बोर्ड के अपने सिलेबस पर आधारित एक संक्षिप्त गाइड। परीक्षा बोर्ड समय-समय पर अपने सिलेबस अपडेट करते रहते हैं, इसलिए अपने बच्चे के स्कूल से पूछें कि कौन-सा संस्करण लागू होता है।",
+  "Cambridge IGCSE (0530)":
+    "Cambridge IGCSE (0530)",
+  "Cambridge IGCSE: level and topics":
+    "Cambridge IGCSE: स्तर और विषय",
+  "Cambridge designs this syllabus for students learning Spanish as a foreign language. It aims at level A2 (basic user) of the CEFR, the Common European Framework of Reference scale for language levels, with some elements of B1 (independent user). It covers five topic areas: everyday activities; personal and social life; the world around us; the world of work; and the international world.":
+    "Cambridge यह सिलेबस उन छात्रों के लिए तैयार करता है जो स्पैनिश को विदेशी भाषा के रूप में सीख रहे हैं। इसका लक्ष्य कॉमन यूरोपियन फ़्रेमवर्क ऑफ़ रेफ़रेंस (CEFR), यानी भाषा-स्तरों के पैमाने, का स्तर A2 (बुनियादी उपयोगकर्ता) है, जिसमें B1 (स्वतंत्र उपयोगकर्ता) के कुछ तत्व भी शामिल हैं। इसमें पाँच विषय-क्षेत्र आते हैं: रोज़मर्रा की गतिविधियाँ; व्यक्तिगत और सामाजिक जीवन; हमारे आसपास की दुनिया; काम-काज की दुनिया; और अंतरराष्ट्रीय दुनिया।",
+  "Cambridge IGCSE: the four papers (2025 to 2027)":
+    "Cambridge IGCSE: चारों पेपर (2025 से 2027)",
+  "There are four papers. Listening takes about 50 minutes on paper and Reading takes 1 hour. Speaking takes about 10 minutes after 10 minutes of preparation, and has a role play and two topic conversations. Writing takes 1 hour. Dictionaries are not allowed, and written answers must be in Spanish.":
+    "कुल चार पेपर होते हैं। लिसनिंग पेपर कागज़ पर लगभग 50 मिनट का होता है और रीडिंग पेपर 1 घंटे का। स्पीकिंग पेपर 10 मिनट की तैयारी के बाद लगभग 10 मिनट का होता है, और इसमें एक रोल-प्ले और विषय पर आधारित दो बातचीत होती हैं। राइटिंग पेपर 1 घंटे का होता है। डिक्शनरी की अनुमति नहीं है, और लिखित उत्तर स्पैनिश में होने चाहिए।",
+  "Cambridge IGCSE: exam series and the 2028 syllabus":
+    "Cambridge IGCSE: परीक्षा सीरीज़ और 2028 का सिलेबस",
+  "Exams are held in June and November, with a March series in India. A revised syllabus applies to exams from 2028. In it, the Listening paper can be taken on screen or on paper, and the Reading paper becomes all multiple-choice.":
+    "परीक्षाएँ जून और नवंबर में होती हैं, और भारत में मार्च की एक सीरीज़ भी होती है। 2028 से शुरू होने वाली परीक्षाओं के लिए एक संशोधित सिलेबस लागू होता है। इसमें लिसनिंग पेपर स्क्रीन पर या कागज़ पर दिया जा सकता है, और रीडिंग पेपर पूरी तरह मल्टीपल-चॉइस प्रश्नों वाला हो जाता है।",
+  "OxfordAQA (9269)":
+    "OxfordAQA (9269)",
+  "OxfordAQA: who it is for and the themes":
+    "OxfordAQA: यह किनके लिए है और इसकी थीम",
+  "It is written for international schools outside the UK and has no set previous learning requirements, although schools may set their own. Its content is built around three themes: identity and culture; local, national, international and global areas of interest; and current and future study and employment.":
+    "इसे यूके के बाहर के इंटरनेशनल स्कूलों के लिए लिखा गया है और इसमें पहले की पढ़ाई की कोई तय शर्त नहीं है, हालाँकि स्कूल अपनी शर्तें खुद तय कर सकते हैं। इसकी विषय-सामग्री तीन थीम पर आधारित है: पहचान और संस्कृति; स्थानीय, राष्ट्रीय, अंतरराष्ट्रीय और वैश्विक रुचि के क्षेत्र; और वर्तमान तथा भविष्य की पढ़ाई और रोज़गार।",
+  "OxfordAQA: the four papers":
+    "OxfordAQA: चारों पेपर",
+  "There are four papers. Listening takes 50 minutes, including 5 minutes of reading time. Speaking takes 10 minutes after 10 minutes of supervised preparation, and has a photo card and a general conversation. Reading takes 1 hour 15 minutes and includes a translation from Spanish into English. Writing takes 1 hour 15 minutes and includes a translation from English into Spanish. Dictionaries are not allowed.":
+    "कुल चार पेपर होते हैं। लिसनिंग पेपर 50 मिनट का होता है, जिसमें 5 मिनट का पढ़ने का समय शामिल है। स्पीकिंग पेपर निगरानी में 10 मिनट की तैयारी के बाद 10 मिनट का होता है, और इसमें एक फ़ोटो-कार्ड और एक सामान्य बातचीत होती है। रीडिंग पेपर 1 घंटा 15 मिनट का होता है और इसमें स्पैनिश से अंग्रेज़ी में एक अनुवाद शामिल है। राइटिंग पेपर 1 घंटा 15 मिनट का होता है और इसमें अंग्रेज़ी से स्पैनिश में एक अनुवाद शामिल है। डिक्शनरी की अनुमति नहीं है।",
+  "OxfordAQA: grading and entry":
+    "OxfordAQA: ग्रेडिंग और परीक्षा रजिस्ट्रेशन",
+  "Graded from 9 (highest) to 1. All exams are sat at the end of the course, in May/June or November. Students are entered through an approved OxfordAQA centre, not through Espanoria, so ask your child's school.":
+    "ग्रेड 9 (सबसे ऊँचा) से 1 तक दिए जाते हैं। सभी परीक्षाएँ कोर्स के अंत में दी जाती हैं, मई/जून या नवंबर में। छात्रों का रजिस्ट्रेशन OxfordAQA के किसी अनुमोदित सेंटर के ज़रिए होता है, Espanoria के ज़रिए नहीं, इसलिए अपने बच्चे के स्कूल से पूछें।",
+  "How our classes help IGCSE students":
+    "हमारी क्लासेज़ IGCSE के छात्रों की कैसे मदद करती हैं",
+  "All four skills get regular practice":
+    "चारों कौशलों का नियमित अभ्यास होता है",
+  "Listening, reading, writing and speaking each get regular practice, because each one is worth a quarter of the grade.":
+    "सुनना, पढ़ना, लिखना और बोलना, हर एक का नियमित अभ्यास कराया जाता है, क्योंकि ग्रेड में हर एक का हिस्सा एक-चौथाई है।",
+  "Speaking practice that feels familiar":
+    "बोलने का ऐसा अभ्यास जो जाना-पहचाना लगे",
+  "Students rehearse the role play and topic conversations used in the Cambridge test. For OxfordAQA, they rehearse photo cards and conversation, including unexpected questions.":
+    "छात्र Cambridge के टेस्ट में इस्तेमाल होने वाले रोल प्ले और विषय-आधारित बातचीत का अभ्यास करते हैं। OxfordAQA के लिए वे फ़ोटो कार्ड और बातचीत का अभ्यास करते हैं, जिसमें अप्रत्याशित सवाल भी शामिल हैं।",
+  "Translation in both directions":
+    "दोनों दिशाओं में अनुवाद",
+  "For OxfordAQA, students practise translating from Spanish into English and from English into Spanish.":
+    "OxfordAQA के लिए छात्र स्पैनिश से अंग्रेज़ी में और अंग्रेज़ी से स्पैनिश में अनुवाद करने का अभ्यास करते हैं।",
+  "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences. This matters most when dictionaries are not allowed.":
+    "हम सिखाते हैं कि स्पैनिश कैसे काम करती है, यानी उसकी ध्वनियाँ, पैटर्न और संरचना, ताकि छात्र अपने वाक्य खुद बना सकें। यह तब सबसे ज़्यादा मायने रखता है जब डिक्शनरी की अनुमति नहीं होती।",
+  "A qualified teacher who knows what each board asks":
+    "एक योग्य शिक्षिका, जिन्हें पता है कि हर बोर्ड क्या माँगता है",
+  "Astha holds the DELE C1 (an official Spanish diploma from Instituto Cervantes) and two teaching degrees (a B.Ed. and an M.Ed.), and has {teacher.yearsOfExperience} years of teaching experience. She teaches students of the IB, Cambridge, OxfordAQA and ICSE curricula, and plans each class around the skills the board assesses.":
+    "आस्था के पास DELE C1 (Instituto Cervantes का आधिकारिक स्पैनिश डिप्लोमा) और शिक्षण की दो डिग्रियाँ (B.Ed. और M.Ed.) हैं, और उन्हें पढ़ाने का {teacher.yearsOfExperience} साल का अनुभव है। वे IB, Cambridge, OxfordAQA और ICSE पाठ्यक्रमों के छात्रों को पढ़ाती हैं, और हर क्लास की योजना उन कौशलों के आधार पर बनाती हैं जिनका बोर्ड मूल्यांकन करता है।",
+  "The free trial class shows Astha your child's level of Spanish (A1, A2, B1 or B2), so lessons begin in the right place.":
+    "फ़्री ट्रायल क्लास से आस्था को आपके बच्चे के स्पैनिश के स्तर (A1, A2, B1 या B2) का पता चलता है, ताकि क्लासेज़ सही जगह से शुरू हों।",
+  "What is IGCSE Spanish?":
+    "IGCSE स्पैनिश क्या है?",
+  "Cambridge IGCSE Spanish (0530) is a Spanish exam for students learning Spanish as a foreign language. Cambridge describes the IGCSE as the most popular international qualification for 14 to 16 year olds, although other ages can take it. It is graded A* (highest) to G and tests listening, speaking, reading and writing, each worth 25%.":
+    "Cambridge IGCSE स्पैनिश (0530) उन छात्रों के लिए स्पैनिश की परीक्षा है जो स्पैनिश को विदेशी भाषा के रूप में सीख रहे हैं। Cambridge के अनुसार IGCSE 14 से 16 साल की उम्र के छात्रों के लिए सबसे लोकप्रिय अंतरराष्ट्रीय क्वालिफ़िकेशन है, हालाँकि दूसरी उम्र के छात्र भी यह परीक्षा दे सकते हैं। इसमें ग्रेड A* (सबसे ऊँचा) से G तक दिए जाते हैं, और इसमें सुनना, बोलना, पढ़ना और लिखना परखा जाता है, जिनमें से हर एक का हिस्सा 25% है।",
+  "What is the difference between Cambridge IGCSE Spanish and OxfordAQA International GCSE Spanish?":
+    "Cambridge IGCSE स्पैनिश और OxfordAQA International GCSE स्पैनिश में क्या अंतर है?",
+  "They differ mainly in grading and in the speaking test. Cambridge IGCSE Spanish (0530) is graded A* (highest) to G, and its speaking test has a role play and two topic conversations. OxfordAQA International GCSE Spanish (9269) is graded 9 (highest) to 1, its speaking test has a photo card and a general conversation, and it also includes translation in both directions. Both test listening, speaking, reading and writing, with each skill worth 25%.":
+    "ये दोनों मुख्य रूप से ग्रेडिंग और स्पीकिंग टेस्ट में अलग हैं। Cambridge IGCSE स्पैनिश (0530) में ग्रेड A* (सबसे ऊँचा) से G तक दिए जाते हैं, और इसके स्पीकिंग टेस्ट में एक रोल प्ले और दो विषय-आधारित बातचीतें होती हैं। OxfordAQA International GCSE स्पैनिश (9269) में ग्रेड 9 (सबसे ऊँचा) से 1 तक दिए जाते हैं, इसके स्पीकिंग टेस्ट में एक फ़ोटो कार्ड और एक सामान्य बातचीत होती है, और इसमें दोनों दिशाओं में अनुवाद भी शामिल है। दोनों में सुनना, बोलना, पढ़ना और लिखना परखा जाता है, और हर कौशल का हिस्सा 25% है।",
+  "How do I know which exam my child is taking?":
+    "मुझे कैसे पता चलेगा कि मेरा बच्चा कौन-सी परीक्षा दे रहा है?",
+  "Ask your child's school. The code is 0530 for Cambridge IGCSE Spanish (Foreign Language) and 9269 for OxfordAQA International GCSE Spanish. If your child's school uses a different code, tell us when you enquire.":
+    "अपने बच्चे के स्कूल से पूछिए। Cambridge IGCSE स्पैनिश (विदेशी भाषा) का कोड 0530 है और OxfordAQA International GCSE स्पैनिश का कोड 9269 है। अगर आपके बच्चे का स्कूल कोई दूसरा कोड इस्तेमाल करता है, तो पूछताछ करते समय हमें बताइए।",
+  "How many guided learning hours does IGCSE Spanish involve?":
+    "IGCSE स्पैनिश में कितने गाइडेड लर्निंग आवर्स होते हैं?",
+  "Cambridge designs its IGCSE syllabuses around about 130 guided learning hours (hours of study guided by a teacher) for each subject, and OxfordAQA gives 120 to 140 guided learning hours for its International GCSE. Both boards say these figures are guidance only. The hours a student needs vary with the school and with their earlier experience of Spanish.":
+    "Cambridge अपने IGCSE सिलेबस हर विषय के लिए लगभग 130 गाइडेड लर्निंग आवर्स (शिक्षक के मार्गदर्शन में पढ़ाई के घंटे) के आधार पर तैयार करता है, और OxfordAQA अपने International GCSE के लिए 120 से 140 गाइडेड लर्निंग आवर्स बताता है। दोनों बोर्ड कहते हैं कि ये आँकड़े केवल मार्गदर्शन के लिए हैं। एक छात्र को जितने घंटे चाहिए, वे स्कूल और स्पैनिश के उसके पिछले अनुभव के अनुसार अलग-अलग होते हैं।",
+  "Are dictionaries allowed in the exam?":
+    "क्या परीक्षा में डिक्शनरी की अनुमति है?",
+  "No. Dictionaries are not allowed in either exam, so students need to know the words and patterns themselves. That is why our classes focus on understanding how Spanish works and remembering it, not on looking words up.":
+    "नहीं। दोनों में से किसी भी परीक्षा में डिक्शनरी की अनुमति नहीं है, इसलिए छात्रों को शब्द और पैटर्न खुद पता होने चाहिए। इसीलिए हमारी क्लासेज़ का ज़ोर स्पैनिश के काम करने के तरीके को समझने और याद रखने पर रहता है, शब्द खोजने पर नहीं।",
+  "How can my child prepare for IGCSE Spanish?":
+    "मेरा बच्चा IGCSE स्पैनिश की तैयारी कैसे कर सकता है?",
+  "Practise all four skills regularly, because each is worth 25% of the grade. Learn how Spanish works instead of only memorising words, because dictionaries are not allowed. For OxfordAQA, also practise translating in both directions. In our live online classes, Astha plans this practice around the format of each paper.":
+    "चारों कौशलों का नियमित अभ्यास करें, क्योंकि ग्रेड में हर एक का हिस्सा 25% है। सिर्फ़ शब्द याद करने के बजाय यह सीखें कि स्पैनिश कैसे काम करती है, क्योंकि डिक्शनरी की अनुमति नहीं है। OxfordAQA के लिए दोनों दिशाओं में अनुवाद का भी अभ्यास करें। हमारी लाइव ऑनलाइन क्लासेज़ में आस्था इस अभ्यास की योजना हर पेपर के फ़ॉर्मैट के आधार पर बनाती हैं।",
+  "Who conducts the speaking test?":
+    "स्पीकिंग टेस्ट कौन लेता है?",
+  "Your child's teacher or an examiner conducts it, not us. For Cambridge IGCSE, they also mark it, and Cambridge then checks (moderates) the marking. For OxfordAQA, the teacher records the test and OxfordAQA marks it. We help your child prepare for it.":
+    "यह टेस्ट आपके बच्चे के शिक्षक या कोई परीक्षक लेते हैं, हम नहीं। Cambridge IGCSE में वे इसकी मार्किंग भी करते हैं, और फिर Cambridge उस मार्किंग की जाँच (मॉडरेशन) करता है। OxfordAQA में शिक्षक टेस्ट रिकॉर्ड करते हैं और OxfordAQA उसकी मार्किंग करता है। हम आपके बच्चे को इसकी तैयारी में मदद करते हैं।",
+  "Do you enter students for the exam?":
+    "क्या आप छात्रों का परीक्षा के लिए रजिस्ट्रेशन करवाते हैं?",
+  "No. Espanoria prepares students for the exam but does not enter them. Entry goes through an exam centre; for OxfordAQA it must be an approved OxfordAQA centre, so ask your child's school.":
+    "नहीं। Espanoria छात्रों को परीक्षा के लिए तैयार करता है, पर उनका रजिस्ट्रेशन नहीं करता। रजिस्ट्रेशन एक परीक्षा केंद्र के ज़रिए होता है; OxfordAQA के लिए उसका OxfordAQA से अनुमोदित केंद्र होना ज़रूरी है, इसलिए अपने बच्चे के स्कूल से पूछिए।",
+  "Do you use past exam papers?":
+    "क्या आप पिछली परीक्षाओं के पेपर इस्तेमाल करते हैं?",
+  "No. We build practice around the format of each paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.":
+    "नहीं। हम अभ्यास को हर पेपर के फ़ॉर्मैट के आधार पर तैयार करते हैं, और असली परीक्षा सामग्री का न तो कभी इस्तेमाल करते हैं, न ही उसका अनुमान लगाते हैं। कोई भी ईमानदारी से ग्रेड की गारंटी नहीं दे सकता, लेकिन हम यह ज़रूर पक्का कर सकते हैं कि छात्र सही कौशलों का अभ्यास करें।",
+  "Find the right IGCSE Spanish class for your child":
+    "अपने बच्चे के लिए सही IGCSE स्पैनिश क्लास ढूँढें",
+  "Tell us which exam your child is taking and their level, and we will suggest the right way to start.":
+    "हमें बताइए कि आपका बच्चा कौन-सी परीक्षा दे रहा है और उसका स्तर क्या है, और हम शुरुआत का सही तरीका सुझाएँगे।",
+  "DELE preparation":
+    "DELE की तैयारी",
+  "DELE Exam Preparation Online India (14+)":
+    "ऑनलाइन DELE परीक्षा की तैयारी, भारत (14+)",
+  "Live online DELE preparation in India for ages 14+, one-to-one or in small groups, with a teacher who holds the DELE C1. Book a free trial class.":
+    "भारत में 14+ आयु वर्ग के लिए लाइव ऑनलाइन DELE की तैयारी, वन-टू-वन या छोटे ग्रुप में, एक ऐसी शिक्षिका के साथ जिनके पास DELE C1 है। फ़्री ट्रायल क्लास बुक करें।",
+  "DELE exam preparation online":
+    "ऑनलाइन DELE परीक्षा की तैयारी",
+  "Live online DELE preparation in India for students aged 14 and above. The DELE diplomas are the official Spanish qualifications from Instituto Cervantes. Your child's teacher, Astha Sachdeva, holds the DELE C1 and B1 herself.":
+    "भारत में 14 साल और उससे ज़्यादा उम्र के छात्रों के लिए लाइव ऑनलाइन DELE की तैयारी। DELE डिप्लोमा Instituto Cervantes की आधिकारिक स्पैनिश योग्यताएँ हैं। आपके बच्चे की शिक्षिका, आस्था सचदेवा के पास खुद DELE C1 और B1 हैं।",
+  "How the DELE works":
+    "DELE कैसे काम करता है",
+  "What is the DELE?":
+    "DELE क्या है?",
+  "The DELE (Diplomas de Español como Lengua Extranjera, meaning Diplomas of Spanish as a Foreign Language) are the official Spanish-language qualifications issued by Instituto Cervantes on behalf of Spain's Ministry of Education, Vocational Training and Sports. They are internationally recognised and, once earned, they do not expire. In Spain, the law accepts a DELE diploma as proof of Spanish for any study or work that asks for that level.":
+    "DELE (Diplomas de Español como Lengua Extranjera, यानी विदेशी भाषा के रूप में स्पैनिश के डिप्लोमा) स्पैनिश भाषा की आधिकारिक योग्यताएँ हैं, जिन्हें स्पेन के शिक्षा, व्यावसायिक प्रशिक्षण और खेल मंत्रालय की ओर से Instituto Cervantes जारी करता है। इन्हें अंतरराष्ट्रीय स्तर पर मान्यता प्राप्त है और एक बार हासिल होने के बाद इनकी वैधता खत्म नहीं होती। स्पेन में कानून DELE डिप्लोमा को, उस स्तर की माँग करने वाली किसी भी पढ़ाई या काम के लिए, स्पैनिश के प्रमाण के रूप में स्वीकार करता है।",
+  "The DELE is a Spanish-language diploma. It is not the D.El.Ed (Diploma in Elementary Education), the Indian teacher-education diploma, which is a different qualification.":
+    "DELE स्पैनिश भाषा का डिप्लोमा है। यह D.El.Ed (प्रारंभिक शिक्षा में डिप्लोमा) नहीं है, जो शिक्षक-शिक्षा का भारतीय डिप्लोमा है और एक अलग योग्यता है।",
+  "Six levels, from A1 to C2":
+    "A1 से C2 तक छह स्तर",
+  "DELE Escolar for school students aged 11 to 17":
+    "11 से 17 साल के स्कूली छात्रों के लिए DELE Escolar",
+  "Written and oral parts":
+    "लिखित और मौखिक भाग",
+  "Our preparation classes are for students aged 14 and above":
+    "हमारी तैयारी की क्लासेज़ 14 साल और उससे ज़्यादा उम्र के छात्रों के लिए हैं",
+  "Our classes are live online, one-to-one or in small groups":
+    "हमारी क्लासेज़ लाइव ऑनलाइन होती हैं, वन-टू-वन या छोटे ग्रुप में",
+  "A short guide written by Espanoria from information published by Instituto Cervantes and Spain's Ministry of Education. For dates, centres and registration, always check the official Instituto Cervantes exams website, linked under Sources below.":
+    "Instituto Cervantes और स्पेन के शिक्षा मंत्रालय द्वारा प्रकाशित जानकारी के आधार पर Espanoria की लिखी एक छोटी गाइड। तारीख़ों, सेंटरों और रजिस्ट्रेशन के लिए हमेशा Instituto Cervantes की आधिकारिक परीक्षा वेबसाइट देखें, जिसका लिंक नीचे स्रोत वाले हिस्से में दिया गया है।",
+  "Six levels":
+    "छह स्तर",
+  "The DELE follows the Common European Framework of Reference (CEFR), the widely used international scale for language levels. There is a diploma at each of its six levels: A1, A2, B1, B2, C1 and C2.":
+    "DELE कॉमन यूरोपियन फ़्रेमवर्क ऑफ़ रेफ़रेंस (CEFR) का पालन करता है, जो भाषा के स्तरों का व्यापक रूप से इस्तेमाल होने वाला अंतरराष्ट्रीय पैमाना है। इसके छह स्तरों में से हर स्तर पर एक डिप्लोमा है: A1, A2, B1, B2, C1 और C2।",
+  "DELE Escolar":
+    "DELE Escolar",
+  "A version of the exams for school students aged 11 to 17 when they enrol, including DELE A1 and DELE A2/B1.":
+    "रजिस्टर करते समय 11 से 17 साल की उम्र के स्कूली छात्रों के लिए परीक्षाओं का एक संस्करण, जिसमें DELE A1 और DELE A2/B1 शामिल हैं।",
+  "Every DELE exam has written and oral parts, and candidates are told the venue, dates and times of both before the exam. The exam criteria and grading scales are published in the official DELE exam guide on the Instituto Cervantes exams website.":
+    "हर DELE परीक्षा में लिखित और मौखिक भाग होते हैं, और परीक्षा से पहले परीक्षार्थियों को दोनों का स्थान, तारीख़ें और समय बताया जाता है। परीक्षा के मानदंड और ग्रेडिंग स्केल Instituto Cervantes की परीक्षा वेबसाइट पर मौजूद आधिकारिक DELE परीक्षा गाइड में प्रकाशित हैं।",
+  "When and where":
+    "कब और कहाँ",
+  "The exams are held several times a year at more than 1,000 centres worldwide, including Instituto Cervantes centres and other authorised centres. Dates, centres and registration are on the official Instituto Cervantes exams website, linked under Sources below.":
+    "ये परीक्षाएँ साल में कई बार दुनिया भर के 1,000 से ज़्यादा सेंटरों पर होती हैं, जिनमें Instituto Cervantes के सेंटर और दूसरे अधिकृत सेंटर शामिल हैं। तारीख़ों, सेंटरों और रजिस्ट्रेशन की जानकारी Instituto Cervantes की आधिकारिक परीक्षा वेबसाइट पर है, जिसका लिंक नीचे स्रोत वाले हिस्से में दिया गया है।",
+  "Registering":
+    "रजिस्ट्रेशन",
+  "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Espanoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.":
+    "नाबालिग छात्रों का रजिस्ट्रेशन माता-पिता, संरक्षक या क़ानूनी प्रतिनिधि Instituto Cervantes या किसी अधिकृत परीक्षा सेंटर के ज़रिए करते हैं। Espanoria छात्रों को परीक्षा के लिए तैयार करता है। हम परीक्षा सेंटर नहीं हैं, और हम छात्रों का रजिस्ट्रेशन नहीं करते, परीक्षा आयोजित नहीं करते, और परिणाम या डिप्लोमा जारी नहीं करते।",
+  "If a student does not pass":
+    "अगर कोई छात्र पास न हो",
+  "Under Instituto Cervantes' registration terms (2024), a student who does not pass registers again and sits every part of the exam again. A pass in one part is not carried over. Check the current terms when you register.":
+    "Instituto Cervantes की रजिस्ट्रेशन शर्तों (2024) के तहत, जो छात्र पास नहीं होता, वह दोबारा रजिस्टर करता है और परीक्षा के हर भाग में फिर से बैठता है। किसी एक भाग में पास होने को आगे नहीं ले जाया जाता। रजिस्टर करते समय मौजूदा शर्तें देख लें।",
+  "How we prepare students for the DELE":
+    "हम छात्रों को DELE के लिए कैसे तैयार करते हैं",
+  "A teacher who holds the DELE C1 and B1":
+    "DELE C1 और B1 वाली शिक्षिका",
+  "Astha earned the DELE C1 (2023) and the DELE B1 (2019) at Instituto Cervantes, New Delhi, so she has sat DELE exams herself.":
+    "आस्था ने Instituto Cervantes, नई दिल्ली से DELE C1 (2023) और DELE B1 (2019) हासिल किए, इसलिए वे खुद DELE परीक्षाएँ दे चुकी हैं।",
+  "The free trial class shows Astha your child's level of Spanish (A1, A2, B1 or B2), so we can suggest which DELE level to aim for.":
+    "फ़्री ट्रायल क्लास से आस्था को आपके बच्चे का स्पैनिश का स्तर (A1, A2, B1 या B2) पता चलता है, ताकि हम सुझा सकें कि DELE के किस स्तर को लक्ष्य बनाया जाए।",
+  "The written and the oral parts":
+    "लिखित और मौखिक भाग",
+  "Every DELE exam has a written part and an oral part, and preparation covers both. Classes are live, so students speak, ask questions and get feedback in the moment, not only practise on paper.":
+    "हर DELE परीक्षा में एक लिखित भाग और एक मौखिक भाग होता है, और तैयारी में दोनों शामिल हैं। क्लासेज़ लाइव होती हैं, इसलिए छात्र बोलते हैं, सवाल पूछते हैं और उसी समय फ़ीडबैक पाते हैं, केवल काग़ज़ पर अभ्यास ही नहीं करते।",
+  "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences and use the language in the exam.":
+    "हम सिखाते हैं कि स्पैनिश कैसे काम करती है, यानी उसकी ध्वनियाँ, पैटर्न और संरचना, ताकि छात्र अपने वाक्य खुद बना सकें और परीक्षा में भाषा का इस्तेमाल कर सकें।",
+  "Honest about results":
+    "नतीजों के बारे में ईमानदारी",
+  "Nobody can guarantee a pass, and we never promise one. We build real Spanish and make the exam format familiar. Espanoria is an independent provider and is not affiliated with Instituto Cervantes.":
+    "पास होने की गारंटी कोई नहीं दे सकता, और हम कभी इसका वादा नहीं करते। हम छात्रों में असली स्पैनिश विकसित करते हैं और उन्हें परीक्षा के फ़ॉर्मैट से परिचित कराते हैं। Espanoria एक स्वतंत्र संस्था है और Instituto Cervantes से संबद्ध नहीं है।",
+  "What is the DELE exam?":
+    "DELE परीक्षा क्या है?",
+  "The DELE is an official way to show how well a person knows Spanish: they sit an exam and earn a diploma. Its full name is Diplomas de Español como Lengua Extranjera, which means Diplomas of Spanish as a Foreign Language. The diplomas are issued by Instituto Cervantes on behalf of Spain's Ministry of Education. They cover six levels, A1 to C2, and they do not expire.":
+    "DELE यह दिखाने का एक आधिकारिक तरीका है कि किसी व्यक्ति को स्पैनिश कितनी अच्छी आती है: वह परीक्षा देता है और डिप्लोमा हासिल करता है। इसका पूरा नाम Diplomas de Español como Lengua Extranjera है, जिसका अर्थ है “विदेशी भाषा के रूप में स्पैनिश के डिप्लोमा”। ये डिप्लोमा स्पेन के शिक्षा मंत्रालय की ओर से Instituto Cervantes द्वारा जारी किए जाते हैं। ये छह स्तरों, A1 से C2 तक, को कवर करते हैं, और इनकी वैधता समाप्त नहीं होती।",
+  "Is the DELE the same as the D.El.Ed?":
+    "क्या DELE और D.El.Ed एक ही हैं?",
+  "No. The DELE is a Spanish-language diploma from Instituto Cervantes. The D.El.Ed (Diploma in Elementary Education) is an Indian teacher-education diploma. It is a different qualification and is not a Spanish-language diploma.":
+    "नहीं। DELE, Instituto Cervantes का स्पैनिश भाषा का डिप्लोमा है। D.El.Ed (प्रारंभिक शिक्षा में डिप्लोमा) भारत का शिक्षक-शिक्षा डिप्लोमा है। यह एक अलग योग्यता है और स्पैनिश भाषा का डिप्लोमा नहीं है।",
+  "What are the DELE levels?":
+    "DELE के स्तर कौन-कौन से हैं?",
+  "There are six DELE levels, following the CEFR (Common European Framework of Reference), an international scale for how well someone knows a language: A1, A2, B1, B2, C1 and C2. A1 is for beginners, A2 is elementary, B1 is intermediate and B2 is upper intermediate, and C1 and C2 are above that.":
+    "DELE के छह स्तर हैं: A1, A2, B1, B2, C1 और C2। ये CEFR (Common European Framework of Reference) के अनुसार हैं, जो इस बात का अंतरराष्ट्रीय पैमाना है कि किसी को कोई भाषा कितनी अच्छी आती है। A1 शुरुआती सीखने वालों के लिए है, A2 एलिमेंट्री है, B1 इंटरमीडिएट और B2 अपर इंटरमीडिएट है, और C1 तथा C2 इनसे ऊपर के स्तर हैं।",
+  "What is DELE Escolar, and who can take it?":
+    "DELE Escolar क्या है, और इसे कौन दे सकता है?",
+  "DELE Escolar is a version of the exams for school students aged 11 to 17 when they enrol, including DELE A1 and DELE A2/B1. Check the official Instituto Cervantes exams website for the levels available now.":
+    "DELE Escolar परीक्षाओं का एक ऐसा संस्करण है जो नामांकन के समय 11 से 17 वर्ष की आयु के स्कूली छात्रों के लिए है, और इसमें DELE A1 तथा DELE A2/B1 शामिल हैं। अभी उपलब्ध स्तरों के लिए Instituto Cervantes की आधिकारिक परीक्षा वेबसाइट देखें।",
+  "Which DELE level should my child take?":
+    "मेरे बच्चे को DELE का कौन-सा स्तर लेना चाहिए?",
+  "It depends on how much Spanish your child already knows. The free trial class shows us where your child is, and we can suggest a level to aim for. We teach Spanish from A1 to B2, so tell us which DELE level your child wants and we will say honestly whether we can prepare them.":
+    "यह इस पर निर्भर करता है कि आपका बच्चा पहले से कितनी स्पैनिश जानता है। फ़्री ट्रायल क्लास से हमें पता चलता है कि आपका बच्चा किस स्तर पर है, और हम लक्ष्य बनाने के लिए एक स्तर सुझा सकते हैं। हम स्पैनिश A1 से B2 तक पढ़ाते हैं, इसलिए हमें बताइए कि आपका बच्चा DELE का कौन-सा स्तर चाहता है, और हम ईमानदारी से बता देंगे कि हम बच्चे की तैयारी करवा सकते हैं या नहीं।",
+  "Can my child prepare for the DELE online?":
+    "क्या मेरा बच्चा DELE की तैयारी ऑनलाइन कर सकता है?",
+  "Yes. Astha teaches DELE preparation live on {onlineClasses.platform}, one-to-one or in small groups, to students aged 14 and above. Lessons start from your child's level, cover both the written and the oral parts of the exam, and give feedback in the moment. The exam itself is registered for and taken through Instituto Cervantes or an authorised exam centre.":
+    "जी हाँ। Astha {onlineClasses.platform} पर DELE की तैयारी लाइव पढ़ाती हैं, वन-टू-वन या छोटे ग्रुप में, 14 वर्ष और उससे अधिक आयु के छात्रों को। क्लासेज़ आपके बच्चे के स्तर से शुरू होती हैं, परीक्षा के लिखित और मौखिक, दोनों भागों को कवर करती हैं, और उसी समय फ़ीडबैक देती हैं। परीक्षा के लिए रजिस्ट्रेशन और परीक्षा देना, दोनों Instituto Cervantes या किसी अधिकृत परीक्षा केंद्र के माध्यम से होते हैं।",
+  "Do we need a course before taking the DELE?":
+    "क्या DELE देने से पहले कोई कोर्स करना ज़रूरी है?",
+  "Not necessarily. Instituto Cervantes publishes sample exams and tips, so candidates can prepare on their own as well as with a teacher. Preparation is a choice: we help students build their Spanish and become familiar with the exam format.":
+    "ज़रूरी नहीं। Instituto Cervantes सैंपल परीक्षाएँ और सुझाव प्रकाशित करता है, इसलिए परीक्षार्थी शिक्षक के साथ भी और अपने आप भी तैयारी कर सकते हैं। तैयारी एक विकल्प है: हम छात्रों को अपनी स्पैनिश मज़बूत करने और परीक्षा के फ़ॉर्मैट से परिचित होने में मदद करते हैं।",
+  "Does the DELE expire?":
+    "क्या DELE की वैधता समाप्त हो जाती है?",
+  "No. A DELE diploma does not expire once it has been earned.":
+    "नहीं। एक बार हासिल कर लेने के बाद DELE डिप्लोमा की वैधता समाप्त नहीं होती।",
+  "Where and when can my child take the exam?":
+    "मेरा बच्चा परीक्षा कहाँ और कब दे सकता है?",
+  "The DELE is held several times a year at more than 1,000 centres worldwide, including Instituto Cervantes centres and other authorised centres. Current centres, dates and registration are on the official Instituto Cervantes exams website, linked under Sources below.":
+    "DELE साल में कई बार दुनिया भर के 1,000 से अधिक केंद्रों पर आयोजित होती है, जिनमें Instituto Cervantes के केंद्र और अन्य अधिकृत केंद्र शामिल हैं। मौजूदा केंद्रों, तारीख़ों और रजिस्ट्रेशन की जानकारी Instituto Cervantes की आधिकारिक परीक्षा वेबसाइट पर है, जिसका लिंक नीचे ‘स्रोत’ में दिया गया है।",
+  "Who registers my child for the exam?":
+    "परीक्षा के लिए मेरे बच्चे का रजिस्ट्रेशन कौन करवाता है?",
+  "What happens if my child does not pass?":
+    "अगर मेरा बच्चा पास न हो, तो क्या होता है?",
+  "Under Instituto Cervantes' registration terms (2024), they register again and sit every part of the exam again. A pass in one part is not carried over to the next attempt. Check the current terms when you register.":
+    "Instituto Cervantes की रजिस्ट्रेशन शर्तों (2024) के अनुसार, बच्चे को दोबारा रजिस्टर करना होता है और परीक्षा का हर भाग फिर से देना होता है। किसी एक भाग में पास होना अगले प्रयास में आगे नहीं ले जाया जाता। रजिस्टर करते समय मौजूदा शर्तें देख लें।",
+  "Do you prepare younger children for the DELE?":
+    "क्या आप छोटे बच्चों को DELE की तैयारी करवाते हैं?",
+  "No. Our DELE preparation is for students aged 14 and above. Younger children can start with our regular live online Spanish classes, which begin at A1 (first steps), and look at the DELE later.":
+    "नहीं। हमारी DELE की तैयारी 14 वर्ष और उससे अधिक आयु के छात्रों के लिए है। छोटे बच्चे हमारी रेगुलर लाइव ऑनलाइन स्पैनिश क्लासेज़ से शुरुआत कर सकते हैं, जो A1 (पहले कदम) से शुरू होती हैं, और DELE के बारे में बाद में विचार कर सकते हैं।",
+  "Start preparing for the DELE":
+    "DELE की तैयारी शुरू करें",
+  "Tell us your child's age, their Spanish so far and the DELE level they have in mind, and we will suggest the right way to start.":
+    "हमें अपने बच्चे की उम्र, उसकी अब तक की स्पैनिश और उसके मन में जो DELE स्तर है, उसके बारे में बताइए, और हम शुरुआत का सही तरीका सुझाएँगे।",
+  "Spanish for kids":
+    "बच्चों के लिए स्पैनिश",
+  "Spanish Classes for Kids Online, India":
+    "बच्चों के लिए ऑनलाइन स्पैनिश क्लासेज़, भारत",
+  "Live online Spanish classes for kids in India. Children speak from the first lesson, one-to-one or in small groups of up to 6. Book a free trial class.":
+    "भारत में बच्चों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़। बच्चे पहली क्लास से बोलते हैं, वन-टू-वन या 6 बच्चों तक के छोटे ग्रुप में। फ़्री ट्रायल क्लास बुक करें।",
+  "Spanish classes for kids, online":
+    "बच्चों के लिए स्पैनिश क्लासेज़, ऑनलाइन",
+  "Live online Spanish classes where children speak from the very first lesson, in a calm, warm classroom, one-to-one or in small groups, with a free trial class.":
+    "लाइव ऑनलाइन स्पैनिश क्लासेज़, जिनमें बच्चे बिल्कुल पहली क्लास से बोलते हैं, एक शांत और अपनापन भरे क्लासरूम में, वन-टू-वन या छोटे ग्रुप में, और साथ में एक फ़्री ट्रायल क्लास।",
+  "What a class feels like":
+    "क्लास में कैसा लगता है",
+  "Live online Spanish classes for children in India":
+    "भारत में बच्चों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़",
+  "Espanoria Learning teaches live online Spanish classes to school students across India. Your child speaks, listens and practises Spanish from the very first lesson. Every lesson is taught by Astha Sachdeva herself, a qualified Spanish teacher who holds the DELE C1, an official Spanish diploma from Instituto Cervantes.":
+    "Espanoria Learning पूरे भारत के स्कूली छात्रों को लाइव ऑनलाइन स्पैनिश क्लासेज़ पढ़ाता है। आपका बच्चा बिल्कुल पहली क्लास से स्पैनिश बोलता, सुनता और उसका अभ्यास करता है। हर क्लास खुद आस्था सचदेवा पढ़ाती हैं, जो एक योग्य स्पैनिश शिक्षिका हैं और जिनके पास Instituto Cervantes का आधिकारिक स्पैनिश डिप्लोमा DELE C1 है।",
+  "Classes are one-to-one or in small groups of up to 6, so every child has time to speak. They are taught mainly in English, or in Hindi if your child is more comfortable in it.":
+    "क्लासेज़ वन-टू-वन या 6 बच्चों तक के छोटे ग्रुप में होती हैं, ताकि हर बच्चे को बोलने का समय मिले। पढ़ाई मुख्य रूप से अंग्रेज़ी में होती है, या हिंदी में, अगर आपका बच्चा उसमें ज़्यादा सहज है।",
+  "Live online on {onlineClasses.platform}":
+    "{onlineClasses.platform} पर लाइव ऑनलाइन",
+  "One-to-one, or groups of 2 to 6":
+    "वन-टू-वन, या 2 से 6 बच्चों के ग्रुप",
+  "Taught in English or Hindi":
+    "अंग्रेज़ी या हिंदी में पढ़ाई",
+  "A free trial class first":
+    "सबसे पहले एक फ़्री ट्रायल क्लास",
+  "A parent–teacher meeting every month":
+    "हर महीने एक पैरेंट–टीचर मीटिंग",
+  "Every class is live, so children speak, ask questions and get feedback in the moment.":
+    "हर क्लास लाइव होती है, इसलिए बच्चे उसी समय बोलते हैं, सवाल पूछते हैं और फ़ीडबैक पाते हैं।",
+  "Speaking from day one":
+    "पहले दिन से बोलना",
+  "Children talk in pairs, small groups and real conversations from the first lesson, not just in prepared speeches.":
+    "बच्चे पहली क्लास से ही जोड़ियों में, छोटे ग्रुप में और असली बातचीत में बोलते हैं, सिर्फ़ पहले से तैयार भाषणों में नहीं।",
+  "Culture that brings Spanish to life":
+    "संस्कृति, जो स्पैनिश को जीवंत बनाती है",
+  "Lessons bring in music, stories, festivals and food from across the Spanish-speaking world.":
+    "क्लासेज़ में स्पैनिश-भाषी दुनिया भर से संगीत, कहानियाँ, त्योहार और खाना शामिल किए जाते हैं।",
+  "We also show children why Spanish works the way it does, such as how verbs change, so they can build sentences they have never seen.":
+    "हम बच्चों को यह भी दिखाते हैं कि स्पैनिश इस तरह क्यों काम करती है, जैसे क्रियाएँ कैसे बदलती हैं, ताकि वे ऐसे वाक्य बना सकें जो उन्होंने पहले कभी नहीं देखे।",
+  "A calm, warm classroom":
+    "शांत और अपनापन भरा क्लासरूम",
+  "Mistakes are a normal part of learning, and nobody is put on the spot.":
+    "गलतियाँ सीखने का एक सामान्य हिस्सा हैं, और किसी को भी अचानक सबके सामने असहज स्थिति में नहीं डाला जाता।",
+  "Little and often":
+    "थोड़ा-थोड़ा, बार-बार",
+  "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.":
+    "नई सामग्री कुछ-कुछ अंतराल पर फिर से सामने आती है — झटपट और कम दबाव वाली ऐसी गतिविधियों में, जिनमें याद करके जवाब देना होता है और जो याददाश्त को मज़बूत करती हैं।",
+  "Beginners are welcome":
+    "शुरुआत करने वालों का स्वागत है",
+  "Complete beginners are welcome. Levels follow the Common European Framework of Reference (CEFR), a widely used international scale that runs from A1 (beginner) to B2 (upper intermediate), and the free trial class shows where your child should start.":
+    "बिल्कुल शुरुआत से सीखने वालों का स्वागत है। स्तर कॉमन यूरोपियन फ़्रेमवर्क ऑफ़ रेफ़रेंस (CEFR) के अनुसार हैं, जो व्यापक रूप से इस्तेमाल होने वाला एक अंतरराष्ट्रीय पैमाना है और A1 (शुरुआती) से B2 (उच्च मध्यम) तक चलता है, और फ़्री ट्रायल क्लास से पता चलता है कि आपके बच्चे को कहाँ से शुरू करना चाहिए।",
+  "Why Spanish is a good language for children":
+    "स्पैनिश बच्चों के लिए एक अच्छी भाषा क्यों है",
+  "What research says, in plain words. It describes what tends to be true for learners in general, not a promise for any one child or a result of our classes. Each card links to its source at the bottom of the page.":
+    "शोध क्या कहता है, आसान शब्दों में। यह बताता है कि सीखने वालों के लिए आम तौर पर क्या सच होता है; यह किसी एक बच्चे के लिए वादा नहीं है, और न ही हमारी क्लासेज़ का नतीजा। हर कार्ड पेज के नीचे दिए गए अपने स्रोत से जुड़ा है।",
+  "One-to-one or in a small group?":
+    "वन-टू-वन या छोटा ग्रुप?",
+  "What age can my child start?":
+    "मेरा बच्चा किस उम्र में शुरू कर सकता है?",
+  "Our online classes are for school students. Tell us your child's age and their Spanish so far, and we will suggest the right class. Our Summer Camp is for students aged {summerCamp.ages} and our Winter Camp for students aged {winterCamp.ages}.":
+    "हमारी ऑनलाइन क्लासेज़ स्कूली छात्रों के लिए हैं। हमें अपने बच्चे की उम्र और अब तक की उसकी स्पैनिश के बारे में बताइए, और हम सही क्लास सुझाएँगे। हमारा समर कैंप {summerCamp.ages} साल के छात्रों के लिए है और विंटर कैंप {winterCamp.ages} साल के छात्रों के लिए।",
+  "No. Complete beginners are welcome. Levels start at A1, and the free trial class shows where to begin.":
+    "नहीं। बिल्कुल शुरुआत से सीखने वालों का स्वागत है। स्तर A1 से शुरू होते हैं, और फ़्री ट्रायल क्लास से पता चलता है कि कहाँ से शुरू करना है।",
+  "Do online Spanish classes work for children?":
+    "क्या बच्चों के लिए ऑनलाइन स्पैनिश क्लासेज़ कारगर होती हैं?",
+  "They can, when the class is live and interactive. In our classes children speak, ask questions and get feedback in the moment, rather than watching passively. The free trial class lets your child find out before you decide.":
+    "हो सकती हैं, जब क्लास लाइव और इंटरैक्टिव हो। हमारी क्लासेज़ में बच्चे चुपचाप देखते रहने के बजाय उसी समय बोलते हैं, सवाल पूछते हैं और फ़ीडबैक पाते हैं। फ़्री ट्रायल क्लास से आपका बच्चा आपके फ़ैसला लेने से पहले खुद जान सकता है।",
+  "Should my child take one-to-one classes or join a group?":
+    "मेरे बच्चे को वन-टू-वन क्लासेज़ लेनी चाहिए या ग्रुप में शामिल होना चाहिए?",
+  "One-to-one classes are fully personalised. Groups of 2 or 3 give close attention and plenty of speaking, and groups of 4 to 6 add peers at a similar level. Tell us about your child and we will suggest what fits.":
+    "वन-टू-वन क्लासेज़ पूरी तरह पर्सनलाइज़्ड होती हैं। 2 या 3 बच्चों के ग्रुप में करीबी ध्यान और खूब बोलने के मौके मिलते हैं, और 4 से 6 बच्चों के ग्रुप में मिलते-जुलते स्तर के साथी भी जुड़ जाते हैं। हमें अपने बच्चे के बारे में बताइए, और हम सुझाएँगे कि क्या सही बैठेगा।",
+  "Do you have holiday camps for children?":
+    "क्या आपके यहाँ बच्चों के लिए छुट्टियों के कैंप हैं?",
+  "Yes. The Summer Camp is for students aged {summerCamp.ages} and the Winter Camp for students aged {winterCamp.ages}, both in person and online. See the camp pages for the details.":
+    "हाँ। समर कैंप {summerCamp.ages} साल के छात्रों के लिए है और विंटर कैंप {winterCamp.ages} साल के छात्रों के लिए, दोनों ऑफ़लाइन भी और ऑनलाइन भी। पूरी जानकारी के लिए कैंप के पेज देखिए।",
+  "Let your child try a free trial class":
+    "अपने बच्चे को एक फ़्री ट्रायल क्लास आज़माने दीजिए",
+  "Tell us your child's age and their Spanish so far, and we will suggest the right way to start.":
+    "हमें अपने बच्चे की उम्र और अब तक की उसकी स्पैनिश के बारे में बताइए, और हम शुरुआत का सही तरीका सुझाएँगे।",
+  "About Astha Sachdeva, Spanish Teacher":
+    "आस्था सचदेवा, स्पैनिश शिक्षिका के बारे में",
   "Meet Astha Sachdeva, who teaches Spanish to IB, Cambridge, OxfordAQA and ICSE students and holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed.":
     "मिलिए आस्था सचदेवा से, जो IB, Cambridge, OxfordAQA और ICSE के छात्रों को स्पैनिश पढ़ाती हैं, और जिनके पास Instituto Cervantes से DELE C1 है, साथ ही B.Ed. और M.Ed. भी।",
   "_¡Hola!_ I'm Astha.":
@@ -1034,24 +1520,12 @@ const dictionary: Dictionary = {
     "रटने से पहले समझना",
   "Grammar is taught as a system of patterns that make sense, so students can build sentences they have never seen.":
     "व्याकरण को ऐसे पैटर्नों की व्यवस्था के रूप में सिखाया जाता है जो समझ में आते हैं, ताकि छात्र ऐसे वाक्य भी बना सकें जो उन्होंने पहले कभी नहीं देखे।",
-  "Little and often":
-    "थोड़ा-थोड़ा, बार-बार",
-  "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.":
-    "नई सामग्री कुछ-कुछ अंतराल पर फिर से सामने आती है — झटपट और कम दबाव वाली ऐसी गतिविधियों में, जिनमें याद करके जवाब देना होता है और जो याददाश्त को मज़बूत करती हैं।",
-  "Speaking from day one":
-    "पहले दिन से बोलना",
   "Students talk in pairs, small groups and real conversations, not just in prepared speeches.":
     "छात्र जोड़ियों में, छोटे ग्रुप में और असली बातचीत में बोलते हैं, सिर्फ़ पहले से तैयार भाषणों में नहीं।",
   "Feedback that teaches":
     "ऐसा फ़ीडबैक, जो सिखाए",
   "Corrections name the pattern and help students fix mistakes themselves.":
     "सुधार करते समय पैटर्न का नाम बताया जाता है और छात्रों को खुद गलतियाँ सुधारने में मदद की जाती है।",
-  "A calm, warm classroom":
-    "शांत और अपनापन भरा क्लासरूम",
-  "Mistakes are a normal part of learning, and nobody is put on the spot.":
-    "गलतियाँ सीखने का एक सामान्य हिस्सा हैं, और किसी को भी अचानक सबके सामने असहज स्थिति में नहीं डाला जाता।",
-  "Culture that brings Spanish to life":
-    "संस्कृति, जो स्पैनिश को जीवंत बनाती है",
   "Music, stories, festivals and food from across the Spanish-speaking world.":
     "स्पैनिश-भाषी दुनिया भर से संगीत, कहानियाँ, त्योहार और खाना।",
   "See the research behind the method":
@@ -1070,8 +1544,8 @@ const dictionary: Dictionary = {
     "आइए, आपके बच्चे की स्पैनिश के बारे में बात करें",
   "Tell me a little about your child and what you are looking for. I will reply with honest advice on the best place to start.":
     "मुझे अपने बच्चे के बारे में थोड़ा बताइए, और यह भी कि आप क्या ढूँढ रहे हैं। मैं ईमानदार सलाह के साथ जवाब दूँगी कि शुरुआत कहाँ से करना सबसे अच्छा रहेगा।",
-  "Contact Us — Spanish Classes & Camps Enquiry":
-    "संपर्क करें — स्पैनिश क्लासेज़ और कैंप के लिए पूछताछ",
+  "Contact Us: Spanish Classes & Camps":
+    "हमसे संपर्क करें: स्पैनिश क्लासेज़ और कैंप",
   "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning.":
     "स्पैनिश समर कैंप, विंटर कैंप और लाइव ऑनलाइन स्पैनिश क्लासेज़ के बारे में पूछताछ करें। Espanoria Learning को ईमेल, कॉल या WhatsApp करें।",
   "Let's talk Spanish":

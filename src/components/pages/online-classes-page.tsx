@@ -9,6 +9,8 @@ import { FaqList } from "@/components/sections/faq-list";
 import { ForStudents } from "@/components/sections/for-students";
 import { PageHero } from "@/components/sections/page-hero";
 import { ProgramCards } from "@/components/sections/program-cards";
+import { RelatedPages } from "@/components/sections/related-pages";
+import { relatedPageFor } from "@/components/pages/landing-page";
 import { Steps } from "@/components/sections/steps";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/button-link";
@@ -18,6 +20,9 @@ import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers } from "@/lib/structured-data";
+
+/** The pages for each exam and age group, linked under the curricula we support. */
+const examKeys = ["ib", "igcse", "dele", "kids"] as const;
 
 export async function onlineClassesMetadata(locale: Locale): Promise<Metadata> {
   const { onlineClasses } = await getContent(locale);
@@ -106,6 +111,22 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
           <p className="mt-8 max-w-3xl text-ink-muted">
             <RichText text={page.curricula.otherNote} />
           </p>
+
+          <div className="mt-20">
+            <SectionHeading
+              id="online-exams-title"
+              eyebrow={t.home.examsSection.eyebrow}
+              title={t.home.examsSection.title}
+              intro={t.home.examsSection.intro}
+            />
+            <div className="mt-10">
+              <RelatedPages
+                locale={locale}
+                pages={examKeys.map((key) => relatedPageFor(t, key))}
+                linkLabel={t.ui.related.linkLabel}
+              />
+            </div>
+          </div>
         </Container>
       </Section>
 

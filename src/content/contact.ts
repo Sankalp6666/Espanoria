@@ -5,7 +5,7 @@ import type { SeoContent } from "./types";
 const contactPath: Route = "/contact";
 
 const contactSeo: SeoContent = {
-  title: "Contact Us — Spanish Classes & Camps Enquiry",
+  title: "Contact Us: Spanish Classes & Camps",
   description:
     "Enquire about Spanish summer camps, winter camps and live online Spanish classes. Email, call or WhatsApp Espanoria Learning.",
   keywords: [

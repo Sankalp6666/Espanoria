@@ -1,0 +1,848 @@
+/**
+ * The "answer one question for one kind of family" pages: IB Spanish, IGCSE
+ * Spanish, DELE preparation and Spanish for kids. They share one template.
+ *
+ * Every statement about an exam is taken from the exam board's or Instituto
+ * Cervantes' own published documents (see references.ts), and the wording is
+ * kept to what those documents say. Everything about Espanoria's classes comes
+ * from the business facts on the other pages (fees and the platform are in
+ * facts.ts). No dates, results, reviews or numbers of students are claimed, and
+ * no web address is typed into the text (the links are in references.ts).
+ *
+ * Every sentence was checked by three independent reviewers (facts, owner rules
+ * and advertising norms, search quality); their fixes are applied here.
+ *
+ * ICSE is not covered here yet: the official CISCE syllabus could not be read,
+ * so no ICSE exam fact has been checked. Add it when someone can read it.
+ */
+import type { Route } from "next";
+import { home } from "./home";
+import { onlineClasses } from "./online-classes";
+import type { FaqItem, LandingCard, LandingPageContent } from "./types";
+
+/** Picks cited cards that already exist on the home page, by title, so the wording and sources stay identical. */
+function fromHome(titles: readonly string[]): readonly LandingCard[] {
+  const all: readonly LandingCard[] = [...home.whyLanguages.items, ...home.whySpanish.items];
+  return titles.map((title) => {
+    const card = all.find((item) => item.title === title);
+    if (!card) throw new Error(`Home page card not found: ${title}`);
+    return card;
+  });
+}
+
+/** Picks a question and answer that already exist on the home page, so the wording is identical. */
+function faqFromHome(question: string): FaqItem {
+  const item = home.parentQuestions.items.find((entry) => entry.question === question);
+  if (!item) throw new Error(`Home page question not found: ${question}`);
+  return item;
+}
+
+const contactPath: Route = "/contact";
+
+/** The same class details and fees as on the Online Classes page. */
+const onlineFacts = {
+  eyebrow: onlineClasses.labels.practicalitiesEyebrow,
+  title: onlineClasses.practicalities.title,
+  items: onlineClasses.practicalities.facts,
+} as const;
+
+/** Questions and answers that are word for word the same as on the Online Classes page. */
+const trialFaq = {
+  question: "Is there a trial class?",
+  answer:
+    "Yes. Before regular classes begin, your child takes a free trial class. It gives them a feel for the lessons, and it helps Astha find their level of Spanish (A1, A2, B1 or B2), so she knows where to start.",
+} as const;
+
+const feesFaq = {
+  question: "How much do online classes cost?",
+  answer:
+    "Fees are for 16 classes and include taxes: {onlineClasses.oneToOneFees} for one-to-one classes, and per student {onlineClasses.smallGroupFees} in groups of 2 or 3 and {onlineClasses.groupFees} in groups of 4 to 6.",
+} as const;
+
+const languageFaq = {
+  question: "Which language are lessons taught in?",
+  answer:
+    "Astha mainly teaches in English. If your child doesn't know English or is more comfortable in Hindi, she can teach in Hindi.",
+} as const;
+
+const labels = (breadcrumb: string) => ({ breadcrumb, faqEyebrow: "_Preguntas frecuentes_" }) as const;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// IB Spanish
+// ─────────────────────────────────────────────────────────────────────────────
+const ib: LandingPageContent = {
+  id: "ib",
+  path: "/ib-spanish-classes",
+  shortName: "IB Spanish",
+  seo: {
+    title: "IB Spanish Tutor Online India (MYP, DP)",
+    description:
+      "IB Spanish tutor online in India for MYP, DP Spanish B (SL, HL) and ab initio. A clear course guide, one-to-one or small groups, and a free trial class.",
+    keywords: [
+      "IB Spanish classes online",
+      "IB Spanish tutor",
+      "IB Spanish tutor India",
+      "IB Spanish tuition",
+      "IB Spanish B tutor",
+      "Spanish ab initio tutor",
+      "IB Spanish ab initio vs Spanish B",
+      "IB MYP language acquisition Spanish",
+      "IB Spanish individual oral",
+    ],
+    shareImage: {
+      title: "IB Spanish classes online",
+      subtitle: "MYP · DP Spanish B · Ab initio",
+      alt: "IB Spanish classes online by Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Español en el IB_",
+    title: "IB Spanish classes online",
+    lead: "Live online Spanish classes for IB students anywhere in India, from the Middle Years Programme (MYP) to Diploma Spanish B and ab initio. Your child learns with Astha Sachdeva, who has taught Spanish full-time at an IB school.",
+  },
+  explainerButton: "How the IB courses work",
+  overview: {
+    title: "Spanish in the IB, in plain words",
+    paragraphs: [
+      "In the International Baccalaureate (IB) Middle Years Programme (MYP, for students aged 11 to 16), students learn an additional language in a subject called Language Acquisition. It is compulsory in every year, except for bilingual students who study more than one language in the language and literature group. If a school offers Spanish, this is where it is taught. In the two-year Diploma Programme (DP, for students aged 16 to 19), students learning Spanish as an additional language take Spanish B, for students who already have some Spanish, or Spanish ab initio, for complete beginners.",
+      "Whichever course your child follows, the IB assesses the same four skills: listening, reading, speaking and writing. Our classes build all four, in the formats the IB uses, so that students understand the language instead of only memorising it for a test.",
+    ],
+    asideTitle: "At a glance",
+    aside: [
+      "MYP Language Acquisition (Spanish)",
+      "DP Spanish B, Standard Level (SL) and Higher Level (HL)",
+      "DP Spanish ab initio, Standard Level (SL) only",
+      "Live online, one-to-one or in small groups",
+      "A free trial class before you start",
+    ],
+  },
+  explainer: {
+    eyebrow: "_Los cursos_",
+    title: "How the IB Spanish courses work",
+    intro:
+      "A short guide based on the IB's own course guides: the MYP Language acquisition guide (2020) and the Diploma Programme Language B and ab initio guides (published 2018, first assessed in 2020). Your school confirms exactly which course and level your child follows, and the IB updates its course guides from time to time.",
+    items: [
+      {
+        eyebrow: "MYP, ages 11 to 16",
+        title: "Language Acquisition",
+        text: "Students learn through six phases, grouped into three levels: emergent (phases 1 and 2), capable (phases 3 and 4) and proficient (phases 5 and 6). Complete beginners start in phase 1, students can join at any phase, and the phases are not tied to a particular age or MYP year.",
+        sources: ["ibMypGuide", "ibMypBrief"],
+      },
+      {
+        eyebrow: "MYP assessment",
+        title: "Four skills, equal weight",
+        text: "Listening, reading, speaking and writing each have their own criterion, marked out of 8. Some students also work towards MYP course results. This is optional, and the IB offers it in only a limited range of languages, so ask your school whether it covers Spanish. Those students sit an on-screen exam of about 1 hour 45 minutes and a speaking exam of 15 to 17 minutes, which includes preparation time.",
+        sources: ["ibMypGuide", "ibMypBrief"],
+      },
+      {
+        eyebrow: "DP, ages 16 to 19",
+        title: "Spanish B (SL and HL)",
+        text: "For students who already have some Spanish. Paper 1 tests writing (25%) and Paper 2 tests listening and reading (50%). The individual oral (25%) is a speaking exam, marked by the student's teacher and then moderated (checked) by the IB. At Higher Level, students also study two literary works originally written in Spanish.",
+        sources: ["ibLanguageBGuide"],
+      },
+      {
+        eyebrow: "DP, ages 16 to 19",
+        title: "Spanish ab initio (SL only)",
+        text: "For complete beginners, or students with very limited experience of Spanish. It has the same three parts and weights as Spanish B (writing 25%, listening and reading 50%, individual oral 25%), with 20 set topics, four for each of the five themes.",
+        sources: ["ibAbInitioGuide", "ibLanguageBGuide"],
+      },
+      {
+        eyebrow: "DP, speaking",
+        title: "The individual oral",
+        text: "At Standard Level, the Spanish B oral lasts 12 to 15 minutes, after 15 minutes of preparation. It is based on a visual prompt, and the student chooses one of two. At Higher Level, the oral also lasts 12 to 15 minutes, after 20 minutes of preparation, and is based on an extract from one of the literary works studied. The ab initio oral lasts 7 to 10 minutes.",
+        sources: ["ibLanguageBGuide", "ibAbInitioGuide"],
+      },
+      {
+        eyebrow: "DP, the five themes",
+        title: "The five course themes",
+        text: "Both DP courses are built around the same five themes: identities, experiences, human ingenuity, social organization and sharing the planet.",
+        sources: ["ibLanguageBGuide", "ibAbInitioGuide"],
+      },
+    ],
+    columns: 3,
+  },
+  compare: {
+    eyebrow: "_¿Cuál elegir?_",
+    title: "IB Spanish ab initio or Spanish B? How to choose",
+    intro: "The IB's guidance is simple: the right course depends on how much Spanish a student already has.",
+    columns: [
+      {
+        title: "Ab initio is a good fit if…",
+        items: [
+          "Your child is a complete beginner, or has had very limited contact with Spanish.",
+          "Your child is happy to study at Standard Level, the only level offered for ab initio.",
+          "Your child likes a clear, set list of topics to prepare.",
+        ],
+      },
+      {
+        title: "Spanish B is a good fit if…",
+        items: [
+          "Your child already has some Spanish.",
+          "Your child can already understand and respond to spoken and written Spanish on a range of common topics.",
+          "Your child is comfortable with Standard Level or, if the school offers it, Higher Level.",
+          "At Higher Level, your child is ready to read two literary works as well.",
+        ],
+      },
+    ],
+    note: "Not sure? Our free trial class shows where your child's Spanish stands. Talk it through with your school's IB coordinator too.",
+  },
+  help: {
+    eyebrow: "_Cómo te ayudamos_",
+    title: "How our classes help IB students",
+    columns: 3,
+    items: [
+      {
+        title: "A teacher who knows the IB",
+        text: "Astha has taught Spanish full-time across MYP 1 to 5 and the Diploma Programme at an IB school, so she knows how these courses are taught.",
+      },
+      {
+        title: "Speaking from the first class",
+        text: "Students speak Spanish from day one. Mistakes are welcome: they are how everyone learns, and nobody is put on the spot.",
+      },
+      {
+        title: "Practice in the IB's formats",
+        text: "Unseen listening and reading, timed writing, and speaking practice with unseen images. We never use or predict real exam material, and no one can guarantee a grade.",
+      },
+      {
+        title: "Understanding, not just memorising",
+        text: "We teach how Spanish works, with its sounds, patterns and structure. In the Standard Level Spanish B oral, for example, students choose between two visual prompts during their preparation time, so they need to build their own sentences, not repeat memorised lines.",
+      },
+      {
+        title: "A starting point that fits",
+        text: "The free trial class shows Astha your child's level of Spanish on the CEFR scale (the Common European Framework of Reference), from A1 (first steps) to B2 (upper intermediate), so lessons begin in the right place.",
+      },
+      {
+        title: "Monthly progress updates",
+        text: "Every month, parents hear about their child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.",
+      },
+    ],
+  },
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "What is the difference between IB Spanish ab initio and Spanish B?",
+      answer:
+        "Ab initio is for complete beginners, or students with very limited experience of Spanish, and is offered at Standard Level only. Spanish B is for students who already have some Spanish, and is normally offered at both Standard Level and Higher Level, but your school confirms which levels it offers. Both have three parts (writing 25%, listening and reading 50%, individual oral 25%) and the same five themes, but ab initio has 20 set topics and Spanish B lets teachers choose the topics.",
+    },
+    {
+      question: "What is the difference between Spanish B Standard Level (SL) and Higher Level (HL)?",
+      answer:
+        "Higher Level (HL) asks for more than Standard Level (SL). HL students study two literary works originally written in Spanish, write a longer Paper 1 task (450 to 600 words instead of 250 to 400) and sit a longer Paper 2 (2 hours instead of 1 hour 45 minutes). The HL individual oral is based on an extract from one of the literary works, with 20 minutes of preparation instead of 15.",
+    },
+    {
+      question: "Can you help with the IB Spanish individual oral?",
+      answer:
+        "Yes. Practice for the individual oral is part of our Spanish B classes. The oral is worth 25% of the course and is marked by the student's own teacher. At Standard Level it is based on a visual prompt, and at Higher Level on an extract from a literary work studied in class. Ab initio students also take an individual oral, of 7 to 10 minutes, so tell us which course your child follows.",
+    },
+    {
+      question: "Can you help with Paper 1 and Paper 2 in IB Spanish?",
+      answer:
+        "Yes. Paper 1 tests writing and Paper 2 tests listening and reading, in both Spanish B and ab initio. Our classes include timed writing and unseen listening and reading practice in the formats the IB uses. We never use or predict real exam material.",
+    },
+    {
+      question: "Do you teach both Standard Level and Higher Level Spanish B?",
+      answer: "Yes. Classes follow the course and level your child studies at school.",
+    },
+    {
+      question: "My child is in the MYP. Which phase should they be in?",
+      answer:
+        "Your child's school will tell you which phase they follow. Complete beginners start in phase 1, and students can join at any phase, depending on what they already know. The free trial class shows us where your child is in Spanish, so lessons start in the right place.",
+    },
+    {
+      question: "Is the MYP on-screen exam compulsory?",
+      answer:
+        "No, it is optional, and the IB offers it in only a limited range of languages. Students who want MYP course results for language acquisition sit an on-screen exam and a speaking exam. Ask your child's school whether it takes part and whether Spanish is included.",
+    },
+    {
+      question: "Can my child switch between Spanish ab initio and Spanish B?",
+      answer:
+        "That is for your child and their school to decide, so please speak to your child's IB coordinator first. If you want a clearer picture of your child's Spanish before that conversation, the free trial class shows where they stand.",
+    },
+    {
+      question: "Do you use real IB exam papers?",
+      answer:
+        "No. We build practice around the formats the IB uses, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.",
+    },
+    languageFaq,
+    feesFaq,
+    trialFaq,
+  ],
+  sources: {
+    title: "Sources",
+    intro:
+      "The course facts above come from the IB's MYP Language acquisition guide and subject brief (2020) and the Diploma Programme Language B and Language ab initio guides (first assessment 2020). The IB updates its guides from time to time, so check your school's current guide.",
+    ids: ["ibMypGuide", "ibMypBrief", "ibLanguageBGuide", "ibAbInitioGuide"],
+  },
+  cta: {
+    eyebrow: "_¡Empecemos!_",
+    title: "Find the right IB Spanish class for your child",
+    text: "Tell us your child's IB course and level, and we will suggest the right way to start.",
+    primary: { label: "Book a free trial class", href: contactPath },
+  },
+  labels: labels("IB Spanish"),
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// IGCSE and OxfordAQA International GCSE Spanish
+// ─────────────────────────────────────────────────────────────────────────────
+const igcse: LandingPageContent = {
+  id: "igcse",
+  path: "/igcse-spanish-classes",
+  shortName: "IGCSE Spanish",
+  seo: {
+    title: "IGCSE Spanish Classes Online in India",
+    description:
+      "Live online IGCSE Spanish classes in India for Cambridge (0530) and OxfordAQA International GCSE (9269). One-to-one or small groups, with a free trial class.",
+    keywords: [
+      "IGCSE Spanish classes online",
+      "IGCSE Spanish tutor",
+      "IGCSE Spanish tutor India",
+      "Cambridge IGCSE Spanish 0530",
+      "OxfordAQA International GCSE Spanish",
+      "OxfordAQA Spanish 9269",
+      "IGCSE Spanish speaking test",
+    ],
+    shareImage: {
+      title: "IGCSE Spanish classes online",
+      subtitle: "Cambridge IGCSE · OxfordAQA International GCSE",
+      alt: "IGCSE and International GCSE Spanish classes online by Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Español para el IGCSE_",
+    title: "IGCSE Spanish classes online",
+    lead: "Live online Spanish classes in India for students taking Cambridge IGCSE Spanish or OxfordAQA International GCSE Spanish. Every lesson is built around the four skills the exam tests: listening, speaking, reading and writing.",
+  },
+  explainerButton: "How the two exams work",
+  overview: {
+    title: "Cambridge IGCSE and OxfordAQA Spanish: two exams, four skills",
+    paragraphs: [
+      "Cambridge IGCSE Spanish (Foreign Language, 0530) and OxfordAQA International GCSE Spanish (9269) are two Spanish exams that international schools offer. Both test listening, speaking, reading and writing, and each skill is worth 25% of the grade.",
+      "They differ in how they are graded and examined, so it helps to know which one your child's school uses. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online, and plans each class around the skills the board assesses. You can choose one-to-one lessons or a small group of up to 6 students.",
+    ],
+    asideTitle: "At a glance",
+    aside: [
+      "Cambridge IGCSE Spanish (0530), graded A* (highest) to G",
+      "OxfordAQA International GCSE Spanish (9269), graded 9 (highest) to 1",
+      "Four skills, 25% each, in both exams",
+      "Live online, one-to-one or in small groups",
+      "A free trial class before you start",
+    ],
+  },
+  explainer: {
+    eyebrow: "_Los exámenes_",
+    title: "How each exam works",
+    intro:
+      "A short guide based on each board's own syllabus. Exam boards update their syllabuses from time to time, so ask your child's school which version applies.",
+    columns: 3,
+    items: [
+      {
+        eyebrow: "Cambridge IGCSE (0530)",
+        title: "Cambridge IGCSE: level and topics",
+        text: "Cambridge designs this syllabus for students learning Spanish as a foreign language. It aims at level A2 (basic user) of the CEFR, the Common European Framework of Reference scale for language levels, with some elements of B1 (independent user). It covers five topic areas: everyday activities; personal and social life; the world around us; the world of work; and the international world.",
+        sources: ["cambridge0530"],
+      },
+      {
+        eyebrow: "Cambridge IGCSE (0530)",
+        title: "Cambridge IGCSE: the four papers (2025 to 2027)",
+        text: "There are four papers. Listening takes about 50 minutes on paper and Reading takes 1 hour. Speaking takes about 10 minutes after 10 minutes of preparation, and has a role play and two topic conversations. Writing takes 1 hour. Dictionaries are not allowed, and written answers must be in Spanish.",
+        sources: ["cambridge0530"],
+      },
+      {
+        eyebrow: "Cambridge IGCSE (0530)",
+        title: "Cambridge IGCSE: exam series and the 2028 syllabus",
+        text: "Exams are held in June and November, with a March series in India. A revised syllabus applies to exams from 2028. In it, the Listening paper can be taken on screen or on paper, and the Reading paper becomes all multiple-choice.",
+        sources: ["cambridge0530", "cambridge0530New"],
+      },
+      {
+        eyebrow: "OxfordAQA (9269)",
+        title: "OxfordAQA: who it is for and the themes",
+        text: "It is written for international schools outside the UK and has no set previous learning requirements, although schools may set their own. Its content is built around three themes: identity and culture; local, national, international and global areas of interest; and current and future study and employment.",
+        sources: ["oxfordaqa9269", "oxfordaqa9269Spec"],
+      },
+      {
+        eyebrow: "OxfordAQA (9269)",
+        title: "OxfordAQA: the four papers",
+        text: "There are four papers. Listening takes 50 minutes, including 5 minutes of reading time. Speaking takes 10 minutes after 10 minutes of supervised preparation, and has a photo card and a general conversation. Reading takes 1 hour 15 minutes and includes a translation from Spanish into English. Writing takes 1 hour 15 minutes and includes a translation from English into Spanish. Dictionaries are not allowed.",
+        sources: ["oxfordaqa9269Spec"],
+      },
+      {
+        eyebrow: "OxfordAQA (9269)",
+        title: "OxfordAQA: grading and entry",
+        text: "Graded from 9 (highest) to 1. All exams are sat at the end of the course, in May/June or November. Students are entered through an approved OxfordAQA centre, not through Espanoria, so ask your child's school.",
+        sources: ["oxfordaqa9269", "oxfordaqa9269Spec"],
+      },
+    ],
+  },
+  help: {
+    eyebrow: "_Cómo te ayudamos_",
+    title: "How our classes help IGCSE students",
+    columns: 3,
+    items: [
+      {
+        title: "All four skills get regular practice",
+        text: "Listening, reading, writing and speaking each get regular practice, because each one is worth a quarter of the grade.",
+      },
+      {
+        title: "Speaking practice that feels familiar",
+        text: "Students rehearse the role play and topic conversations used in the Cambridge test. For OxfordAQA, they rehearse photo cards and conversation, including unexpected questions.",
+      },
+      {
+        title: "Translation in both directions",
+        text: "For OxfordAQA, students practise translating from Spanish into English and from English into Spanish.",
+      },
+      {
+        title: "Understanding, not just memorising",
+        text: "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences. This matters most when dictionaries are not allowed.",
+      },
+      {
+        title: "A qualified teacher who knows what each board asks",
+        text: "Astha holds the DELE C1 (an official Spanish diploma from Instituto Cervantes) and two teaching degrees (a B.Ed. and an M.Ed.), and has {teacher.yearsOfExperience} years of teaching experience. She teaches students of the IB, Cambridge, OxfordAQA and ICSE curricula, and plans each class around the skills the board assesses.",
+      },
+      {
+        title: "A starting point that fits",
+        text: "The free trial class shows Astha your child's level of Spanish (A1, A2, B1 or B2), so lessons begin in the right place.",
+      },
+    ],
+  },
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "What is IGCSE Spanish?",
+      answer:
+        "Cambridge IGCSE Spanish (0530) is a Spanish exam for students learning Spanish as a foreign language. Cambridge describes the IGCSE as the most popular international qualification for 14 to 16 year olds, although other ages can take it. It is graded A* (highest) to G and tests listening, speaking, reading and writing, each worth 25%.",
+    },
+    {
+      question: "What is the difference between Cambridge IGCSE Spanish and OxfordAQA International GCSE Spanish?",
+      answer:
+        "They differ mainly in grading and in the speaking test. Cambridge IGCSE Spanish (0530) is graded A* (highest) to G, and its speaking test has a role play and two topic conversations. OxfordAQA International GCSE Spanish (9269) is graded 9 (highest) to 1, its speaking test has a photo card and a general conversation, and it also includes translation in both directions. Both test listening, speaking, reading and writing, with each skill worth 25%.",
+    },
+    {
+      question: "How do I know which exam my child is taking?",
+      answer:
+        "Ask your child's school. The code is 0530 for Cambridge IGCSE Spanish (Foreign Language) and 9269 for OxfordAQA International GCSE Spanish. If your child's school uses a different code, tell us when you enquire.",
+    },
+    {
+      question: "How many guided learning hours does IGCSE Spanish involve?",
+      answer:
+        "Cambridge designs its IGCSE syllabuses around about 130 guided learning hours (hours of study guided by a teacher) for each subject, and OxfordAQA gives 120 to 140 guided learning hours for its International GCSE. Both boards say these figures are guidance only. The hours a student needs vary with the school and with their earlier experience of Spanish.",
+    },
+    {
+      question: "Are dictionaries allowed in the exam?",
+      answer:
+        "No. Dictionaries are not allowed in either exam, so students need to know the words and patterns themselves. That is why our classes focus on understanding how Spanish works and remembering it, not on looking words up.",
+    },
+    {
+      question: "How can my child prepare for IGCSE Spanish?",
+      answer:
+        "Practise all four skills regularly, because each is worth 25% of the grade. Learn how Spanish works instead of only memorising words, because dictionaries are not allowed. For OxfordAQA, also practise translating in both directions. In our live online classes, Astha plans this practice around the format of each paper.",
+    },
+    {
+      question: "Who conducts the speaking test?",
+      answer:
+        "Your child's teacher or an examiner conducts it, not us. For Cambridge IGCSE, they also mark it, and Cambridge then checks (moderates) the marking. For OxfordAQA, the teacher records the test and OxfordAQA marks it. We help your child prepare for it.",
+    },
+    {
+      question: "Do you enter students for the exam?",
+      answer:
+        "No. Espanoria prepares students for the exam but does not enter them. Entry goes through an exam centre; for OxfordAQA it must be an approved OxfordAQA centre, so ask your child's school.",
+    },
+    {
+      question: "Do you use past exam papers?",
+      answer:
+        "No. We build practice around the format of each paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.",
+    },
+    languageFaq,
+    feesFaq,
+    trialFaq,
+  ],
+  sources: {
+    title: "Sources",
+    intro:
+      "The exam facts above come from each board's own published syllabus or specification. Boards update them from time to time, so check the version your child's school enters them for.",
+    ids: ["cambridge0530", "cambridge0530New", "oxfordaqa9269", "oxfordaqa9269Spec"],
+  },
+  cta: {
+    eyebrow: "_¡Empecemos!_",
+    title: "Find the right IGCSE Spanish class for your child",
+    text: "Tell us which exam your child is taking and their level, and we will suggest the right way to start.",
+    primary: { label: "Book a free trial class", href: contactPath },
+  },
+  labels: labels("IGCSE Spanish"),
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// DELE preparation
+// ─────────────────────────────────────────────────────────────────────────────
+const dele: LandingPageContent = {
+  id: "dele",
+  path: "/dele-exam-preparation",
+  shortName: "DELE preparation",
+  seo: {
+    title: "DELE Exam Preparation Online India (14+)",
+    description:
+      "Live online DELE preparation in India for ages 14+, one-to-one or in small groups, with a teacher who holds the DELE C1. Book a free trial class.",
+    keywords: [
+      "DELE preparation online",
+      "DELE preparation India",
+      "DELE exam coaching",
+      "DELE Escolar preparation",
+      "DELE A2 B1 preparation",
+      "DELE Spanish diploma online classes",
+      "Spanish diploma exam preparation",
+    ],
+    shareImage: {
+      title: "DELE exam preparation online",
+      subtitle: "Official Spanish diplomas from Instituto Cervantes",
+      alt: "DELE exam preparation online by Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Diplomas DELE_",
+    title: "DELE exam preparation online",
+    lead: "Live online DELE preparation in India for students aged 14 and above. The DELE diplomas are the official Spanish qualifications from Instituto Cervantes. Your child's teacher, Astha Sachdeva, holds the DELE C1 and B1 herself.",
+  },
+  explainerButton: "How the DELE works",
+  overview: {
+    title: "What is the DELE?",
+    paragraphs: [
+      "The DELE (Diplomas de Español como Lengua Extranjera, meaning Diplomas of Spanish as a Foreign Language) are the official Spanish-language qualifications issued by Instituto Cervantes on behalf of Spain's Ministry of Education, Vocational Training and Sports. They are internationally recognised and, once earned, they do not expire. In Spain, the law accepts a DELE diploma as proof of Spanish for any study or work that asks for that level.",
+      "The DELE is a Spanish-language diploma. It is not the D.El.Ed (Diploma in Elementary Education), the Indian teacher-education diploma, which is a different qualification.",
+    ],
+    asideTitle: "At a glance",
+    aside: [
+      "Six levels, from A1 to C2",
+      "DELE Escolar for school students aged 11 to 17",
+      "Written and oral parts",
+      "Our preparation classes are for students aged 14 and above",
+      "Our classes are live online, one-to-one or in small groups",
+    ],
+  },
+  explainer: {
+    eyebrow: "_El examen_",
+    title: "How the DELE works",
+    intro:
+      "A short guide written by Espanoria from information published by Instituto Cervantes and Spain's Ministry of Education. For dates, centres and registration, always check the official Instituto Cervantes exams website, linked under Sources below.",
+    columns: 3,
+    items: [
+      {
+        title: "Six levels",
+        text: "The DELE follows the Common European Framework of Reference (CEFR), the widely used international scale for language levels. There is a diploma at each of its six levels: A1, A2, B1, B2, C1 and C2.",
+        sources: ["deleMinistry", "deleLaw"],
+      },
+      {
+        title: "DELE Escolar",
+        text: "A version of the exams for school students aged 11 to 17 when they enrol, including DELE A1 and DELE A2/B1.",
+        sources: ["deleEscolar"],
+      },
+      {
+        title: "Written and oral parts",
+        text: "Every DELE exam has written and oral parts, and candidates are told the venue, dates and times of both before the exam. The exam criteria and grading scales are published in the official DELE exam guide on the Instituto Cervantes exams website.",
+        sources: ["deleTerms"],
+      },
+      {
+        title: "When and where",
+        text: "The exams are held several times a year at more than 1,000 centres worldwide, including Instituto Cervantes centres and other authorised centres. Dates, centres and registration are on the official Instituto Cervantes exams website, linked under Sources below.",
+        sources: ["dele", "deleMinistry", "deleLaw", "deleTerms"],
+      },
+      {
+        title: "Registering",
+        text: "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Espanoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.",
+        sources: ["deleTerms"],
+      },
+      {
+        title: "If a student does not pass",
+        text: "Under Instituto Cervantes' registration terms (2024), a student who does not pass registers again and sits every part of the exam again. A pass in one part is not carried over. Check the current terms when you register.",
+        sources: ["deleTerms"],
+      },
+    ],
+  },
+  help: {
+    eyebrow: "_Cómo te preparamos_",
+    title: "How we prepare students for the DELE",
+    columns: 3,
+    items: [
+      {
+        title: "A teacher who holds the DELE C1 and B1",
+        text: "Astha earned the DELE C1 (2023) and the DELE B1 (2019) at Instituto Cervantes, New Delhi, so she has sat DELE exams herself.",
+      },
+      {
+        title: "Monthly progress updates",
+        text: "Every month, you hear about your child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.",
+      },
+      {
+        title: "A starting point that fits",
+        text: "The free trial class shows Astha your child's level of Spanish (A1, A2, B1 or B2), so we can suggest which DELE level to aim for.",
+      },
+      {
+        title: "The written and the oral parts",
+        text: "Every DELE exam has a written part and an oral part, and preparation covers both. Classes are live, so students speak, ask questions and get feedback in the moment, not only practise on paper.",
+      },
+      {
+        title: "Understanding, not just memorising",
+        text: "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences and use the language in the exam.",
+      },
+      {
+        title: "Honest about results",
+        text: "Nobody can guarantee a pass, and we never promise one. We build real Spanish and make the exam format familiar. Espanoria is an independent provider and is not affiliated with Instituto Cervantes.",
+      },
+    ],
+  },
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "What is the DELE exam?",
+      answer:
+        "The DELE is an official way to show how well a person knows Spanish: they sit an exam and earn a diploma. Its full name is Diplomas de Español como Lengua Extranjera, which means Diplomas of Spanish as a Foreign Language. The diplomas are issued by Instituto Cervantes on behalf of Spain's Ministry of Education. They cover six levels, A1 to C2, and they do not expire.",
+    },
+    {
+      question: "Is the DELE the same as the D.El.Ed?",
+      answer:
+        "No. The DELE is a Spanish-language diploma from Instituto Cervantes. The D.El.Ed (Diploma in Elementary Education) is an Indian teacher-education diploma. It is a different qualification and is not a Spanish-language diploma.",
+    },
+    {
+      question: "What are the DELE levels?",
+      answer:
+        "There are six DELE levels, following the CEFR (Common European Framework of Reference), an international scale for how well someone knows a language: A1, A2, B1, B2, C1 and C2. A1 is for beginners, A2 is elementary, B1 is intermediate and B2 is upper intermediate, and C1 and C2 are above that.",
+    },
+    {
+      question: "What is DELE Escolar, and who can take it?",
+      answer:
+        "DELE Escolar is a version of the exams for school students aged 11 to 17 when they enrol, including DELE A1 and DELE A2/B1. Check the official Instituto Cervantes exams website for the levels available now.",
+    },
+    {
+      question: "Which DELE level should my child take?",
+      answer:
+        "It depends on how much Spanish your child already knows. The free trial class shows us where your child is, and we can suggest a level to aim for. We teach Spanish from A1 to B2, so tell us which DELE level your child wants and we will say honestly whether we can prepare them.",
+    },
+    {
+      question: "Can my child prepare for the DELE online?",
+      answer:
+        "Yes. Astha teaches DELE preparation live on {onlineClasses.platform}, one-to-one or in small groups, to students aged 14 and above. Lessons start from your child's level, cover both the written and the oral parts of the exam, and give feedback in the moment. The exam itself is registered for and taken through Instituto Cervantes or an authorised exam centre.",
+    },
+    {
+      question: "Do we need a course before taking the DELE?",
+      answer:
+        "Not necessarily. Instituto Cervantes publishes sample exams and tips, so candidates can prepare on their own as well as with a teacher. Preparation is a choice: we help students build their Spanish and become familiar with the exam format.",
+    },
+    {
+      question: "Does the DELE expire?",
+      answer: "No. A DELE diploma does not expire once it has been earned.",
+    },
+    {
+      question: "Where and when can my child take the exam?",
+      answer:
+        "The DELE is held several times a year at more than 1,000 centres worldwide, including Instituto Cervantes centres and other authorised centres. Current centres, dates and registration are on the official Instituto Cervantes exams website, linked under Sources below.",
+    },
+    {
+      question: "Who registers my child for the exam?",
+      answer:
+        "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Espanoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.",
+    },
+    {
+      question: "What happens if my child does not pass?",
+      answer:
+        "Under Instituto Cervantes' registration terms (2024), they register again and sit every part of the exam again. A pass in one part is not carried over to the next attempt. Check the current terms when you register.",
+    },
+    {
+      question: "Do you prepare younger children for the DELE?",
+      answer:
+        "No. Our DELE preparation is for students aged 14 and above. Younger children can start with our regular live online Spanish classes, which begin at A1 (first steps), and look at the DELE later.",
+    },
+    languageFaq,
+    feesFaq,
+    trialFaq,
+  ],
+  sources: {
+    title: "Sources",
+    intro:
+      "The facts about the exams come from Instituto Cervantes' website and its 2024 terms, from Spain's Ministry of Education, and from official Spanish legal texts (the Boletín Oficial del Estado). Always check the official Instituto Cervantes exams website for current dates, centres and registration. Espanoria Learning is an independent provider and is not affiliated with Instituto Cervantes.",
+    ids: ["dele", "deleMinistry", "deleLaw", "deleEscolar", "deleTerms"],
+  },
+  cta: {
+    eyebrow: "_¡Empecemos!_",
+    title: "Start preparing for the DELE",
+    text: "Tell us your child's age, their Spanish so far and the DELE level they have in mind, and we will suggest the right way to start.",
+    primary: { label: "Book a free trial class", href: contactPath },
+  },
+  labels: labels("DELE preparation"),
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Spanish for kids
+// ─────────────────────────────────────────────────────────────────────────────
+const kids: LandingPageContent = {
+  id: "kids",
+  path: "/spanish-classes-for-kids",
+  shortName: "Spanish for kids",
+  seo: {
+    title: "Spanish Classes for Kids Online, India",
+    description:
+      "Live online Spanish classes for kids in India. Children speak from the first lesson, one-to-one or in small groups of up to 6. Book a free trial class.",
+    keywords: [
+      "Spanish classes for kids online",
+      "Spanish classes for kids India",
+      "online Spanish for children",
+      "learn Spanish for kids",
+      "Spanish tutor for kids",
+      "kids Spanish class free trial",
+    ],
+    shareImage: {
+      title: "Spanish classes for kids, online",
+      subtitle: "Real conversation, live, from the first lesson",
+      alt: "Live online Spanish classes for kids by Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Español para niños_",
+    title: "Spanish classes for kids, online",
+    lead: "Live online Spanish classes where children speak from the very first lesson, in a calm, warm classroom, one-to-one or in small groups, with a free trial class.",
+  },
+  explainerButton: "What a class feels like",
+  overview: {
+    title: "Live online Spanish classes for children in India",
+    paragraphs: [
+      "Espanoria Learning teaches live online Spanish classes to school students across India. Your child speaks, listens and practises Spanish from the very first lesson. Every lesson is taught by Astha Sachdeva herself, a qualified Spanish teacher who holds the DELE C1, an official Spanish diploma from Instituto Cervantes.",
+      "Classes are one-to-one or in small groups of up to 6, so every child has time to speak. They are taught mainly in English, or in Hindi if your child is more comfortable in it.",
+    ],
+    asideTitle: "At a glance",
+    aside: [
+      "Live online on {onlineClasses.platform}",
+      "One-to-one, or groups of 2 to 6",
+      "Taught in English or Hindi",
+      "A free trial class first",
+      "A parent–teacher meeting every month",
+    ],
+  },
+  explainer: {
+    eyebrow: "_Así son las clases_",
+    title: "What a class feels like",
+    intro: "Every class is live, so children speak, ask questions and get feedback in the moment.",
+    columns: 3,
+    items: [
+      {
+        title: "Speaking from day one",
+        text: "Children talk in pairs, small groups and real conversations from the first lesson, not just in prepared speeches.",
+      },
+      {
+        title: "Culture that brings Spanish to life",
+        text: "Lessons bring in music, stories, festivals and food from across the Spanish-speaking world.",
+      },
+      {
+        title: "How Spanish works",
+        text: "We also show children why Spanish works the way it does, such as how verbs change, so they can build sentences they have never seen.",
+      },
+      {
+        title: "A calm, warm classroom",
+        text: "Mistakes are a normal part of learning, and nobody is put on the spot.",
+      },
+      {
+        title: "Little and often",
+        text: "New material comes back at spaced intervals, in quick, low-pressure recall activities that strengthen memory.",
+      },
+      {
+        title: "Beginners are welcome",
+        text: "Complete beginners are welcome. Levels follow the Common European Framework of Reference (CEFR), a widely used international scale that runs from A1 (beginner) to B2 (upper intermediate), and the free trial class shows where your child should start.",
+      },
+    ],
+  },
+  evidence: {
+    eyebrow: "_Por qué español_",
+    title: "Why Spanish is a good language for children",
+    intro:
+      "What research says, in plain words. It describes what tends to be true for learners in general, not a promise for any one child or a result of our classes. Each card links to its source at the bottom of the page.",
+    columns: 3,
+    items: fromHome([
+      "A head start for multilingual children",
+      "A sharper sense of how language works",
+      "Read it as it is written",
+      "Sounds many Indian learners already know",
+      "Many Spanish words look familiar",
+      "Among the most approachable languages for English speakers",
+    ]),
+  },
+  help: {
+    eyebrow: "_Cómo funciona_",
+    title: "One-to-one or in a small group?",
+    columns: 3,
+    items: [
+      {
+        eyebrow: "_Individual_",
+        title: "One-to-one classes",
+        text: "Fully personalised lessons around your child's curriculum, goals and pace.",
+      },
+      {
+        eyebrow: "_Grupos de 2 o 3_",
+        title: "Groups of 2 or 3",
+        text: "Learn alongside one or two other students, with close individual attention and plenty of speaking practice.",
+      },
+      {
+        eyebrow: "_Grupos de 4 a 6_",
+        title: "Groups of 4 to 6",
+        text: "Learn with peers at a similar level, with plenty of pair and group speaking.",
+      },
+    ],
+  },
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "What age can my child start?",
+      answer:
+        "Our online classes are for school students. Tell us your child's age and their Spanish so far, and we will suggest the right class. Our Summer Camp is for students aged {summerCamp.ages} and our Winter Camp for students aged {winterCamp.ages}.",
+    },
+    {
+      question: "Does my child need to know any Spanish already?",
+      answer: "No. Complete beginners are welcome. Levels start at A1, and the free trial class shows where to begin.",
+    },
+    {
+      question: "Do online Spanish classes work for children?",
+      answer:
+        "They can, when the class is live and interactive. In our classes children speak, ask questions and get feedback in the moment, rather than watching passively. The free trial class lets your child find out before you decide.",
+    },
+    faqFromHome("Is online learning worth the screen time?"),
+    faqFromHome("My child gets nervous about speaking. Will that be a problem?"),
+    {
+      question: "What do we need at home?",
+      answer:
+        "A laptop or tablet with a camera and microphone, a stable internet connection and a quiet space. Headphones help.",
+    },
+    {
+      question: "Should my child take one-to-one classes or join a group?",
+      answer:
+        "One-to-one classes are fully personalised. Groups of 2 or 3 give close attention and plenty of speaking, and groups of 4 to 6 add peers at a similar level. Tell us about your child and we will suggest what fits.",
+    },
+    {
+      question: "Can classes follow my child's school syllabus?",
+      answer:
+        "Yes. Lessons are planned around the skills each curriculum assesses: IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE.",
+    },
+    languageFaq,
+    {
+      question: "How will I know how my child is doing?",
+      answer: "Every month, you hear about your child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.",
+    },
+    feesFaq,
+    trialFaq,
+    {
+      question: "Do you have holiday camps for children?",
+      answer:
+        "Yes. The Summer Camp is for students aged {summerCamp.ages} and the Winter Camp for students aged {winterCamp.ages}, both in person and online. See the camp pages for the details.",
+    },
+  ],
+  sources: {
+    title: "Sources",
+    intro: "The research behind the cards above, and where to read it.",
+    ids: ["cenoz2003", "hirosh2018", "adesope2010", "bialystok2012", "seymour2003", "hualde2005", "lubliner2011", "fsi"],
+  },
+  cta: {
+    eyebrow: "_¡Empecemos!_",
+    title: "Let your child try a free trial class",
+    text: "Tell us your child's age and their Spanish so far, and we will suggest the right way to start.",
+    primary: { label: "Book a free trial class", href: contactPath },
+  },
+  labels: labels("Spanish for kids"),
+};
+
+export const landingPages = { ib, igcse, dele, kids } as const;
+
+export type LandingPageId = keyof typeof landingPages;

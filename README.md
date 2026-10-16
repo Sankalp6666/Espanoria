@@ -209,13 +209,17 @@ Built in:
 - `sitemap.xml`, `robots.txt` and a web manifest, all driven by the two environment variables
 - Fast, mostly static pages and self-hosted fonts (good for Core Web Vitals). The scroll animations (GSAP) load only after the page has appeared, so they never delay the first paint; the Indian-script fonts use `font-display: optional`, so a late-arriving font can never make the page jump (layout shift 0 on every language).
 - Accessible markup (tested with axe — no violations), which search engines also reward
+- **Four search-focused guide pages** (each in all 13 languages, listed in the sitemap, the footer, the home page and `/llms.txt`): `/ib-spanish-classes`, `/igcse-spanish-classes`, `/dele-exam-preparation` and `/spanish-classes-for-kids`. Parents search for the exam ("IB Spanish tutor", "IGCSE Spanish classes online", "DELE preparation"), not for the teacher, so each page explains the course in plain words, answers the questions parents actually ask, cites the exam board's own documents (`src/content/references.ts`) and links to the class details and the Contact page. The text lives in `src/content/landing-pages.ts`; fees, ages, levels and trial wording are reused from `facts.ts` and the existing pages, so nothing can disagree with them.
+- **No ICSE page yet, on purpose.** The CISCE (ICSE) syllabus documents could not be read reliably, so every ICSE-specific claim would have been a guess. Add an ICSE page once Astha has the current CISCE Spanish syllabus (copy one of the entries in `landing-pages.ts`).
 
 What actually moves rankings (honest advice):
 1. **Indexing is on** (see §7). Google cannot rank a `noindex` site, so keep `NEXT_PUBLIC_ALLOW_INDEXING=true` in Production.
 2. **Create a free Google Business Profile** for Espanoria Learning (it is the biggest lever for searches like "Spanish classes near me").
 3. **Link to the site** from your LinkedIn profile, WhatsApp Business profile, and — when they launch — your YouTube and Instagram.
 4. **Add real content over time**: genuine testimonials (with written permission), photos from camps (with parental consent), and when you start them, short articles or videos.
-5. If the business is based in a particular city (e.g. Gurugram), add it to the page keywords and to the camp location text — local searches matter.
+5. **Register with Google Search Console and Bing Webmaster Tools** (free, needs Astha's Google account) and submit `/sitemap.xml`. It shows which searches bring people, and lets Google know about new pages sooner. Put the verification code in `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` and redeploy.
+6. **Buy the custom domain early.** `*.vercel.app` is a shared domain with little authority of its own, and every search ranking built on it has to be rebuilt after a move (301 redirects keep most of it). When the domain is bought, follow §8 and keep the old address redirecting for at least a year.
+7. If the business is based in a particular city (e.g. Gurugram), add it to the page keywords and to the camp location text — local searches matter.
 
 Google ignores the `keywords` meta tag; it is included as requested, but the points above are what count.
 
@@ -237,7 +241,7 @@ They are listed in `src/content/coming-soon.ts` and appear as "Coming soon" on t
 - **Exam boards**: the site describes curricula in plain text only and states that Espanoria is independent (no logos, no "approved" or "partner" claims).
 - **Children's data**: the site has no forms and collects no personal data. The privacy notice explains how details sent by email, phone or WhatsApp are used, and asks a parent or guardian to get in touch for anyone under 18. Have the privacy notice reviewed professionally as the Digital Personal Data Protection Rules come into force.
 - **Testimonials**: add only real ones, with written consent, and do not publish results claims unless they are documented and current.
-- **Re-check these date-sensitive facts each year** (in `src/content/home.ts`): Spanish speaker numbers (Instituto Cervantes publishes a new yearbook each October), the Nobel Prize count, university admission recommendations, the India–Spain figures, and exam-board syllabuses (the IB's new Language B and ab initio courses start in August 2027).
+- **Re-check these date-sensitive facts each year** (in `src/content/home.ts`): Spanish speaker numbers (Instituto Cervantes publishes a new yearbook each October), the Nobel Prize count, university admission recommendations, the India–Spain figures, and exam-board syllabuses (the IB's new Language B and ab initio courses start in August 2027). The four guide pages quote the current IB (2018 Language B and ab initio guides, 2020 MYP guide), Cambridge 0530 and OxfordAQA 9269 specifications; review `landing-pages.ts` whenever a board publishes a new one, and do not add exam timings, centre details or past-paper claims that are not in an official document.
 
 ---
 

@@ -7,6 +7,7 @@ import { about } from "./about";
 import { comingSoon } from "./coming-soon";
 import { contactPage } from "./contact";
 import { home } from "./home";
+import { landingPages } from "./landing-pages";
 import { onlineClasses } from "./online-classes";
 import { privacy } from "./privacy";
 import { programmes } from "./programmes";
@@ -24,6 +25,7 @@ export const content = {
   summerCamp,
   winterCamp,
   onlineClasses,
+  landingPages,
   about,
   contactPage,
   privacy,

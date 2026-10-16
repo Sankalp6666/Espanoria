@@ -24,7 +24,7 @@ export const ui = {
   chatOnWhatsapp: "Chat with us on WhatsApp",
   quickContact: "Quick contact",
   source: "Source:",
-  sources: "Sources:",
+  sourceList: "Sources:",
   logoAlt: "Espanoria Learning logo",
   faqTitle: "Frequently asked questions",
   theme: {
@@ -64,6 +64,12 @@ export const ui = {
     faqEyebrow: "_Preguntas frecuentes_",
     moreEyebrow: "_Más opciones_",
     moreTitle: "Explore our other programmes",
+  },
+  /** The "explore more" cards at the bottom of the exam and age pages. */
+  related: {
+    eyebrow: "_Sigue explorando_",
+    title: "Explore more",
+    linkLabel: "Learn more",
   },
   notFound: {
     title: "Page not found",

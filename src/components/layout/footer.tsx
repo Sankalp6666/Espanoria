@@ -31,7 +31,7 @@ const linkClass =
 const headingClass = "font-sans text-sm font-semibold tracking-[0.16em] uppercase";
 
 export async function Footer({ locale }: { locale: Locale }) {
-  const { site, navigation, ui, comingSoon } = await getContent(locale);
+  const { site, navigation, ui, comingSoon, landingPages } = await getContent(locale);
   const year = new Date().getFullYear();
 
   return (
@@ -58,6 +58,13 @@ export async function Footer({ locale }: { locale: Locale }) {
               <li key={item.href}>
                 <Link href={localizeHref(locale, item.href)} className={linkClass}>
                   {item.label}
+                </Link>
+              </li>
+            ))}
+            {Object.values(landingPages).map((page) => (
+              <li key={page.path}>
+                <Link href={localizeHref(locale, page.path)} className={linkClass}>
+                  {page.shortName}
                 </Link>
               </li>
             ))}

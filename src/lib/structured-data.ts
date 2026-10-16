@@ -149,6 +149,23 @@ export function courseJsonLd({ locale, name, description, path, courseMode, offe
   };
 }
 
+/**
+ * A list of the course pages (Google's "course list" format: each address
+ * leads to a page that describes one course). Addresses are already in the
+ * page's language.
+ */
+export function courseListJsonLd(courses: readonly { name: string; path: Route }[]): JsonLdNode {
+  return {
+    "@type": "ItemList",
+    itemListElement: courses.map((course, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: plainText(course.name),
+      url: absoluteUrl(course.path),
+    })),
+  };
+}
+
 export function faqJsonLd(items: readonly FaqItem[]): JsonLdNode {
   return {
     "@type": "FAQPage",
