@@ -282,6 +282,18 @@ export const references = {
       "Council for the Indian School Certificate Examinations (2026). ICSE Examination Year 2028: Modern Foreign Languages, Group-I (includes Spanish, 36), January 2026. Copy hosted on an education portal.",
     url: "https://cdn.aglasem.com/aglasem-doc/49abe20e-014c-11ee-a7cf-0a5e36bc6706/49abe20e-014c-11ee-a7cf-0a5e36bc6706.pdf",
   },
+  cisceMflGroup2Y2027: {
+    short: "CISCE, ICSE Year 2027, Modern Foreign Languages Group-II",
+    citation:
+      "Council for the Indian School Certificate Examinations (2025). ICSE Examination Year 2027: Modern Foreign Languages, Group-II (includes Spanish, 85), February 2025. Copy hosted on an education portal.",
+    url: "https://cdn.aglasem.com/aglasem-doc/9cf244cb-cca5-4fb5-b45f-02a3cef69689/9cf244cb-cca5-4fb5-b45f-02a3cef69689.pdf",
+  },
+  cisceMflGroup3Y2027: {
+    short: "CISCE, ICSE Year 2027, Modern Foreign Languages Group-III",
+    citation:
+      "Council for the Indian School Certificate Examinations (2025). ICSE Examination Year 2027: Modern Foreign Languages, Group-III (includes Spanish, 54), February 2025. Copy hosted on an education portal.",
+    url: "https://cdn.aglasem.com/aglasem-doc/5af1423c-b95f-4203-a165-6464643c009a/5af1423c-b95f-4203-a165-6464643c009a.pdf",
+  },
   cambridge0530New: {
     short: "Cambridge IGCSE Spanish 0530, syllabus for 2028–2030",
     citation:
