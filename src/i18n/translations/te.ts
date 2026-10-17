@@ -1188,6 +1188,122 @@ const dictionary: Dictionary = {
     "మీ పిల్లలకు సరైన IGCSE స్పానిష్ క్లాస్‌ను కనుగొనండి",
   "Tell us which exam your child is taking and their level, and we will suggest the right way to start.":
     "మీ పిల్లలు ఏ పరీక్ష రాస్తున్నారో, వారి స్థాయి ఏమిటో మాకు చెప్పండి; మొదలుపెట్టడానికి సరైన మార్గాన్ని మేము సూచిస్తాం.",
+  "ICSE Spanish Classes Online in India":
+    "భారతదేశంలో ఆన్‌లైన్ ICSE స్పానిష్ క్లాసులు",
+  "Live online ICSE Spanish classes in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.":
+    "భారతదేశంలో లైవ్ ఆన్‌లైన్ ICSE స్పానిష్ క్లాసులు, ఒక ఉచిత ట్రయల్ క్లాస్‌తో. 2027, 2028 పరీక్షల కోసం CISCE స్పానిష్ సిలబస్‌కు సులభమైన భాషలో గైడ్.",
+  "ICSE Spanish classes online":
+    "ఆన్‌లైన్ ICSE స్పానిష్ క్లాసులు",
+  "Live online Spanish classes in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.":
+    "X తరగతి చివరలో జరిగే CISCE పరీక్ష అయిన ICSEలో స్పానిష్ తీసుకునే విద్యార్థుల కోసం, భారతదేశంలో లైవ్ ఆన్‌లైన్ స్పానిష్ క్లాసులు. ప్రతి క్లాస్‌నూ సిలబస్ మూల్యాంకనం చేసే నైపుణ్యాల ఆధారంగా ప్లాన్ చేస్తారు.",
+  "How ICSE Spanish works":
+    "ICSE స్పానిష్ ఎలా పనిచేస్తుంది",
+  "ICSE Spanish in plain words":
+    "ICSE స్పానిష్, సులభమైన మాటల్లో",
+  "The Council for the Indian School Certificate Examinations (CISCE) conducts the ICSE (Indian Certificate of Secondary Education), the examination students take at the end of Class X, after the two-year course of Classes IX and X. Spanish is one of the Modern Foreign Languages that CISCE lists under Group I, the compulsory group of ICSE subjects (English, a Second Language, and History, Civics and Geography). Spanish can be taken as that Second Language. The written paper lasts three hours and carries 80 marks, with a further 20 marks of internal assessment that the school conducts and records.":
+    "Council for the Indian School Certificate Examinations (CISCE) సంస్థ, ICSE (Indian Certificate of Secondary Education) పరీక్షను నిర్వహిస్తుంది. విద్యార్థులు IX, X తరగతుల రెండేళ్ల కోర్సు తర్వాత, X తరగతి చివరలో ఈ పరీక్ష రాస్తారు. ICSE సబ్జెక్టులలో తప్పనిసరి విభాగమైన Group I (ఇంగ్లిష్, ఒక సెకండ్ లాంగ్వేజ్, అలాగే హిస్టరీ, సివిక్స్, జాగ్రఫీ) కింద CISCE జాబితా చేసిన ఆధునిక విదేశీ భాషల్లో స్పానిష్ ఒకటి. స్పానిష్‌ను ఆ సెకండ్ లాంగ్వేజ్‌గా తీసుకోవచ్చు. రాత పేపర్ మూడు గంటల నిడివితో 80 మార్కులకు ఉంటుంది; దీనికి అదనంగా, స్కూల్ నిర్వహించి నమోదు చేసే అంతర్గత అసెస్‌మెంట్‌కు 20 మార్కులు ఉంటాయి.",
+  "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Espanoria does not enter students. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "CISCE ప్రతి పరీక్షా సంవత్సరానికి విడిగా ఒక సిలబస్ బుక్‌లెట్‌ను ప్రచురిస్తుంది. 2027, 2028 పరీక్షా సంవత్సరాల బుక్‌లెట్ల మధ్య స్పానిష్ సిలబస్ మారింది, కాబట్టి మీ పిల్లలకు ఏది వర్తిస్తుందో చూసుకోండి. ఈ పరీక్షను మీ పిల్లల స్కూల్ ద్వారా రాస్తారు; ఆ స్కూల్ తన సొంత విద్యార్థులను పరీక్షకు నమోదు చేస్తుంది, Espanoria విద్యార్థులను నమోదు చేయదు. Espanoria Learning వ్యవస్థాపకురాలు Astha Sachdeva ప్రతి క్లాసునూ స్వయంగా, లైవ్ ఆన్‌లైన్‌లో బోధిస్తారు. మీరు వన్-టు-వన్ పాఠాలను లేదా గరిష్ఠంగా 6 మంది విద్యార్థులు ఉండే చిన్న గ్రూప్‌ను ఎంచుకోవచ్చు.",
+  "Spanish (36), a Second Language option in Group I":
+    "స్పానిష్ (36), Group I కింద ఒక సెకండ్ లాంగ్వేజ్ ఎంపిక",
+  "One three-hour paper (80 marks) plus 20 marks of internal assessment":
+    "ఒక మూడు గంటల పేపర్ (80 మార్కులు), దీనికి అదనంగా అంతర్గత అసెస్‌మెంట్‌కు 20 మార్కులు",
+  "The syllabus changed between the Year 2027 and Year 2028 booklets":
+    "2027, 2028 పరీక్షా సంవత్సరాల బుక్‌లెట్ల మధ్య సిలబస్ మారింది",
+  "Entered through your child's school, not through Espanoria":
+    "మీ పిల్లల స్కూల్ ద్వారా పరీక్షకు నమోదు; Espanoria ద్వారా కాదు",
+  "How the ICSE Spanish exam works":
+    "ICSE స్పానిష్ పరీక్ష ఎలా పనిచేస్తుంది",
+  "A short guide based on CISCE's own syllabus booklets for the Year 2027 and Year 2028 examinations. CISCE updates its syllabuses, so ask your child's school which examination year applies.":
+    "2027, 2028 పరీక్షా సంవత్సరాల కోసం CISCE సొంత సిలబస్ బుక్‌లెట్ల ఆధారంగా ఒక చిన్న గైడ్. CISCE తన సిలబస్‌లను సవరిస్తుంది, కాబట్టి ఏ పరీక్షా సంవత్సరం వర్తిస్తుందో మీ పిల్లల స్కూల్‌ను అడగండి.",
+  "Both syllabus versions":
+    "రెండు సిలబస్ వెర్షన్లు",
+  "Where Spanish sits, and who enters your child":
+    "స్పానిష్ ఏ విభాగంలో ఉంది, మీ పిల్లలను పరీక్షకు ఎవరు నమోదు చేస్తారు",
+  "In both booklets, Spanish (36) appears under Group I. The Year 2027 regulations list Spanish among the foreign languages a school can offer as a Second Language, provided the school has the required infrastructure and experienced teachers or resource persons. They also say that candidates are entered only by the school they attend, and that private candidates are not permitted.":
+    "రెండు బుక్‌లెట్లలోనూ స్పానిష్ (36) Group I కింద కనిపిస్తుంది. 2027 పరీక్షా సంవత్సర నిబంధనలు, స్కూల్‌కు అవసరమైన మౌలిక సదుపాయాలు, అనుభవం ఉన్న టీచర్లు లేదా రిసోర్స్ పర్సన్లు ఉన్నట్లయితే, స్కూల్ సెకండ్ లాంగ్వేజ్‌గా అందించగల విదేశీ భాషల్లో స్పానిష్‌ను పేర్కొంటాయి. అభ్యర్థులను వారు చదివే స్కూల్ మాత్రమే నమోదు చేస్తుందని, ప్రైవేట్ అభ్యర్థులకు అనుమతి లేదని కూడా అవి చెబుతాయి.",
+  "Year 2027 syllabus":
+    "పరీక్షా సంవత్సరం 2027 సిలబస్",
+  "Year 2027: the written paper":
+    "పరీక్షా సంవత్సరం 2027: రాత పేపర్",
+  "One paper of three hours carries 80 marks. It has five sections: a short composition in Spanish; a formal or informal letter, where the layout is part of the assessment; comprehension of an unseen passage of about 150 words, answered in Spanish; grammar, tested through vocabulary, syntax and idiom; and translation and/or dialogue writing, with a passage from Spanish into English, a passage from English into Spanish, and a dialogue of around 150 words. The syllabus text does not state marks for each section.":
+    "ఒక మూడు గంటల పేపర్‌కు 80 మార్కులు. ఇందులో ఐదు సెక్షన్లు ఉన్నాయి: స్పానిష్‌లో ఒక చిన్న వ్యాసరచన; ఫార్మల్ లేదా ఇన్‌ఫార్మల్ లేఖ, ఇందులో లేఅవుట్ మూల్యాంకనంలో భాగం; ముందుగా చూడని సుమారు 150 పదాల గద్యాంశంపై కాంప్రహెన్షన్, జవాబులు స్పానిష్‌లో; పదజాలం, వాక్య నిర్మాణం, ఇడియమ్ ద్వారా పరీక్షించే వ్యాకరణం; అనువాదం మరియు/లేదా సంభాషణ రచన, ఇందులో స్పానిష్ నుంచి ఇంగ్లిష్‌లోకి ఒక గద్యాంశం, ఇంగ్లిష్ నుంచి స్పానిష్‌లోకి ఒక గద్యాంశం, సుమారు 150 పదాల సంభాషణ ఉంటాయి. ప్రతి సెక్షన్‌కు మార్కులను సిలబస్ టెక్స్ట్‌లో పేర్కొనలేదు.",
+  "Year 2027: internal assessment":
+    "పరీక్షా సంవత్సరం 2027: అంతర్గత అసెస్‌మెంట్",
+  "Schools assess listening, speaking and creative writing for 20 marks: listening 5, speaking 5 and creative writing 10. Class IX has three assessments in the year and Class X has two. For listening, a passage of about 300 words is read aloud twice. For speaking, a candidate gives an oral presentation of about two minutes, followed by about three minutes of discussion. The subject teacher and an external examiner each assess the candidate and give 10 of the 20 marks.":
+    "స్కూళ్లు వినడం, మాట్లాడటం, సృజనాత్మక రచనను 20 మార్కులకు మూల్యాంకనం చేస్తాయి: వినడానికి 5, మాట్లాడటానికి 5, సృజనాత్మక రచనకు 10. సంవత్సరంలో IX తరగతికి మూడు అసెస్‌మెంట్లు, X తరగతికి రెండు అసెస్‌మెంట్లు ఉంటాయి. వినడం భాగంలో, సుమారు 300 పదాల గద్యాంశాన్ని రెండుసార్లు బిగ్గరగా చదువుతారు. మాట్లాడటం భాగంలో, అభ్యర్థి సుమారు రెండు నిమిషాల ఓరల్ ప్రెజెంటేషన్ ఇస్తారు, ఆ తర్వాత సుమారు మూడు నిమిషాల చర్చ ఉంటుంది. సబ్జెక్ట్ టీచర్, ఎక్స్‌టర్నల్ ఎగ్జామినర్ ఇద్దరూ అభ్యర్థిని మూల్యాంకనం చేసి, 20 మార్కులలో ఒక్కొక్కరు 10 మార్కులు ఇస్తారు.",
+  "Year 2028 syllabus":
+    "పరీక్షా సంవత్సరం 2028 సిలబస్",
+  "Year 2028: the written paper":
+    "పరీక్షా సంవత్సరం 2028: రాత పేపర్",
+  "It is still one paper of three hours and 80 marks, but the sections are different. Composition is 15 marks (about 100 to 120 words in Spanish). Email writing is 15 marks (80 to 100 words, informal or semi-formal). Comprehension is 30 marks (3 to 4 reading tasks on short texts about daily life). Grammar is 20 marks (short, focused tasks on accuracy and range).":
+    "ఇది ఇప్పటికీ ఒక మూడు గంటల పేపర్, 80 మార్కులు; కానీ సెక్షన్లు భిన్నంగా ఉన్నాయి. వ్యాసరచనకు 15 మార్కులు (స్పానిష్‌లో సుమారు 100 నుంచి 120 పదాలు). ఈమెయిల్ రాయడానికి 15 మార్కులు (80 నుంచి 100 పదాలు, ఇన్‌ఫార్మల్ లేదా సెమీ-ఫార్మల్). కాంప్రహెన్షన్‌కు 30 మార్కులు (రోజువారీ జీవితం గురించిన చిన్న టెక్స్ట్‌లపై 3 నుంచి 4 రీడింగ్ టాస్క్‌లు). వ్యాకరణానికి 20 మార్కులు (కచ్చితత్వం, పరిధిపై దృష్టి పెట్టే చిన్న టాస్క్‌లు).",
+  "Year 2028: internal assessment":
+    "పరీక్షా సంవత్సరం 2028: అంతర్గత అసెస్‌మెంట్",
+  "Internal assessment is still 20 marks, but it covers listening and speaking only, 10 marks each. Classes IX and X each have four assessments in the year, and the fourth one in Class X is done by an External Examiner at the end of the year. The speaking test has three tasks and lasts 6 to 8 minutes per candidate. For listening, 2 to 3 short audio clips of 1 to 2 minutes may be used, each played twice.":
+    "అంతర్గత అసెస్‌మెంట్ ఇప్పటికీ 20 మార్కులు, కానీ ఇందులో వినడం, మాట్లాడటం మాత్రమే ఉంటాయి; ఒక్కోదానికి 10 మార్కులు. IX, X తరగతుల్లో ఒక్కో తరగతికి సంవత్సరంలో నాలుగు అసెస్‌మెంట్లు ఉంటాయి; X తరగతిలో నాలుగో అసెస్‌మెంట్‌ను సంవత్సరం చివరలో ఎక్స్‌టర్నల్ ఎగ్జామినర్ నిర్వహిస్తారు. స్పీకింగ్ టెస్ట్‌లో మూడు టాస్క్‌లు ఉంటాయి, ఒక్కో అభ్యర్థికి 6 నుంచి 8 నిమిషాలు పడుతుంది. వినడం కోసం, 2 నుంచి 3 చిన్న ఆడియో క్లిప్‌లను (ఒక్కోటి 1 నుంచి 2 నిమిషాలు) ఉపయోగించవచ్చు; ప్రతిదాన్ని రెండుసార్లు ప్లే చేస్తారు.",
+  "Topics and grammar":
+    "టాపిక్‌లు, వ్యాకరణం",
+  "Both booklets list topics to build into the lessons. In Year 2027 they are Myself; Holiday Time & Travel; and Work & Lifestyle, and they can be covered from any book used for teaching. In Year 2028 they are Identity & Culture; Holidays, Tourism & Travel; Health, Education & Technology; and The World Around. Each booklet has its own grammar list. Year 2027 names, among other things, the gender of nouns, _ser_ and _estar_, _por_ and _para_, and the present subjunctive. Year 2028 names, among other things, the present tense, three past tenses (_pretérito perfecto_, _pretérito indefinido_ and _pretérito imperfecto_), verbs like _gustar_, and _ir a_ + infinitive for the immediate future.":
+    "క్లాసుల్లో చేర్చడానికి టాపిక్‌ల జాబితాను రెండు బుక్‌లెట్లూ ఇస్తాయి. 2027 పరీక్షా సంవత్సరంలో అవి: నా గురించి; సెలవుల సమయం & ప్రయాణం; పని & జీవనశైలి. వీటిని బోధనకు ఉపయోగించే ఏ పుస్తకం నుంచైనా కవర్ చేయవచ్చు. 2028 పరీక్షా సంవత్సరంలో అవి: గుర్తింపు & సంస్కృతి; సెలవులు, పర్యాటకం & ప్రయాణం; ఆరోగ్యం, విద్య & సాంకేతికత; చుట్టూ ఉన్న ప్రపంచం. ప్రతి బుక్‌లెట్‌కు దాని సొంత వ్యాకరణ జాబితా ఉంది. 2027 పరీక్షా సంవత్సర జాబితాలో, ఇతర అంశాలతో పాటు, నామవాచకాల లింగం, _ser_ మరియు _estar_, _por_ మరియు _para_, వర్తమాన సబ్‌జంక్టివ్ ఉన్నాయి. 2028 పరీక్షా సంవత్సర జాబితాలో, ఇతర అంశాలతో పాటు, వర్తమాన కాలం, మూడు భూతకాలాలు (_pretérito perfecto_, _pretérito indefinido_ మరియు _pretérito imperfecto_), _gustar_ వంటి క్రియలు, తక్షణ భవిష్యత్తు కోసం _ir a_ + ఇన్ఫినిటివ్ ఉన్నాయి.",
+  "How our classes help ICSE students":
+    "మా క్లాసులు ICSE విద్యార్థులకు ఎలా సహాయపడతాయి",
+  "Both syllabus versions aim to develop listening, speaking, reading and writing, so each of the four skills gets regular practice.":
+    "రెండు సిలబస్ వెర్షన్‌లూ వినడం, మాట్లాడటం, చదవడం, రాయడం అనే నైపుణ్యాలను పెంపొందించడాన్ని లక్ష్యంగా పెట్టుకున్నాయి; అందువల్ల ఈ నాలుగు నైపుణ్యాల్లో ప్రతిదానికీ క్రమం తప్పకుండా సాధన లభిస్తుంది.",
+  "Practice for the school's internal assessments":
+    "స్కూల్ ఇంటర్నల్ అసెస్‌మెంట్ల కోసం సాధన",
+  "Your child's school runs the internal assessments, not us. In class, students practise listening to Spanish and speaking it, which both syllabus versions assess, and writing in Spanish, which the Year 2027 version also assesses as creative writing.":
+    "ఇంటర్నల్ అసెస్‌మెంట్లను నిర్వహించేది మీ పిల్లల స్కూలే, మేము కాదు. మా క్లాసుల్లో విద్యార్థులు స్పానిష్ వినడం, మాట్లాడటం సాధన చేస్తారు — ఈ రెండింటినీ రెండు సిలబస్ వెర్షన్‌లూ అంచనా వేస్తాయి — అలాగే స్పానిష్‌లో రాయడాన్ని కూడా సాధన చేస్తారు; దీన్ని 2027 పరీక్షా సంవత్సర వెర్షన్ క్రియేటివ్ రైటింగ్‌గా కూడా అంచనా వేస్తుంది.",
+  "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences. That helps in the composition and the letter or email, where students write their own Spanish, and in the grammar section, where they apply the patterns they have learned.":
+    "మేము స్పానిష్ ఎలా పనిచేస్తుందో నేర్పిస్తాం — దాని శబ్దాలు, ప్యాటర్న్‌లు, నిర్మాణంతో సహా. దాంతో విద్యార్థులు తమ సొంత వాక్యాలను తయారు చేసుకోగలరు. విద్యార్థులు తమ సొంత స్పానిష్‌ను రాసే కంపోజిషన్‌లో, లెటర్ లేదా ఈమెయిల్‌లో, అలాగే తాము నేర్చుకున్న ప్యాటర్న్‌లను ఉపయోగించే వ్యాకరణ విభాగంలో ఇది ఉపయోగపడుతుంది.",
+  "What is ICSE Spanish?":
+    "ICSE స్పానిష్ అంటే ఏమిటి?",
+  "Spanish (36) is one of the Modern Foreign Languages that CISCE lists under Group I of the ICSE (the compulsory group: English, a Second Language, and History, Civics and Geography), where it can be taken as a Second Language. There is one written paper of three hours carrying 80 marks, plus 20 marks of internal assessment that the school conducts. The Class X paper is set on the entire syllabus.":
+    "Spanish (36) అనేది, ICSEలోని Group I (తప్పనిసరి గ్రూప్: ఇంగ్లీష్, ఒక సెకండ్ లాంగ్వేజ్, అలాగే చరిత్ర, పౌరశాస్త్రం, భూగోళశాస్త్రం) కింద CISCE జాబితా చేసిన ఆధునిక విదేశీ భాషల్లో ఒకటి; అక్కడ దీన్ని సెకండ్ లాంగ్వేజ్‌గా తీసుకోవచ్చు. మూడు గంటల వ్యవధి, 80 మార్కులు ఉండే ఒక రాత పేపర్ ఉంటుంది; దీనికి అదనంగా స్కూల్ నిర్వహించే 20 మార్కుల ఇంటర్నల్ అసెస్‌మెంట్ ఉంటుంది. X తరగతి పేపర్‌ను మొత్తం సిలబస్ ఆధారంగా రూపొందిస్తారు.",
+  "Which version of the syllabus does my child follow?":
+    "మా పిల్లలు సిలబస్‌లోని ఏ వెర్షన్‌ను అనుసరిస్తారు?",
+  "CISCE publishes a syllabus booklet for each examination year, and its Year 2027 regulations make it mandatory for Heads of Schools to ensure that registered candidates download the Regulations and Syllabuses for the year of the examination in which they are appearing. The Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so ask your child's school which examination year applies. This page covers only the Year 2027 and Year 2028 Spanish (36) syllabuses, so for any other year, check the CISCE booklet for that year.":
+    "ప్రతి పరీక్షా సంవత్సరానికీ CISCE ఒక సిలబస్ బుక్‌లెట్‌ను ప్రచురిస్తుంది. దాని 2027 పరీక్షా సంవత్సర నిబంధనల ప్రకారం, నమోదైన అభ్యర్థులు తాము రాస్తున్న పరీక్షా సంవత్సరానికి సంబంధించిన “నిబంధనలు, సిలబస్‌లు” పత్రాన్ని డౌన్‌లోడ్ చేసుకునేలా చూడటం స్కూళ్ల ప్రధానోపాధ్యాయులకు తప్పనిసరి. 2027, 2028 పరీక్షా సంవత్సర బుక్‌లెట్‌ల మధ్య స్పానిష్ సిలబస్ మారింది; కాబట్టి ఏ పరీక్షా సంవత్సరం వర్తిస్తుందో మీ పిల్లల స్కూల్‌ను అడగండి. ఈ పేజీ 2027, 2028 పరీక్షా సంవత్సరాల Spanish (36) సిలబస్‌లను మాత్రమే వివరిస్తుంది; కాబట్టి మరే సంవత్సరానికైనా, ఆ సంవత్సరపు CISCE బుక్‌లెట్‌ను చూడండి.",
+  "What changed between the Year 2027 and Year 2028 Spanish syllabus?":
+    "2027, 2028 పరీక్షా సంవత్సరాల స్పానిష్ సిలబస్ మధ్య ఏమి మారింది?",
+  "The Year 2028 booklet (January 2026) gives marks for four written sections: composition 15, email writing 15, comprehension 30 and grammar 20. The Year 2027 text lists five sections (composition, letter, comprehension, grammar, and translation and/or dialogue writing) without marks for each. Internal assessment is listening 5, speaking 5 and creative writing 10 in the Year 2027 booklet, and listening 10 and speaking 10 in the Year 2028 booklet. The topics and grammar lists differ too.":
+    "2028 పరీక్షా సంవత్సర బుక్‌లెట్ (జనవరి 2026) నాలుగు రాత విభాగాలకు మార్కులు ఇస్తుంది: కంపోజిషన్ 15, ఈమెయిల్ రైటింగ్ 15, కాంప్రహెన్షన్ 30, వ్యాకరణం 20. 2027 పరీక్షా సంవత్సర సిలబస్ టెక్స్ట్ ఐదు విభాగాలను (కంపోజిషన్, లెటర్, కాంప్రహెన్షన్, వ్యాకరణం, అనువాదం మరియు/లేదా డైలాగ్ రైటింగ్) జాబితా చేస్తుంది, కానీ ఒక్కో విభాగానికి మార్కులు ఇవ్వదు. ఇంటర్నల్ అసెస్‌మెంట్ 2027 పరీక్షా సంవత్సర బుక్‌లెట్‌లో లిజనింగ్ 5, స్పీకింగ్ 5, క్రియేటివ్ రైటింగ్ 10; 2028 పరీక్షా సంవత్సర బుక్‌లెట్‌లో లిజనింగ్ 10, స్పీకింగ్ 10. టాపిక్‌లు, వ్యాకరణ జాబితాలు కూడా వేర్వేరుగా ఉన్నాయి.",
+  "How are the 80 marks divided?":
+    "80 మార్కులను ఎలా విభజిస్తారు?",
+  "It depends on the year. The Year 2028 booklet gives composition 15, email writing 15, comprehension 30 and grammar 20, which add up to 80. The Year 2027 text does not state marks for each section. The 20 internal marks are separate.":
+    "ఇది పరీక్షా సంవత్సరంపై ఆధారపడి ఉంటుంది. 2028 పరీక్షా సంవత్సర బుక్‌లెట్ కంపోజిషన్‌కు 15, ఈమెయిల్ రైటింగ్‌కు 15, కాంప్రహెన్షన్‌కు 30, వ్యాకరణానికి 20 మార్కులు ఇస్తుంది; ఇవి కలిపి 80 అవుతాయి. 2027 పరీక్షా సంవత్సర సిలబస్ టెక్స్ట్ ఒక్కో విభాగానికి మార్కులను పేర్కొనదు. 20 ఇంటర్నల్ మార్కులు వీటికి వేరుగా ఉంటాయి.",
+  "Can my child take ICSE Spanish if their school does not teach it?":
+    "మా పిల్లల స్కూల్ ICSE స్పానిష్‌ను బోధించకపోతే, వారు దాన్ని తీసుకోవచ్చా?",
+  "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Espanoria cannot enter students.":
+    "ICSE స్పానిష్‌ను మీ పిల్లల స్కూల్ ద్వారానే తీసుకోవాలి. CISCE 2027 పరీక్షా సంవత్సర నిబంధనల ప్రకారం, అభ్యర్థులను వారు చదువుతున్న స్కూల్ మాత్రమే పరీక్షకు నమోదు చేస్తుంది; ప్రైవేట్ అభ్యర్థులకు అనుమతి లేదు; అలాగే ఒక స్కూల్ తాను బోధించే ఏర్పాటు చేయని సబ్జెక్టుకు అభ్యర్థులను నమోదు చేయకూడదు. స్కూల్‌లో అవసరమైన మౌలిక సదుపాయాలు, అనుభవజ్ఞులైన టీచర్లు లేదా రిసోర్స్ పర్సన్‌లు ఉంటేనే ఒక విదేశీ భాషను అందించవచ్చు. కాబట్టి ముందుగా మీ పిల్లల స్కూల్‌ను అడగండి. Espanoria విద్యార్థులను పరీక్షకు నమోదు చేయడం సాధ్యం కాదు.",
+  "Can my child start ICSE Spanish in Class X, or switch to it after Class IX has begun?":
+    "మా పిల్లలు X తరగతిలో ICSE స్పానిష్ మొదలుపెట్టవచ్చా, లేదా IX తరగతి మొదలైన తర్వాత దానికి మారవచ్చా?",
+  "CISCE's Year 2027 regulations say that candidates cannot opt in Class X for a subject unless they were registered for it and studied it in Class IX. They also say that subject changes are not permitted after 15 September of the year of registration in Class IX. Rules can change from year to year, so ask your child's school, and check CISCE's regulations for your child's examination year.":
+    "CISCE 2027 పరీక్షా సంవత్సర నిబంధనల ప్రకారం, ఒక సబ్జెక్టుకు IX తరగతిలో నమోదు చేసుకుని, దాన్ని IX తరగతిలో చదివి ఉంటే తప్ప, అభ్యర్థులు X తరగతిలో ఆ సబ్జెక్టును ఎంచుకోలేరు. IX తరగతిలో నమోదు చేసుకున్న సంవత్సరంలో సెప్టెంబర్ 15 తర్వాత సబ్జెక్టులను మార్చడానికి అనుమతి లేదని కూడా అవి చెబుతున్నాయి. నియమాలు సంవత్సరం నుంచి సంవత్సరానికి మారవచ్చు, కాబట్టి మీ పిల్లల స్కూల్‌ను అడగండి, అలాగే మీ పిల్లల పరీక్షా సంవత్సరానికి CISCE నిబంధనలను చూడండి.",
+  "Who conducts the internal assessments?":
+    "ఇంటర్నల్ అసెస్‌మెంట్లను ఎవరు నిర్వహిస్తారు?",
+  "Your child's school does, not us. In the Year 2027 text, the subject teacher and an external examiner each assess the candidate and give 10 of the 20 marks, and the external examiner may be a teacher nominated by the school's Head who does not teach the language in that class. In the Year 2028 text, the Subject Teacher or a teacher nominated by the Head assesses all but the last Class X assessment, which an External Examiner does. We help your child prepare.":
+    "నిర్వహించేది మీ పిల్లల స్కూలే, మేము కాదు. 2027 పరీక్షా సంవత్సర సిలబస్ టెక్స్ట్‌లో, సబ్జెక్ట్ టీచర్, ఎక్స్‌టర్నల్ ఎగ్జామినర్ ఇద్దరూ అభ్యర్థిని అంచనా వేసి, 20 మార్కులలో ఒక్కొక్కరు 10 మార్కులు ఇస్తారు; ఎక్స్‌టర్నల్ ఎగ్జామినర్‌గా, ఆ తరగతిలో ఆ భాషను బోధించని, స్కూల్ ప్రధానోపాధ్యాయులు నామినేట్ చేసిన ఒక టీచర్ ఉండవచ్చు. 2028 పరీక్షా సంవత్సర సిలబస్ టెక్స్ట్‌లో, X తరగతిలోని చివరి అసెస్‌మెంట్ మినహా మిగతావన్నీ సబ్జెక్ట్ టీచర్ లేదా ప్రధానోపాధ్యాయులు నామినేట్ చేసిన టీచర్ అంచనా వేస్తారు; చివరి అసెస్‌మెంట్‌ను ఎక్స్‌టర్నల్ ఎగ్జామినర్ చేస్తారు. మీ పిల్లలు సిద్ధం కావడానికి మేము సహాయం చేస్తాం.",
+  "What level of Spanish does the ICSE course aim for?":
+    "ICSE కోర్సు స్పానిష్‌లో ఏ స్థాయిని లక్ష్యంగా పెట్టుకుంది?",
+  "The Year 2028 booklet describes what learners can do at the end of the course as competencies at level A2 of the CEFR (the Common European Framework of Reference for Languages). The Year 2027 text does not name a CEFR level. The free trial class shows Astha your child's level (A1, A2, B1 or B2), so lessons begin in the right place.":
+    "2028 పరీక్షా సంవత్సర బుక్‌లెట్, కోర్సు ముగిసే సమయానికి నేర్చుకునేవారు ఏమి చేయగలరో దాన్ని CEFR (Common European Framework of Reference for Languages) A2 స్థాయిలోని సామర్థ్యాలుగా వివరిస్తుంది. 2027 పరీక్షా సంవత్సర సిలబస్ టెక్స్ట్ ఏ CEFR స్థాయినీ పేర్కొనదు. ఉచిత ట్రయల్ క్లాస్ ద్వారా ఆస్థాకు మీ పిల్లల స్థాయి (A1, A2, B1 లేదా B2) తెలుస్తుంది; అందువల్ల పాఠాలు సరైన చోట నుంచి మొదలవుతాయి.",
+  "Is Spanish offered in Group II or Group III as well?":
+    "Group II లేదా Group III లో కూడా స్పానిష్ అందిస్తున్నారా?",
+  "ICSE subjects are arranged in three groups. CISCE's Year 2027 Modern Foreign Languages booklets for Group II and Group III also list Spanish. This page describes Spanish (36), the Group I Second Language syllabus. If your child's school offers Spanish in another group, ask which syllabus applies, and tell us when you enquire.":
+    "ICSE సబ్జెక్టులు మూడు గ్రూపులుగా ఉంటాయి. Group II, Group III కోసం CISCE ఇచ్చిన 2027 పరీక్షా సంవత్సర ఆధునిక విదేశీ భాషల బుక్‌లెట్‌లలో కూడా స్పానిష్ ఉంది. ఈ పేజీ Spanish (36) ను వివరిస్తుంది — ఇది Group I సెకండ్ లాంగ్వేజ్ సిలబస్. మీ పిల్లల స్కూల్ వేరే గ్రూప్‌లో స్పానిష్ అందిస్తుంటే, ఏ సిలబస్ వర్తిస్తుందో అడగండి, ఎంక్వైరీ చేసేటప్పుడు మాకు కూడా చెప్పండి.",
+  "How can my child prepare for ICSE Spanish?":
+    "మా పిల్లలు ICSE స్పానిష్‌కు ఎలా సిద్ధం కావచ్చు?",
+  "Practise all four skills regularly, because the syllabus aims to develop listening, speaking, reading and writing. Learn how Spanish works instead of only memorising words, so your child can write their own compositions, letters or emails. Speak Spanish as often as possible, because the internal assessments in both booklets test listening and speaking (the Year 2027 booklet also tests creative writing). In our live online classes, Astha plans this practice around what the syllabus assesses.":
+    "నాలుగు నైపుణ్యాలన్నింటినీ క్రమం తప్పకుండా సాధన చేయండి, ఎందుకంటే సిలబస్ వినడం, మాట్లాడటం, చదవడం, రాయడం నైపుణ్యాలను పెంపొందించడాన్ని లక్ష్యంగా పెట్టుకుంది. కేవలం పదాలను బట్టీ పట్టడానికి బదులు స్పానిష్ ఎలా పనిచేస్తుందో నేర్చుకోండి; దాంతో మీ పిల్లలు తమ సొంత కంపోజిషన్‌లను, లెటర్‌లను లేదా ఈమెయిల్‌లను రాయగలరు. వీలైనంత తరచుగా స్పానిష్ మాట్లాడండి, ఎందుకంటే రెండు బుక్‌లెట్‌లలోని ఇంటర్నల్ అసెస్‌మెంట్లు వినడం, మాట్లాడటాన్ని పరీక్షిస్తాయి (2027 పరీక్షా సంవత్సర బుక్‌లెట్ క్రియేటివ్ రైటింగ్‌ను కూడా పరీక్షిస్తుంది). మా లైవ్ ఆన్‌లైన్ క్లాసుల్లో, సిలబస్ ఏమి అంచనా వేస్తుందో దాని చుట్టూ ఈ సాధనను ఆస్థా ప్లాన్ చేస్తారు.",
+  "No. Espanoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.":
+    "లేదు. Espanoria విద్యార్థులను ICSE స్పానిష్‌కు సిద్ధం చేస్తుంది, కానీ వారిని పరీక్షకు నమోదు చేయదు. స్కూల్ తన సొంత అభ్యర్థులను నమోదు చేస్తుంది, కాబట్టి మీ పిల్లల స్కూల్‌ను అడగండి.",
+  "No. We build practice around the format of the written paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.":
+    "లేదు. రాత పేపర్ ఫార్మాట్ చుట్టూ మేము సాధనను రూపొందిస్తాం; అసలు పరీక్షా మెటీరియల్‌ను మేము ఎప్పుడూ వాడం, ముందుగా ఊహించి చెప్పం. ఏ గ్రేడ్‌కూ ఎవరూ నిజాయితీగా గ్యారెంటీ ఇవ్వలేరు, కానీ విద్యార్థులు సరైన నైపుణ్యాలను సాధన చేసేలా మేము చూసుకోగలం.",
+  "Find the right ICSE Spanish class for your child":
+    "మీ పిల్లలకు సరైన ICSE స్పానిష్ క్లాస్‌ను కనుగొనండి",
+  "Tell us your child's class and the exam year their school confirms, and we will suggest the right way to start.":
+    "మీ పిల్లల తరగతి, వారి స్కూల్ నిర్ధారించిన పరీక్షా సంవత్సరం గురించి మాకు చెప్పండి; మొదలుపెట్టడానికి సరైన మార్గాన్ని మేము సూచిస్తాం.",
   "DELE preparation":
     "DELE ప్రిపరేషన్",
   "DELE Exam Preparation Online India (14+)":
