@@ -1188,6 +1188,122 @@ const dictionary: Dictionary = {
     "तुमच्या मुलासाठी योग्य IGCSE स्पॅनिश क्लास शोधा",
   "Tell us which exam your child is taking and their level, and we will suggest the right way to start.":
     "तुमचे मूल कोणती परीक्षा देत आहे आणि त्याची पातळी कोणती आहे, हे आम्हाला सांगा, आणि सुरुवात करण्याचा योग्य मार्ग आम्ही सुचवू.",
+  "ICSE Spanish Classes Online in India":
+    "भारतात ऑनलाइन ICSE स्पॅनिश क्लासेस",
+  "Live online ICSE Spanish classes in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.":
+    "भारतात लाइव्ह ऑनलाइन ICSE स्पॅनिश क्लासेस, मोफत ट्रायल क्लाससह. 2027 आणि 2028 च्या परीक्षांसाठीच्या CISCE स्पॅनिश सिलॅबसची सोप्या भाषेतील मार्गदर्शिका.",
+  "ICSE Spanish classes online":
+    "ऑनलाइन ICSE स्पॅनिश क्लासेस",
+  "Live online Spanish classes in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.":
+    "इयत्ता X च्या शेवटी होणाऱ्या CISCE च्या परीक्षेसाठी, म्हणजे ICSE साठी, स्पॅनिश हा विषय घेणाऱ्या विद्यार्थ्यांसाठी भारतात लाइव्ह ऑनलाइन स्पॅनिश क्लासेस. प्रत्येक क्लास सिलॅबसमध्ये ज्या कौशल्यांचे मूल्यमापन केले जाते, त्यांभोवती आखलेला आहे.",
+  "How ICSE Spanish works":
+    "ICSE स्पॅनिश कशी चालते",
+  "ICSE Spanish in plain words":
+    "ICSE स्पॅनिश, सोप्या शब्दांत",
+  "The Council for the Indian School Certificate Examinations (CISCE) conducts the ICSE (Indian Certificate of Secondary Education), the examination students take at the end of Class X, after the two-year course of Classes IX and X. Spanish is one of the Modern Foreign Languages that CISCE lists under Group I, the compulsory group of ICSE subjects (English, a Second Language, and History, Civics and Geography). Spanish can be taken as that Second Language. The written paper lasts three hours and carries 80 marks, with a further 20 marks of internal assessment that the school conducts and records.":
+    "Council for the Indian School Certificate Examinations (CISCE) ही परिषद इयत्ता X च्या शेवटी विद्यार्थी देतात ती ICSE (Indian Certificate of Secondary Education) परीक्षा घेते; ही परीक्षा इयत्ता IX आणि X या दोन वर्षांच्या अभ्यासक्रमानंतर होते. CISCE ने Group I अंतर्गत सूचीबद्ध केलेल्या आधुनिक विदेशी भाषांपैकी स्पॅनिश ही एक भाषा आहे; Group I हा ICSE विषयांचा अनिवार्य गट आहे (इंग्रजी, एक द्वितीय भाषा, आणि इतिहास, नागरिकशास्त्र व भूगोल). स्पॅनिश ही द्वितीय भाषा म्हणून घेता येते. लेखी पेपर तीन तासांचा असतो आणि त्याला 80 गुण असतात, याशिवाय अंतर्गत मूल्यमापनाचे आणखी 20 गुण असतात, जे शाळा घेते आणि नोंदवते.",
+  "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Espanoria does not enter students. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "CISCE प्रत्येक परीक्षा वर्षासाठी स्वतंत्र सिलॅबस पुस्तिका प्रकाशित करते, आणि स्पॅनिशचा सिलॅबस 2027 आणि 2028 या परीक्षा वर्षांच्या पुस्तिकांदरम्यान बदलला आहे, त्यामुळे तुमच्या मुलाला कोणती लागू होते ते तपासा. परीक्षा तुमच्या मुलाच्या शाळेमार्फत दिली जाते; शाळा स्वतःच्या परीक्षार्थींची परीक्षेसाठी नोंदणी करते; Espanoria विद्यार्थ्यांची नोंदणी करत नाही. Espanoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
+  "Spanish (36), a Second Language option in Group I":
+    "Spanish (36), Group I मधील द्वितीय भाषेचा एक पर्याय",
+  "One three-hour paper (80 marks) plus 20 marks of internal assessment":
+    "तीन तासांचा एक पेपर (80 गुण) आणि अंतर्गत मूल्यमापनाचे 20 गुण",
+  "The syllabus changed between the Year 2027 and Year 2028 booklets":
+    "2027 आणि 2028 या परीक्षा वर्षांच्या पुस्तिकांदरम्यान सिलॅबस बदलला",
+  "Entered through your child's school, not through Espanoria":
+    "तुमच्या मुलाची परीक्षेसाठी नोंदणी शाळेमार्फत केली जाते, Espanoria मार्फत नाही",
+  "How the ICSE Spanish exam works":
+    "ICSE स्पॅनिश परीक्षा कशी चालते",
+  "A short guide based on CISCE's own syllabus booklets for the Year 2027 and Year 2028 examinations. CISCE updates its syllabuses, so ask your child's school which examination year applies.":
+    "2027 आणि 2028 या परीक्षा वर्षांच्या परीक्षांसाठीच्या CISCE च्या स्वतःच्या सिलॅबस पुस्तिकांवर आधारित एक छोटी मार्गदर्शिका. CISCE आपले सिलॅबस अद्ययावत करते, त्यामुळे कोणते परीक्षा वर्ष लागू होते ते तुमच्या मुलाच्या शाळेला विचारा.",
+  "Both syllabus versions":
+    "दोन्ही सिलॅबस आवृत्त्या",
+  "Where Spanish sits, and who enters your child":
+    "स्पॅनिश कुठे येते, आणि तुमच्या मुलाची परीक्षेसाठी नोंदणी कोण करते",
+  "In both booklets, Spanish (36) appears under Group I. The Year 2027 regulations list Spanish among the foreign languages a school can offer as a Second Language, provided the school has the required infrastructure and experienced teachers or resource persons. They also say that candidates are entered only by the school they attend, and that private candidates are not permitted.":
+    "दोन्ही पुस्तिकांमध्ये Spanish (36) हा विषय Group I अंतर्गत येतो. 2027 परीक्षा वर्षाच्या नियमावलीत शाळा द्वितीय भाषा म्हणून देऊ शकते अशा विदेशी भाषांमध्ये स्पॅनिशचा समावेश आहे, जर शाळेकडे आवश्यक पायाभूत सुविधा आणि अनुभवी शिक्षक किंवा संसाधन व्यक्ती असतील तर. त्यात असेही म्हटले आहे की परीक्षार्थींची परीक्षेसाठी नोंदणी फक्त ते शिकत असलेली शाळाच करते, आणि खासगी परीक्षार्थींना परवानगी नाही.",
+  "Year 2027 syllabus":
+    "2027 परीक्षा वर्षाचा सिलॅबस",
+  "Year 2027: the written paper":
+    "2027 परीक्षा वर्ष: लेखी पेपर",
+  "One paper of three hours carries 80 marks. It has five sections: a short composition in Spanish; a formal or informal letter, where the layout is part of the assessment; comprehension of an unseen passage of about 150 words, answered in Spanish; grammar, tested through vocabulary, syntax and idiom; and translation and/or dialogue writing, with a passage from Spanish into English, a passage from English into Spanish, and a dialogue of around 150 words. The syllabus text does not state marks for each section.":
+    "तीन तासांच्या एका पेपरला 80 गुण असतात. त्यात पाच विभाग आहेत: स्पॅनिशमध्ये एक छोटा निबंध; औपचारिक किंवा अनौपचारिक पत्र, ज्यामध्ये पत्राची मांडणी हा मूल्यमापनाचा भाग आहे; सुमारे 150 शब्दांच्या अपठित उताऱ्याचे आकलन, ज्याची उत्तरे स्पॅनिशमध्ये द्यायची असतात; व्याकरण, ज्याची चाचणी शब्दसंग्रह, वाक्यरचना आणि वाक्प्रचार यांद्वारे घेतली जाते; आणि भाषांतर आणि/किंवा संवादलेखन, ज्यात स्पॅनिशमधून इंग्रजीत एक उतारा, इंग्रजीतून स्पॅनिशमध्ये एक उतारा आणि सुमारे 150 शब्दांचा एक संवाद असतो. सिलॅबसच्या मजकुरात प्रत्येक विभागाचे गुण नमूद केलेले नाहीत.",
+  "Year 2027: internal assessment":
+    "2027 परीक्षा वर्ष: अंतर्गत मूल्यमापन",
+  "Schools assess listening, speaking and creative writing for 20 marks: listening 5, speaking 5 and creative writing 10. Class IX has three assessments in the year and Class X has two. For listening, a passage of about 300 words is read aloud twice. For speaking, a candidate gives an oral presentation of about two minutes, followed by about three minutes of discussion. The subject teacher and an external examiner each assess the candidate and give 10 of the 20 marks.":
+    "शाळा 20 गुणांसाठी ऐकणे, बोलणे आणि सर्जनशील लेखन यांचे मूल्यमापन करतात: ऐकणे 5, बोलणे 5 आणि सर्जनशील लेखन 10. इयत्ता IX मध्ये वर्षात तीन मूल्यमापने असतात आणि इयत्ता X मध्ये दोन. ऐकण्यासाठी सुमारे 300 शब्दांचा एक उतारा दोनदा मोठ्याने वाचून दाखवला जातो. बोलण्यासाठी परीक्षार्थीकडून सुमारे दोन मिनिटांचे तोंडी सादरीकरण केले जाते, आणि त्यानंतर सुमारे तीन मिनिटे चर्चा होते. विषय शिक्षक आणि एक बाह्य परीक्षक यांपैकी प्रत्येक जण परीक्षार्थीचे मूल्यमापन करतो आणि 20 पैकी 10 गुण देतो.",
+  "Year 2028 syllabus":
+    "2028 परीक्षा वर्षाचा सिलॅबस",
+  "Year 2028: the written paper":
+    "2028 परीक्षा वर्ष: लेखी पेपर",
+  "It is still one paper of three hours and 80 marks, but the sections are different. Composition is 15 marks (about 100 to 120 words in Spanish). Email writing is 15 marks (80 to 100 words, informal or semi-formal). Comprehension is 30 marks (3 to 4 reading tasks on short texts about daily life). Grammar is 20 marks (short, focused tasks on accuracy and range).":
+    "हा अजूनही तीन तासांचा आणि 80 गुणांचा एकच पेपर आहे, पण विभाग वेगळे आहेत. निबंधाला 15 गुण आहेत (स्पॅनिशमध्ये सुमारे 100 ते 120 शब्द). ईमेल लेखनाला 15 गुण आहेत (80 ते 100 शब्द, अनौपचारिक किंवा अर्ध-औपचारिक). आकलनाला 30 गुण आहेत (दैनंदिन जीवनाविषयीच्या छोट्या मजकुरांवर आधारित वाचनाच्या 3 ते 4 कृती). व्याकरणाला 20 गुण आहेत (अचूकता आणि वैविध्य यांवर केंद्रित छोट्या कृती).",
+  "Year 2028: internal assessment":
+    "2028 परीक्षा वर्ष: अंतर्गत मूल्यमापन",
+  "Internal assessment is still 20 marks, but it covers listening and speaking only, 10 marks each. Classes IX and X each have four assessments in the year, and the fourth one in Class X is done by an External Examiner at the end of the year. The speaking test has three tasks and lasts 6 to 8 minutes per candidate. For listening, 2 to 3 short audio clips of 1 to 2 minutes may be used, each played twice.":
+    "अंतर्गत मूल्यमापन अजूनही 20 गुणांचे आहे, पण त्यात फक्त ऐकणे आणि बोलणे यांचा समावेश आहे, प्रत्येकी 10 गुण. इयत्ता IX आणि इयत्ता X या दोन्हींमध्ये वर्षात प्रत्येकी चार मूल्यमापने असतात, आणि इयत्ता X मधील चौथे मूल्यमापन वर्षाच्या शेवटी बाह्य परीक्षक घेतात. बोलण्याच्या चाचणीत तीन कृती असतात आणि ती प्रत्येक परीक्षार्थीसाठी 6 ते 8 मिनिटांची असते. ऐकण्यासाठी 1 ते 2 मिनिटांच्या 2 ते 3 छोट्या ऑडिओ क्लिप्स वापरल्या जाऊ शकतात, प्रत्येक क्लिप दोनदा ऐकवली जाते.",
+  "Topics and grammar":
+    "विषय आणि व्याकरण",
+  "Both booklets list topics to build into the lessons. In Year 2027 they are Myself; Holiday Time & Travel; and Work & Lifestyle, and they can be covered from any book used for teaching. In Year 2028 they are Identity & Culture; Holidays, Tourism & Travel; Health, Education & Technology; and The World Around. Each booklet has its own grammar list. Year 2027 names, among other things, the gender of nouns, _ser_ and _estar_, _por_ and _para_, and the present subjunctive. Year 2028 names, among other things, the present tense, three past tenses (_pretérito perfecto_, _pretérito indefinido_ and _pretérito imperfecto_), verbs like _gustar_, and _ir a_ + infinitive for the immediate future.":
+    "दोन्ही पुस्तिकांमध्ये क्लासमध्ये समाविष्ट करावयाच्या विषयांची यादी दिलेली आहे. 2027 परीक्षा वर्षात ते Myself; Holiday Time & Travel; आणि Work & Lifestyle हे आहेत, आणि ते शिकवण्यासाठी वापरल्या जाणाऱ्या कोणत्याही पुस्तकातून शिकवता येतात. 2028 परीक्षा वर्षात ते Identity & Culture; Holidays, Tourism & Travel; Health, Education & Technology; आणि The World Around हे आहेत. प्रत्येक पुस्तिकेत स्वतःची व्याकरणाची यादी आहे. 2027 परीक्षा वर्षाच्या पुस्तिकेत इतर गोष्टींसह नामांचे लिंग, _ser_ आणि _estar_, _por_ आणि _para_, आणि वर्तमान सबजंक्टिव्ह (present subjunctive) यांचा उल्लेख आहे. 2028 परीक्षा वर्षाच्या पुस्तिकेत इतर गोष्टींसह वर्तमान काळ, तीन भूतकाळ (_pretérito perfecto_, _pretérito indefinido_ आणि _pretérito imperfecto_), _gustar_ सारखी क्रियापदे, आणि तात्काळ भविष्यकाळासाठी _ir a_ + infinitive (क्रियापदाचे मूळ रूप) यांचा उल्लेख आहे.",
+  "How our classes help ICSE students":
+    "आमचे क्लासेस ICSE विद्यार्थ्यांना कशी मदत करतात",
+  "Both syllabus versions aim to develop listening, speaking, reading and writing, so each of the four skills gets regular practice.":
+    "अभ्यासक्रमाच्या दोन्ही आवृत्त्यांचा उद्देश ऐकणे, बोलणे, वाचणे आणि लिहिणे ही कौशल्ये विकसित करणे हा आहे, त्यामुळे या चारही कौशल्यांपैकी प्रत्येकाचा नियमित सराव होतो.",
+  "Practice for the school's internal assessments":
+    "शाळेच्या अंतर्गत मूल्यमापनांसाठी सराव",
+  "Your child's school runs the internal assessments, not us. In class, students practise listening to Spanish and speaking it, which both syllabus versions assess, and writing in Spanish, which the Year 2027 version also assesses as creative writing.":
+    "अंतर्गत मूल्यमापन तुमच्या मुलाची शाळा घेते, आम्ही नाही. क्लासमध्ये विद्यार्थी स्पॅनिश ऐकण्याचा आणि बोलण्याचा सराव करतात, ज्यांचे मूल्यमापन अभ्यासक्रमाच्या दोन्ही आवृत्त्यांमध्ये केले जाते, तसेच स्पॅनिशमध्ये लिहिण्याचाही सराव करतात, ज्याचे मूल्यमापन 2027 परीक्षा वर्षाच्या आवृत्तीत सर्जनशील लेखन म्हणूनही केले जाते.",
+  "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences. That helps in the composition and the letter or email, where students write their own Spanish, and in the grammar section, where they apply the patterns they have learned.":
+    "आम्ही स्पॅनिश भाषा कशी कार्य करते हे शिकवतो, म्हणजे तिचे ध्वनी, पॅटर्न आणि रचना, जेणेकरून विद्यार्थी स्वतःची वाक्ये तयार करू शकतील. याचा उपयोग निबंध आणि पत्र किंवा ईमेल या विभागांत होतो, जिथे विद्यार्थी स्वतःचे स्पॅनिश लिहितात, तसेच व्याकरण विभागात होतो, जिथे ते शिकलेले पॅटर्न वापरतात.",
+  "What is ICSE Spanish?":
+    "ICSE स्पॅनिश म्हणजे काय?",
+  "Spanish (36) is one of the Modern Foreign Languages that CISCE lists under Group I of the ICSE (the compulsory group: English, a Second Language, and History, Civics and Geography), where it can be taken as a Second Language. There is one written paper of three hours carrying 80 marks, plus 20 marks of internal assessment that the school conducts. The Class X paper is set on the entire syllabus.":
+    "Spanish (36) ही CISCE ने ICSE च्या Group I अंतर्गत सूचीबद्ध केलेल्या आधुनिक परकीय भाषांपैकी (Modern Foreign Languages) एक आहे (अनिवार्य गट: इंग्रजी, एक द्वितीय भाषा आणि इतिहास, नागरिकशास्त्र व भूगोल); तिथे ती द्वितीय भाषा म्हणून घेता येते. तीन तासांचा एक लेखी पेपर 80 गुणांचा असतो, तसेच शाळा घेत असलेल्या अंतर्गत मूल्यमापनाचे 20 गुण असतात. इयत्ता X चा पेपर संपूर्ण अभ्यासक्रमावर आधारित असतो.",
+  "Which version of the syllabus does my child follow?":
+    "माझे मूल अभ्यासक्रमाच्या कोणत्या आवृत्तीनुसार शिकते?",
+  "CISCE publishes a syllabus booklet for each examination year, and its Year 2027 regulations make it mandatory for Heads of Schools to ensure that registered candidates download the Regulations and Syllabuses for the year of the examination in which they are appearing. The Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so ask your child's school which examination year applies. This page covers only the Year 2027 and Year 2028 Spanish (36) syllabuses, so for any other year, check the CISCE booklet for that year.":
+    "CISCE प्रत्येक परीक्षा वर्षासाठी अभ्यासक्रमाची पुस्तिका प्रकाशित करते, आणि त्यांच्या 2027 परीक्षा वर्षाच्या नियमांनुसार, नोंदणी झालेल्या उमेदवारांनी ज्या परीक्षेला ते बसत आहेत, त्या परीक्षेच्या वर्षासाठीचे नियम आणि अभ्यासक्रम (Regulations and Syllabuses) डाउनलोड करावेत, याची खात्री करणे शाळांच्या मुख्याध्यापकांसाठी बंधनकारक आहे. 2027 आणि 2028 या परीक्षा वर्षांच्या पुस्तिकांमध्ये स्पॅनिश अभ्यासक्रमात बदल झाला आहे, त्यामुळे कोणते परीक्षा वर्ष लागू होते हे तुमच्या मुलाच्या शाळेला विचारा. हे पृष्ठ फक्त 2027 आणि 2028 परीक्षा वर्षांचे Spanish (36) अभ्यासक्रम समाविष्ट करते, त्यामुळे इतर कोणत्याही वर्षासाठी त्या वर्षाची CISCE ची पुस्तिका पाहा.",
+  "What changed between the Year 2027 and Year 2028 Spanish syllabus?":
+    "2027 आणि 2028 परीक्षा वर्षांच्या स्पॅनिश अभ्यासक्रमांमध्ये काय बदल झाला?",
+  "The Year 2028 booklet (January 2026) gives marks for four written sections: composition 15, email writing 15, comprehension 30 and grammar 20. The Year 2027 text lists five sections (composition, letter, comprehension, grammar, and translation and/or dialogue writing) without marks for each. Internal assessment is listening 5, speaking 5 and creative writing 10 in the Year 2027 booklet, and listening 10 and speaking 10 in the Year 2028 booklet. The topics and grammar lists differ too.":
+    "2028 परीक्षा वर्षाच्या पुस्तिकेत (जानेवारी 2026) चार लेखी विभागांसाठी गुण दिले आहेत: निबंध 15, ईमेल लेखन 15, कॉम्प्रिहेन्शन 30 आणि व्याकरण 20. 2027 परीक्षा वर्षाच्या मजकुरात पाच विभाग दिले आहेत (निबंध, पत्र, कॉम्प्रिहेन्शन, व्याकरण, तसेच भाषांतर आणि/किंवा संवाद लेखन), पण प्रत्येक विभागाचे गुण दिलेले नाहीत. अंतर्गत मूल्यमापनात 2027 परीक्षा वर्षाच्या पुस्तिकेनुसार ऐकणे 5, बोलणे 5 आणि सर्जनशील लेखन 10 आहे, तर 2028 परीक्षा वर्षाच्या पुस्तिकेनुसार ऐकणे 10 आणि बोलणे 10 आहे. विषयांच्या आणि व्याकरणाच्या याद्याही वेगळ्या आहेत.",
+  "How are the 80 marks divided?":
+    "80 गुण कसे विभागलेले आहेत?",
+  "It depends on the year. The Year 2028 booklet gives composition 15, email writing 15, comprehension 30 and grammar 20, which add up to 80. The Year 2027 text does not state marks for each section. The 20 internal marks are separate.":
+    "हे परीक्षा वर्षावर अवलंबून आहे. 2028 परीक्षा वर्षाच्या पुस्तिकेत निबंध 15, ईमेल लेखन 15, कॉम्प्रिहेन्शन 30 आणि व्याकरण 20 असे गुण दिले आहेत, ज्यांची बेरीज 80 होते. 2027 परीक्षा वर्षाच्या मजकुरात प्रत्येक विभागाचे गुण दिलेले नाहीत. 20 अंतर्गत गुण वेगळे आहेत.",
+  "Can my child take ICSE Spanish if their school does not teach it?":
+    "माझ्या मुलाच्या शाळेत ICSE स्पॅनिश शिकवले जात नसेल, तर माझे मूल ते घेऊ शकते का?",
+  "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Espanoria cannot enter students.":
+    "ICSE स्पॅनिश तुमच्या मुलाच्या शाळेमार्फतच घ्यावे लागते. CISCE च्या 2027 परीक्षा वर्षाच्या नियमांनुसार, उमेदवारांची परीक्षेसाठी नोंदणी फक्त ते शिकत असलेली शाळाच करते, खासगी उमेदवारांना परवानगी नाही, आणि जो विषय शिकवण्याची कोणतीही सोय शाळेत नाही, त्या विषयासाठी शाळा उमेदवारांची नोंदणी करू शकत नाही. शाळा परकीय भाषा तेव्हाच उपलब्ध करून देऊ शकते, जेव्हा तिच्याकडे आवश्यक पायाभूत सुविधा आणि अनुभवी शिक्षक किंवा रिसोर्स पर्सन असतात. त्यामुळे आधी तुमच्या मुलाच्या शाळेला विचारा. Espanoria विद्यार्थ्यांची नोंदणी करू शकत नाही.",
+  "Can my child start ICSE Spanish in Class X, or switch to it after Class IX has begun?":
+    "माझे मूल इयत्ता X मध्ये ICSE स्पॅनिश सुरू करू शकते का, किंवा इयत्ता IX सुरू झाल्यानंतर ICSE स्पॅनिशकडे वळू शकते का?",
+  "CISCE's Year 2027 regulations say that candidates cannot opt in Class X for a subject unless they were registered for it and studied it in Class IX. They also say that subject changes are not permitted after 15 September of the year of registration in Class IX. Rules can change from year to year, so ask your child's school, and check CISCE's regulations for your child's examination year.":
+    "CISCE च्या 2027 परीक्षा वर्षाच्या नियमांनुसार, उमेदवारांनी इयत्ता IX मध्ये एखाद्या विषयासाठी नोंदणी करून तो विषय शिकल्याशिवाय त्यांना इयत्ता X मध्ये तो विषय निवडता येत नाही. त्याच नियमांत असेही म्हटले आहे की इयत्ता IX मधील नोंदणीच्या वर्षातील 15 सप्टेंबरनंतर विषय बदलण्यास परवानगी नाही. नियम दरवर्षी बदलू शकतात, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा, आणि तुमच्या मुलाच्या परीक्षा वर्षासाठीचे CISCE चे नियम तपासा.",
+  "Who conducts the internal assessments?":
+    "अंतर्गत मूल्यमापन कोण घेते?",
+  "Your child's school does, not us. In the Year 2027 text, the subject teacher and an external examiner each assess the candidate and give 10 of the 20 marks, and the external examiner may be a teacher nominated by the school's Head who does not teach the language in that class. In the Year 2028 text, the Subject Teacher or a teacher nominated by the Head assesses all but the last Class X assessment, which an External Examiner does. We help your child prepare.":
+    "अंतर्गत मूल्यमापन तुमच्या मुलाची शाळा घेते, आम्ही नाही. 2027 परीक्षा वर्षाच्या मजकुरानुसार, विषय शिक्षक आणि बाह्य परीक्षक हे दोघेही उमेदवाराचे मूल्यमापन करतात आणि 20 पैकी प्रत्येकी 10 गुण देतात, आणि बाह्य परीक्षक हे शाळेच्या मुख्याध्यापकांनी नामनिर्देशित केलेले, त्या वर्गात ती भाषा न शिकवणारे शिक्षक असू शकतात. 2028 परीक्षा वर्षाच्या मजकुरानुसार, इयत्ता X मधील शेवटचे मूल्यमापन वगळता इतर सर्व मूल्यमापन विषय शिक्षक किंवा मुख्याध्यापकांनी नामनिर्देशित केलेले शिक्षक करतात; ते शेवटचे मूल्यमापन बाह्य परीक्षक करतात. आम्ही तुमच्या मुलाला तयारी करण्यात मदत करतो.",
+  "What level of Spanish does the ICSE course aim for?":
+    "ICSE कोर्स स्पॅनिशच्या कोणत्या पातळीचे उद्दिष्ट ठेवतो?",
+  "The Year 2028 booklet describes what learners can do at the end of the course as competencies at level A2 of the CEFR (the Common European Framework of Reference for Languages). The Year 2027 text does not name a CEFR level. The free trial class shows Astha your child's level (A1, A2, B1 or B2), so lessons begin in the right place.":
+    "2028 परीक्षा वर्षाच्या पुस्तिकेत कोर्सच्या शेवटी शिकणारे काय करू शकतात, याचे वर्णन CEFR (Common European Framework of Reference for Languages) च्या A2 पातळीवरील क्षमता म्हणून केले आहे. 2027 परीक्षा वर्षाच्या मजकुरात CEFR ची कोणतीही पातळी नमूद केलेली नाही. मोफत ट्रायल क्लासमुळे आस्था यांना तुमच्या मुलाची पातळी (A1, A2, B1 किंवा B2) कळते, त्यामुळे धडे योग्य बिंदूपासून सुरू होतात.",
+  "Is Spanish offered in Group II or Group III as well?":
+    "स्पॅनिश Group II किंवा Group III मध्येही उपलब्ध आहे का?",
+  "ICSE subjects are arranged in three groups. CISCE's Year 2027 Modern Foreign Languages booklets for Group II and Group III also list Spanish. This page describes Spanish (36), the Group I Second Language syllabus. If your child's school offers Spanish in another group, ask which syllabus applies, and tell us when you enquire.":
+    "ICSE चे विषय तीन गटांमध्ये मांडलेले आहेत. CISCE च्या 2027 परीक्षा वर्षाच्या Group II आणि Group III साठीच्या आधुनिक परकीय भाषा (Modern Foreign Languages) पुस्तिकांमध्येही स्पॅनिशचा समावेश आहे. हे पृष्ठ Spanish (36) चे वर्णन करते, म्हणजेच Group I मधील द्वितीय भाषेचा अभ्यासक्रम. तुमच्या मुलाच्या शाळेत स्पॅनिश इतर एखाद्या गटात उपलब्ध असेल, तर कोणता अभ्यासक्रम लागू आहे ते विचारा, आणि चौकशी करताना आम्हाला कळवा.",
+  "How can my child prepare for ICSE Spanish?":
+    "माझे मूल ICSE स्पॅनिशची तयारी कशी करू शकते?",
+  "Practise all four skills regularly, because the syllabus aims to develop listening, speaking, reading and writing. Learn how Spanish works instead of only memorising words, so your child can write their own compositions, letters or emails. Speak Spanish as often as possible, because the internal assessments in both booklets test listening and speaking (the Year 2027 booklet also tests creative writing). In our live online classes, Astha plans this practice around what the syllabus assesses.":
+    "चारही कौशल्यांचा नियमित सराव करा, कारण अभ्यासक्रमाचा उद्देश ऐकणे, बोलणे, वाचणे आणि लिहिणे ही कौशल्ये विकसित करणे हा आहे. फक्त शब्द पाठ करण्याऐवजी स्पॅनिश कशी चालते हे शिका, म्हणजे तुमचे मूल स्वतःचे निबंध, पत्रे किंवा ईमेल लिहू शकेल. शक्य तितक्या वेळा स्पॅनिश बोला, कारण दोन्ही पुस्तिकांमधील अंतर्गत मूल्यमापनात ऐकणे आणि बोलणे यांची चाचणी होते (2027 परीक्षा वर्षाच्या पुस्तिकेत सर्जनशील लेखनाचीही चाचणी होते). आमच्या लाइव्ह ऑनलाइन क्लासेसमध्ये अभ्यासक्रमात ज्याचे मूल्यमापन केले जाते, त्यानुसार आस्था हा सराव आखतात.",
+  "No. Espanoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.":
+    "नाही. Espanoria विद्यार्थ्यांना ICSE स्पॅनिशसाठी तयार करते, पण त्यांची नोंदणी करत नाही. शाळा स्वतःच्या उमेदवारांची नोंदणी करते, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
+  "No. We build practice around the format of the written paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.":
+    "नाही. आम्ही लेखी पेपरच्या स्वरूपानुसार सराव आखतो, आणि खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही. कोणीही प्रामाणिकपणे ग्रेडची हमी देऊ शकत नाही, पण विद्यार्थी योग्य कौशल्यांचा सराव करतील, याची खात्री आम्ही करू शकतो.",
+  "Find the right ICSE Spanish class for your child":
+    "तुमच्या मुलासाठी योग्य ICSE स्पॅनिश क्लास शोधा",
+  "Tell us your child's class and the exam year their school confirms, and we will suggest the right way to start.":
+    "तुमच्या मुलाची इयत्ता आणि शाळेने कन्फर्म केलेले परीक्षा वर्ष आम्हाला सांगा, आणि सुरुवात करण्याचा योग्य मार्ग आम्ही सुचवू.",
   "DELE preparation":
     "DELE ची तयारी",
   "DELE Exam Preparation Online India (14+)":

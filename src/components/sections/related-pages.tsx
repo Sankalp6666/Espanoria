@@ -24,7 +24,7 @@ type RelatedPagesProps = {
 /** Cards that link to other pages of the site. The whole card is clickable. */
 export function RelatedPages({ locale, pages, linkLabel, className }: RelatedPagesProps) {
   return (
-    <ul className={cn("grid gap-5 sm:grid-cols-2", pages.length > 3 && "lg:grid-cols-4", pages.length === 3 && "lg:grid-cols-3", className)}>
+    <ul className={cn("grid gap-5 sm:grid-cols-2", pages.length === 4 && "lg:grid-cols-4", pages.length === 3 && "lg:grid-cols-3", pages.length > 4 && "lg:grid-cols-3", className)}>
       {pages.map((page) => (
         <li
           key={page.href}

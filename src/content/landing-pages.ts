@@ -1,6 +1,7 @@
 /**
  * The "answer one question for one kind of family" pages: IB Spanish, IGCSE
- * Spanish, DELE preparation and Spanish for kids. They share one template.
+ * Spanish, ICSE Spanish, DELE preparation and Spanish for kids. They share one
+ * template.
  *
  * Every statement about an exam is taken from the exam board's or Instituto
  * Cervantes' own published documents (see references.ts), and the wording is
@@ -11,9 +12,6 @@
  *
  * Every sentence was checked by three independent reviewers (facts, owner rules
  * and advertising norms, search quality); their fixes are applied here.
- *
- * ICSE is not covered here yet: the official CISCE syllabus could not be read,
- * so no ICSE exam fact has been checked. Add it when someone can read it.
  */
 import type { Route } from "next";
 import { home } from "./home";
@@ -472,6 +470,226 @@ const igcse: LandingPageContent = {
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
+// ICSE Spanish
+//
+// Written from CISCE's own documents: the ICSE Year 2027 Regulations and the
+// Modern Foreign Languages Group-I booklets for the Year 2027 and Year 2028
+// examinations (see references.ts). The Spanish syllabus differs between those
+// two booklets, so the page presents both and says so. Only Spanish (36), the
+// Group I Second Language syllabus, is described; the Group II and Group III
+// booklets are mentioned but not summarised. The CISCE site could not be read
+// from here, so the copies hosted elsewhere are cited as copies.
+//
+// Things the documents do NOT say, and which must not be added: marks for each
+// section of the Year 2027 paper; that Creative Writing was "dropped" in Year
+// 2028 (the 2028 text just does not mention it); which class sits which exam
+// year; any equivalence between ICSE Spanish and the DELE; exam dates.
+// ─────────────────────────────────────────────────────────────────────────────
+
+const icse: LandingPageContent = {
+  id: "icse",
+  path: "/icse-spanish-classes",
+  shortName: "ICSE Spanish",
+  seo: {
+    title: "ICSE Spanish Classes Online in India",
+    description:
+      "Live online ICSE Spanish classes in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.",
+    keywords: [
+      "ICSE Spanish classes online",
+      "ICSE Spanish tutor",
+      "ICSE Spanish tutor India",
+      "ICSE Spanish syllabus",
+      "CISCE Spanish syllabus",
+      "ICSE Class 10 Spanish",
+      "ICSE Spanish (36)",
+      "Spanish as a second language ICSE",
+    ],
+    shareImage: {
+      title: "ICSE Spanish classes online",
+      subtitle: "CISCE · Classes IX and X",
+      alt: "ICSE Spanish classes online by Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Español para el ICSE_",
+    title: "ICSE Spanish classes online",
+    lead: "Live online Spanish classes in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.",
+  },
+  explainerButton: "How ICSE Spanish works",
+  overview: {
+    title: "ICSE Spanish in plain words",
+    paragraphs: [
+      "The Council for the Indian School Certificate Examinations (CISCE) conducts the ICSE (Indian Certificate of Secondary Education), the examination students take at the end of Class X, after the two-year course of Classes IX and X. Spanish is one of the Modern Foreign Languages that CISCE lists under Group I, the compulsory group of ICSE subjects (English, a Second Language, and History, Civics and Geography). Spanish can be taken as that Second Language. The written paper lasts three hours and carries 80 marks, with a further 20 marks of internal assessment that the school conducts and records.",
+      "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Espanoria does not enter students. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
+    ],
+    asideTitle: "At a glance",
+    aside: [
+      "Spanish (36), a Second Language option in Group I",
+      "One three-hour paper (80 marks) plus 20 marks of internal assessment",
+      "The syllabus changed between the Year 2027 and Year 2028 booklets",
+      "Entered through your child's school, not through Espanoria",
+      "Live online, one-to-one or in small groups",
+      "A free trial class before you start",
+    ],
+  },
+  explainer: {
+    eyebrow: "_El examen_",
+    title: "How the ICSE Spanish exam works",
+    intro:
+      "A short guide based on CISCE's own syllabus booklets for the Year 2027 and Year 2028 examinations. CISCE updates its syllabuses, so ask your child's school which examination year applies.",
+    columns: 3,
+    items: [
+      {
+        eyebrow: "Both syllabus versions",
+        title: "Where Spanish sits, and who enters your child",
+        text: "In both booklets, Spanish (36) appears under Group I. The Year 2027 regulations list Spanish among the foreign languages a school can offer as a Second Language, provided the school has the required infrastructure and experienced teachers or resource persons. They also say that candidates are entered only by the school they attend, and that private candidates are not permitted.",
+        sources: ["cisceRegs2027", "cisceSpanish2027", "cisceSpanish2028"],
+      },
+      {
+        eyebrow: "Year 2027 syllabus",
+        title: "Year 2027: the written paper",
+        text: "One paper of three hours carries 80 marks. It has five sections: a short composition in Spanish; a formal or informal letter, where the layout is part of the assessment; comprehension of an unseen passage of about 150 words, answered in Spanish; grammar, tested through vocabulary, syntax and idiom; and translation and/or dialogue writing, with a passage from Spanish into English, a passage from English into Spanish, and a dialogue of around 150 words. The syllabus text does not state marks for each section.",
+        sources: ["cisceSpanish2027"],
+      },
+      {
+        eyebrow: "Year 2027 syllabus",
+        title: "Year 2027: internal assessment",
+        text: "Schools assess listening, speaking and creative writing for 20 marks: listening 5, speaking 5 and creative writing 10. Class IX has three assessments in the year and Class X has two. For listening, a passage of about 300 words is read aloud twice. For speaking, a candidate gives an oral presentation of about two minutes, followed by about three minutes of discussion. The subject teacher and an external examiner each assess the candidate and give 10 of the 20 marks.",
+        sources: ["cisceSpanish2027"],
+      },
+      {
+        eyebrow: "Year 2028 syllabus",
+        title: "Year 2028: the written paper",
+        text: "It is still one paper of three hours and 80 marks, but the sections are different. Composition is 15 marks (about 100 to 120 words in Spanish). Email writing is 15 marks (80 to 100 words, informal or semi-formal). Comprehension is 30 marks (3 to 4 reading tasks on short texts about daily life). Grammar is 20 marks (short, focused tasks on accuracy and range).",
+        sources: ["cisceSpanish2028"],
+      },
+      {
+        eyebrow: "Year 2028 syllabus",
+        title: "Year 2028: internal assessment",
+        text: "Internal assessment is still 20 marks, but it covers listening and speaking only, 10 marks each. Classes IX and X each have four assessments in the year, and the fourth one in Class X is done by an External Examiner at the end of the year. The speaking test has three tasks and lasts 6 to 8 minutes per candidate. For listening, 2 to 3 short audio clips of 1 to 2 minutes may be used, each played twice.",
+        sources: ["cisceSpanish2028"],
+      },
+      {
+        eyebrow: "Both syllabus versions",
+        title: "Topics and grammar",
+        text: "Both booklets list topics to build into the lessons. In Year 2027 they are Myself; Holiday Time & Travel; and Work & Lifestyle, and they can be covered from any book used for teaching. In Year 2028 they are Identity & Culture; Holidays, Tourism & Travel; Health, Education & Technology; and The World Around. Each booklet has its own grammar list. Year 2027 names, among other things, the gender of nouns, _ser_ and _estar_, _por_ and _para_, and the present subjunctive. Year 2028 names, among other things, the present tense, three past tenses (_pretérito perfecto_, _pretérito indefinido_ and _pretérito imperfecto_), verbs like _gustar_, and _ir a_ + infinitive for the immediate future.",
+        sources: ["cisceSpanish2027", "cisceSpanish2028"],
+      },
+    ],
+  },
+  help: {
+    eyebrow: "_Cómo te ayudamos_",
+    title: "How our classes help ICSE students",
+    columns: 3,
+    items: [
+      {
+        title: "All four skills get regular practice",
+        text: "Both syllabus versions aim to develop listening, speaking, reading and writing, so each of the four skills gets regular practice.",
+      },
+      {
+        title: "Speaking from the first class",
+        text: "Students speak Spanish from day one. Mistakes are welcome: they are how everyone learns, and nobody is put on the spot.",
+      },
+      {
+        title: "Practice for the school's internal assessments",
+        text: "Your child's school runs the internal assessments, not us. In class, students practise listening to Spanish and speaking it, which both syllabus versions assess, and writing in Spanish, which the Year 2027 version also assesses as creative writing.",
+      },
+      {
+        title: "Understanding, not just memorising",
+        text: "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences. That helps in the composition and the letter or email, where students write their own Spanish, and in the grammar section, where they apply the patterns they have learned.",
+      },
+      {
+        title: "A qualified teacher who knows what each board asks",
+        text: "Astha holds the DELE C1 (an official Spanish diploma from Instituto Cervantes) and two teaching degrees (a B.Ed. and an M.Ed.), and has {teacher.yearsOfExperience} years of teaching experience. She teaches students of the IB, Cambridge, OxfordAQA and ICSE curricula, and plans each class around the skills the board assesses.",
+      },
+      {
+        title: "A starting point that fits",
+        text: "The free trial class shows Astha your child's level of Spanish (A1, A2, B1 or B2), so lessons begin in the right place.",
+      },
+    ],
+  },
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "What is ICSE Spanish?",
+      answer:
+        "Spanish (36) is one of the Modern Foreign Languages that CISCE lists under Group I of the ICSE (the compulsory group: English, a Second Language, and History, Civics and Geography), where it can be taken as a Second Language. There is one written paper of three hours carrying 80 marks, plus 20 marks of internal assessment that the school conducts. The Class X paper is set on the entire syllabus.",
+    },
+    {
+      question: "Which version of the syllabus does my child follow?",
+      answer:
+        "CISCE publishes a syllabus booklet for each examination year, and its Year 2027 regulations make it mandatory for Heads of Schools to ensure that registered candidates download the Regulations and Syllabuses for the year of the examination in which they are appearing. The Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so ask your child's school which examination year applies. This page covers only the Year 2027 and Year 2028 Spanish (36) syllabuses, so for any other year, check the CISCE booklet for that year.",
+    },
+    {
+      question: "What changed between the Year 2027 and Year 2028 Spanish syllabus?",
+      answer:
+        "The Year 2028 booklet (January 2026) gives marks for four written sections: composition 15, email writing 15, comprehension 30 and grammar 20. The Year 2027 text lists five sections (composition, letter, comprehension, grammar, and translation and/or dialogue writing) without marks for each. Internal assessment is listening 5, speaking 5 and creative writing 10 in the Year 2027 booklet, and listening 10 and speaking 10 in the Year 2028 booklet. The topics and grammar lists differ too.",
+    },
+    {
+      question: "How are the 80 marks divided?",
+      answer:
+        "It depends on the year. The Year 2028 booklet gives composition 15, email writing 15, comprehension 30 and grammar 20, which add up to 80. The Year 2027 text does not state marks for each section. The 20 internal marks are separate.",
+    },
+    {
+      question: "Can my child take ICSE Spanish if their school does not teach it?",
+      answer:
+        "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Espanoria cannot enter students.",
+    },
+    {
+      question: "Can my child start ICSE Spanish in Class X, or switch to it after Class IX has begun?",
+      answer:
+        "CISCE's Year 2027 regulations say that candidates cannot opt in Class X for a subject unless they were registered for it and studied it in Class IX. They also say that subject changes are not permitted after 15 September of the year of registration in Class IX. Rules can change from year to year, so ask your child's school, and check CISCE's regulations for your child's examination year.",
+    },
+    {
+      question: "Who conducts the internal assessments?",
+      answer:
+        "Your child's school does, not us. In the Year 2027 text, the subject teacher and an external examiner each assess the candidate and give 10 of the 20 marks, and the external examiner may be a teacher nominated by the school's Head who does not teach the language in that class. In the Year 2028 text, the Subject Teacher or a teacher nominated by the Head assesses all but the last Class X assessment, which an External Examiner does. We help your child prepare.",
+    },
+    {
+      question: "What level of Spanish does the ICSE course aim for?",
+      answer:
+        "The Year 2028 booklet describes what learners can do at the end of the course as competencies at level A2 of the CEFR (the Common European Framework of Reference for Languages). The Year 2027 text does not name a CEFR level. The free trial class shows Astha your child's level (A1, A2, B1 or B2), so lessons begin in the right place.",
+    },
+    {
+      question: "Is Spanish offered in Group II or Group III as well?",
+      answer:
+        "ICSE subjects are arranged in three groups. CISCE's Year 2027 Modern Foreign Languages booklets for Group II and Group III also list Spanish. This page describes Spanish (36), the Group I Second Language syllabus. If your child's school offers Spanish in another group, ask which syllabus applies, and tell us when you enquire.",
+    },
+    {
+      question: "How can my child prepare for ICSE Spanish?",
+      answer:
+        "Practise all four skills regularly, because the syllabus aims to develop listening, speaking, reading and writing. Learn how Spanish works instead of only memorising words, so your child can write their own compositions, letters or emails. Speak Spanish as often as possible, because the internal assessments in both booklets test listening and speaking (the Year 2027 booklet also tests creative writing). In our live online classes, Astha plans this practice around what the syllabus assesses.",
+    },
+    {
+      question: "Do you enter students for the exam?",
+      answer:
+        "No. Espanoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.",
+    },
+    {
+      question: "Do you use past exam papers?",
+      answer:
+        "No. We build practice around the format of the written paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.",
+    },
+    languageFaq,
+    feesFaq,
+    trialFaq,
+  ],
+  sources: {
+    title: "Sources",
+    intro:
+      "The exam facts above come from CISCE's own documents: the ICSE Year 2027 Regulations, the Modern Foreign Languages Group-I booklets for the Year 2027 and Year 2028 examinations, and the Year 2027 Group-II and Group-III booklets, which are the basis for saying that those groups also list Spanish. We could read them only as copies hosted on other websites, so please check the original on the CISCE website for the version your child's school uses.",
+    ids: ["cisceRegs2027", "cisceSpanish2027", "cisceSpanish2028", "cisceMflGroup2Y2027", "cisceMflGroup3Y2027"],
+  },
+  cta: {
+    eyebrow: "_¡Empecemos!_",
+    title: "Find the right ICSE Spanish class for your child",
+    text: "Tell us your child's class and the exam year their school confirms, and we will suggest the right way to start.",
+    primary: { label: "Book a free trial class", href: contactPath },
+  },
+  labels: labels("ICSE Spanish"),
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
 // DELE preparation
 // ─────────────────────────────────────────────────────────────────────────────
 const dele: LandingPageContent = {
@@ -843,6 +1061,6 @@ const kids: LandingPageContent = {
   labels: labels("Spanish for kids"),
 };
 
-export const landingPages = { ib, igcse, dele, kids } as const;
+export const landingPages = { ib, igcse, icse, dele, kids } as const;
 
 export type LandingPageId = keyof typeof landingPages;
