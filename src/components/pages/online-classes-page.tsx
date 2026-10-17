@@ -22,7 +22,7 @@ import { pageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers } from "@/lib/structured-data";
 
 /** The pages for each exam and age group, linked under the curricula we support. */
-const examKeys = ["ib", "igcse", "dele", "kids"] as const;
+const examKeys = ["ib", "igcse", "icse", "dele", "kids"] as const;
 
 export async function onlineClassesMetadata(locale: Locale): Promise<Metadata> {
   const { onlineClasses } = await getContent(locale);

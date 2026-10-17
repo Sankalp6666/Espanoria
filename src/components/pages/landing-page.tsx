@@ -23,9 +23,10 @@ export type RelatedKey = "online" | "summer" | "winter" | LandingPageId;
 
 /** Which other pages each page points to at the bottom. */
 const relatedPages: Record<LandingPageId, readonly RelatedKey[]> = {
-  ib: ["online", "igcse", "dele", "kids"],
-  igcse: ["online", "ib", "dele", "kids"],
-  dele: ["online", "ib", "igcse", "kids"],
+  ib: ["online", "igcse", "icse", "dele"],
+  igcse: ["online", "ib", "icse", "dele"],
+  icse: ["online", "ib", "igcse", "dele"],
+  dele: ["online", "ib", "igcse", "icse"],
   kids: ["online", "summer", "winter", "ib"],
 };
 
@@ -50,7 +51,7 @@ export async function landingMetadata(locale: Locale, id: LandingPageId): Promis
   return pageMetadata({ locale, path: page.path, seo: page.seo });
 }
 
-/** Shared layout for the IB, IGCSE, DELE and "Spanish for kids" pages. */
+/** Shared layout for the IB, IGCSE, ICSE, DELE and "Spanish for kids" pages. */
 export async function LandingPage({ locale, id }: { locale: Locale; id: LandingPageId }) {
   const t = await getContent(locale);
   const page = t.landingPages[id];

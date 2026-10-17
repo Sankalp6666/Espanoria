@@ -28,7 +28,7 @@ import { pageMetadata } from "@/lib/seo";
 import { courseListJsonLd, faqJsonLd } from "@/lib/structured-data";
 
 /** The pages for each exam and age group, linked from the home page. */
-const examKeys = ["ib", "igcse", "dele", "kids"] as const;
+const examKeys = ["ib", "igcse", "icse", "dele", "kids"] as const;
 
 export async function homeMetadata(locale: Locale): Promise<Metadata> {
   const { home } = await getContent(locale);
