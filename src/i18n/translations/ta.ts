@@ -12,6 +12,8 @@ const dictionary: Dictionary = {
     "உங்கள் _memoria_-வில் நிலைத்திருக்கும் _Español_.",
   "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.":
     "இந்தியாவில் உள்ள IB, Cambridge IGCSE, OxfordAQA மற்றும் ICSE பள்ளி மாணவர்களுக்கான லைவ் ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் மற்றும் ஸ்பானிஷ் சம்மர், விண்டர் கேம்ப்கள் — மனப்பாடத்திற்குப் பதிலாக, உண்மையான புரிதலுக்காகக் கற்பிக்கப்படுகின்றன.",
+  "Astha Sachdeva":
+    "ஆஸ்தா சச்தேவா",
   "Founder & Spanish teacher":
     "நிறுவனர் & ஸ்பானிஷ் ஆசிரியர்",
   "Espanoria Learning is an independent provider and is not an exam centre. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE or Instituto Cervantes. Their names are used only to describe the curricula and exams our students follow.":
@@ -68,6 +70,12 @@ const dictionary: Dictionary = {
     "Espanoria Learning லோகோ",
   "Frequently asked questions":
     "அடிக்கடி கேட்கப்படும் கேள்விகள்",
+  "Author:":
+    "எழுதியவர்:",
+  "Last reviewed:":
+    "கடைசியாகச் சரிபார்க்கப்பட்டது:",
+  "Share on WhatsApp":
+    "WhatsApp-இல் பகிருங்கள்",
   "Dark mode":
     "டார்க் மோட்",
   "Language":
@@ -1678,8 +1686,6 @@ const dictionary: Dictionary = {
     "WhatsApp",
   "LinkedIn":
     "LinkedIn",
-  "Astha Sachdeva":
-    "ஆஸ்தா சச்தேவா",
   "What happens next?":
     "அடுத்து என்ன நடக்கும்?",
   "We read every enquiry personally.":
