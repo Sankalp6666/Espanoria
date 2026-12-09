@@ -55,6 +55,34 @@ export function websiteJsonLd(locale: Locale): JsonLdNode {
   };
 }
 
+type WebPageInput = {
+  locale: Locale;
+  /** The page's English address, e.g. "/ib-spanish-classes". */
+  path: Route;
+  name: string;
+  description: string;
+  /** When a person last checked the page's facts, as "YYYY-MM-DD". */
+  reviewedOn: string;
+};
+
+/** The page itself: its language, who wrote it and when its facts were last checked. */
+export function webPageJsonLd({ locale, path, name, description, reviewedOn }: WebPageInput): JsonLdNode {
+  const url = absoluteUrl(localizeHref(locale, path));
+  return {
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name,
+    description: plainText(description),
+    inLanguage: localeInfo[locale].htmlLang,
+    isPartOf: { "@id": `${absoluteUrl(localizeHref(locale, "/"))}#website` },
+    about: { "@id": organizationId },
+    author: { "@id": founderId },
+    dateModified: reviewedOn,
+    lastReviewed: reviewedOn,
+  };
+}
+
 type FounderInput = { locale: Locale; description: string; jobTitle: string };
 
 /** Qualifications that are written out on the About page (DELE C1 and B1, Instituto Cervantes). */

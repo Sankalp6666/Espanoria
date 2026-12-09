@@ -14,10 +14,12 @@ type PageHeroProps = {
   breadcrumbs: readonly Crumb[];
   breadcrumbLabel: string;
   children?: ReactNode;
+  /** A small line under the buttons, e.g. who wrote the page and when it was last checked. */
+  meta?: ReactNode;
 };
 
 /** The top band of every inner page. */
-export function PageHero({ eyebrow, title, lead, breadcrumbs, breadcrumbLabel, children }: PageHeroProps) {
+export function PageHero({ eyebrow, title, lead, breadcrumbs, breadcrumbLabel, children, meta }: PageHeroProps) {
   const current = breadcrumbs.at(-1);
 
   return (
@@ -56,6 +58,7 @@ export function PageHero({ eyebrow, title, lead, breadcrumbs, breadcrumbLabel, c
           <RichText text={lead} />
         </p>
         {children ? <div className="mt-8 flex flex-wrap gap-3">{children}</div> : null}
+        {meta ? <div className={children ? "mt-6" : "mt-8"}>{meta}</div> : null}
       </Container>
     </section>
   );

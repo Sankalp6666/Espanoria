@@ -27,6 +27,13 @@ export const ui = {
   sourceList: "Sources:",
   logoAlt: "Espanoria Learning logo",
   faqTitle: "Frequently asked questions",
+  /** The line under a guide page's heading: who wrote it and when its facts were last checked. */
+  byline: {
+    author: "Author:",
+    reviewed: "Last reviewed:",
+  },
+  /** Link that opens WhatsApp with this page's title and address ready to send to a friend. */
+  shareOnWhatsapp: "Share on WhatsApp",
   theme: {
     /** The light/dark switch. Screen readers also announce whether it is on. */
     darkMode: "Dark mode",

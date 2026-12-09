@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import type { LandingPageId } from "@/content/landing-pages";
+import { pageDate } from "@/content/page-dates";
+import { brand } from "@/content/site";
 import { getContent, type SiteContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
 import { CardGrid } from "@/components/sections/card-grid";
@@ -7,6 +9,7 @@ import { CheckList } from "@/components/sections/check-list";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { FactsGrid } from "@/components/sections/facts-grid";
 import { FaqList } from "@/components/sections/faq-list";
+import { PageByline } from "@/components/sections/page-byline";
 import { PageHero } from "@/components/sections/page-hero";
 import { RelatedPages, type RelatedPage } from "@/components/sections/related-pages";
 import { ReferenceList } from "@/components/home/reference-list";
@@ -17,7 +20,8 @@ import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
-import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers } from "@/lib/structured-data";
+import { absoluteUrl } from "@/lib/site-config";
+import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers, webPageJsonLd } from "@/lib/structured-data";
 
 export type RelatedKey = "online" | "summer" | "winter" | LandingPageId;
 
@@ -48,7 +52,10 @@ export function relatedPageFor(t: SiteContent, key: RelatedKey): RelatedPage {
 
 export async function landingMetadata(locale: Locale, id: LandingPageId): Promise<Metadata> {
   const page = (await getContent(locale)).landingPages[id];
-  return pageMetadata({ locale, path: page.path, seo: page.seo });
+  return {
+    ...pageMetadata({ locale, path: page.path, seo: page.seo }),
+    authors: [{ name: brand.founder.name, url: absoluteUrl(localizeHref(locale, "/about")) }],
+  };
 }
 
 /** Shared layout for the IB, IGCSE, ICSE, DELE and "Spanish for kids" pages. */
@@ -62,6 +69,7 @@ export async function LandingPage({ locale, id }: { locale: Locale; id: LandingP
   ];
   const cta = { label: page.cta.primary.label, href: localizeHref(locale, page.cta.primary.href) };
   const related = relatedPages[id].map((key) => relatedPageFor(t, key));
+  const reviewedOn = pageDate(page.path);
 
   return (
     <>
@@ -71,6 +79,19 @@ export async function LandingPage({ locale, id }: { locale: Locale; id: LandingP
         lead={page.hero.lead}
         breadcrumbs={breadcrumbs}
         breadcrumbLabel={t.ui.breadcrumbLabel}
+        meta={
+          reviewedOn ? (
+            <PageByline
+              locale={locale}
+              labels={{ ...t.ui.byline, share: t.ui.shareOnWhatsapp, newTab: t.ui.newTab }}
+              authorName={t.site.founderName}
+              authorRole={t.site.founderRole}
+              reviewedOn={reviewedOn}
+              pageTitle={`${page.hero.title} | ${brand.name}`}
+              pageUrl={absoluteUrl(localizeHref(locale, page.path))}
+            />
+          ) : null
+        }
       >
         <ButtonLink href={cta.href}>{cta.label}</ButtonLink>
         <ButtonAnchor href="#explainer" variant="secondary">
@@ -215,6 +236,9 @@ export async function LandingPage({ locale, id }: { locale: Locale; id: LandingP
           }),
           faqJsonLd(page.faq),
           breadcrumbJsonLd(breadcrumbs),
+          ...(reviewedOn
+            ? [webPageJsonLd({ locale, path: page.path, name: page.hero.title, description: page.seo.description, reviewedOn })]
+            : []),
         ]}
       />
     </>
