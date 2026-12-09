@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import type { Route } from "next";
+import { pageDate } from "@/content/page-dates";
 import { locales, localizeHref } from "@/i18n/locales";
 import { languageAlternates } from "@/lib/seo";
 import { absoluteUrl, allowIndexing } from "@/lib/site-config";
@@ -35,8 +36,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const languages = Object.fromEntries(
       Object.entries(languageAlternates(page.path)).map(([language, href]) => [language, absoluteUrl(href)]),
     );
+    const modified = pageDate(page.path);
     return locales.map((locale) => ({
       url: absoluteUrl(localizeHref(locale, page.path)),
+      ...(modified ? { lastModified: modified } : {}),
       changeFrequency: page.changeFrequency,
       priority: page.priority,
       alternates: { languages },

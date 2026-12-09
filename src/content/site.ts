@@ -45,6 +45,8 @@ export const contact = {
   },
   whatsapp: {
     href: "https://wa.me/919643527842",
+    /** The address that opens WhatsApp's "send this message to anyone" screen (used by the Share link). */
+    share: "https://wa.me/",
   },
   linkedin: {
     href: "https://www.linkedin.com/in/astha-sachdeva-04201b1ab/",
@@ -67,6 +69,7 @@ export const site = {
   /** Default description for search engines and social sharing. */
   description:
     "Live online Spanish classes and Spanish summer and winter camps for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, taught for real understanding instead of rote memorisation.",
+  founderName: "Astha Sachdeva",
   founderRole: "Founder & Spanish teacher",
   /** Shown in the footer so no one mistakes Espanoria for an official provider. */
   independenceNote:
