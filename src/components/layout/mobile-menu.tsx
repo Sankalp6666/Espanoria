@@ -6,6 +6,7 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/locales";
 import { contact } from "@/content/site";
 import type { LinkContent } from "@/content/types";
+import { whatsappEnquiryHref } from "@/lib/enquiry";
 import { buttonClasses } from "@/components/ui/button-link";
 import { IconClose, IconMail, IconMenu, IconPhone, IconWhatsApp } from "@/components/ui/icons";
 import { Wordmark } from "@/components/brand/wordmark";
@@ -107,7 +108,7 @@ export function MobileMenu({ locale, items, enquire, labels }: MobileMenuProps) 
             <ul className="mt-6 grid gap-3 text-[0.98rem]">
               <li>
                 <a
-                  href={contact.whatsapp.href}
+                  href={whatsappEnquiryHref(pathname)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 font-semibold text-heading"

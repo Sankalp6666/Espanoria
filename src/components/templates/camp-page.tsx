@@ -162,6 +162,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         primary={cta}
         labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
         note={t.ui.ctaNote}
+        path={content.path}
       />
 
       <Section labelledBy="more-programmes-title">

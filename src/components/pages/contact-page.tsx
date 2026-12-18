@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { Container } from "@/components/ui/container";
 import { IconLinkedIn, IconMail, IconPhone, IconWhatsApp } from "@/components/ui/icons";
 import { Section } from "@/components/ui/section";
+import { whatsappEnquiryHref } from "@/lib/enquiry";
 import { pageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
@@ -90,7 +91,7 @@ export async function ContactPage({ locale }: { locale: Locale }) {
                 icon={<IconWhatsApp className="size-6" />}
                 label={page.directContact.whatsappLabel}
                 value={page.directContact.whatsappText}
-                href={contact.whatsapp.href}
+                href={whatsappEnquiryHref()}
                 newTab={t.ui.newTab}
               />
               <ContactMethod

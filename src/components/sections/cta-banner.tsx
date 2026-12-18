@@ -1,5 +1,5 @@
 import type { Route } from "next";
-import { contact } from "@/content/site";
+import { whatsappEnquiryHref } from "@/lib/enquiry";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { BackgroundBeams } from "@/components/motion/background-beams";
@@ -18,10 +18,12 @@ type CtaBannerProps = {
   labels: { whatsapp: string; newTab: string };
   /** Optional reassurance line under the buttons. */
   note?: string;
+  /** The page's address in English (for example "/spanish-winter-camp"): the WhatsApp message then says what the visitor asks about. */
+  path?: string;
 };
 
 /** A navy call-to-action band with an enquiry button and a WhatsApp option. */
-export function CtaBanner({ id, eyebrow, title, text, primary, labels, note }: CtaBannerProps) {
+export function CtaBanner({ id, eyebrow, title, text, primary, labels, note, path }: CtaBannerProps) {
   return (
     <section aria-labelledby={id} className="theme-dark bg-night relative overflow-hidden">
       <Glow variant="night" />
@@ -42,7 +44,7 @@ export function CtaBanner({ id, eyebrow, title, text, primary, labels, note }: C
             {primary.label}
             <IconArrowRight className="size-5 rtl:-scale-x-100" />
           </ButtonLink>
-          <ButtonAnchor href={contact.whatsapp.href} variant="outline-light" newTab>
+          <ButtonAnchor href={whatsappEnquiryHref(path)} variant="outline-light" newTab>
             <IconWhatsApp className="size-5" />
             {labels.whatsapp}
             <span className="sr-only">{labels.newTab}</span>

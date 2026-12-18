@@ -213,6 +213,7 @@ export async function LandingPage({ locale, id }: { locale: Locale; id: LandingP
         primary={cta}
         labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
         note={t.ui.ctaNote}
+        path={page.path}
       />
 
       <Section labelledBy="landing-more-title">

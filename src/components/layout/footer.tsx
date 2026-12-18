@@ -3,6 +3,7 @@ import type { UpcomingChannel } from "@/content/coming-soon";
 import { contact } from "@/content/site";
 import { getContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
+import { whatsappEnquiryHref } from "@/lib/enquiry";
 import { Container } from "@/components/ui/container";
 import { fillTemplate } from "@/components/ui/fill-template";
 import {
@@ -87,7 +88,7 @@ export async function Footer({ locale }: { locale: Locale }) {
               </a>
             </li>
             <li>
-              <a href={contact.whatsapp.href} target="_blank" rel="noopener noreferrer" className={linkClass}>
+              <a href={whatsappEnquiryHref()} target="_blank" rel="noopener noreferrer" className={linkClass}>
                 <IconWhatsApp className="size-5 shrink-0 text-gold-400" />
                 WhatsApp
                 <span className="sr-only">{ui.newTab}</span>
