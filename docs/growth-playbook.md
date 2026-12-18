@@ -21,7 +21,7 @@ This is how you tell Google the site exists and see what people search for.
 
 1. Go to Search Console and add a **URL-prefix** property with your site address (a `vercel.app` address cannot be verified by DNS).
 2. Choose the **HTML tag** method. Copy only the code inside `content="..."`.
-3. In Vercel, open the project, go to Settings, then Environment Variables, and add `GOOGLE_SITE_VERIFICATION` with that code (Production). Redeploy, then press Verify.
+3. Put that code in `src/content/search-engines.ts` (or, in Vercel, under Settings, then Environment Variables, as `GOOGLE_SITE_VERIFICATION` for Production; a value there wins). Redeploy, then press Verify. The first code is already in that file.
 4. In Search Console open **Sitemaps** and submit `sitemap.xml`.
 5. Open **URL Inspection**, paste each of these pages and press **Request indexing**: the home page, `/ib-spanish-classes`, `/igcse-spanish-classes`, `/icse-spanish-classes`, `/dele-exam-preparation`, `/online-spanish-classes`.
 

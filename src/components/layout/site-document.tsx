@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { searchEngineCodes } from "@/content/search-engines";
 import { brand, contact } from "@/content/site";
 import { getContent } from "@/i18n/content";
 import { defaultLocale, localeInfo, localizeHref, type Locale } from "@/i18n/locales";
@@ -18,8 +19,10 @@ import { ThemeScript } from "./theme-script";
 import { TranslationNotice } from "./translation-notice";
 import { WhatsAppButton } from "./whatsapp-button";
 
-const googleVerification = process.env.GOOGLE_SITE_VERIFICATION?.trim();
-const bingVerification = process.env.BING_SITE_VERIFICATION?.trim();
+const googleVerification =
+  process.env.GOOGLE_SITE_VERIFICATION?.trim() || searchEngineCodes.google;
+const bingVerification =
+  process.env.BING_SITE_VERIFICATION?.trim() || searchEngineCodes.bing;
 
 /** Metadata shared by every page in one language (pages add their own on top). */
 export async function siteMetadata(locale: Locale): Promise<Metadata> {

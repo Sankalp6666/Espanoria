@@ -168,8 +168,8 @@ The contact details themselves (email address, phone number, WhatsApp link and L
    | --- | --- | --- |
    | `NEXT_PUBLIC_SITE_URL` | `https://<your-project>.vercel.app` | Your production address. You can leave it empty for the very first deploy: the site then uses Vercel's production URL automatically. |
    | `NEXT_PUBLIC_ALLOW_INDEXING` | `true` for production | `false` keeps search engines away (use it for previews and test sites). **Indexing is switched ON for the production site** (decided by the owner on 2026-10-16, while some camp details were still "soon"). |
-   | `GOOGLE_SITE_VERIFICATION` | *(optional)* | From Google Search Console, later |
-   | `BING_SITE_VERIFICATION` | *(optional)* | From Bing Webmaster Tools, later |
+   | `GOOGLE_SITE_VERIFICATION` | *(optional)* | From Google Search Console. The current code is already written in `src/content/search-engines.ts`; a value set here wins over it. |
+   | `BING_SITE_VERIFICATION` | *(optional)* | From Bing Webmaster Tools, later (or write it in `src/content/search-engines.ts`). |
 
    Apply them to **Production** (and **Preview** if you use preview deployments).
 5. Click **Deploy**. When it finishes, open the `*.vercel.app` URL.
@@ -219,7 +219,7 @@ What actually moves rankings (honest advice):
 2. **Google Business Profile, if you are eligible.** Google's rules say a Business Profile is for businesses that meet customers in person, so an online-only teacher may not qualify (the in-person camp may make you eligible once its venue is confirmed). Check Google's current rules before applying and never use a false address. The step-by-step plan, with copy to paste for every profile, is in [`docs/growth-playbook.md`](docs/growth-playbook.md).
 3. **Link to the site** from your LinkedIn profile, WhatsApp Business profile, and — when they launch — your YouTube and Instagram.
 4. **Add real content over time**: genuine testimonials (with written permission), photos from camps (with parental consent), and when you start them, short articles or videos.
-5. **Register with Google Search Console and Bing Webmaster Tools** (free, needs Astha's Google account) and submit `/sitemap.xml`. It shows which searches bring people, and lets Google know about new pages sooner. Put the verification code in `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` and redeploy.
+5. **Register with Google Search Console and Bing Webmaster Tools** (free, needs Astha's Google account) and submit `/sitemap.xml`. It shows which searches bring people, and lets Google know about new pages sooner. The Google code is already in `src/content/search-engines.ts`; put a Bing code there (or in `BING_SITE_VERIFICATION`) and redeploy.
 6. **Buy the custom domain early.** `*.vercel.app` is a shared domain with little authority of its own, and every search ranking built on it has to be rebuilt after a move (301 redirects keep most of it). When the domain is bought, follow §8 and keep the old address redirecting for at least a year.
 7. If the business is based in a particular city (e.g. Gurugram), add it to the page keywords and to the camp location text — local searches matter.
 
