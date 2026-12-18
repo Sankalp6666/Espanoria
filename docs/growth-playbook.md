@@ -13,6 +13,53 @@ The website is technically ready: every page is fast, accessible, translated int
 
 ---
 
+## Launch day: texts to copy and paste
+
+The website address below is today's. When you move to your own domain, replace it everywhere (and see the last section).
+
+**WhatsApp message to people who know Astha (send personally, or to groups you belong to, never to strangers):**
+
+> Hello! I have launched the website for Espanoria Learning: live online Spanish classes for IB, IGCSE, OxfordAQA and ICSE students, taught for real understanding instead of rote learning, and a free trial class to start. Have a look at https://espanoria.vercel.app. If you know a parent or student who might like it, please share it with them. Thank you! – Astha
+
+**The same in Hindi** (ask a Hindi-speaking friend to read it once before sending):
+
+> नमस्ते! मैंने Espanoria Learning की वेबसाइट शुरू की है: IB, IGCSE, OxfordAQA और ICSE के विद्यार्थियों के लिए लाइव ऑनलाइन स्पैनिश क्लासेस, जो रटने पर नहीं, समझने पर आधारित हैं, और शुरुआत एक मुफ़्त ट्रायल क्लास से होती है। वेबसाइट देखिए: https://espanoria.vercel.app। अगर आपके किसी परिचित को यह उपयोगी लगे तो कृपया उन्हें भेज दीजिए। धन्यवाद! – आस्था
+
+**LinkedIn post:**
+
+> I am happy to share the launch of Espanoria Learning: live online Spanish classes for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India.
+>
+> Many students memorise Spanish for a test and forget it. We teach how Spanish really works (its sounds, patterns and structure) so that it lasts.
+>
+> What you will find: one-to-one and small-group classes from A1 to B2, a free trial class, DELE exam preparation, plain-English guides to each course, and a website in English and 12 Indian languages.
+>
+> https://espanoria.vercel.app
+>
+> If you are a teacher, coordinator or parent who knows a student who would like to try Spanish, a share would mean a lot.
+>
+> #Spanish #LanguageLearning #IBDiploma #IGCSE #ICSE #DELE #India
+
+**Instagram or Facebook (caption), with the link in the bio:**
+
+> Español that stays in your memoria. Espanoria Learning is live! Live online Spanish classes for IB, IGCSE, OxfordAQA and ICSE students in India, taught for understanding, not rote learning. Free trial class to start. Link in bio. #LearnSpanish #IBSpanish #IGCSESpanish #ICSESpanish #DELE #SpanishForKids
+
+**Profile text (for directories and social bios):**
+
+- Short (about 140 characters): `Live online Spanish classes and holiday camps for IB, IGCSE, OxfordAQA and ICSE students in India. Taught by Astha Sachdeva (DELE C1).`
+- Longer: `Espanoria Learning teaches Spanish for real understanding, not rote memorisation. Live online classes, one-to-one or in small groups, from A1 to B2, for students of IB, Cambridge IGCSE, OxfordAQA and ICSE schools in India, with a free trial class first. Astha Sachdeva holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed. The website is in English and 12 Indian languages.`
+
+Keep to what the website says: no "best", "number one" or "guaranteed", no prices in messages (the website has the current ones), no school name, and no claim of being connected to the IB, Cambridge, OxfordAQA, CISCE or Instituto Cervantes.
+
+**A simple first two weeks**
+
+1. **Day 1:** Search Console (verify, submit the sitemap), Bing (import from Search Console), LinkedIn headline and About, WhatsApp Business profile.
+2. **Day 2:** send the WhatsApp message personally to 20 to 30 people who know Astha, and ask them to forward it to any parent who might like it.
+3. **Day 3:** the LinkedIn post, then the Instagram or Facebook page with the link in the bio.
+4. **Days 4 to 7:** two or three marketplace profiles (step 5). In parent or teacher groups you already belong to, answer questions helpfully and link the matching guide page only when it answers the question.
+5. **Days 8 to 14:** after the first trial classes, ask families (only if they are happy) for honest feedback. Publish a testimonial only with written permission. Check Search Console, **Pages** and **Performance**.
+
+---
+
 ## Week 1 (in this order)
 
 ### 1. Google Search Console (15 minutes, free)
@@ -102,6 +149,8 @@ These are the questions parents search for. Ask for one at a time, and each page
 In Search Console, look at **Performance**: *impressions* (how often the site appears), *clicks*, the *queries* and *pages* lists. In the first weeks the first thing to appear will be searches for your own name. Do not worry about position numbers early; watch whether impressions grow month on month. **Pages** and **Indexing** show which pages Google has taken in and why others have not.
 
 ## When you buy the custom domain (the biggest boost)
+
+**Buy it early.** Every link, profile and mention you collect on the `vercel.app` address has to be moved later, and a redirect keeps most, not all, of its value. On 18 December 2026 Vercel's price list showed `espanoria.com` available at about US$12 a year (also `espanorialearning.com` and `learnespanoria.com` at the same price; `.in` and `.co.in` versions of both names were not available there). Check the price again before buying. Any registrar works; buying through Vercel makes the connection automatic.
 
 1. Buy a domain you will keep for years (for example the brand name). Add it to the Vercel project.
 2. In Vercel set `NEXT_PUBLIC_SITE_URL` to the new address (and keep `NEXT_PUBLIC_ALLOW_INDEXING=true`), then redeploy.
