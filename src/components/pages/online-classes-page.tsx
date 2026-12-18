@@ -183,6 +183,7 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
         primary={cta}
         labels={{ whatsapp: t.ui.whatsappUs, newTab: t.ui.newTab }}
         note={t.ui.ctaNote}
+        path={page.path}
       />
 
       <Section labelledBy="online-more-title">
