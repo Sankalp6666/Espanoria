@@ -19,6 +19,7 @@ const pages: readonly SitemapPage[] = [
   { path: "/ib-spanish-classes", changeFrequency: "monthly", priority: 0.8 },
   { path: "/igcse-spanish-classes", changeFrequency: "monthly", priority: 0.8 },
   { path: "/icse-spanish-classes", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/cbse-spanish-classes", changeFrequency: "monthly", priority: 0.8 },
   { path: "/dele-exam-preparation", changeFrequency: "monthly", priority: 0.8 },
   { path: "/spanish-classes-for-kids", changeFrequency: "monthly", priority: 0.8 },
   { path: "/about", changeFrequency: "yearly", priority: 0.7 },

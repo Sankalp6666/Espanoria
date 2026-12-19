@@ -13,6 +13,7 @@ const topics: Readonly<Record<string, string>> = {
   "/ib-spanish-classes": "IB Spanish classes",
   "/igcse-spanish-classes": "IGCSE Spanish classes",
   "/icse-spanish-classes": "ICSE Spanish classes",
+  "/cbse-spanish-classes": "CBSE Spanish classes",
   "/dele-exam-preparation": "DELE exam preparation",
   "/spanish-classes-for-kids": "Spanish classes for kids",
 };

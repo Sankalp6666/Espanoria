@@ -15,6 +15,7 @@ export const pageDates = {
   "/ib-spanish-classes": "2026-10-16",
   "/igcse-spanish-classes": "2026-10-16",
   "/icse-spanish-classes": "2026-10-17",
+  "/cbse-spanish-classes": "2026-12-19",
   "/dele-exam-preparation": "2026-10-16",
   "/spanish-classes-for-kids": "2026-10-16",
   "/about": "2026-10-16",

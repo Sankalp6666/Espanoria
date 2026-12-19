@@ -294,6 +294,18 @@ export const references = {
       "Council for the Indian School Certificate Examinations (2025). ICSE Examination Year 2027: Modern Foreign Languages, Group-III (includes Spanish, 54), February 2025. Copy hosted on an education portal.",
     url: "https://cdn.aglasem.com/aglasem-doc/5af1423c-b95f-4203-a165-6464643c009a/5af1423c-b95f-4203-a165-6464643c009a.pdf",
   },
+  cbseCircular2026: {
+    short: "CBSE, Circular Acad-49/2026 (three-language scheme)",
+    citation:
+      "Central Board of Secondary Education (2026). Circular No. Acad-49/2026, 10 July 2026: Guidelines for Implementation of Three-Language Scheme from academic Session 2026-27 onwards.",
+    url: "https://cbseacademic.nic.in/web_material/Circulars/2026/49_Circular_2026.pdf",
+  },
+  cbseSpanish2025: {
+    short: "CBSE, Spanish (Code 096), Classes IX and X, 2025-26",
+    citation:
+      "Central Board of Secondary Education. Spanish (Code 096), Classes IX and X, curriculum 2025-26: syllabus and examination structure.",
+    url: "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Spanish_Sec_2025-26.pdf",
+  },
   cambridge0530New: {
     short: "Cambridge IGCSE Spanish 0530, syllabus for 2028–2030",
     citation:

@@ -26,7 +26,7 @@ import { absoluteUrl } from "@/lib/site-config";
 import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers, webPageJsonLd } from "@/lib/structured-data";
 
 /** The pages for each exam and age group, linked under the curricula we support. */
-const examKeys = ["ib", "igcse", "icse", "dele", "kids"] as const;
+const examKeys = ["ib", "igcse", "icse", "cbse", "dele", "kids"] as const;
 
 export async function onlineClassesMetadata(locale: Locale): Promise<Metadata> {
   const { onlineClasses } = await getContent(locale);
