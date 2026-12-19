@@ -121,6 +121,8 @@ Parents trust other parents. The website has no testimonials because none have b
 
 ## Links and mentions you can earn honestly
 
+A checked list of places to be listed, with what each one says about cost and how to join, is in [link-opportunities.md](link-opportunities.md).
+
 - **Share the guides.** Every guide page has a "Share on WhatsApp" link. Parents' groups for IB, IGCSE and ICSE families are where these questions are asked; share a guide when it answers a question someone actually asked, never as spam.
 - **Teachers and coordinators.** IB coordinators and language heads are asked the "which course/level?" questions every year. A short, polite message offering the relevant guide, with no obligation, is fine:
   `Hello <name>, I am Astha Sachdeva, a Spanish teacher. I wrote a plain-English guide to <IB / IGCSE / ICSE> Spanish based on the board's own documents, in case it helps families at your school: <page address>. No obligation at all, and I would be glad to correct anything that is out of date.`
