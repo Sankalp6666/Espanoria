@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { pageDate } from "@/content/page-dates";
 import type { Programme } from "@/content/programmes";
+import { brand } from "@/content/site";
 import { getContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
 import { CardGrid } from "@/components/sections/card-grid";
@@ -8,6 +10,7 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { FactsGrid } from "@/components/sections/facts-grid";
 import { FaqList } from "@/components/sections/faq-list";
 import { ForStudents } from "@/components/sections/for-students";
+import { PageByline } from "@/components/sections/page-byline";
 import { PageHero } from "@/components/sections/page-hero";
 import { ProgramCards } from "@/components/sections/program-cards";
 import { Schedule } from "@/components/sections/schedule";
@@ -18,7 +21,8 @@ import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
-import { breadcrumbJsonLd, campOffers, courseJsonLd, faqJsonLd } from "@/lib/structured-data";
+import { absoluteUrl } from "@/lib/site-config";
+import { breadcrumbJsonLd, campOffers, courseJsonLd, faqJsonLd, webPageJsonLd } from "@/lib/structured-data";
 
 export type CampKey = "summerCamp" | "winterCamp";
 
@@ -29,7 +33,10 @@ const programmeIds: Record<CampKey, Programme["id"]> = {
 
 export async function campMetadata(locale: Locale, camp: CampKey): Promise<Metadata> {
   const content = (await getContent(locale))[camp];
-  return pageMetadata({ locale, path: content.path, seo: content.seo });
+  return {
+    ...pageMetadata({ locale, path: content.path, seo: content.seo }),
+    authors: [{ name: brand.founder.name, url: absoluteUrl(localizeHref(locale, "/about")) }],
+  };
 }
 
 /** Shared layout for the Summer Camp and Winter Camp pages. */
@@ -43,6 +50,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
     { name: content.shortName, path: localizeHref(locale, content.path) },
   ];
   const cta = { label: content.cta.primary.label, href: localizeHref(locale, content.cta.primary.href) };
+  const reviewedOn = pageDate(content.path);
 
   return (
     <>
@@ -52,6 +60,19 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
         lead={content.hero.lead}
         breadcrumbs={breadcrumbs}
         breadcrumbLabel={t.ui.breadcrumbLabel}
+        meta={
+          reviewedOn ? (
+            <PageByline
+              locale={locale}
+              labels={{ ...t.ui.byline, share: t.ui.shareOnWhatsapp, newTab: t.ui.newTab }}
+              authorName={t.site.founderName}
+              authorRole={t.site.founderRole}
+              reviewedOn={reviewedOn}
+              pageTitle={`${content.hero.title} | ${brand.name}`}
+              pageUrl={absoluteUrl(localizeHref(locale, content.path))}
+            />
+          ) : null
+        }
       >
         <p className="w-full">
           <span className="inline-flex items-center gap-2 rounded-full border border-gold-400/70 bg-card px-4 py-1.5 text-sm font-semibold text-heading shadow-card">
@@ -186,6 +207,9 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
           }),
           faqJsonLd(content.faq),
           breadcrumbJsonLd(breadcrumbs),
+          ...(reviewedOn
+            ? [webPageJsonLd({ locale, path: content.path, name: content.hero.title, description: content.seo.description, reviewedOn })]
+            : []),
         ]}
       />
     </>

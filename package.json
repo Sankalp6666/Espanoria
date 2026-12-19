@@ -4,7 +4,7 @@
   "private": true,
   "description": "Website for Espanoria Learning — Spanish summer camps, winter camps and live online Spanish classes.",
   "engines": {
-    "node": ">=20.9.0"
+    "node": ">=20.9.0 <25"
   },
   "scripts": {
     "dev": "next dev",
