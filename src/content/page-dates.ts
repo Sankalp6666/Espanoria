@@ -1,7 +1,8 @@
 /**
  * When a person last checked each page's facts or changed what it says, as
  * "YYYY-MM-DD", keyed by the page's English address. It feeds the "Last
- * reviewed" line on the guide pages, the sitemap and the structured data.
+ * reviewed" line on the guide, camp and online-class pages, the sitemap and
+ * the structured data.
  *
  * Update a page's date whenever you re-check or change it: a wrong date is
  * worse than none, and search engines learn to ignore dates that are not true.
