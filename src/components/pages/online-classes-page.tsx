@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageDate } from "@/content/page-dates";
+import { brand } from "@/content/site";
 import { getContent } from "@/i18n/content";
 import { localizeHref, type Locale } from "@/i18n/locales";
 import { CardGrid } from "@/components/sections/card-grid";
@@ -7,6 +9,7 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { FactsGrid } from "@/components/sections/facts-grid";
 import { FaqList } from "@/components/sections/faq-list";
 import { ForStudents } from "@/components/sections/for-students";
+import { PageByline } from "@/components/sections/page-byline";
 import { PageHero } from "@/components/sections/page-hero";
 import { ProgramCards } from "@/components/sections/program-cards";
 import { RelatedPages } from "@/components/sections/related-pages";
@@ -19,14 +22,18 @@ import { RichText } from "@/components/ui/rich-text";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
-import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers } from "@/lib/structured-data";
+import { absoluteUrl } from "@/lib/site-config";
+import { breadcrumbJsonLd, courseJsonLd, faqJsonLd, onlineClassOffers, webPageJsonLd } from "@/lib/structured-data";
 
 /** The pages for each exam and age group, linked under the curricula we support. */
 const examKeys = ["ib", "igcse", "icse", "dele", "kids"] as const;
 
 export async function onlineClassesMetadata(locale: Locale): Promise<Metadata> {
   const { onlineClasses } = await getContent(locale);
-  return pageMetadata({ locale, path: onlineClasses.path, seo: onlineClasses.seo });
+  return {
+    ...pageMetadata({ locale, path: onlineClasses.path, seo: onlineClasses.seo }),
+    authors: [{ name: brand.founder.name, url: absoluteUrl(localizeHref(locale, "/about")) }],
+  };
 }
 
 export async function OnlineClassesPage({ locale }: { locale: Locale }) {
@@ -38,6 +45,7 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
     { name: page.labels.breadcrumb, path: localizeHref(locale, page.path) },
   ];
   const cta = { label: page.cta.primary.label, href: localizeHref(locale, page.cta.primary.href) };
+  const reviewedOn = pageDate(page.path);
 
   return (
     <>
@@ -47,6 +55,19 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
         lead={page.hero.lead}
         breadcrumbs={breadcrumbs}
         breadcrumbLabel={t.ui.breadcrumbLabel}
+        meta={
+          reviewedOn ? (
+            <PageByline
+              locale={locale}
+              labels={{ ...t.ui.byline, share: t.ui.shareOnWhatsapp, newTab: t.ui.newTab }}
+              authorName={t.site.founderName}
+              authorRole={t.site.founderRole}
+              reviewedOn={reviewedOn}
+              pageTitle={`${page.hero.title} | ${brand.name}`}
+              pageUrl={absoluteUrl(localizeHref(locale, page.path))}
+            />
+          ) : null
+        }
       >
         <ButtonLink href={cta.href}>{cta.label}</ButtonLink>
         <ButtonAnchor href="#timings-and-fees" variant="secondary">
@@ -207,6 +228,9 @@ export async function OnlineClassesPage({ locale }: { locale: Locale }) {
           }),
           faqJsonLd(page.faq),
           breadcrumbJsonLd(breadcrumbs),
+          ...(reviewedOn
+            ? [webPageJsonLd({ locale, path: page.path, name: page.hero.title, description: page.seo.description, reviewedOn })]
+            : []),
         ]}
       />
     </>
