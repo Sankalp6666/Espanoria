@@ -696,13 +696,12 @@ const icse: LandingPageContent = {
 const cbse: LandingPageContent = {
   id: "cbse",
   path: "/cbse-spanish-classes",
-  shortName: "CBSE Spanish",
+  shortName: "Spanish and CBSE",
   seo: {
-    title: "CBSE Spanish Classes and Third-Language Rules",
+    title: "CBSE Spanish Third Language: Rules and Classes",
     description:
-      "Live online Spanish classes for CBSE students, with a free trial class. A plain-English guide to CBSE's three-language rules and Spanish syllabus.",
+      "Can Spanish be your child's CBSE third language? A plain-English guide to the July 2026 circular and the Code 096 syllabus, plus live online Spanish classes.",
     keywords: [
-      "CBSE Spanish classes online",
       "CBSE Spanish third language",
       "Spanish as third language CBSE",
       "CBSE three language policy Spanish",
@@ -711,32 +710,33 @@ const cbse: LandingPageContent = {
       "CBSE Class 9 Spanish",
       "CBSE Class 10 Spanish",
       "CBSE R3 language Spanish",
-      "Spanish tutor for CBSE students",
+      "CBSE Spanish classes online",
+      "Spanish classes online India",
     ],
     shareImage: {
-      title: "CBSE Spanish classes online",
-      subtitle: "Three-language scheme · Spanish (096)",
-      alt: "CBSE Spanish classes online by Espanoria Learning",
+      title: "Online Spanish classes and the CBSE rules",
+      subtitle: "An independent guide · Three-language scheme",
+      alt: "Online Spanish classes and the CBSE rules, by Espanoria Learning",
     },
   },
   hero: {
-    eyebrow: "_Español para el CBSE_",
-    title: "CBSE Spanish classes online",
-    lead: "Live online Spanish classes in India for CBSE students, with a plain-English guide to what CBSE's 2026 three-language scheme says about Spanish and what its Spanish syllabus covers.",
+    eyebrow: "_Español en el CBSE_",
+    title: "Online Spanish classes and the CBSE rules",
+    lead: "Under CBSE's July 2026 circular, Spanish can be a student's third language (R3) provided the other two are Bhartiya Bhashas (Indian languages such as Hindi or Tamil), with some relaxations and exemptions. Below: the rules class by class, and our live online Spanish classes in India for school students.",
   },
   explainerButton: "Spanish and the CBSE rules",
   overview: {
-    title: "Spanish and CBSE in plain words",
+    title: "Spanish as a third language in CBSE, in plain words",
     paragraphs: [
-      "The Central Board of Secondary Education (CBSE) is an autonomous organisation under the Ministry of Education, Government of India. In its circular of 10 July 2026 (Acad-49/2026), CBSE set out a three-language scheme for schools from the 2026-27 session. Two of the three languages must be Bhartiya Bhashas, which CBSE calls native Indian languages. A non-native language can be the third language, called R3, only if the other two are Bhartiya Bhashas. The circular lists Spanish among its examples of non-native languages.",
-      "CBSE also publishes a Spanish syllabus (Code 096) for Classes IX and X. Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. Espanoria is an independent provider: we are not part of CBSE, and we do not enter students for any exam. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
+      "The Central Board of Secondary Education (CBSE) is an autonomous organisation under the Ministry of Education, Government of India. In its circular of 10 July 2026 (Acad-49/2026), CBSE set out a three-language scheme for schools from the 2026-27 session. Two of the three languages must be Bhartiya Bhashas, which CBSE calls native Indian languages, such as Hindi, Tamil or Sanskrit. Here, native means native to India, not necessarily your child's mother tongue. A non-native language can be the third language, called R3, provided that the other two are Bhartiya Bhashas. The circular lists English, French, German, Arabic and Spanish as examples of non-native languages, and it also gives some relaxations and exemptions.",
+      "CBSE also publishes a Spanish syllabus (subject code 096) for Classes IX and X (Classes 9 and 10). Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. The circular is about the languages a school teaches. It does not mention classes outside school, and classes outside school do not change what your child's school requires. Espanoria is an independent provider. It is not affiliated with, authorised or endorsed by CBSE, and it does not enter students for any exam. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
     ],
     asideTitle: "At a glance",
     aside: [
       "Circular Acad-49/2026 (10 July 2026): three languages, at least two of them Bhartiya Bhashas",
-      "Spanish is listed as a non-native language",
-      "A non-native language can be the third language (R3) only if the other two are Bhartiya Bhashas, with relaxations for current students",
-      "A CBSE Spanish syllabus (Code 096) exists for Classes IX and X",
+      "Spanish is one of the circular's examples of a non-native language",
+      "A non-native language can be the third language (R3), provided the other two are Bhartiya Bhashas, with some relaxations and exemptions",
+      "CBSE publishes a Spanish syllabus (code 096) for Classes IX and X",
       "Your child's school decides what it offers",
       "Live online classes, one-to-one or in small groups",
       "A free trial class before you start",
@@ -746,72 +746,72 @@ const cbse: LandingPageContent = {
     eyebrow: "_Las reglas_",
     title: "What CBSE says about Spanish",
     intro:
-      "A short guide based on CBSE's own circular and Spanish syllabus. Rules can change, so ask your child's school how they apply this year.",
+      "A short guide based on CBSE's own documents. It is general information, not school or legal advice. Rules can change, so ask your child's school how they apply in 2026-27.",
     columns: 3,
     items: [
       {
         eyebrow: "The three-language scheme",
         title: "The rule",
-        text: "From 2026-27, the scheme asks for three languages, and at least two of them must be Bhartiya Bhashas. A non-native language can be the third language (R3), provided the other two are Bhartiya Bhashas. The circular's examples of Bhartiya Bhashas include Hindi, Sanskrit, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Odia and Assamese. Its examples of non-native languages are English, French, German, Arabic and Spanish.",
+        text: "From 2026-27, the scheme asks for three languages (Class X in 2026-27 is not affected), and at least two of them must be Bhartiya Bhashas. A non-native language can be the third language (R3), provided the other two are Bhartiya Bhashas. The circular's examples of Bhartiya Bhashas include Hindi, Sanskrit, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Odia and Assamese. Its examples of non-native languages include English, French, German, Arabic and Spanish. The next cards explain the relaxations and exemptions.",
         sources: ["cbseCircular2026"],
       },
       {
         eyebrow: "By class, in 2026-27",
         title: "Who is affected",
-        text: "Class X: no change. Students continue with two languages, and no third language is required. Class IX: every student studies three languages, continuing the combination they studied in Class VIII, and one of them is R3. Classes VII and VIII: students will study three languages in Classes IX and X. Class VI and later batches: two of the three languages are Bhartiya Bhashas.",
+        text: "Class X (Class 10): no change. Students continue with two languages, and no third language is required. Class IX (Class 9): every student studies three languages, continuing the combination they studied in Class VIII. At least two must be Bhartiya Bhashas, subject to the relaxation and exemptions below, and one of the three is R3. Classes VII and VIII (Classes 7 and 8): students will study three languages in Classes IX and X, two of them Bhartiya Bhashas. Class VI (Class 6) and later batches: two of the three languages are Bhartiya Bhashas.",
         sources: ["cbseCircular2026"],
       },
       {
-        eyebrow: "A one-time relaxation",
+        eyebrow: "A relaxation in 2026-27",
         title: "Two non-native languages already",
-        text: "A student now in Class IX who already studies two non-native languages (the circular's example is English and French) may continue with them, and must add one Bhartiya Bhasha as the third language (R3). Students now in Classes VII and VIII who have already chosen two non-native languages need to study one Bhartiya Bhasha and continue it until Class X.",
+        text: "A student who is in Class IX in 2026-27 and already studies two non-native languages (the circular's example is English and French) may continue with them, and must add one Bhartiya Bhasha as the third language (R3). Students who are in Classes VII and VIII in 2026-27 and have already selected and started studying two non-native languages need to study one Bhartiya Bhasha and continue it until Class X.",
         sources: ["cbseCircular2026"],
       },
       {
         eyebrow: "Assessment",
         title: "How the third language is assessed",
-        text: "For students now in Classes IX, VII and VIII, the school assesses R3 through internal, school-based assessment only, and there is no CBSE Board examination in R3 when they reach Class X. They must still clear R3 in the school-based assessment to receive the Secondary School Examination pass certificate. For students now in Class VI, and later batches, the circular says they will take the Board examination of R3 when they reach Class X.",
+        text: "For students who are in Classes IX, VII and VIII in 2026-27, the school assesses R3 through internal, school-based assessment only, and there is no CBSE Board examination in R3 when they reach Class X. They must still clear R3 in the school-based assessment in Class X to receive the Secondary School Examination pass certificate. A Class IX student who does not qualify in R3 is still promoted to Class X, but must clear the Class IX R3 assessment there. For students who are in Class VI in 2026-27, and later batches, the circular says they will take the Board examination of R3 when they reach Class X.",
         sources: ["cbseCircular2026"],
       },
       {
         eyebrow: "Exemptions",
         title: "Who is exempt",
-        text: "The circular exempts three groups from the three-language policy: children with special needs (relaxations and exemptions as per the RPwD Act, 2016), schools outside India (full exemption from a native Indian language as the third language), and foreign students returning to India (also exempt from studying a native Indian language as the third language). If parents or guardians move to another state, the student may continue in Class IX with the language combination they chose as R3 in the Middle Stage.",
+        text: "The circular lists three exempted categories: children with special needs (relaxations and exemptions as per the RPwD Act, 2016), schools outside India (full exemption from a native Indian language as the third language), and foreign students returning to India (also exempt from studying a native Indian language as the third language). The circular does not say who counts as a foreign student returning to India, so ask your school. Separately, if parents or guardians move to another state, the student may continue in Class IX with the combination of languages they chose as R3 in the Middle Stage (Classes VI to VIII).",
         sources: ["cbseCircular2026"],
       },
       {
-        eyebrow: "CBSE Spanish syllabus (Code 096)",
+        eyebrow: "What schools may offer",
+        title: "Spanish as a school's choice",
+        text: "CBSE's 2026-27 curriculum document says that schools may choose any language from CBSE's list of subjects, which includes Spanish, provided that at least two of the three languages (R1, R2 and R3) are native Indian languages. It also says that schools may offer a foreign language as part of the three-language formula along with two native Indian languages, or as a fourth additional language.",
+        sources: ["cbseCurriculum2026"],
+      },
+      {
+        eyebrow: "CBSE Spanish syllabus (code 096)",
         title: "What the syllabus aims for",
-        text: "CBSE's Spanish syllabus for Classes IX and X (2025-26 edition) introduces the basic elements of the Spanish language and culture. It aims to develop receptive, productive and interactive skills, so that students can respond in a defined range of everyday situations at a basic level, and it says that speaking and listening are assessed as part of practical learning. Each class has four parts: reading, writing, applied grammar, and culture, civilisation and literature.",
-        sources: ["cbseSpanish2025"],
+        text: "CBSE's Spanish syllabus for Classes IX and X (2026-27 edition) introduces the basic elements of the Spanish language and culture. It aims to develop receptive, productive and interactive skills, so that students can respond in a defined range of everyday situations at a basic level, and it says that speaking and listening are assessed as part of practical learning. Each class has four parts: reading, writing, applied grammar, and culture, civilisation and literature.",
+        sources: ["cbseSpanish2026"],
       },
       {
-        eyebrow: "CBSE Spanish syllabus (Code 096)",
-        title: "Class IX",
-        text: "Class IX asks students to read and understand short everyday texts, write short compositions and dialogues, and learn a long grammar list that starts with personal pronouns, regular _-ar_, _-er_ and _-ir_ verbs, _ser_ and _estar_, and _tener_ and _hacer_, and introduces the _pretérito indefinido_. It also asks for elementary familiarity with the culture of Spain and several Latin American countries, and with selected authors from Spanish-speaking countries.",
-        sources: ["cbseSpanish2025"],
+        eyebrow: "CBSE Spanish syllabus (code 096)",
+        title: "Class IX and Class X",
+        text: "Class IX asks students to read and understand short everyday texts, write short compositions and dialogues, and learn a grammar list that includes personal pronouns, regular _-ar_, _-er_ and _-ir_ verbs, _ser_ and _estar_, and _tener_ and _hacer_, and ends with an introduction to the _pretérito indefinido_. Class X strengthens these basics. Students read simple texts, follow the argument and pick out key points, write short compositions on everyday life, such as family, friends, festivals and the city, and study more grammar, including the reflexive and impersonal _se_, _por_ and _para_, three past tenses (_pretérito perfecto_, _pretérito indefinido_ and _pretérito imperfecto_), object pronouns, an idea of the subjunctive, and the simple conditional. Both classes ask for elementary familiarity with the culture of Spain and Latin American countries, and with selected authors from Spanish-speaking countries.",
+        sources: ["cbseSpanish2026"],
       },
       {
-        eyebrow: "CBSE Spanish syllabus (Code 096)",
-        title: "Class X",
-        text: "Class X strengthens the Class IX basics. Students read simple texts to find the main points, write short compositions on everyday life, such as family, friends, festivals and the city, and study more grammar: the reflexive and impersonal _se_, _por_ and _para_, three past tenses (_pretérito perfecto_, _pretérito indefinido_ and _pretérito imperfecto_), object pronouns, an idea of the subjunctive, and the simple conditional.",
-        sources: ["cbseSpanish2025"],
-      },
-      {
-        eyebrow: "CBSE Spanish syllabus (Code 096)",
-        title: "The exam structure",
-        text: "The syllabus gives a written paper of 80 marks for Classes IX and X in four sections: reading comprehension 15 marks, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. This syllabus edition is for 2025-26, and the circular is dated July 2026, so ask your school how Spanish is offered and assessed this year.",
-        sources: ["cbseSpanish2025"],
+        eyebrow: "CBSE Spanish syllabus (code 096)",
+        title: "The exam structure in the syllabus",
+        text: "The syllabus gives a written paper of 80 marks for Classes IX and X in four sections: reading comprehension 15 marks, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. CBSE's 2026-27 curriculum document also lists Spanish with 80 marks for the written paper and 20 for internal assessment. The syllabus does not mention R3 or the three-language scheme, and the circular says the school alone assesses R3 for students in Classes IX, VII and VIII in 2026-27, so ask your school how Spanish is assessed.",
+        sources: ["cbseSpanish2026", "cbseCurriculum2026"],
       },
     ],
   },
   help: {
     eyebrow: "_Cómo te ayudamos_",
-    title: "How our classes help CBSE students",
+    title: "How our classes can help your child",
     columns: 3,
     items: [
       {
-        title: "Classes that fit around school",
+        title: "Class days agreed with you",
         text: "Class days are customised for each student, and finalised in a conversation between parents and Astha.",
       },
       {
@@ -820,11 +820,11 @@ const cbse: LandingPageContent = {
       },
       {
         title: "Understanding, not just memorising",
-        text: "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences. That helps in the syllabus's writing and grammar sections, where students use the verbs and patterns they have learned.",
+        text: "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences and use the verbs and patterns they have learned.",
       },
       {
         title: "Your school stays in charge",
-        text: "Your child's school decides which languages it offers and how they are assessed, and we do not replace that. We help your child learn Spanish well, in live classes.",
+        text: "Your child's school decides which languages it offers and runs the school-based assessments, within CBSE's rules, and we do not replace that. We teach Spanish in live classes, one-to-one or in small groups.",
       },
       {
         title: "A qualified, specialist teacher",
@@ -841,47 +841,57 @@ const cbse: LandingPageContent = {
     {
       question: "Can my child study Spanish as the third language in CBSE?",
       answer:
-        "Under CBSE's circular Acad-49/2026 (10 July 2026), a non-native language can be a student's third language (R3) only if the other two languages are Bhartiya Bhashas. The circular lists Spanish among its examples of non-native languages. It gives a relaxation to students in Classes VII to IX who already study two non-native languages: they add one Bhartiya Bhasha. Whether your child's school offers Spanish, and in which combination of languages, is for the school to confirm.",
+        "Under CBSE's circular Acad-49/2026 (10 July 2026), a non-native language can be a student's third language (R3), provided that the other two languages are Bhartiya Bhashas. The circular lists Spanish among its examples of non-native languages, and CBSE's list of subjects includes Spanish. The circular gives a relaxation to students who are in Classes VII to IX in 2026-27 and already study two non-native languages: they add one Bhartiya Bhasha. It also gives exemptions, for example to CBSE schools outside India and to foreign students returning to India. Whether your child's school offers Spanish, and in which combination of languages, is for the school to confirm.",
+    },
+    {
+      question: "My child studies English and Hindi. Can Spanish be the third language?",
+      answer:
+        "The circular's example for a student who studies one Bhartiya Bhasha and one non-native language (Tamil and English) says that they can choose any Bhartiya Bhasha as the third language (R3). It does not give Spanish as an R3 option in that example. CBSE's 2026-27 curriculum document says that schools may also offer a foreign language as a fourth additional language. Ask your school what it offers.",
     },
     {
       question: "Is Spanish a Bhartiya Bhasha?",
       answer:
-        "No. The circular lists Spanish among its examples of non-native languages, with English, French, German and Arabic. Its examples of Bhartiya Bhashas are Hindi, Sanskrit, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Odia and Assamese.",
+        "No. The circular lists Spanish among its examples of non-native languages, which include English, French, German and Arabic. Its examples of Bhartiya Bhashas include Hindi, Sanskrit, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Odia and Assamese.",
     },
     {
-      question: "Does the three-language scheme apply to my child in Class X this year?",
+      question: "Does the three-language scheme apply to my child in Class X (Class 10) in 2026-27?",
       answer:
         "The circular says there is no change for students in Class X during 2026-27. They continue with the old system of two languages, and no third language is required for that batch.",
     },
     {
       question: "Will CBSE hold a Board exam in the third language?",
       answer:
-        "For the current Class IX batch, and for students now in Classes VII and VIII, the school assesses R3 through internal, school-based assessment only, and there is no CBSE Board examination in R3 when they reach Class X. They must still clear R3 in the school-based assessment to receive the pass certificate. The circular says that students now in Class VI, and later batches, will take the Board examination of R3 when they reach Class X.",
+        "For students who are in Classes IX, VII and VIII in 2026-27, the school assesses R3 through internal, school-based assessment only, and there is no CBSE Board examination in R3 when they reach Class X. They must still clear R3 in the school-based assessment to receive the pass certificate. The circular says that students who are in Class VI in 2026-27, and later batches, will take the Board examination of R3 when they reach Class X.",
     },
     {
-      question: "Does CBSE have a Spanish syllabus?",
+      question: "What happens if my child does not qualify in the third language?",
       answer:
-        "Yes. CBSE publishes a Spanish syllabus (Code 096) for Classes IX and X. The 2025-26 edition says that the course introduces the basic elements of the Spanish language and culture at a basic level, and it has four parts: reading, writing, applied grammar, and culture, civilisation and literature. It names Aula Internacional, a textbook from the publisher Difusión, as its prescribed book. The circular is dated July 2026, so ask your school how Spanish is offered and assessed for your child this year.",
+        "The circular says that a Class IX student who does not qualify in the school-based assessment of R3 is still promoted to Class X, but must clear the Class IX R3 assessment while studying in Class X. Students who are unable to qualify in R3 in Class X are reassessed by their school before the Class X result is declared. Students need to clear R3 to receive the CBSE Secondary School Examination pass certificate.",
     },
     {
-      question: "How is the CBSE Spanish paper structured?",
+      question: "Does CBSE have a Spanish syllabus? What is Code 096?",
       answer:
-        "In the syllabus, the written paper for Classes IX and X carries 80 marks in four sections: reading comprehension 15, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish.",
+        "Yes. CBSE publishes a Spanish syllabus (subject code 096) for Classes IX and X. The 2026-27 edition says that the course introduces the basic elements of the Spanish language and culture, so that students can respond in everyday situations at a basic level, and it has four parts: reading, writing, applied grammar, and culture, civilisation and literature. It names the Aula Internacional textbooks (levels 1 and 2), from the publisher Difusión, as its prescribed books, and says that relevant chapters may be used. The syllabus does not mention the July 2026 circular, so ask your school which books it uses, and how Spanish is offered and assessed for your child in 2026-27.",
+    },
+    {
+      question: "How is the Spanish paper structured in the CBSE syllabus?",
+      answer:
+        "In the syllabus, the written paper for Classes IX and X carries 80 marks in four sections: reading comprehension 15, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. The syllabus does not mention R3 or the three-language scheme, so ask your school how Spanish is assessed for your child in 2026-27, especially if it is taught as the third language.",
     },
     {
       question: "Can my child learn Spanish outside school with Espanoria?",
       answer:
-        "Yes. Espanoria teaches live online Spanish classes outside school, one-to-one or in small groups, to students of any school. The circular is about the languages a school teaches, and it does not mention classes outside school.",
+        "Yes. Espanoria teaches live online Spanish classes outside school, one-to-one or in small groups. Classes with us are separate from school: they do not change which languages your child's school requires, or how it assesses them. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit.",
     },
     {
-      question: "Do you prepare students for the CBSE Spanish exam?",
+      question: "Do you enter students for CBSE exams?",
       answer:
-        "We do not enter students for any exam, and we are not part of CBSE. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit. We never use or predict real exam material, and nobody can honestly guarantee a grade.",
+        "No. Espanoria is not an exam centre and does not enter students for any exam. Ask your child's school how Spanish is assessed. We never use or predict real exam material, and nobody can honestly guarantee a grade.",
     },
     {
       question: "Is Espanoria connected to CBSE?",
       answer:
-        "No. Espanoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to describe the board and its rules.",
+        "No. Espanoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to say which board this page is about.",
     },
     languageFaq,
     feesFaq,
@@ -890,16 +900,16 @@ const cbse: LandingPageContent = {
   sources: {
     title: "Sources",
     intro:
-      "The CBSE facts above come from two CBSE documents: Circular Acad-49/2026 (10 July 2026) on the three-language scheme, and the Spanish (Code 096) syllabus for Classes IX and X, 2025-26 edition. CBSE can change its rules, so please check CBSE's website for the current versions, and ask your child's school how they apply.",
-    ids: ["cbseCircular2026", "cbseSpanish2025"],
+      "The CBSE facts above come from three CBSE documents: Circular Acad-49/2026 (10 July 2026) on the three-language scheme, the Spanish (Code 096) syllabus for Classes IX and X, 2026-27 edition, and the Introduction to the Secondary Curriculum, Part 1 (2026-27). CBSE can change its rules, so please check CBSE's website for the current versions, and ask your child's school how they apply.",
+    ids: ["cbseCircular2026", "cbseSpanish2026", "cbseCurriculum2026"],
   },
   cta: {
     eyebrow: "_¡Empecemos!_",
-    title: "Find the right Spanish class for your CBSE student",
+    title: "Find the right Spanish class for your child",
     text: "Tell us your child's class and what their school offers, and we will suggest the right way to start.",
     primary: { label: "Book a free trial class", href: contactPath },
   },
-  labels: labels("CBSE Spanish"),
+  labels: labels("Spanish and CBSE"),
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
