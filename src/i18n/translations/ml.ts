@@ -1720,14 +1720,14 @@ const dictionary: Dictionary = {
     "അവസാനം പുതുക്കിയത്: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "നിങ്ങളുടെ വിവരങ്ങളെക്കുറിച്ച് ചോദ്യങ്ങളുണ്ടോ? {email} എന്ന വിലാസത്തിൽ ഇമെയിൽ ചെയ്യുക, അല്ലെങ്കിൽ {phone} എന്ന നമ്പറിൽ വിളിക്കുക.",
-  "10 October 2026":
-    "2026 ഒക്ടോബർ 10",
+  "21 December 2026":
+    "2026 ഡിസംബർ 21",
   "What we collect":
     "ഞങ്ങൾ ശേഖരിക്കുന്നത്",
-  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
-    "ഈ വെബ്സൈറ്റിൽ ഫോമുകളൊന്നുമില്ല; ഇത് നിങ്ങളുടെ വിവരങ്ങൾ ശേഖരിക്കുന്നുമില്ല. നിങ്ങൾ ഇമെയിൽ, ഫോൺ അല്ലെങ്കിൽ WhatsApp വഴി ഞങ്ങളെ ബന്ധപ്പെടുമ്പോൾ, നിങ്ങൾ ഞങ്ങളുമായി പങ്കിടാൻ തിരഞ്ഞെടുക്കുന്ന വിവരങ്ങൾ മാത്രമാണ് ഞങ്ങൾക്ക് ലഭിക്കുന്നത് — ഉദാഹരണത്തിന് നിങ്ങളുടെ പേര്, ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ, വിദ്യാർത്ഥിയെക്കുറിച്ചുള്ള വിവരങ്ങൾ.",
-  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "ട്രാക്കിംഗിനോ പരസ്യത്തിനോ വേണ്ടി ഈ വെബ്സൈറ്റ് കുക്കികൾ ഉപയോഗിക്കുന്നില്ല; അനലിറ്റിക്സോ പരസ്യ ട്രാക്കറുകളോ പ്രവർത്തിപ്പിക്കുന്നുമില്ല.",
+  "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "ഈ വെബ്സൈറ്റിൽ ഫോമുകളൊന്നുമില്ല; അതിനാൽ ഇത് ഒരിക്കലും നിങ്ങളുടെ പേരോ ബന്ധപ്പെടാനുള്ള വിവരങ്ങളോ ചോദിക്കുന്നില്ല. നിങ്ങൾ ഇമെയിൽ, ഫോൺ അല്ലെങ്കിൽ WhatsApp വഴി ഞങ്ങളെ ബന്ധപ്പെടുമ്പോൾ, നിങ്ങൾ ഞങ്ങളുമായി പങ്കിടാൻ തിരഞ്ഞെടുക്കുന്ന വിവരങ്ങൾ മാത്രമാണ് ഞങ്ങൾക്ക് ലഭിക്കുന്നത് — ഉദാഹരണത്തിന് നിങ്ങളുടെ പേര്, ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ, വിദ്യാർത്ഥിയെക്കുറിച്ചുള്ള വിവരങ്ങൾ.",
+  "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.":
+    "എത്ര പേർ സന്ദർശിക്കുന്നുവെന്നും ഏതൊക്കെ പേജുകൾ വായിക്കപ്പെടുന്നുവെന്നും അറിയാൻ ഈ വെബ്സൈറ്റ് Google Tag Manager വഴി Google Analytics ഉപയോഗിക്കുന്നു. Google Analytics നിങ്ങളുടെ ബ്രൗസറിൽ കുക്കികൾ സൂക്ഷിക്കുകയും നിങ്ങൾ സന്ദർശിക്കുന്ന പേജുകൾ, നിങ്ങളുടെ ഏകദേശ സ്ഥലം, നിങ്ങളുടെ ഉപകരണത്തിന്റെയും ബ്രൗസറിന്റെയും വിവരങ്ങൾ എന്നിവ Google-ലേക്ക് അയയ്ക്കുകയും ചെയ്യുന്നു. ഈ റിപ്പോർട്ടുകൾ വെബ്സൈറ്റ് മെച്ചപ്പെടുത്താൻ മാത്രമാണ് ഞങ്ങൾ ഉപയോഗിക്കുന്നത്; വെബ്സൈറ്റിൽ പരസ്യങ്ങളൊന്നും കാണിക്കുന്നില്ല. നിങ്ങളുടെ ബ്രൗസർ ക്രമീകരണങ്ങളിൽ ഈ കുക്കികൾ തടയാം.",
   "How we use it":
     "ഞങ്ങൾ അത് എങ്ങനെ ഉപയോഗിക്കുന്നു",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":

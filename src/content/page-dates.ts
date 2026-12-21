@@ -21,7 +21,7 @@ export const pageDates = {
   "/spanish-classes-gurugram": "2026-12-21",
   "/about": "2026-10-16",
   "/contact": "2026-10-16",
-  "/privacy": "2026-10-10",
+  "/privacy": "2026-12-21",
 } as const satisfies Record<string, string>;
 
 export type DatedPath = keyof typeof pageDates;

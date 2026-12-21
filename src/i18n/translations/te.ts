@@ -1720,14 +1720,14 @@ const dictionary: Dictionary = {
     "చివరి అప్‌డేట్: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "మీ డేటా గురించి ప్రశ్నలు ఉన్నాయా? {email} కు ఈమెయిల్ చేయండి లేదా {phone} కు కాల్ చేయండి.",
-  "10 October 2026":
-    "10 అక్టోబర్ 2026",
+  "21 December 2026":
+    "21 డిసెంబర్ 2026",
   "What we collect":
     "మేము ఏం సేకరిస్తాం",
-  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
-    "ఈ వెబ్‌సైట్‌లో ఎలాంటి ఫారాలు లేవు; ఇది మీ వివరాలను సేకరించదు. మీరు ఈమెయిల్, ఫోన్ లేదా WhatsApp ద్వారా మమ్మల్ని సంప్రదించినప్పుడు, మీరు మాతో పంచుకోవాలని ఎంచుకున్న వివరాలు మాత్రమే మాకు అందుతాయి — ఉదాహరణకు మీ పేరు, సంప్రదింపు వివరాలు, విద్యార్థి గురించిన సమాచారం.",
-  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "ఈ వెబ్‌సైట్ ట్రాకింగ్ కోసం గానీ, ప్రకటనల కోసం గానీ కుకీలను ఉపయోగించదు; అనలిటిక్స్ లేదా ప్రకటనల ట్రాకర్లను కూడా నడపదు.",
+  "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "ఈ వెబ్‌సైట్‌లో ఎలాంటి ఫారాలు లేవు; కాబట్టి ఇది మీ పేరు లేదా సంప్రదింపు వివరాలను ఎప్పుడూ అడగదు. మీరు ఈమెయిల్, ఫోన్ లేదా WhatsApp ద్వారా మమ్మల్ని సంప్రదించినప్పుడు, మీరు మాతో పంచుకోవాలని ఎంచుకున్న వివరాలు మాత్రమే మాకు అందుతాయి — ఉదాహరణకు మీ పేరు, సంప్రదింపు వివరాలు, విద్యార్థి గురించిన సమాచారం.",
+  "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.":
+    "ఎంతమంది సందర్శిస్తున్నారో, ఏ పేజీలు చదువుతున్నారో తెలుసుకోవడానికి ఈ వెబ్‌సైట్ Google Tag Manager ద్వారా Google Analytics‌ను ఉపయోగిస్తుంది. Google Analytics మీ బ్రౌజర్‌లో కుకీలను ఉంచుతుంది, మీరు చూసే పేజీలు, మీ సుమారు స్థానం, మీ పరికరం మరియు బ్రౌజర్ వివరాలను Googleకు పంపుతుంది. ఈ నివేదికలను మేము వెబ్‌సైట్‌ను మెరుగుపరచడానికి మాత్రమే ఉపయోగిస్తాము; వెబ్‌సైట్‌లో ఎలాంటి ప్రకటనలు కనిపించవు. మీ బ్రౌజర్ సెట్టింగ్‌లలో మీరు ఈ కుకీలను నిరోధించవచ్చు.",
   "How we use it":
     "దాన్ని ఎలా ఉపయోగిస్తాం",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":

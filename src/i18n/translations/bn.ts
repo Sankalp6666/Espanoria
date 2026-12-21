@@ -1720,14 +1720,14 @@ const dictionary: Dictionary = {
     "সর্বশেষ আপডেট: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "আপনার তথ্য নিয়ে কোনো প্রশ্ন আছে? {email}-এ ইমেল করুন অথবা {phone}-এ ফোন করুন।",
-  "10 October 2026":
-    "10 অক্টোবর 2026",
+  "21 December 2026":
+    "21 ডিসেম্বর 2026",
   "What we collect":
     "আমরা কী সংগ্রহ করি",
-  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
-    "এই ওয়েবসাইটে কোনো ফর্ম নেই, এবং এটি আপনার তথ্য সংগ্রহ করে না। আপনি ইমেল, ফোন বা WhatsApp-এ আমাদের সঙ্গে যোগাযোগ করলে, আপনি নিজে যেটুকু আমাদের সঙ্গে শেয়ার করতে চান, আমরা শুধু সেটুকুই পাই — যেমন আপনার নাম, যোগাযোগের তথ্য এবং ছাত্রছাত্রী সম্পর্কে তথ্য।",
-  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "এই ওয়েবসাইট ট্র্যাকিং বা বিজ্ঞাপনের জন্য কুকি ব্যবহার করে না, এবং কোনো অ্যানালিটিক্স বা বিজ্ঞাপন-ট্র্যাকারও চালায় না।",
+  "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "এই ওয়েবসাইটে কোনো ফর্ম নেই, তাই এটি কখনও আপনার নাম বা যোগাযোগের তথ্য চায় না। আপনি ইমেল, ফোন বা WhatsApp-এ আমাদের সঙ্গে যোগাযোগ করলে, আপনি নিজে যেটুকু আমাদের সঙ্গে শেয়ার করতে চান, আমরা শুধু সেটুকুই পাই — যেমন আপনার নাম, যোগাযোগের তথ্য এবং ছাত্রছাত্রী সম্পর্কে তথ্য।",
+  "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.":
+    "এই ওয়েবসাইট Google Tag Manager-এর মাধ্যমে Google Analytics ব্যবহার করে, যাতে আমরা দেখতে পারি কতজন আসছেন এবং কোন পেজগুলো পড়া হচ্ছে। Google Analytics আপনার ব্রাউজারে কুকি রাখে এবং আপনি যে পেজগুলো দেখেন, আপনার আনুমানিক অবস্থান এবং আপনার ডিভাইস ও ব্রাউজারের তথ্য Google-কে পাঠায়। আমরা এই রিপোর্টগুলো শুধু ওয়েবসাইটটি উন্নত করতে ব্যবহার করি, এবং ওয়েবসাইটে কোনো বিজ্ঞাপন দেখানো হয় না। আপনি আপনার ব্রাউজারের সেটিংসে এই কুকিগুলো ব্লক করতে পারেন।",
   "How we use it":
     "আমরা কীভাবে তা ব্যবহার করি",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":

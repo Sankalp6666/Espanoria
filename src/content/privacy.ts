@@ -34,14 +34,14 @@ const privacyLabels = {
   contactText: "Questions about your data? Email {email} or call {phone}.",
 } as const;
 
-const lastUpdated = "10 October 2026";
+const lastUpdated = "21 December 2026";
 
 const privacySections: ReadonlyArray<{ title: string; paragraphs: readonly string[] }> = [
   {
     title: "What we collect",
     paragraphs: [
-      "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.",
-      "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.",
+      "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.",
+      "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.",
     ],
   },
   {
