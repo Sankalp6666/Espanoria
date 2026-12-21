@@ -29,7 +29,7 @@ JustDial also lists tutors and coaching, but I could not confirm its process, so
 
 ## 4. Earn mentions with the guides
 
-The five guide pages quote the exam boards' own documents, and that is your reason to write to people.
+The six guide pages quote the exam boards' own documents, and that is your reason to write to people.
 
 1. Search for recent articles such as "best online Spanish classes in India", "which language for IB", "IGCSE Spanish help". Write to the author in a few lines: what your guide adds, and a link. Do not ask for money or a swap.
 2. Offer the guides to school IB, IGCSE and ICSE coordinators and language departments, who often keep a resource page for parents.
