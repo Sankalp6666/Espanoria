@@ -126,10 +126,10 @@ const dictionary: Dictionary = {
     "હોમ પેજ પર પાછા જાઓ",
   "Popular pages":
     "લોકપ્રિય પેજ",
-  "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE":
-    "Espanoria Learning: IB, IGCSE અને ICSE માટે સ્પેનિશ ક્લાસ",
-  "Espanoria Learning: Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
-    "Espanoria Learning: ભારતના IB, Cambridge IGCSE, OxfordAQA અને ICSE વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ તેમજ સમર અને વિન્ટર કેમ્પ. ગોખણપટ્ટી માટે નહીં, સમજ માટે શીખવવામાં આવે છે.",
+  "Españoria Learning (Espanoria): Spanish Classes for IB, IGCSE & ICSE":
+    "Españoria Learning (Espanoria): IB, IGCSE અને ICSE માટે સ્પેનિશ ક્લાસ",
+  "Españoria Learning (Espanoria Learning): Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
+    "Españoria Learning (Espanoria Learning): ભારતના IB, Cambridge IGCSE, OxfordAQA અને ICSE વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ તેમજ સમર અને વિન્ટર કેમ્પ. ગોખણપટ્ટી માટે નહીં, સમજ માટે શીખવવામાં આવે છે.",
   "Españoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students":
     "Españoria Learning · IB, IGCSE, OxfordAQA અને ICSE વિદ્યાર્થીઓ માટે સ્પેનિશ",
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":

@@ -10,9 +10,9 @@ export type SourcedCard = CardContent & {
 };
 
 const homeSeo: SeoContent = {
-  title: "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE",
+  title: "Españoria Learning (Espanoria): Spanish Classes for IB, IGCSE & ICSE",
   description:
-    "Espanoria Learning: Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
+    "Españoria Learning (Espanoria Learning): Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
   keywords: [
     "Spanish classes for kids India",
     "online Spanish classes India",
