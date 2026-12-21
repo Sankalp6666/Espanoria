@@ -16,8 +16,8 @@ const dictionary: Dictionary = {
     "Astha Sachdeva",
   "Founder & Spanish teacher":
     "संस्थापक आणि स्पॅनिश शिक्षिका",
-  "Espanoria Learning is an independent provider and is not an exam centre. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE or Instituto Cervantes. Their names are used only to describe the curricula and exams our students follow.":
-    "Espanoria Learning ही एक स्वतंत्र संस्था आहे आणि परीक्षा केंद्र नाही. ती International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE किंवा Instituto Cervantes यांच्याशी संलग्न नाही, आणि त्यांनी तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही. आमचे विद्यार्थी ज्या अभ्यासक्रमांनुसार आणि परीक्षांनुसार शिकतात, केवळ त्यांचे वर्णन करण्यासाठी ही नावे वापरली आहेत.",
+  "Españoria Learning is an independent provider and is not an exam centre. It is not affiliated with, authorised or endorsed by the International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE or Instituto Cervantes. Their names are used only to describe the curricula and exams our students follow.":
+    "Españoria Learning ही एक स्वतंत्र संस्था आहे आणि परीक्षा केंद्र नाही. ती International Baccalaureate, Cambridge University Press & Assessment, OxfordAQA, CISCE, CBSE किंवा Instituto Cervantes यांच्याशी संलग्न नाही, आणि त्यांनी तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही. आमचे विद्यार्थी ज्या अभ्यासक्रमांनुसार आणि परीक्षांनुसार शिकतात, केवळ त्यांचे वर्णन करण्यासाठी ही नावे वापरली आहेत.",
   "Summer Camp":
     "समर कॅम्प",
   "Winter Camp":
@@ -94,8 +94,8 @@ const dictionary: Dictionary = {
     "लवकरच येत आहे",
   "Languages":
     "भाषा",
-  "© {year} Espanoria Learning. All rights reserved.":
-    "© {year} Espanoria Learning. सर्व हक्क राखीव.",
+  "© {year} Españoria Learning. All rights reserved.":
+    "© {year} Españoria Learning. सर्व हक्क राखीव.",
   "Photo of Astha Sachdeva goes here":
     "येथे आस्था सचदेवा यांचा फोटो येईल",
   "Astha Sachdeva, founder and Spanish teacher at Espanoria Learning":
@@ -128,10 +128,10 @@ const dictionary: Dictionary = {
     "लोकप्रिय पृष्ठे",
   "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE":
     "Espanoria Learning: IB, IGCSE आणि ICSE साठी स्पॅनिश क्लासेस",
-  "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
-    "भारतातील IB, Cambridge IGCSE, OxfordAQA आणि ICSE विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि समर व विंटर कॅम्प. घोकंपट्टीसाठी नव्हे, तर समजून घेण्यासाठी शिकवले जाते.",
-  "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
-    "_¡Hola!_ IB, IGCSE, OxfordAQA आणि ICSE विद्यार्थ्यांसाठी स्पॅनिश",
+  "Espanoria Learning: Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
+    "Espanoria Learning: भारतातील IB, Cambridge IGCSE, OxfordAQA आणि ICSE विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि समर व विंटर कॅम्प. घोकंपट्टीसाठी नव्हे, तर समजून घेण्यासाठी शिकवले जाते.",
+  "Españoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students":
+    "Españoria Learning · IB, IGCSE, OxfordAQA आणि ICSE विद्यार्थ्यांसाठी स्पॅनिश",
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
     "शालेय विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस आणि सुट्टीतील कॅम्प. स्पॅनिश प्रत्यक्षात कशी चालते — तिचे उच्चार, पॅटर्न आणि रचना — हे आम्ही एकाच ध्येयाने शिकवतो: तुमच्या मुलाला स्पॅनिश समजावी, ती आत्मविश्वासाने बोलता यावी आणि परीक्षेनंतरही दीर्घकाळ लक्षात राहावी.",
   "Explore programmes":
@@ -422,8 +422,8 @@ const dictionary: Dictionary = {
     "एका IB शाळेतील दोन स्टाफ पुरस्कार: All Smiles Award आणि Bravo Recognition Award",
   "Eight months as a language and culture assistant at a secondary school in Spain":
     "स्पेनमधील एका माध्यमिक शाळेत भाषा आणि संस्कृती सहाय्यक म्हणून आठ महिने",
-  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.":
-    "आस्था यांना शिकवण्याचा {teacher.yearsOfExperience} वर्षांचा अनुभव आहे आणि त्या IB, Cambridge, OxfordAQA आणि ICSE अभ्यासक्रमांच्या विद्यार्थ्यांना स्पॅनिश शिकवतात. त्यांनी एका IB शाळेत पूर्णवेळ स्पॅनिश शिकवले आहे आणि B.Ed. व M.Ed. केले आहे. विद्यार्थ्यांनी अशी स्पॅनिश शिकावी, जी त्यांना समजेल, जी ते वापरतील आणि जी त्यांच्या लक्षात राहील, या उद्देशाने त्यांनी Espanoria Learning ची स्थापना केली.",
+  "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Españoria Learning so that students learn Spanish they understand, use and remember.":
+    "आस्था यांना शिकवण्याचा {teacher.yearsOfExperience} वर्षांचा अनुभव आहे आणि त्या IB, Cambridge, OxfordAQA आणि ICSE अभ्यासक्रमांच्या विद्यार्थ्यांना स्पॅनिश शिकवतात. त्यांनी एका IB शाळेत पूर्णवेळ स्पॅनिश शिकवले आहे आणि B.Ed. व M.Ed. केले आहे. विद्यार्थ्यांनी अशी स्पॅनिश शिकावी, जी त्यांना समजेल, जी ते वापरतील आणि जी त्यांच्या लक्षात राहील, या उद्देशाने त्यांनी Españoria Learning ची स्थापना केली.",
   "Read Astha’s story":
     "आस्था यांची कहाणी वाचा",
   "Questions parents ask":
@@ -1094,8 +1094,8 @@ const dictionary: Dictionary = {
     "Cambridge IGCSE आणि OxfordAQA स्पॅनिश: दोन परीक्षा, चार कौशल्ये",
   "Cambridge IGCSE Spanish (Foreign Language, 0530) and OxfordAQA International GCSE Spanish (9269) are two Spanish exams that international schools offer. Both test listening, speaking, reading and writing, and each skill is worth 25% of the grade.":
     "Cambridge IGCSE स्पॅनिश (Foreign Language, 0530) आणि OxfordAQA International GCSE स्पॅनिश (9269) या स्पॅनिशच्या दोन परीक्षा आहेत, ज्या आंतरराष्ट्रीय शाळा उपलब्ध करून देतात. दोन्ही परीक्षांमध्ये ऐकणे, बोलणे, वाचणे आणि लिहिणे यांची चाचणी घेतली जाते, आणि प्रत्येक कौशल्याचा वाटा ग्रेडच्या 25% आहे.",
-  "They differ in how they are graded and examined, so it helps to know which one your child's school uses. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online, and plans each class around the skills the board assesses. You can choose one-to-one lessons or a small group of up to 6 students.":
-    "त्यांच्यात ग्रेड देण्याच्या आणि परीक्षा घेण्याच्या पद्धतीत फरक आहे, त्यामुळे तुमच्या मुलाची शाळा त्यापैकी कोणती वापरते हे माहीत असणे उपयुक्त ठरते. Espanoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन, आणि बोर्ड ज्या कौशल्यांचे मूल्यमापन करते त्यांभोवती प्रत्येक क्लासची आखणी करतात. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
+  "They differ in how they are graded and examined, so it helps to know which one your child's school uses. Astha Sachdeva, the founder of Españoria Learning, teaches every class herself, live online, and plans each class around the skills the board assesses. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "त्यांच्यात ग्रेड देण्याच्या आणि परीक्षा घेण्याच्या पद्धतीत फरक आहे, त्यामुळे तुमच्या मुलाची शाळा त्यापैकी कोणती वापरते हे माहीत असणे उपयुक्त ठरते. Españoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन, आणि बोर्ड ज्या कौशल्यांचे मूल्यमापन करते त्यांभोवती प्रत्येक क्लासची आखणी करतात. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
   "Cambridge IGCSE Spanish (0530), graded A* (highest) to G":
     "Cambridge IGCSE स्पॅनिश (0530), ग्रेड A* (सर्वोच्च) ते G",
   "OxfordAQA International GCSE Spanish (9269), graded 9 (highest) to 1":
@@ -1132,8 +1132,8 @@ const dictionary: Dictionary = {
     "चार पेपर आहेत. ऐकण्याचा पेपर 50 मिनिटांचा असतो, त्यात 5 मिनिटांचा वाचनाचा वेळ समाविष्ट आहे. बोलण्याची परीक्षा देखरेखीखालील 10 मिनिटांच्या तयारीनंतर 10 मिनिटांची असते, आणि त्यात एक फोटो कार्ड आणि एक सर्वसाधारण संभाषण असते. वाचनाचा पेपर 1 तास 15 मिनिटांचा असतो आणि त्यात स्पॅनिशमधून इंग्रजीत भाषांतर समाविष्ट असते. लेखनाचा पेपर 1 तास 15 मिनिटांचा असतो आणि त्यात इंग्रजीतून स्पॅनिशमध्ये भाषांतर समाविष्ट असते. शब्दकोश वापरण्याची परवानगी नाही.",
   "OxfordAQA: grading and entry":
     "OxfordAQA: ग्रेडिंग आणि परीक्षेची नोंदणी",
-  "Graded from 9 (highest) to 1. All exams are sat at the end of the course, in May/June or November. Students are entered through an approved OxfordAQA centre, not through Espanoria, so ask your child's school.":
-    "ग्रेड 9 (सर्वोच्च) ते 1 असे दिले जातात. सर्व परीक्षा अभ्यासक्रमाच्या शेवटी, मे/जून किंवा नोव्हेंबरमध्ये दिल्या जातात. विद्यार्थ्यांची नोंदणी Espanoria मार्फत नव्हे, तर मान्यताप्राप्त OxfordAQA केंद्रामार्फत केली जाते, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
+  "Graded from 9 (highest) to 1. All exams are sat at the end of the course, in May/June or November. Students are entered through an approved OxfordAQA centre, not through Españoria, so ask your child's school.":
+    "ग्रेड 9 (सर्वोच्च) ते 1 असे दिले जातात. सर्व परीक्षा अभ्यासक्रमाच्या शेवटी, मे/जून किंवा नोव्हेंबरमध्ये दिल्या जातात. विद्यार्थ्यांची नोंदणी Españoria मार्फत नव्हे, तर मान्यताप्राप्त OxfordAQA केंद्रामार्फत केली जाते, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
   "How our classes help IGCSE students":
     "आमचे क्लासेस IGCSE विद्यार्थ्यांना कशी मदत करतात",
   "All four skills get regular practice":
@@ -1186,8 +1186,8 @@ const dictionary: Dictionary = {
     "ती तुमच्या मुलाचे शिक्षक किंवा परीक्षक घेतात, आम्ही नाही. Cambridge IGCSE साठी ते तिला गुणही देतात, आणि त्यानंतर Cambridge गुणदानाची तपासणी (मॉडरेशन) करते. OxfordAQA साठी शिक्षक चाचणीचे रेकॉर्डिंग करतात आणि OxfordAQA तिला गुण देते. तुमच्या मुलाला तिची तयारी करण्यात आम्ही मदत करतो.",
   "Do you enter students for the exam?":
     "तुम्ही विद्यार्थ्यांची परीक्षेसाठी नोंदणी करता का?",
-  "No. Espanoria prepares students for the exam but does not enter them. Entry goes through an exam centre; for OxfordAQA it must be an approved OxfordAQA centre, so ask your child's school.":
-    "नाही. Espanoria विद्यार्थ्यांना परीक्षेसाठी तयार करते, पण त्यांची नोंदणी करत नाही. नोंदणी परीक्षा केंद्रामार्फत होते; OxfordAQA साठी ते मान्यताप्राप्त OxfordAQA केंद्र असणे आवश्यक आहे, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
+  "No. Españoria prepares students for the exam but does not enter them. Entry goes through an exam centre; for OxfordAQA it must be an approved OxfordAQA centre, so ask your child's school.":
+    "नाही. Españoria विद्यार्थ्यांना परीक्षेसाठी तयार करते, पण त्यांची नोंदणी करत नाही. नोंदणी परीक्षा केंद्रामार्फत होते; OxfordAQA साठी ते मान्यताप्राप्त OxfordAQA केंद्र असणे आवश्यक आहे, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
   "Do you use past exam papers?":
     "तुम्ही मागील परीक्षांचे पेपर वापरता का?",
   "No. We build practice around the format of each paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.":
@@ -1210,16 +1210,16 @@ const dictionary: Dictionary = {
     "ICSE स्पॅनिश, सोप्या शब्दांत",
   "The Council for the Indian School Certificate Examinations (CISCE) conducts the ICSE (Indian Certificate of Secondary Education), the examination students take at the end of Class X, after the two-year course of Classes IX and X. Spanish is one of the Modern Foreign Languages that CISCE lists under Group I, the compulsory group of ICSE subjects (English, a Second Language, and History, Civics and Geography). Spanish can be taken as that Second Language. The written paper lasts three hours and carries 80 marks, with a further 20 marks of internal assessment that the school conducts and records.":
     "Council for the Indian School Certificate Examinations (CISCE) ही परिषद इयत्ता X च्या शेवटी विद्यार्थी देतात ती ICSE (Indian Certificate of Secondary Education) परीक्षा घेते; ही परीक्षा इयत्ता IX आणि X या दोन वर्षांच्या अभ्यासक्रमानंतर होते. CISCE ने Group I अंतर्गत सूचीबद्ध केलेल्या आधुनिक विदेशी भाषांपैकी स्पॅनिश ही एक भाषा आहे; Group I हा ICSE विषयांचा अनिवार्य गट आहे (इंग्रजी, एक द्वितीय भाषा, आणि इतिहास, नागरिकशास्त्र व भूगोल). स्पॅनिश ही द्वितीय भाषा म्हणून घेता येते. लेखी पेपर तीन तासांचा असतो आणि त्याला 80 गुण असतात, याशिवाय अंतर्गत मूल्यमापनाचे आणखी 20 गुण असतात, जे शाळा घेते आणि नोंदवते.",
-  "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Espanoria does not enter students. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
-    "CISCE प्रत्येक परीक्षा वर्षासाठी स्वतंत्र सिलॅबस पुस्तिका प्रकाशित करते, आणि स्पॅनिशचा सिलॅबस 2027 आणि 2028 या परीक्षा वर्षांच्या पुस्तिकांदरम्यान बदलला आहे, त्यामुळे तुमच्या मुलाला कोणती लागू होते ते तपासा. परीक्षा तुमच्या मुलाच्या शाळेमार्फत दिली जाते; शाळा स्वतःच्या परीक्षार्थींची परीक्षेसाठी नोंदणी करते; Espanoria विद्यार्थ्यांची नोंदणी करत नाही. Espanoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
+  "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Españoria does not enter students. Astha Sachdeva, the founder of Españoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "CISCE प्रत्येक परीक्षा वर्षासाठी स्वतंत्र सिलॅबस पुस्तिका प्रकाशित करते, आणि स्पॅनिशचा सिलॅबस 2027 आणि 2028 या परीक्षा वर्षांच्या पुस्तिकांदरम्यान बदलला आहे, त्यामुळे तुमच्या मुलाला कोणती लागू होते ते तपासा. परीक्षा तुमच्या मुलाच्या शाळेमार्फत दिली जाते; शाळा स्वतःच्या परीक्षार्थींची परीक्षेसाठी नोंदणी करते; Españoria विद्यार्थ्यांची नोंदणी करत नाही. Españoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
   "Spanish (36), a Second Language option in Group I":
     "Spanish (36), Group I मधील द्वितीय भाषेचा एक पर्याय",
   "One three-hour paper (80 marks) plus 20 marks of internal assessment":
     "तीन तासांचा एक पेपर (80 गुण) आणि अंतर्गत मूल्यमापनाचे 20 गुण",
   "The syllabus changed between the Year 2027 and Year 2028 booklets":
     "2027 आणि 2028 या परीक्षा वर्षांच्या पुस्तिकांदरम्यान सिलॅबस बदलला",
-  "Entered through your child's school, not through Espanoria":
-    "तुमच्या मुलाची परीक्षेसाठी नोंदणी शाळेमार्फत केली जाते, Espanoria मार्फत नाही",
+  "Entered through your child's school, not through Españoria":
+    "तुमच्या मुलाची परीक्षेसाठी नोंदणी शाळेमार्फत केली जाते, Españoria मार्फत नाही",
   "How the ICSE Spanish exam works":
     "ICSE स्पॅनिश परीक्षा कशी चालते",
   "A short guide based on CISCE's own syllabus booklets for the Year 2027 and Year 2028 examinations. CISCE updates its syllabuses, so ask your child's school which examination year applies.":
@@ -1282,8 +1282,8 @@ const dictionary: Dictionary = {
     "हे परीक्षा वर्षावर अवलंबून आहे. 2028 परीक्षा वर्षाच्या पुस्तिकेत निबंध 15, ईमेल लेखन 15, कॉम्प्रिहेन्शन 30 आणि व्याकरण 20 असे गुण दिले आहेत, ज्यांची बेरीज 80 होते. 2027 परीक्षा वर्षाच्या मजकुरात प्रत्येक विभागाचे गुण दिलेले नाहीत. 20 अंतर्गत गुण वेगळे आहेत.",
   "Can my child take ICSE Spanish if their school does not teach it?":
     "माझ्या मुलाच्या शाळेत ICSE स्पॅनिश शिकवले जात नसेल, तर माझे मूल ते घेऊ शकते का?",
-  "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Espanoria cannot enter students.":
-    "ICSE स्पॅनिश तुमच्या मुलाच्या शाळेमार्फतच घ्यावे लागते. CISCE च्या 2027 परीक्षा वर्षाच्या नियमांनुसार, उमेदवारांची परीक्षेसाठी नोंदणी फक्त ते शिकत असलेली शाळाच करते, खासगी उमेदवारांना परवानगी नाही, आणि जो विषय शिकवण्याची कोणतीही सोय शाळेत नाही, त्या विषयासाठी शाळा उमेदवारांची नोंदणी करू शकत नाही. शाळा परकीय भाषा तेव्हाच उपलब्ध करून देऊ शकते, जेव्हा तिच्याकडे आवश्यक पायाभूत सुविधा आणि अनुभवी शिक्षक किंवा रिसोर्स पर्सन असतात. त्यामुळे आधी तुमच्या मुलाच्या शाळेला विचारा. Espanoria विद्यार्थ्यांची नोंदणी करू शकत नाही.",
+  "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Españoria cannot enter students.":
+    "ICSE स्पॅनिश तुमच्या मुलाच्या शाळेमार्फतच घ्यावे लागते. CISCE च्या 2027 परीक्षा वर्षाच्या नियमांनुसार, उमेदवारांची परीक्षेसाठी नोंदणी फक्त ते शिकत असलेली शाळाच करते, खासगी उमेदवारांना परवानगी नाही, आणि जो विषय शिकवण्याची कोणतीही सोय शाळेत नाही, त्या विषयासाठी शाळा उमेदवारांची नोंदणी करू शकत नाही. शाळा परकीय भाषा तेव्हाच उपलब्ध करून देऊ शकते, जेव्हा तिच्याकडे आवश्यक पायाभूत सुविधा आणि अनुभवी शिक्षक किंवा रिसोर्स पर्सन असतात. त्यामुळे आधी तुमच्या मुलाच्या शाळेला विचारा. Españoria विद्यार्थ्यांची नोंदणी करू शकत नाही.",
   "Can my child start ICSE Spanish in Class X, or switch to it after Class IX has begun?":
     "माझे मूल इयत्ता X मध्ये ICSE स्पॅनिश सुरू करू शकते का, किंवा इयत्ता IX सुरू झाल्यानंतर ICSE स्पॅनिशकडे वळू शकते का?",
   "CISCE's Year 2027 regulations say that candidates cannot opt in Class X for a subject unless they were registered for it and studied it in Class IX. They also say that subject changes are not permitted after 15 September of the year of registration in Class IX. Rules can change from year to year, so ask your child's school, and check CISCE's regulations for your child's examination year.":
@@ -1304,8 +1304,8 @@ const dictionary: Dictionary = {
     "माझे मूल ICSE स्पॅनिशची तयारी कशी करू शकते?",
   "Practise all four skills regularly, because the syllabus aims to develop listening, speaking, reading and writing. Learn how Spanish works instead of only memorising words, so your child can write their own compositions, letters or emails. Speak Spanish as often as possible, because the internal assessments in both booklets test listening and speaking (the Year 2027 booklet also tests creative writing). In our live online classes, Astha plans this practice around what the syllabus assesses.":
     "चारही कौशल्यांचा नियमित सराव करा, कारण अभ्यासक्रमाचा उद्देश ऐकणे, बोलणे, वाचणे आणि लिहिणे ही कौशल्ये विकसित करणे हा आहे. फक्त शब्द पाठ करण्याऐवजी स्पॅनिश कशी चालते हे शिका, म्हणजे तुमचे मूल स्वतःचे निबंध, पत्रे किंवा ईमेल लिहू शकेल. शक्य तितक्या वेळा स्पॅनिश बोला, कारण दोन्ही पुस्तिकांमधील अंतर्गत मूल्यमापनात ऐकणे आणि बोलणे यांची चाचणी होते (2027 परीक्षा वर्षाच्या पुस्तिकेत सर्जनशील लेखनाचीही चाचणी होते). आमच्या लाइव्ह ऑनलाइन क्लासेसमध्ये अभ्यासक्रमात ज्याचे मूल्यमापन केले जाते, त्यानुसार आस्था हा सराव आखतात.",
-  "No. Espanoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.":
-    "नाही. Espanoria विद्यार्थ्यांना ICSE स्पॅनिशसाठी तयार करते, पण त्यांची नोंदणी करत नाही. शाळा स्वतःच्या उमेदवारांची नोंदणी करते, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
+  "No. Españoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.":
+    "नाही. Españoria विद्यार्थ्यांना ICSE स्पॅनिशसाठी तयार करते, पण त्यांची नोंदणी करत नाही. शाळा स्वतःच्या उमेदवारांची नोंदणी करते, त्यामुळे तुमच्या मुलाच्या शाळेला विचारा.",
   "No. We build practice around the format of the written paper, and we never use or predict real exam material. Nobody can honestly guarantee a grade, but we can make sure students practise the right skills.":
     "नाही. आम्ही लेखी पेपरच्या स्वरूपानुसार सराव आखतो, आणि खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही. कोणीही प्रामाणिकपणे ग्रेडची हमी देऊ शकत नाही, पण विद्यार्थी योग्य कौशल्यांचा सराव करतील, याची खात्री आम्ही करू शकतो.",
   "Find the right ICSE Spanish class for your child":
@@ -1340,8 +1340,8 @@ const dictionary: Dictionary = {
     "आमचे तयारीचे क्लासेस 14 वर्षे आणि त्याहून अधिक वयाच्या विद्यार्थ्यांसाठी आहेत",
   "Our classes are live online, one-to-one or in small groups":
     "आमचे क्लासेस लाइव्ह ऑनलाइन आहेत, वन-टू-वन किंवा लहान गटांमध्ये",
-  "A short guide written by Espanoria from information published by Instituto Cervantes and Spain's Ministry of Education. For dates, centres and registration, always check the official Instituto Cervantes exams website, linked under Sources below.":
-    "Instituto Cervantes आणि स्पेनच्या शिक्षण मंत्रालयाने प्रकाशित केलेल्या माहितीच्या आधारे Espanoria ने लिहिलेली एक छोटी मार्गदर्शिका. तारखा, केंद्रे आणि नोंदणीसाठी नेहमी Instituto Cervantes च्या अधिकृत परीक्षा वेबसाइटवर पाहा; तिची लिंक खाली स्रोत विभागात दिली आहे.",
+  "A short guide written by Españoria from information published by Instituto Cervantes and Spain's Ministry of Education. For dates, centres and registration, always check the official Instituto Cervantes exams website, linked under Sources below.":
+    "Instituto Cervantes आणि स्पेनच्या शिक्षण मंत्रालयाने प्रकाशित केलेल्या माहितीच्या आधारे Españoria ने लिहिलेली एक छोटी मार्गदर्शिका. तारखा, केंद्रे आणि नोंदणीसाठी नेहमी Instituto Cervantes च्या अधिकृत परीक्षा वेबसाइटवर पाहा; तिची लिंक खाली स्रोत विभागात दिली आहे.",
   "Six levels":
     "सहा पातळ्या",
   "The DELE follows the Common European Framework of Reference (CEFR), the widely used international scale for language levels. There is a diploma at each of its six levels: A1, A2, B1, B2, C1 and C2.":
@@ -1358,8 +1358,8 @@ const dictionary: Dictionary = {
     "या परीक्षा वर्षातून अनेक वेळा जगभरातील 1,000 पेक्षा जास्त केंद्रांवर घेतल्या जातात, ज्यात Instituto Cervantes ची केंद्रे आणि इतर अधिकृत केंद्रे यांचा समावेश आहे. तारखा, केंद्रे आणि नोंदणीची माहिती Instituto Cervantes च्या अधिकृत परीक्षा वेबसाइटवर आहे; तिची लिंक खाली स्रोत विभागात दिली आहे.",
   "Registering":
     "नोंदणी",
-  "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Espanoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.":
-    "अल्पवयीन विद्यार्थ्यांची नोंदणी पालक, संरक्षक किंवा कायदेशीर प्रतिनिधी Instituto Cervantes मार्फत किंवा अधिकृत परीक्षा केंद्रामार्फत करतात. Espanoria विद्यार्थ्यांना परीक्षेसाठी तयार करते. आम्ही परीक्षा केंद्र नाही, आणि आम्ही विद्यार्थ्यांची नोंदणी करत नाही, परीक्षा घेत नाही, तसेच निकाल किंवा डिप्लोमा जारी करत नाही.",
+  "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Españoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.":
+    "अल्पवयीन विद्यार्थ्यांची नोंदणी पालक, संरक्षक किंवा कायदेशीर प्रतिनिधी Instituto Cervantes मार्फत किंवा अधिकृत परीक्षा केंद्रामार्फत करतात. Españoria विद्यार्थ्यांना परीक्षेसाठी तयार करते. आम्ही परीक्षा केंद्र नाही, आणि आम्ही विद्यार्थ्यांची नोंदणी करत नाही, परीक्षा घेत नाही, तसेच निकाल किंवा डिप्लोमा जारी करत नाही.",
   "If a student does not pass":
     "विद्यार्थी उत्तीर्ण न झाल्यास",
   "Under Instituto Cervantes' registration terms (2024), a student who does not pass registers again and sits every part of the exam again. A pass in one part is not carried over. Check the current terms when you register.":
@@ -1380,8 +1380,8 @@ const dictionary: Dictionary = {
     "आम्ही स्पॅनिश भाषा कशी कार्य करते हे शिकवतो, म्हणजे तिचे ध्वनी, पॅटर्न आणि रचना, जेणेकरून विद्यार्थी स्वतःची वाक्ये तयार करू शकतील आणि परीक्षेत ही भाषा वापरू शकतील.",
   "Honest about results":
     "निकालांबाबत प्रामाणिक",
-  "Nobody can guarantee a pass, and we never promise one. We build real Spanish and make the exam format familiar. Espanoria is an independent provider and is not affiliated with Instituto Cervantes.":
-    "उत्तीर्ण होण्याची हमी कोणीही देऊ शकत नाही, आणि आम्ही तसे कधीही वचन देत नाही. आम्ही विद्यार्थ्यांचे खरेखुरे स्पॅनिश घडवतो आणि परीक्षेचे स्वरूप परिचित करून देतो. Espanoria हा स्वतंत्र सेवा-प्रदाता आहे आणि Instituto Cervantes शी संलग्न नाही.",
+  "Nobody can guarantee a pass, and we never promise one. We build real Spanish and make the exam format familiar. Españoria is an independent provider and is not affiliated with Instituto Cervantes.":
+    "उत्तीर्ण होण्याची हमी कोणीही देऊ शकत नाही, आणि आम्ही तसे कधीही वचन देत नाही. आम्ही विद्यार्थ्यांचे खरेखुरे स्पॅनिश घडवतो आणि परीक्षेचे स्वरूप परिचित करून देतो. Españoria हा स्वतंत्र सेवा-प्रदाता आहे आणि Instituto Cervantes शी संलग्न नाही.",
   "What is the DELE exam?":
     "DELE परीक्षा म्हणजे काय?",
   "The DELE is an official way to show how well a person knows Spanish: they sit an exam and earn a diploma. Its full name is Diplomas de Español como Lengua Extranjera, which means Diplomas of Spanish as a Foreign Language. The diplomas are issued by Instituto Cervantes on behalf of Spain's Ministry of Education. They cover six levels, A1 to C2, and they do not expire.":
@@ -1446,8 +1446,8 @@ const dictionary: Dictionary = {
     "क्लासचा अनुभव कसा असतो",
   "Live online Spanish classes for children in India":
     "भारतातील मुलांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस",
-  "Espanoria Learning teaches live online Spanish classes to school students across India. Your child speaks, listens and practises Spanish from the very first lesson. Every lesson is taught by Astha Sachdeva herself, a qualified Spanish teacher who holds the DELE C1, an official Spanish diploma from Instituto Cervantes.":
-    "Espanoria Learning संपूर्ण भारतातील शालेय विद्यार्थ्यांना लाइव्ह ऑनलाइन स्पॅनिश क्लासेस शिकवते. तुमचे मूल अगदी पहिल्या धड्यापासून स्पॅनिश बोलते, ऐकते आणि त्याचा सराव करते. प्रत्येक धडा स्वतः आस्था सचदेवा शिकवतात — त्या पात्रताधारक स्पॅनिश शिक्षिका आहेत आणि त्यांच्याकडे Instituto Cervantes येथून मिळवलेला अधिकृत स्पॅनिश डिप्लोमा, DELE C1, आहे.",
+  "Españoria Learning teaches live online Spanish classes to school students across India. Your child speaks, listens and practises Spanish from the very first lesson. Every lesson is taught by Astha Sachdeva herself, a qualified Spanish teacher who holds the DELE C1, an official Spanish diploma from Instituto Cervantes.":
+    "Españoria Learning संपूर्ण भारतातील शालेय विद्यार्थ्यांना लाइव्ह ऑनलाइन स्पॅनिश क्लासेस शिकवते. तुमचे मूल अगदी पहिल्या धड्यापासून स्पॅनिश बोलते, ऐकते आणि त्याचा सराव करते. प्रत्येक धडा स्वतः आस्था सचदेवा शिकवतात — त्या पात्रताधारक स्पॅनिश शिक्षिका आहेत आणि त्यांच्याकडे Instituto Cervantes येथून मिळवलेला अधिकृत स्पॅनिश डिप्लोमा, DELE C1, आहे.",
   "Classes are one-to-one or in small groups of up to 6, so every child has time to speak. They are taught mainly in English, or in Hindi if your child is more comfortable in it.":
     "क्लासेस वन-टू-वन किंवा जास्तीत जास्त 6 जणांच्या लहान गटांमध्ये असतात, त्यामुळे प्रत्येक मुलाला बोलायला वेळ मिळतो. ते मुख्यतः इंग्रजीत शिकवले जातात, किंवा तुमचे मूल हिंदीत अधिक सहज असेल तर हिंदीत.",
   "Live online on {onlineClasses.platform}":
@@ -1528,10 +1528,10 @@ const dictionary: Dictionary = {
     "मी 2017 पासून, मेकॅट्रॉनिक्समधील B.Tech सोबतच, Manav Rachna Centre of Foreign Languages येथे स्पॅनिश शिकले, आणि तिथला Diploma in Spanish त्या प्रोग्राममधील सर्वाधिक गुण मिळवून पूर्ण केला. त्यानंतर मी Instituto Cervantes, नवी दिल्ली येथे DELE C1 मिळवले, जिथे मी स्पॅनिश शिकवण्याचे प्रशिक्षणही घेतले, आणि त्यानंतर मी B.Ed. आणि M.Ed. देखील केले आहे. माझ्या विद्यार्थ्यांप्रमाणेच मीही स्पॅनिश एक परदेशी भाषा म्हणून, टप्प्याटप्प्याने शिकले, त्यामुळे ते कोणत्या वाटेवरून जात आहेत हे मला माहीत आहे.",
   "I have taught Spanish online to learners of all ages and levels from Spain, India, China, the USA and many other countries; to school and university students, online and on campus; and to grades 5 to 10 as visiting faculty at a school in Gurugram. I also spent eight months in Spain as a language and culture assistant at a secondary school in Castilla-La Mancha.":
     "मी स्पेन, भारत, चीन, अमेरिका आणि इतर अनेक देशांतील सर्व वयोगटांच्या आणि सर्व पातळ्यांवरील विद्यार्थ्यांना ऑनलाइन स्पॅनिश शिकवले आहे; शाळा आणि विद्यापीठातील विद्यार्थ्यांना ऑनलाइन तसेच कॅम्पसमध्ये शिकवले आहे; आणि गुरुग्राममधील एका शाळेत व्हिजिटिंग फॅकल्टी म्हणून इयत्ता 5 ते 10 च्या विद्यार्थ्यांना शिकवले आहे. मी स्पेनमध्ये, Castilla-La Mancha येथील एका माध्यमिक शाळेत भाषा आणि संस्कृती सहाय्यक म्हणून आठ महिनेही घालवले आहेत.",
-  "Espanoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
-    "Espanoria Learning हाच अनुभव थेट कुटुंबांपर्यंत पोहोचवते — सुट्टीतील कॅम्प, लहान गट आणि वन-टू-वन धड्यांच्या माध्यमातून, आणि प्रत्येक धड्यात एकच उद्दिष्ट असते: समजली जाणारी, वापरली जाणारी आणि लक्षात राहणारी स्पॅनिश.",
-  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She holds the DELE C1 from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Espanoria Learning.":
-    "आस्था सचदेवा IB, Cambridge, OxfordAQA आणि ICSE अभ्यासक्रमांच्या विद्यार्थ्यांना स्पॅनिश शिकवतात. त्यांनी Instituto Cervantes, नवी दिल्ली येथून DELE C1 मिळवले आहे, B.Ed. आणि M.Ed. केले आहे, आणि त्या Espanoria Learning च्या संस्थापक आहेत.",
+  "Españoria Learning brings that experience to families directly, through holiday camps, small groups and one-to-one lessons, with the same aim in every lesson: Spanish that is understood, used and remembered.":
+    "Españoria Learning हाच अनुभव थेट कुटुंबांपर्यंत पोहोचवते — सुट्टीतील कॅम्प, लहान गट आणि वन-टू-वन धड्यांच्या माध्यमातून, आणि प्रत्येक धड्यात एकच उद्दिष्ट असते: समजली जाणारी, वापरली जाणारी आणि लक्षात राहणारी स्पॅनिश.",
+  "Astha Sachdeva teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She holds the DELE C1 from Instituto Cervantes, New Delhi, a B.Ed. and an M.Ed., and is the founder of Españoria Learning.":
+    "आस्था सचदेवा IB, Cambridge, OxfordAQA आणि ICSE अभ्यासक्रमांच्या विद्यार्थ्यांना स्पॅनिश शिकवतात. त्यांनी Instituto Cervantes, नवी दिल्ली येथून DELE C1 मिळवले आहे, B.Ed. आणि M.Ed. केले आहे, आणि त्या Españoria Learning च्या संस्थापक आहेत.",
   "Curricula I teach":
     "मी शिकवत असलेले अभ्यासक्रम",
   "IB Middle Years Programme (Language acquisition)":
@@ -1784,8 +1784,8 @@ const dictionary: Dictionary = {
     "1-ऑन-1 आणि लहान गट · A1–B2 · {onlineClasses.platform}",
   "Explore Online Classes":
     "ऑनलाइन क्लासेसची माहिती पाहा",
-  "Why families choose Espanoria":
-    "कुटुंबे Espanoria ला का निवडतात",
+  "Why families choose Españoria":
+    "कुटुंबे Españoria ला का निवडतात",
   "What your child gets with us, at a glance.":
     "आमच्याकडे तुमच्या मुलाला काय मिळते, थोडक्यात.",
   "A qualified, specialist teacher":
@@ -1812,8 +1812,8 @@ const dictionary: Dictionary = {
     "इंग्रजीत, किंवा हिंदीत शिकवले जाते",
   "Astha mainly teaches in English, and can teach in Hindi if your child is more comfortable in it.":
     "आस्था मुख्यतः इंग्रजीत शिकवतात, आणि तुमचे मूल हिंदीत अधिक सहज असेल तर त्या हिंदीत शिकवू शकतात.",
-  "What makes Espanoria different":
-    "Espanoria कशामुळे वेगळे ठरते",
+  "What makes Españoria different":
+    "Españoria कशामुळे वेगळे ठरते",
   "Teaching for understanding instead of rote learning is only the start. This is what else your child gets with us.":
     "घोकंपट्टीऐवजी समजून घेण्यासाठी शिकवणे ही फक्त सुरुवात आहे. आमच्याकडे तुमच्या मुलाला याशिवाय आणखी काय मिळते, ते पाहा.",
   "Every class is taught by Astha herself":
@@ -1914,8 +1914,8 @@ const dictionary: Dictionary = {
     "CBSE मध्ये तिसरी भाषा म्हणून स्पॅनिश, सोप्या शब्दांत",
   "The Central Board of Secondary Education (CBSE) is an autonomous organisation under the Ministry of Education, Government of India. In its circular of 10 July 2026 (Acad-49/2026), CBSE set out a three-language scheme for schools from the 2026-27 session. Two of the three languages must be Bhartiya Bhashas, which CBSE calls native Indian languages, such as Hindi, Tamil or Sanskrit. Here, native means native to India, not necessarily your child's mother tongue. A non-native language can be the third language, called R3, provided that the other two are Bhartiya Bhashas. The circular lists English, French, German, Arabic and Spanish as examples of non-native languages, and it also gives some relaxations and exemptions.":
     "केंद्रीय माध्यमिक शिक्षण मंडळ (CBSE) ही भारत सरकारच्या शिक्षण मंत्रालयाअंतर्गत असलेली एक स्वायत्त संस्था आहे. 10 जुलै 2026 च्या आपल्या परिपत्रकात (Acad-49/2026) CBSE ने 2026-27 सत्रापासून शाळांसाठी त्रिभाषा योजना मांडली. तीनपैकी दोन भाषा भारतीय भाषा असणे आवश्यक आहे, ज्यांना CBSE मूळ भारतीय भाषा म्हणते, जसे हिंदी, तमिळ किंवा संस्कृत. इथे ‘मूळ’ म्हणजे भारतातील मूळ भाषा; ती तुमच्या मुलाची मातृभाषा असेलच असे नाही. भारतीय नसलेली भाषा तिसरी भाषा असू शकते, जिला R3 म्हणतात, मात्र इतर दोन भाषा भारतीय भाषा असल्याच्या अटीवर. परिपत्रकात भारतीय नसलेल्या भाषांची उदाहरणे म्हणून इंग्रजी, फ्रेंच, जर्मन, अरबी आणि स्पॅनिश यांचा उल्लेख आहे, आणि त्यात काही सवलती आणि सूटही दिल्या आहेत.",
-  "CBSE also publishes a Spanish syllabus (subject code 096) for Classes IX and X (Classes 9 and 10). Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. The circular is about the languages a school teaches. It does not mention classes outside school, and classes outside school do not change what your child's school requires. Espanoria is an independent provider. It is not affiliated with, authorised or endorsed by CBSE, and it does not enter students for any exam. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
-    "CBSE इयत्ता IX आणि X (इयत्ता 9 आणि 10) साठी स्पॅनिशचा सिलॅबस (विषय कोड 096) देखील प्रकाशित करते. तुमचे मूल शाळेत कोणत्या भाषा शिकते, आणि कोणत्या संयोजनात, हे शाळेवर आणि CBSE च्या परिपत्रकांवर अवलंबून असते, त्यामुळे आधी तुमच्या शाळेला विचारा. हे परिपत्रक शाळा शिकवत असलेल्या भाषांविषयी आहे. त्यात शाळेबाहेरील क्लासेसचा उल्लेख नाही, आणि शाळेबाहेरील क्लासेसमुळे तुमच्या मुलाच्या शाळेच्या आवश्यकता बदलत नाहीत. Espanoria ही एक स्वतंत्र संस्था आहे. ती CBSE शी संलग्न नाही, आणि CBSE ने तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही, आणि ती कोणत्याही परीक्षेसाठी विद्यार्थ्यांची नोंदणी करत नाही. Espanoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
+  "CBSE also publishes a Spanish syllabus (subject code 096) for Classes IX and X (Classes 9 and 10). Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. The circular is about the languages a school teaches. It does not mention classes outside school, and classes outside school do not change what your child's school requires. Españoria is an independent provider. It is not affiliated with, authorised or endorsed by CBSE, and it does not enter students for any exam. Astha Sachdeva, the founder of Españoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "CBSE इयत्ता IX आणि X (इयत्ता 9 आणि 10) साठी स्पॅनिशचा सिलॅबस (विषय कोड 096) देखील प्रकाशित करते. तुमचे मूल शाळेत कोणत्या भाषा शिकते, आणि कोणत्या संयोजनात, हे शाळेवर आणि CBSE च्या परिपत्रकांवर अवलंबून असते, त्यामुळे आधी तुमच्या शाळेला विचारा. हे परिपत्रक शाळा शिकवत असलेल्या भाषांविषयी आहे. त्यात शाळेबाहेरील क्लासेसचा उल्लेख नाही, आणि शाळेबाहेरील क्लासेसमुळे तुमच्या मुलाच्या शाळेच्या आवश्यकता बदलत नाहीत. Españoria ही एक स्वतंत्र संस्था आहे. ती CBSE शी संलग्न नाही, आणि CBSE ने तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही, आणि ती कोणत्याही परीक्षेसाठी विद्यार्थ्यांची नोंदणी करत नाही. Españoria Learning च्या संस्थापक आस्था सचदेवा प्रत्येक क्लास स्वतः शिकवतात, लाइव्ह ऑनलाइन. तुम्ही वन-टू-वन क्लासेस किंवा जास्तीत जास्त 6 विद्यार्थ्यांचा लहान गट निवडू शकता.",
   "Circular Acad-49/2026 (10 July 2026): three languages, at least two of them Bhartiya Bhashas":
     "परिपत्रक Acad-49/2026 (10 जुलै 2026): तीन भाषा, त्यांपैकी किमान दोन भारतीय भाषा",
   "Spanish is one of the circular's examples of a non-native language":
@@ -2024,18 +2024,18 @@ const dictionary: Dictionary = {
     "CBSE सिलॅबसमध्ये स्पॅनिश पेपरची रचना कशी आहे?",
   "In the syllabus, the written paper for Classes IX and X carries 80 marks in four sections: reading comprehension 15, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. The syllabus does not mention R3 or the three-language scheme, so ask your school how Spanish is assessed for your child in 2026-27, especially if it is taught as the third language.":
     "सिलॅबसनुसार इयत्ता IX आणि X चा लेखी पेपर 80 गुणांचा आहे, ज्याचे चार विभाग आहेत: वाचन आकलन 15, लेखी अभिव्यक्ती 15, उपयोजित व्याकरण 35, आणि संस्कृती, सभ्यता व साहित्य 15. अंतर्गत मूल्यमापन 20 गुणांचे आहे: नियतकालिक चाचण्या 10, वही 5, आणि ऐकणे व बोलणे यांचा समावेश असलेला विषय संवर्धन उपक्रम 5. सर्व प्रश्न आणि उत्तरे स्पॅनिशमध्ये असतात. सिलॅबसमध्ये R3 किंवा त्रिभाषा योजनेचा उल्लेख नाही, त्यामुळे 2026-27 मध्ये तुमच्या मुलासाठी स्पॅनिशचे मूल्यमापन कसे होते हे तुमच्या शाळेला विचारा, विशेषतः ती तिसरी भाषा म्हणून शिकवली जात असेल तर.",
-  "Can my child learn Spanish outside school with Espanoria?":
-    "माझे मूल शाळेबाहेर Espanoria सोबत स्पॅनिश शिकू शकते का?",
-  "Yes. Espanoria teaches live online Spanish classes outside school, one-to-one or in small groups. Classes with us are separate from school: they do not change which languages your child's school requires, or how it assesses them. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit.":
-    "हो. Espanoria शाळेबाहेर लाइव्ह ऑनलाइन स्पॅनिश क्लासेस घेते, वन-टू-वन किंवा लहान गटांमध्ये. आमच्यासोबतचे क्लासेस शाळेपासून वेगळे आहेत: त्यांच्यामुळे तुमच्या मुलाची शाळा कोणत्या भाषा आवश्यक मानते, किंवा त्यांचे मूल्यमापन कसे करते, हे बदलत नाही. तुमच्या मुलाची इयत्ता आणि तुमच्या शाळेच्या स्पॅनिश कोर्समध्ये काय शिकवले जाते ते आम्हाला सांगा, आणि आमचे धडे योग्य ठरतील की नाही हे आस्था तुम्हाला प्रामाणिकपणे सांगतील.",
+  "Can my child learn Spanish outside school with Españoria?":
+    "माझे मूल शाळेबाहेर Españoria सोबत स्पॅनिश शिकू शकते का?",
+  "Yes. Españoria teaches live online Spanish classes outside school, one-to-one or in small groups. Classes with us are separate from school: they do not change which languages your child's school requires, or how it assesses them. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit.":
+    "हो. Españoria शाळेबाहेर लाइव्ह ऑनलाइन स्पॅनिश क्लासेस घेते, वन-टू-वन किंवा लहान गटांमध्ये. आमच्यासोबतचे क्लासेस शाळेपासून वेगळे आहेत: त्यांच्यामुळे तुमच्या मुलाची शाळा कोणत्या भाषा आवश्यक मानते, किंवा त्यांचे मूल्यमापन कसे करते, हे बदलत नाही. तुमच्या मुलाची इयत्ता आणि तुमच्या शाळेच्या स्पॅनिश कोर्समध्ये काय शिकवले जाते ते आम्हाला सांगा, आणि आमचे धडे योग्य ठरतील की नाही हे आस्था तुम्हाला प्रामाणिकपणे सांगतील.",
   "Do you enter students for CBSE exams?":
     "तुम्ही CBSE परीक्षांसाठी विद्यार्थ्यांची नोंदणी करता का?",
-  "No. Espanoria is not an exam centre and does not enter students for any exam. Ask your child's school how Spanish is assessed. We never use or predict real exam material, and nobody can honestly guarantee a grade.":
-    "नाही. Espanoria हे परीक्षा केंद्र नाही आणि कोणत्याही परीक्षेसाठी विद्यार्थ्यांची नोंदणी करत नाही. स्पॅनिशचे मूल्यमापन कसे होते हे तुमच्या मुलाच्या शाळेला विचारा. आम्ही खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही, आणि कोणीही प्रामाणिकपणे ग्रेडची हमी देऊ शकत नाही.",
-  "Is Espanoria connected to CBSE?":
-    "Espanoria चा CBSE शी काही संबंध आहे का?",
-  "No. Espanoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to say which board this page is about.":
-    "नाही. Espanoria Learning ही एक स्वतंत्र संस्था आहे; ती CBSE शी संलग्न नाही, आणि CBSE ने तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही. हे पृष्ठ कोणत्या बोर्डविषयी आहे हे सांगण्यासाठीच केवळ CBSE चे नाव वापरले आहे.",
+  "No. Españoria is not an exam centre and does not enter students for any exam. Ask your child's school how Spanish is assessed. We never use or predict real exam material, and nobody can honestly guarantee a grade.":
+    "नाही. Españoria हे परीक्षा केंद्र नाही आणि कोणत्याही परीक्षेसाठी विद्यार्थ्यांची नोंदणी करत नाही. स्पॅनिशचे मूल्यमापन कसे होते हे तुमच्या मुलाच्या शाळेला विचारा. आम्ही खऱ्या परीक्षेतील साहित्य कधीही वापरत नाही किंवा त्याचा अंदाज वर्तवत नाही, आणि कोणीही प्रामाणिकपणे ग्रेडची हमी देऊ शकत नाही.",
+  "Is Españoria connected to CBSE?":
+    "Españoria चा CBSE शी काही संबंध आहे का?",
+  "No. Españoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to say which board this page is about.":
+    "नाही. Españoria Learning ही एक स्वतंत्र संस्था आहे; ती CBSE शी संलग्न नाही, आणि CBSE ने तिला अधिकृत मान्यता किंवा समर्थन दिलेले नाही. हे पृष्ठ कोणत्या बोर्डविषयी आहे हे सांगण्यासाठीच केवळ CBSE चे नाव वापरले आहे.",
   "Find the right Spanish class for your child":
     "तुमच्या मुलासाठी योग्य स्पॅनिश क्लास शोधा",
   "Tell us your child's class and what their school offers, and we will suggest the right way to start.":

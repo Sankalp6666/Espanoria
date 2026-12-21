@@ -12,7 +12,7 @@ export type SourcedCard = CardContent & {
 const homeSeo: SeoContent = {
   title: "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE",
   description:
-    "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
+    "Espanoria Learning: Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
   keywords: [
     "Spanish classes for kids India",
     "online Spanish classes India",
@@ -37,7 +37,7 @@ const homeSeo: SeoContent = {
 };
 
 const hero = {
-  eyebrow: "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students",
+  eyebrow: "Españoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students",
   lead: "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.",
   primaryCta: "Enquire now",
   secondaryCta: "Explore programmes",
@@ -344,7 +344,7 @@ const teacher = {
     "Two staff awards at an IB school: the All Smiles Award and the Bravo Recognition Award",
     "Eight months as a language and culture assistant at a secondary school in Spain",
   ],
-  text: "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.",
+  text: "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Españoria Learning so that students learn Spanish they understand, use and remember.",
   cta: "Read Astha’s story",
 } as const;
 
