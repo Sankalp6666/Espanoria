@@ -130,8 +130,8 @@ const dictionary: Dictionary = {
     "Espanoria Learning: IB, IGCSE, ICSE എന്നിവയ്ക്കുള്ള സ്പാനിഷ് ക്ലാസുകൾ",
   "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
     "ഇന്ത്യയിലെ IB, Cambridge IGCSE, OxfordAQA, ICSE വിദ്യാർത്ഥികൾക്കായി ലൈവ് ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകളും സമ്മർ, വിന്റർ ക്യാമ്പുകളും. കാണാപ്പാഠം പഠിക്കാനല്ല, മനസ്സിലാക്കാനാണ് പഠിപ്പിക്കുന്നത്.",
-  "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
-    "_¡Hola!_ IB, IGCSE, OxfordAQA, ICSE വിദ്യാർത്ഥികൾക്കായി സ്പാനിഷ്",
+  "Espanoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students":
+    "Espanoria Learning · IB, IGCSE, OxfordAQA, ICSE വിദ്യാർത്ഥികൾക്കായി സ്പാനിഷ്",
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
     "സ്കൂൾ വിദ്യാർത്ഥികൾക്കായി ലൈവ് ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകളും അവധിക്കാല ക്യാമ്പുകളും. സ്പാനിഷ് യഥാർത്ഥത്തിൽ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നാണ് ഞങ്ങൾ പഠിപ്പിക്കുന്നത് — അതിന്റെ ശബ്ദങ്ങൾ, പാറ്റേണുകൾ, ഘടന. ലക്ഷ്യം ഒന്നു മാത്രം: നിങ്ങളുടെ കുട്ടി മനസ്സിലാക്കുന്ന, ആത്മവിശ്വാസത്തോടെ സംസാരിക്കുന്ന, പരീക്ഷ കഴിഞ്ഞ് ഏറെക്കാലത്തിനു ശേഷവും ഓർമ്മിക്കുന്ന സ്പാനിഷ്.",
   "Explore programmes":
@@ -142,8 +142,8 @@ const dictionary: Dictionary = {
     "ഈ കരിക്കുലങ്ങളിലെ വിദ്യാർത്ഥികൾക്കായി സ്പാനിഷ്",
   "A name that says what we care about":
     "ഞങ്ങൾ വിലമതിക്കുന്നത് എന്താണെന്ന് പറയുന്ന ഒരു പേര്",
-  "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
-    "ESPAÑORIA രണ്ട് സ്പാനിഷ് വാക്കുകൾ ചേർന്നതാണ്: _español_, അതായത് സ്പാനിഷ് ഭാഷ; _memoria_, അതായത് ഓർമ്മ. ഒരു പരീക്ഷയ്ക്കു വേണ്ടി ആർക്കും തിരക്കിട്ട് സ്പാനിഷ് കാണാപ്പാഠം പഠിക്കാം. ഞങ്ങൾ പഠിപ്പിക്കുന്നത് അത് നിലനിൽക്കാനാണ്: അടുത്ത ക്ലാസിലും പരീക്ഷാ ഹാളിലും വർഷങ്ങൾക്കു ശേഷവും.",
+  "ESPAÑORIA (Espanoria) joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
+    "ESPAÑORIA (Espanoria) രണ്ട് സ്പാനിഷ് വാക്കുകൾ ചേർന്നതാണ്: _español_, അതായത് സ്പാനിഷ് ഭാഷ; _memoria_, അതായത് ഓർമ്മ. ഒരു പരീക്ഷയ്ക്കു വേണ്ടി ആർക്കും തിരക്കിട്ട് സ്പാനിഷ് കാണാപ്പാഠം പഠിക്കാം. ഞങ്ങൾ പഠിപ്പിക്കുന്നത് അത് നിലനിൽക്കാനാണ്: അടുത്ത ക്ലാസിലും പരീക്ഷാ ഹാളിലും വർഷങ്ങൾക്കു ശേഷവും.",
   "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.":
     "സ്കൂളിൽ സ്പാനിഷ് പഠിച്ച 733 പേരെ 50 വർഷം വരെ കഴിഞ്ഞ് പരീക്ഷിച്ച ഒരു സുപ്രധാന പഠനം കണ്ടെത്തിയത്, നന്നായി പഠിച്ചതിന്റെ വലിയൊരു ഭാഗം പതിറ്റാണ്ടുകൾക്കു ശേഷവും, പരിശീലനമില്ലാതെ പോലും, ഓർമ്മയിൽ ഉണ്ടായിരുന്നു എന്നാണ്. തുടക്കത്തിൽ സ്പാനിഷ് എത്ര നന്നായി പഠിച്ചു എന്നതാണ് ഏറ്റവും നിർണായകമായത്.",
   "_¿Te suena?_ Sound familiar?":
@@ -1632,8 +1632,8 @@ const dictionary: Dictionary = {
     "കമ്പ്യൂട്ടറുകൾ: Mac, Windows, Debian അധിഷ്ഠിത Linux",
   "What ESPAÑORIA means":
     "ESPAÑORIA എന്നതിന്റെ അർത്ഥം",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
-    "ESPAÑORIA രണ്ട് സ്പാനിഷ് വാക്കുകൾ ചേർന്നതാണ്: _español_, അതായത് സ്പാനിഷ് ഭാഷ; _memoria_, അതായത് ഓർമ്മ. ഞങ്ങളുടെ ടാഗ്‌ലൈൻ — “നിങ്ങളുടെ _memoria_-യിൽ തങ്ങിനിൽക്കുന്ന _Español_” — ആണ് ഓരോ ക്ലാസിനും ഞാൻ പാലിക്കുന്ന മാനദണ്ഡം.",
+  "ESPAÑORIA (Espanoria) brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
+    "ESPAÑORIA (Espanoria) രണ്ട് സ്പാനിഷ് വാക്കുകൾ ചേർന്നതാണ്: _español_, അതായത് സ്പാനിഷ് ഭാഷ; _memoria_, അതായത് ഓർമ്മ. ഞങ്ങളുടെ ടാഗ്‌ലൈൻ — “നിങ്ങളുടെ _memoria_-യിൽ തങ്ങിനിൽക്കുന്ന _Español_” — ആണ് ഓരോ ക്ലാസിനും ഞാൻ പാലിക്കുന്ന മാനദണ്ഡം.",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "ഒരു പരീക്ഷയ്ക്കു വേണ്ടി പഠിച്ച്, അധികം വൈകാതെ മറന്നുപോകുന്ന സ്പാനിഷ് ധാരാളമുണ്ട്. ഭാഷ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് വിദ്യാർത്ഥികൾ മനസ്സിലാക്കണമെന്നും, അങ്ങനെ അവർ പഠിക്കുന്നതിന് മുറുകെപ്പിടിക്കാൻ ഒരു പിടിവള്ളി ഉണ്ടാകണമെന്നും, പരീക്ഷ കഴിഞ്ഞ് ഏറെക്കാലത്തിനു ശേഷവും അവർ അത് ഉപയോഗിച്ചുകൊണ്ടിരിക്കണമെന്നുമാണ് എന്റെ ആഗ്രഹം.",
   "How I teach":

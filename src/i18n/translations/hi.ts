@@ -130,8 +130,8 @@ const dictionary: Dictionary = {
     "Espanoria Learning: IB, IGCSE और ICSE के लिए स्पैनिश क्लासेज़",
   "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
     "भारत के IB, Cambridge IGCSE, OxfordAQA और ICSE छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़ और समर व विंटर कैंप। समझ के साथ पढ़ाया जाता है, रटाकर नहीं।",
-  "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
-    "_¡Hola!_ IB, IGCSE, OxfordAQA और ICSE छात्रों के लिए स्पैनिश",
+  "Espanoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students":
+    "Espanoria Learning · IB, IGCSE, OxfordAQA और ICSE छात्रों के लिए स्पैनिश",
   "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.":
     "स्कूली छात्रों के लिए लाइव ऑनलाइन स्पैनिश क्लासेज़ और छुट्टियों के कैंप। हम सिखाते हैं कि स्पैनिश असल में कैसे काम करती है — इसकी ध्वनियाँ, पैटर्न और संरचना — और हमारा लक्ष्य एक ही है: ऐसी स्पैनिश, जिसे आपका बच्चा समझे, आत्मविश्वास से बोले और टेस्ट के बहुत बाद तक याद रखे।",
   "Explore programmes":
@@ -142,8 +142,8 @@ const dictionary: Dictionary = {
     "इन पाठ्यक्रमों के छात्रों के लिए स्पैनिश",
   "A name that says what we care about":
     "एक नाम, जो बताता है कि हमारे लिए क्या मायने रखता है",
-  "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
-    "ESPAÑORIA दो स्पैनिश शब्दों से मिलकर बना है: _español_, यानी स्पैनिश भाषा, और _memoria_, यानी याददाश्त। टेस्ट के लिए स्पैनिश रट लेना तो कोई भी कर सकता है। हम इसे इस तरह सिखाते हैं कि यह टिकी रहे: अगली क्लास में, परीक्षा हॉल में और बरसों बाद भी।",
+  "ESPAÑORIA (Espanoria) joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.":
+    "ESPAÑORIA (Espanoria) दो स्पैनिश शब्दों से मिलकर बना है: _español_, यानी स्पैनिश भाषा, और _memoria_, यानी याददाश्त। टेस्ट के लिए स्पैनिश रट लेना तो कोई भी कर सकता है। हम इसे इस तरह सिखाते हैं कि यह टिकी रहे: अगली क्लास में, परीक्षा हॉल में और बरसों बाद भी।",
   "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.":
     "एक ऐतिहासिक अध्ययन में ऐसे 733 लोगों को शामिल किया गया, जिन्होंने स्कूल में स्पैनिश सीखी थी, और उनकी जाँच 50 साल बाद तक की गई। इसमें पाया गया कि जो कुछ अच्छी तरह सीखा गया था, उसमें से बहुत कुछ दशकों बाद भी याद था, वह भी बिना अभ्यास के। सबसे ज़्यादा फ़र्क इस बात से पड़ा कि स्पैनिश शुरुआत में कितनी अच्छी तरह सीखी गई थी।",
   "_¿Te suena?_ Sound familiar?":
@@ -1632,8 +1632,8 @@ const dictionary: Dictionary = {
     "कंप्यूटर: Mac, Windows और Debian-आधारित Linux",
   "What ESPAÑORIA means":
     "ESPAÑORIA का अर्थ",
-  "ESPAÑORIA brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
-    "ESPAÑORIA दो स्पैनिश शब्दों को जोड़ता है: _español_, यानी स्पैनिश भाषा, और _memoria_, यानी याददाश्त। हमारी टैगलाइन “ऐसी _Español_, जो आपकी _memoria_ में बनी रहे” वह कसौटी है, जिस पर मैं हर क्लास को परखती हूँ।",
+  "ESPAÑORIA (Espanoria) brings together two Spanish words: _español_, the language, and _memoria_, memory. Our tagline, “_Español_ that stays in your _memoria_”, is the standard I hold every lesson to.":
+    "ESPAÑORIA (Espanoria) दो स्पैनिश शब्दों को जोड़ता है: _español_, यानी स्पैनिश भाषा, और _memoria_, यानी याददाश्त। हमारी टैगलाइन “ऐसी _Español_, जो आपकी _memoria_ में बनी रहे” वह कसौटी है, जिस पर मैं हर क्लास को परखती हूँ।",
   "Plenty of Spanish is learned for one test and forgotten soon after. I want students to understand how the language works, so that what they learn has something to hold on to, and to keep using it long after the exam.":
     "बहुत-सी स्पैनिश सिर्फ़ एक टेस्ट के लिए सीखी जाती है और जल्द ही भुला दी जाती है। मैं चाहती हूँ कि छात्र समझें कि भाषा कैसे काम करती है, ताकि वे जो सीखें, उसे टिकने का आधार मिले, और वे परीक्षा के बहुत बाद तक उसका इस्तेमाल करते रहें।",
   "How I teach":

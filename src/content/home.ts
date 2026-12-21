@@ -37,7 +37,7 @@ const homeSeo: SeoContent = {
 };
 
 const hero = {
-  eyebrow: "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students",
+  eyebrow: "Espanoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students",
   lead: "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.",
   primaryCta: "Enquire now",
   secondaryCta: "Explore programmes",
@@ -50,7 +50,7 @@ const nameStory = {
   eyebrow: "_Español + Memoria_",
   title: "A name that says what we care about",
   paragraphs: [
-    "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.",
+    "ESPAÑORIA (Espanoria) joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.",
     "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.",
   ],
   sources: ["bahrick1984"] satisfies readonly ReferenceId[],
