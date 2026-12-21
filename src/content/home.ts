@@ -12,7 +12,7 @@ export type SourcedCard = CardContent & {
 const homeSeo: SeoContent = {
   title: "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE",
   description:
-    "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
+    "Espanoria Learning: Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.",
   keywords: [
     "Spanish classes for kids India",
     "online Spanish classes India",
@@ -37,7 +37,7 @@ const homeSeo: SeoContent = {
 };
 
 const hero = {
-  eyebrow: "Espanoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students",
+  eyebrow: "Españoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students",
   lead: "Live online Spanish classes and holiday camps for school students. We teach how Spanish really works — its sounds, patterns and structure — with one goal: Spanish your child understands, speaks with confidence and remembers long after the test.",
   primaryCta: "Enquire now",
   secondaryCta: "Explore programmes",
@@ -50,7 +50,7 @@ const nameStory = {
   eyebrow: "_Español + Memoria_",
   title: "A name that says what we care about",
   paragraphs: [
-    "ESPAÑORIA (Espanoria) joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.",
+    "ESPAÑORIA joins two Spanish words: _español_, the language, and _memoria_, memory. Anyone can cram Spanish for a test. We teach it so that it lasts: in the next lesson, in the exam room and years from now.",
     "A landmark study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on, even without practice. How well Spanish was learned in the first place mattered most.",
   ],
   sources: ["bahrick1984"] satisfies readonly ReferenceId[],
@@ -344,7 +344,7 @@ const teacher = {
     "Two staff awards at an IB school: the All Smiles Award and the Bravo Recognition Award",
     "Eight months as a language and culture assistant at a secondary school in Spain",
   ],
-  text: "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Espanoria Learning so that students learn Spanish they understand, use and remember.",
+  text: "Astha has {teacher.yearsOfExperience} years of teaching experience and teaches Spanish to students of the IB, Cambridge, OxfordAQA and ICSE curricula. She has taught Spanish full-time at an IB school and holds a B.Ed. and an M.Ed. She founded Españoria Learning so that students learn Spanish they understand, use and remember.",
   cta: "Read Astha’s story",
 } as const;
 

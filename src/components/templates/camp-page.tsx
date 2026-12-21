@@ -68,7 +68,7 @@ export async function CampPage({ locale, camp }: { locale: Locale; camp: CampKey
               authorName={t.site.founderName}
               authorRole={t.site.founderRole}
               reviewedOn={reviewedOn}
-              pageTitle={`${content.hero.title} | ${brand.name}`}
+              pageTitle={`${content.hero.title} | ${brand.displayName}`}
               pageUrl={absoluteUrl(localizeHref(locale, content.path))}
             />
           ) : null

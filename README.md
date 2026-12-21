@@ -201,6 +201,7 @@ No code changes are needed.
 ## 9. SEO: how the site is set up, and what helps it grow
 
 Built in:
+- **How the name is spelled.** Visitors see the name with its tilde, **Españoria** (logo, headings, body text, footer, WhatsApp messages, the phone app name). What search engines read uses the plain spelling parents type, **Espanoria**: page titles, meta descriptions, keywords, the structured-data `name`, `og:site_name`, image alt text and the web address. The structured data also lists "Españoria Learning", "Españoria" and "Espanoria" as other names. Keep to this when you add pages: write "Españoria" in wording people read, and leave `brand.name` ("Espanoria Learning") in titles and SEO fields (decided by the owner on 2026-12-21).
 - Unique title, description and keywords for every page in every language; canonical URLs; correct `lang`/`dir` on each language version
 - `hreflang` links between the 13 language versions of each page (in the page head and in the sitemap), with English as the default
 - Open Graph and Twitter cards with a branded share image for each page

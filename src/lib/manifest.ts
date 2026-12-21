@@ -16,7 +16,7 @@ export async function manifestResponse(locale: Locale): Promise<Response> {
   const { site } = await getContent(locale);
   const info = localeInfo[locale];
   const manifest: MetadataRoute.Manifest = {
-    name: brand.name,
+    name: brand.displayName,
     short_name: brand.shortName,
     description: site.description,
     start_url: localizeHref(locale, "/"),

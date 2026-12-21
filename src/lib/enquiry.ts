@@ -34,6 +34,6 @@ function pathWithoutLanguage(pathname: string): string {
 export function whatsappEnquiryHref(pathname?: string): string {
   const topic = pathname ? topics[pathWithoutLanguage(pathname)] : undefined;
   const teacher = brand.founder.name.split(" ")[0];
-  const message = `Hello ${teacher}, I found ${brand.name} online and would like to know more${topic ? ` about ${topic}` : ""}.`;
+  const message = `Hello ${teacher}, I found ${brand.displayName} online and would like to know more${topic ? ` about ${topic}` : ""}.`;
   return `${contact.whatsapp.href}?text=${encodeURIComponent(message)}`;
 }

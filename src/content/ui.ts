@@ -53,7 +53,7 @@ export const ui = {
     comingSoon: "Coming soon",
     languages: "Languages",
     /** {year} is replaced with the current year. */
-    copyright: "© {year} Espanoria Learning. All rights reserved.",
+    copyright: "© {year} Españoria Learning. All rights reserved.",
   },
   portrait: {
     placeholder: "Photo of Astha Sachdeva goes here",

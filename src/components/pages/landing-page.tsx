@@ -88,7 +88,7 @@ export async function LandingPage({ locale, id }: { locale: Locale; id: LandingP
               authorName={t.site.founderName}
               authorRole={t.site.founderRole}
               reviewedOn={reviewedOn}
-              pageTitle={`${page.hero.title} | ${brand.name}`}
+              pageTitle={`${page.hero.title} | ${brand.displayName}`}
               pageUrl={absoluteUrl(localizeHref(locale, page.path))}
             />
           ) : null

@@ -316,7 +316,7 @@ const igcse: LandingPageContent = {
     title: "Cambridge IGCSE and OxfordAQA Spanish: two exams, four skills",
     paragraphs: [
       "Cambridge IGCSE Spanish (Foreign Language, 0530) and OxfordAQA International GCSE Spanish (9269) are two Spanish exams that international schools offer. Both test listening, speaking, reading and writing, and each skill is worth 25% of the grade.",
-      "They differ in how they are graded and examined, so it helps to know which one your child's school uses. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online, and plans each class around the skills the board assesses. You can choose one-to-one lessons or a small group of up to 6 students.",
+      "They differ in how they are graded and examined, so it helps to know which one your child's school uses. Astha Sachdeva, the founder of Españoria Learning, teaches every class herself, live online, and plans each class around the skills the board assesses. You can choose one-to-one lessons or a small group of up to 6 students.",
     ],
     asideTitle: "At a glance",
     aside: [
@@ -367,7 +367,7 @@ const igcse: LandingPageContent = {
       {
         eyebrow: "OxfordAQA (9269)",
         title: "OxfordAQA: grading and entry",
-        text: "Graded from 9 (highest) to 1. All exams are sat at the end of the course, in May/June or November. Students are entered through an approved OxfordAQA centre, not through Espanoria, so ask your child's school.",
+        text: "Graded from 9 (highest) to 1. All exams are sat at the end of the course, in May/June or November. Students are entered through an approved OxfordAQA centre, not through Españoria, so ask your child's school.",
         sources: ["oxfordaqa9269", "oxfordaqa9269Spec"],
       },
     ],
@@ -443,7 +443,7 @@ const igcse: LandingPageContent = {
     {
       question: "Do you enter students for the exam?",
       answer:
-        "No. Espanoria prepares students for the exam but does not enter them. Entry goes through an exam centre; for OxfordAQA it must be an approved OxfordAQA centre, so ask your child's school.",
+        "No. Españoria prepares students for the exam but does not enter them. Entry goes through an exam centre; for OxfordAQA it must be an approved OxfordAQA centre, so ask your child's school.",
     },
     {
       question: "Do you use past exam papers?",
@@ -520,14 +520,14 @@ const icse: LandingPageContent = {
     title: "ICSE Spanish in plain words",
     paragraphs: [
       "The Council for the Indian School Certificate Examinations (CISCE) conducts the ICSE (Indian Certificate of Secondary Education), the examination students take at the end of Class X, after the two-year course of Classes IX and X. Spanish is one of the Modern Foreign Languages that CISCE lists under Group I, the compulsory group of ICSE subjects (English, a Second Language, and History, Civics and Geography). Spanish can be taken as that Second Language. The written paper lasts three hours and carries 80 marks, with a further 20 marks of internal assessment that the school conducts and records.",
-      "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Espanoria does not enter students. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
+      "CISCE publishes a separate syllabus booklet for each examination year, and the Spanish syllabus changed between the Year 2027 and Year 2028 booklets, so check which one applies to your child. The exam is taken through your child's school, which enters its own candidates; Españoria does not enter students. Astha Sachdeva, the founder of Españoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
     ],
     asideTitle: "At a glance",
     aside: [
       "Spanish (36), a Second Language option in Group I",
       "One three-hour paper (80 marks) plus 20 marks of internal assessment",
       "The syllabus changed between the Year 2027 and Year 2028 booklets",
-      "Entered through your child's school, not through Espanoria",
+      "Entered through your child's school, not through Españoria",
       "Live online, one-to-one or in small groups",
       "A free trial class before you start",
     ],
@@ -633,7 +633,7 @@ const icse: LandingPageContent = {
     {
       question: "Can my child take ICSE Spanish if their school does not teach it?",
       answer:
-        "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Espanoria cannot enter students.",
+        "ICSE Spanish has to be taken through your child's school. CISCE's Year 2027 regulations say that candidates are entered only by the school they attend, that private candidates are not permitted, and that a school may not enter candidates for a subject it makes no provision to teach. A foreign language can be offered only if the school has the required infrastructure and experienced teachers or resource persons. So ask your child's school first. Españoria cannot enter students.",
     },
     {
       question: "Can my child start ICSE Spanish in Class X, or switch to it after Class IX has begun?",
@@ -663,7 +663,7 @@ const icse: LandingPageContent = {
     {
       question: "Do you enter students for the exam?",
       answer:
-        "No. Espanoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.",
+        "No. Españoria prepares students for ICSE Spanish but does not enter them. The school enters its own candidates, so ask your child's school.",
     },
     {
       question: "Do you use past exam papers?",
@@ -729,7 +729,7 @@ const cbse: LandingPageContent = {
     title: "Spanish as a third language in CBSE, in plain words",
     paragraphs: [
       "The Central Board of Secondary Education (CBSE) is an autonomous organisation under the Ministry of Education, Government of India. In its circular of 10 July 2026 (Acad-49/2026), CBSE set out a three-language scheme for schools from the 2026-27 session. Two of the three languages must be Bhartiya Bhashas, which CBSE calls native Indian languages, such as Hindi, Tamil or Sanskrit. Here, native means native to India, not necessarily your child's mother tongue. A non-native language can be the third language, called R3, provided that the other two are Bhartiya Bhashas. The circular lists English, French, German, Arabic and Spanish as examples of non-native languages, and it also gives some relaxations and exemptions.",
-      "CBSE also publishes a Spanish syllabus (subject code 096) for Classes IX and X (Classes 9 and 10). Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. The circular is about the languages a school teaches. It does not mention classes outside school, and classes outside school do not change what your child's school requires. Espanoria is an independent provider. It is not affiliated with, authorised or endorsed by CBSE, and it does not enter students for any exam. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
+      "CBSE also publishes a Spanish syllabus (subject code 096) for Classes IX and X (Classes 9 and 10). Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. The circular is about the languages a school teaches. It does not mention classes outside school, and classes outside school do not change what your child's school requires. Españoria is an independent provider. It is not affiliated with, authorised or endorsed by CBSE, and it does not enter students for any exam. Astha Sachdeva, the founder of Españoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.",
     ],
     asideTitle: "At a glance",
     aside: [
@@ -879,19 +879,19 @@ const cbse: LandingPageContent = {
         "In the syllabus, the written paper for Classes IX and X carries 80 marks in four sections: reading comprehension 15, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. The syllabus does not mention R3 or the three-language scheme, so ask your school how Spanish is assessed for your child in 2026-27, especially if it is taught as the third language.",
     },
     {
-      question: "Can my child learn Spanish outside school with Espanoria?",
+      question: "Can my child learn Spanish outside school with Españoria?",
       answer:
-        "Yes. Espanoria teaches live online Spanish classes outside school, one-to-one or in small groups. Classes with us are separate from school: they do not change which languages your child's school requires, or how it assesses them. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit.",
+        "Yes. Españoria teaches live online Spanish classes outside school, one-to-one or in small groups. Classes with us are separate from school: they do not change which languages your child's school requires, or how it assesses them. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit.",
     },
     {
       question: "Do you enter students for CBSE exams?",
       answer:
-        "No. Espanoria is not an exam centre and does not enter students for any exam. Ask your child's school how Spanish is assessed. We never use or predict real exam material, and nobody can honestly guarantee a grade.",
+        "No. Españoria is not an exam centre and does not enter students for any exam. Ask your child's school how Spanish is assessed. We never use or predict real exam material, and nobody can honestly guarantee a grade.",
     },
     {
-      question: "Is Espanoria connected to CBSE?",
+      question: "Is Españoria connected to CBSE?",
       answer:
-        "No. Espanoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to say which board this page is about.",
+        "No. Españoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to say which board this page is about.",
     },
     languageFaq,
     feesFaq,
@@ -963,7 +963,7 @@ const dele: LandingPageContent = {
     eyebrow: "_El examen_",
     title: "How the DELE works",
     intro:
-      "A short guide written by Espanoria from information published by Instituto Cervantes and Spain's Ministry of Education. For dates, centres and registration, always check the official Instituto Cervantes exams website, linked under Sources below.",
+      "A short guide written by Españoria from information published by Instituto Cervantes and Spain's Ministry of Education. For dates, centres and registration, always check the official Instituto Cervantes exams website, linked under Sources below.",
     columns: 3,
     items: [
       {
@@ -988,7 +988,7 @@ const dele: LandingPageContent = {
       },
       {
         title: "Registering",
-        text: "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Espanoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.",
+        text: "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Españoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.",
         sources: ["deleTerms"],
       },
       {
@@ -1025,7 +1025,7 @@ const dele: LandingPageContent = {
       },
       {
         title: "Honest about results",
-        text: "Nobody can guarantee a pass, and we never promise one. We build real Spanish and make the exam format familiar. Espanoria is an independent provider and is not affiliated with Instituto Cervantes.",
+        text: "Nobody can guarantee a pass, and we never promise one. We build real Spanish and make the exam format familiar. Españoria is an independent provider and is not affiliated with Instituto Cervantes.",
       },
     ],
   },
@@ -1078,7 +1078,7 @@ const dele: LandingPageContent = {
     {
       question: "Who registers my child for the exam?",
       answer:
-        "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Espanoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.",
+        "Parents, tutors or legal representatives register students who are minors, through Instituto Cervantes or an authorised exam centre. Españoria prepares students for the exam. We are not an exam centre, and we do not register students, run the exam or issue results or diplomas.",
     },
     {
       question: "What happens if my child does not pass?",
@@ -1097,7 +1097,7 @@ const dele: LandingPageContent = {
   sources: {
     title: "Sources",
     intro:
-      "The facts about the exams come from Instituto Cervantes' website and its 2024 terms, from Spain's Ministry of Education, and from official Spanish legal texts (the Boletín Oficial del Estado). Always check the official Instituto Cervantes exams website for current dates, centres and registration. Espanoria Learning is an independent provider and is not affiliated with Instituto Cervantes.",
+      "The facts about the exams come from Instituto Cervantes' website and its 2024 terms, from Spain's Ministry of Education, and from official Spanish legal texts (the Boletín Oficial del Estado). Always check the official Instituto Cervantes exams website for current dates, centres and registration. Españoria Learning is an independent provider and is not affiliated with Instituto Cervantes.",
     ids: ["dele", "deleMinistry", "deleLaw", "deleEscolar", "deleTerms"],
   },
   cta: {
@@ -1143,7 +1143,7 @@ const kids: LandingPageContent = {
   overview: {
     title: "Live online Spanish classes for children in India",
     paragraphs: [
-      "Espanoria Learning teaches live online Spanish classes to school students across India. Your child speaks, listens and practises Spanish from the very first lesson. Every lesson is taught by Astha Sachdeva herself, a qualified Spanish teacher who holds the DELE C1, an official Spanish diploma from Instituto Cervantes.",
+      "Españoria Learning teaches live online Spanish classes to school students across India. Your child speaks, listens and practises Spanish from the very first lesson. Every lesson is taught by Astha Sachdeva herself, a qualified Spanish teacher who holds the DELE C1, an official Spanish diploma from Instituto Cervantes.",
       "Classes are one-to-one or in small groups of up to 6, so every child has time to speak. They are taught mainly in English, or in Hindi if your child is more comfortable in it.",
     ],
     asideTitle: "At a glance",

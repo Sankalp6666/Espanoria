@@ -18,8 +18,8 @@ const spainCard: CardContent = {
 
 /** Home (after the programmes) and Online Classes (after the overview). */
 const families = {
-  eyebrow: "_¿Por qué Espanoria?_",
-  title: "Why families choose Espanoria",
+  eyebrow: "_¿Por qué Españoria?_",
+  title: "Why families choose Españoria",
   intro: "What your child gets with us, at a glance.",
   items: [
     {
@@ -58,7 +58,7 @@ const families = {
 /** Home, before "Meet your teacher". */
 const different = {
   eyebrow: "_Lo que nos hace diferentes_",
-  title: "What makes Espanoria different",
+  title: "What makes Españoria different",
   intro:
     "Teaching for understanding instead of rote learning is only the start. This is what else your child gets with us.",
   items: [
@@ -105,7 +105,7 @@ const differentShort = {
 
 /** Summer Camp and Winter Camp, after the overview. */
 const camp = {
-  eyebrow: "_¿Por qué Espanoria?_",
+  eyebrow: "_¿Por qué Españoria?_",
   title: "Why families choose our camps",
   items: [
     {
