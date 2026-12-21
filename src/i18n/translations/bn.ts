@@ -1898,6 +1898,148 @@ const dictionary: Dictionary = {
     "আপনি শিখবেন নিজের বয়সী ছাত্রছাত্রীদের সঙ্গে।",
   "You make something to share, like a comic or a mini travel guide.":
     "সবাইকে দেখানোর মতো কিছু একটা আপনি তৈরি করবেন, যেমন একটা কমিক বা একটা ছোট্ট ট্রাভেল গাইড।",
+  "Spanish and CBSE":
+    "স্প্যানিশ ও CBSE",
+  "CBSE Spanish Third Language: Rules and Classes":
+    "CBSE-তে তৃতীয় ভাষা হিসেবে স্প্যানিশ: নিয়ম ও ক্লাস",
+  "Can Spanish be your child's CBSE third language? A plain-English guide to the July 2026 circular and the Code 096 syllabus, plus live online Spanish classes.":
+    "স্প্যানিশ কি আপনার সন্তানের CBSE তৃতীয় ভাষা হতে পারে? জুলাই 2026-এর সার্কুলার ও Code 096 সিলেবাস নিয়ে সহজ ভাষায় একটি গাইড, সঙ্গে লাইভ অনলাইন স্প্যানিশ ক্লাস।",
+  "Online Spanish classes and the CBSE rules":
+    "অনলাইন স্প্যানিশ ক্লাস ও CBSE-র নিয়ম",
+  "Under CBSE's July 2026 circular, Spanish can be a student's third language (R3) provided the other two are Bhartiya Bhashas (Indian languages such as Hindi or Tamil), with some relaxations and exemptions. Below: the rules class by class, and our live online Spanish classes in India for school students.":
+    "CBSE-র জুলাই 2026-এর সার্কুলার অনুযায়ী, স্প্যানিশ কোনো ছাত্রছাত্রীর তৃতীয় ভাষা (R3) হতে পারে, তবে শর্ত হল বাকি দুটি ভাষা ভারতীয় ভাষা (যেমন হিন্দি বা তামিল) হতে হবে; এর সঙ্গে কিছু ছাড় ও অব্যাহতিও আছে। নিচে দেওয়া হল: ক্লাস অনুযায়ী নিয়মগুলি, এবং ভারতে স্কুলের ছাত্রছাত্রীদের জন্য আমাদের লাইভ অনলাইন স্প্যানিশ ক্লাস।",
+  "Spanish and the CBSE rules":
+    "স্প্যানিশ ও CBSE-র নিয়ম",
+  "Spanish as a third language in CBSE, in plain words":
+    "CBSE-তে তৃতীয় ভাষা হিসেবে স্প্যানিশ, সহজ ভাষায়",
+  "The Central Board of Secondary Education (CBSE) is an autonomous organisation under the Ministry of Education, Government of India. In its circular of 10 July 2026 (Acad-49/2026), CBSE set out a three-language scheme for schools from the 2026-27 session. Two of the three languages must be Bhartiya Bhashas, which CBSE calls native Indian languages, such as Hindi, Tamil or Sanskrit. Here, native means native to India, not necessarily your child's mother tongue. A non-native language can be the third language, called R3, provided that the other two are Bhartiya Bhashas. The circular lists English, French, German, Arabic and Spanish as examples of non-native languages, and it also gives some relaxations and exemptions.":
+    "Central Board of Secondary Education (CBSE) হল ভারত সরকারের শিক্ষা মন্ত্রকের অধীন একটি স্বশাসিত সংস্থা। 10 জুলাই 2026-এর সার্কুলারে (Acad-49/2026) CBSE 2026-27 শিক্ষাবর্ষ থেকে স্কুলগুলির জন্য একটি ত্রিভাষা ব্যবস্থা নির্ধারণ করেছে। তিনটি ভাষার মধ্যে দুটিকে ভারতীয় ভাষা হতে হবে, যেগুলিকে CBSE দেশীয় ভারতীয় ভাষা বলে, যেমন হিন্দি, তামিল বা সংস্কৃত। এখানে ‘দেশীয়’ মানে ভারতের দেশীয়; তা আপনার সন্তানের মাতৃভাষা হতেই হবে, এমন নয়। একটি অ-দেশীয় ভাষা তৃতীয় ভাষা হতে পারে, যাকে R3 বলা হয়, তবে শর্ত হল বাকি দুটি ভাষা ভারতীয় ভাষা হতে হবে। সার্কুলারে অ-দেশীয় ভাষার উদাহরণ হিসেবে ইংরেজি, ফরাসি, জার্মান, আরবি ও স্প্যানিশের নাম আছে, এবং এতে কিছু ছাড় ও অব্যাহতিও দেওয়া হয়েছে।",
+  "CBSE also publishes a Spanish syllabus (subject code 096) for Classes IX and X (Classes 9 and 10). Which languages your child studies at school, and in which combination, depends on the school and on CBSE's circulars, so ask your school first. The circular is about the languages a school teaches. It does not mention classes outside school, and classes outside school do not change what your child's school requires. Espanoria is an independent provider. It is not affiliated with, authorised or endorsed by CBSE, and it does not enter students for any exam. Astha Sachdeva, the founder of Espanoria Learning, teaches every class herself, live online. You can choose one-to-one lessons or a small group of up to 6 students.":
+    "CBSE ক্লাস IX ও X (ক্লাস 9 ও 10)-এর জন্য একটি স্প্যানিশ সিলেবাসও (বিষয় কোড 096) প্রকাশ করে। আপনার সন্তান স্কুলে কোন কোন ভাষা পড়বে, এবং কোন সমন্বয়ে, তা স্কুল ও CBSE-র সার্কুলারের ওপর নির্ভর করে, তাই আগে আপনার স্কুলকে জিজ্ঞাসা করুন। সার্কুলারটি স্কুল কোন ভাষাগুলি পড়ায়, তা নিয়ে। এতে স্কুলের বাইরের ক্লাসের কোনো উল্লেখ নেই, এবং স্কুলের বাইরের ক্লাস আপনার সন্তানের স্কুলের প্রয়োজনীয়তা বদলায় না। Espanoria একটি স্বাধীন প্রতিষ্ঠান। এটি CBSE-র সঙ্গে যুক্ত নয়, CBSE একে অনুমোদন বা সমর্থন করেনি, এবং এটি কোনো পরীক্ষার জন্য ছাত্রছাত্রীদের নিবন্ধন করায় না। Espanoria Learning-এর প্রতিষ্ঠাতা আস্থা সচদেবা প্রতিটি ক্লাস নিজেই পড়ান, লাইভ অনলাইনে। আপনি বেছে নিতে পারেন ওয়ান-টু-ওয়ান ক্লাস, অথবা সর্বোচ্চ 6 জন ছাত্রছাত্রীর একটি ছোট গ্রুপ।",
+  "Circular Acad-49/2026 (10 July 2026): three languages, at least two of them Bhartiya Bhashas":
+    "সার্কুলার Acad-49/2026 (10 জুলাই 2026): তিনটি ভাষা, যার অন্তত দুটি ভারতীয় ভাষা",
+  "Spanish is one of the circular's examples of a non-native language":
+    "সার্কুলারে অ-দেশীয় ভাষার যে উদাহরণগুলি দেওয়া আছে, স্প্যানিশ তার একটি",
+  "A non-native language can be the third language (R3), provided the other two are Bhartiya Bhashas, with some relaxations and exemptions":
+    "বাকি দুটি ভারতীয় ভাষা হলে একটি অ-দেশীয় ভাষা তৃতীয় ভাষা (R3) হতে পারে; সঙ্গে কিছু ছাড় ও অব্যাহতি আছে",
+  "CBSE publishes a Spanish syllabus (code 096) for Classes IX and X":
+    "CBSE ক্লাস IX ও X-এর জন্য একটি স্প্যানিশ সিলেবাস (কোড 096) প্রকাশ করে",
+  "Your child's school decides what it offers":
+    "স্কুল কী দেবে, তা আপনার সন্তানের স্কুলই ঠিক করে",
+  "Live online classes, one-to-one or in small groups":
+    "লাইভ অনলাইন ক্লাস, ওয়ান-টু-ওয়ান বা ছোট গ্রুপে",
+  "What CBSE says about Spanish":
+    "স্প্যানিশ নিয়ে CBSE কী বলে",
+  "A short guide based on CBSE's own documents. It is general information, not school or legal advice. Rules can change, so ask your child's school how they apply in 2026-27.":
+    "CBSE-র নিজস্ব নথির ভিত্তিতে একটি সংক্ষিপ্ত গাইড। এটি সাধারণ তথ্য, স্কুল-সংক্রান্ত বা আইনি পরামর্শ নয়। নিয়ম বদলাতে পারে, তাই 2026-27-এ সেগুলি কীভাবে প্রযোজ্য, তা আপনার সন্তানের স্কুলকে জিজ্ঞাসা করুন।",
+  "The three-language scheme":
+    "ত্রিভাষা ব্যবস্থা",
+  "The rule":
+    "নিয়ম",
+  "From 2026-27, the scheme asks for three languages (Class X in 2026-27 is not affected), and at least two of them must be Bhartiya Bhashas. A non-native language can be the third language (R3), provided the other two are Bhartiya Bhashas. The circular's examples of Bhartiya Bhashas include Hindi, Sanskrit, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Odia and Assamese. Its examples of non-native languages include English, French, German, Arabic and Spanish. The next cards explain the relaxations and exemptions.":
+    "2026-27 থেকে এই ব্যবস্থায় তিনটি ভাষা পড়তে হবে (2026-27-এর ক্লাস X-এর ওপর এর প্রভাব নেই), এবং তার অন্তত দুটিকে ভারতীয় ভাষা হতে হবে। একটি অ-দেশীয় ভাষা তৃতীয় ভাষা (R3) হতে পারে, তবে শর্ত হল বাকি দুটি ভারতীয় ভাষা হতে হবে। সার্কুলারে ভারতীয় ভাষার উদাহরণের মধ্যে আছে হিন্দি, সংস্কৃত, তামিল, তেলুগু, কন্নড়, মালয়ালম, মারাঠি, বাংলা, পাঞ্জাবি, গুজরাটি, ওড়িয়া ও অসমিয়া। অ-দেশীয় ভাষার উদাহরণের মধ্যে আছে ইংরেজি, ফরাসি, জার্মান, আরবি ও স্প্যানিশ। পরের কার্ডগুলিতে ছাড় ও অব্যাহতির ব্যাখ্যা দেওয়া হয়েছে।",
+  "By class, in 2026-27":
+    "ক্লাস অনুযায়ী, 2026-27-এ",
+  "Who is affected":
+    "কার ওপর প্রভাব পড়বে",
+  "Class X (Class 10): no change. Students continue with two languages, and no third language is required. Class IX (Class 9): every student studies three languages, continuing the combination they studied in Class VIII. At least two must be Bhartiya Bhashas, subject to the relaxation and exemptions below, and one of the three is R3. Classes VII and VIII (Classes 7 and 8): students will study three languages in Classes IX and X, two of them Bhartiya Bhashas. Class VI (Class 6) and later batches: two of the three languages are Bhartiya Bhashas.":
+    "ক্লাস X (ক্লাস 10): কোনো পরিবর্তন নেই। ছাত্রছাত্রীরা দুটি ভাষাই পড়তে থাকবে, এবং তৃতীয় ভাষার প্রয়োজন নেই। ক্লাস IX (ক্লাস 9): প্রত্যেক ছাত্রছাত্রী তিনটি ভাষা পড়বে, এবং ক্লাস VIII-এ যে ভাষা-সমন্বয় পড়েছে, সেটিই চালিয়ে যাবে। অন্তত দুটিকে ভারতীয় ভাষা হতে হবে, তবে তা নিচে বর্ণিত ছাড় ও অব্যাহতি সাপেক্ষে, এবং তিনটির একটি হল R3। ক্লাস VII ও VIII (ক্লাস 7 ও 8): ছাত্রছাত্রীরা ক্লাস IX ও X-এ তিনটি ভাষা পড়বে, যার দুটি ভারতীয় ভাষা। ক্লাস VI (ক্লাস 6) ও পরবর্তী ব্যাচ: তিনটি ভাষার দুটি ভারতীয় ভাষা।",
+  "A relaxation in 2026-27":
+    "2026-27-এ একটি ছাড়",
+  "Two non-native languages already":
+    "আগে থেকেই দুটি অ-দেশীয় ভাষা",
+  "A student who is in Class IX in 2026-27 and already studies two non-native languages (the circular's example is English and French) may continue with them, and must add one Bhartiya Bhasha as the third language (R3). Students who are in Classes VII and VIII in 2026-27 and have already selected and started studying two non-native languages need to study one Bhartiya Bhasha and continue it until Class X.":
+    "যে ছাত্রছাত্রী 2026-27-এ ক্লাস IX-এ পড়ে এবং আগে থেকেই দুটি অ-দেশীয় ভাষা পড়ছে (সার্কুলারের উদাহরণ হল ইংরেজি ও ফরাসি), সে সেগুলি চালিয়ে যেতে পারে, এবং তাকে তৃতীয় ভাষা (R3) হিসেবে একটি ভারতীয় ভাষা যোগ করতে হবে। যে ছাত্রছাত্রীরা 2026-27-এ ক্লাস VII ও VIII-এ পড়ে এবং আগেই দুটি অ-দেশীয় ভাষা বেছে নিয়ে পড়া শুরু করেছে, তাদের একটি ভারতীয় ভাষা পড়তে হবে এবং ক্লাস X পর্যন্ত তা চালিয়ে যেতে হবে।",
+  "Assessment":
+    "মূল্যায়ন",
+  "How the third language is assessed":
+    "তৃতীয় ভাষার মূল্যায়ন কীভাবে হয়",
+  "For students who are in Classes IX, VII and VIII in 2026-27, the school assesses R3 through internal, school-based assessment only, and there is no CBSE Board examination in R3 when they reach Class X. They must still clear R3 in the school-based assessment in Class X to receive the Secondary School Examination pass certificate. A Class IX student who does not qualify in R3 is still promoted to Class X, but must clear the Class IX R3 assessment there. For students who are in Class VI in 2026-27, and later batches, the circular says they will take the Board examination of R3 when they reach Class X.":
+    "যে ছাত্রছাত্রীরা 2026-27-এ ক্লাস IX, VII ও VIII-এ পড়ে, তাদের ক্ষেত্রে স্কুল R3-এর মূল্যায়ন শুধু অভ্যন্তরীণ, স্কুলভিত্তিক মূল্যায়নের মাধ্যমে করে, এবং তারা ক্লাস X-এ পৌঁছলে R3-এ CBSE-র কোনো বোর্ড পরীক্ষা হয় না। তবু Secondary School Examination-এর পাস সার্টিফিকেট পেতে তাদের ক্লাস X-এর স্কুলভিত্তিক মূল্যায়নে R3-এ উত্তীর্ণ হতে হবে। ক্লাস IX-এর কোনো ছাত্রছাত্রী R3-এ উত্তীর্ণ না হলেও ক্লাস X-এ উঠবে, কিন্তু সেখানে তাকে ক্লাস IX-এর R3 মূল্যায়নে উত্তীর্ণ হতে হবে। যে ছাত্রছাত্রীরা 2026-27-এ ক্লাস VI-এ পড়ে, এবং পরবর্তী ব্যাচগুলি, তাদের সম্পর্কে সার্কুলার বলছে যে তারা ক্লাস X-এ পৌঁছলে R3-এর বোর্ড পরীক্ষা দেবে।",
+  "Exemptions":
+    "অব্যাহতি",
+  "Who is exempt":
+    "কারা অব্যাহতি পায়",
+  "The circular lists three exempted categories: children with special needs (relaxations and exemptions as per the RPwD Act, 2016), schools outside India (full exemption from a native Indian language as the third language), and foreign students returning to India (also exempt from studying a native Indian language as the third language). The circular does not say who counts as a foreign student returning to India, so ask your school. Separately, if parents or guardians move to another state, the student may continue in Class IX with the combination of languages they chose as R3 in the Middle Stage (Classes VI to VIII).":
+    "সার্কুলারে অব্যাহতিপ্রাপ্ত তিনটি বিভাগের উল্লেখ আছে: বিশেষ চাহিদাসম্পন্ন শিশু (RPwD Act, 2016 অনুযায়ী ছাড় ও অব্যাহতি), ভারতের বাইরের স্কুল (তৃতীয় ভাষা হিসেবে দেশীয় ভারতীয় ভাষা থেকে সম্পূর্ণ অব্যাহতি), এবং ভারতে ফিরে আসা বিদেশি ছাত্রছাত্রী (এরাও তৃতীয় ভাষা হিসেবে দেশীয় ভারতীয় ভাষা পড়া থেকে অব্যাহতি পায়)। ভারতে ফিরে আসা বিদেশি ছাত্রছাত্রী বলতে কাদের বোঝায়, সার্কুলারে তা বলা নেই, তাই আপনার স্কুলকে জিজ্ঞাসা করুন। এ ছাড়া আলাদাভাবে, বাবা-মা বা অভিভাবক অন্য রাজ্যে চলে গেলে, ছাত্রছাত্রী মধ্য পর্যায়ে (Middle Stage, ক্লাস VI থেকে VIII) R3 হিসেবে যে ভাষা-সমন্বয় বেছে নিয়েছিল, ক্লাস IX-এ সেটি নিয়েই চালিয়ে যেতে পারে।",
+  "What schools may offer":
+    "স্কুল কী দিতে পারে",
+  "Spanish as a school's choice":
+    "স্কুলের পছন্দ হিসেবে স্প্যানিশ",
+  "CBSE's 2026-27 curriculum document says that schools may choose any language from CBSE's list of subjects, which includes Spanish, provided that at least two of the three languages (R1, R2 and R3) are native Indian languages. It also says that schools may offer a foreign language as part of the three-language formula along with two native Indian languages, or as a fourth additional language.":
+    "CBSE-র 2026-27-এর কারিকুলাম নথিতে বলা হয়েছে, স্কুলগুলি CBSE-র বিষয়তালিকা থেকে যেকোনো ভাষা বেছে নিতে পারে, যার মধ্যে স্প্যানিশ আছে, তবে শর্ত হল তিনটি ভাষার (R1, R2 ও R3) অন্তত দুটি দেশীয় ভারতীয় ভাষা হতে হবে। এতে আরও বলা হয়েছে, স্কুলগুলি দুটি দেশীয় ভারতীয় ভাষার সঙ্গে ত্রিভাষা সূত্রের অংশ হিসেবে, অথবা চতুর্থ অতিরিক্ত ভাষা হিসেবে, একটি বিদেশি ভাষা দিতে পারে।",
+  "CBSE Spanish syllabus (code 096)":
+    "CBSE স্প্যানিশ সিলেবাস (কোড 096)",
+  "What the syllabus aims for":
+    "সিলেবাসের লক্ষ্য কী",
+  "CBSE's Spanish syllabus for Classes IX and X (2026-27 edition) introduces the basic elements of the Spanish language and culture. It aims to develop receptive, productive and interactive skills, so that students can respond in a defined range of everyday situations at a basic level, and it says that speaking and listening are assessed as part of practical learning. Each class has four parts: reading, writing, applied grammar, and culture, civilisation and literature.":
+    "ক্লাস IX ও X-এর জন্য CBSE-র স্প্যানিশ সিলেবাস (2026-27 সংস্করণ) স্প্যানিশ ভাষা ও সংস্কৃতির মৌলিক উপাদানগুলির সঙ্গে পরিচয় করায়। এর লক্ষ্য গ্রহণমূলক, প্রকাশমূলক ও পারস্পরিক ভাব-বিনিময়ের দক্ষতা গড়ে তোলা, যাতে ছাত্রছাত্রীরা দৈনন্দিন জীবনের নির্দিষ্ট কিছু পরিস্থিতিতে প্রাথমিক স্তরে সাড়া দিতে পারে, এবং এতে বলা হয়েছে যে ব্যবহারিক শিক্ষার অংশ হিসেবে বলা ও শোনার মূল্যায়ন করা হয়। প্রতিটি ক্লাসে চারটি অংশ আছে: পড়া, লেখা, ফলিত ব্যাকরণ, এবং সংস্কৃতি, সভ্যতা ও সাহিত্য।",
+  "Class IX and Class X":
+    "ক্লাস IX ও ক্লাস X",
+  "Class IX asks students to read and understand short everyday texts, write short compositions and dialogues, and learn a grammar list that includes personal pronouns, regular _-ar_, _-er_ and _-ir_ verbs, _ser_ and _estar_, and _tener_ and _hacer_, and ends with an introduction to the _pretérito indefinido_. Class X strengthens these basics. Students read simple texts, follow the argument and pick out key points, write short compositions on everyday life, such as family, friends, festivals and the city, and study more grammar, including the reflexive and impersonal _se_, _por_ and _para_, three past tenses (_pretérito perfecto_, _pretérito indefinido_ and _pretérito imperfecto_), object pronouns, an idea of the subjunctive, and the simple conditional. Both classes ask for elementary familiarity with the culture of Spain and Latin American countries, and with selected authors from Spanish-speaking countries.":
+    "ক্লাস IX-এ ছাত্রছাত্রীদের দৈনন্দিন জীবনের ছোট লেখা পড়ে বুঝতে হয়, ছোট রচনা ও সংলাপ লিখতে হয়, এবং একটি ব্যাকরণ-তালিকা শিখতে হয়, যার মধ্যে আছে ব্যক্তিবাচক সর্বনাম, নিয়মিত _-ar_, _-er_ ও _-ir_ ক্রিয়া, _ser_ ও _estar_, এবং _tener_ ও _hacer_, আর তালিকাটি শেষ হয় _pretérito indefinido_-এর পরিচিতি দিয়ে। ক্লাস X এই ভিত্তিগুলিকে আরও মজবুত করে। ছাত্রছাত্রীরা সহজ লেখা পড়ে, যুক্তির ধারা অনুসরণ করে ও মূল বিষয়গুলি চিহ্নিত করে, দৈনন্দিন জীবন নিয়ে ছোট রচনা লেখে, যেমন পরিবার, বন্ধু, উৎসব ও শহর, এবং আরও ব্যাকরণ শেখে, যার মধ্যে আছে রিফ্লেক্সিভ ও নৈর্ব্যক্তিক _se_, _por_ ও _para_, তিনটি অতীত কাল (_pretérito perfecto_, _pretérito indefinido_ ও _pretérito imperfecto_), কর্ম সর্বনাম, সাবজাংটিভ সম্পর্কে একটি ধারণা, এবং সাধারণ কন্ডিশনাল। দুটি ক্লাসেই স্পেন ও লাতিন আমেরিকার দেশগুলির সংস্কৃতি, এবং স্প্যানিশভাষী দেশগুলির নির্বাচিত লেখকদের সঙ্গে প্রাথমিক পরিচয় চাওয়া হয়।",
+  "The exam structure in the syllabus":
+    "সিলেবাসে পরীক্ষার কাঠামো",
+  "The syllabus gives a written paper of 80 marks for Classes IX and X in four sections: reading comprehension 15 marks, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. CBSE's 2026-27 curriculum document also lists Spanish with 80 marks for the written paper and 20 for internal assessment. The syllabus does not mention R3 or the three-language scheme, and the circular says the school alone assesses R3 for students in Classes IX, VII and VIII in 2026-27, so ask your school how Spanish is assessed.":
+    "সিলেবাসে ক্লাস IX ও X-এর জন্য 80 নম্বরের একটি লিখিত পেপার রয়েছে, চারটি অংশে: পড়ে বোঝা (রিডিং কম্প্রিহেনশন) 15 নম্বর, লিখিত প্রকাশ 15, ফলিত ব্যাকরণ 35, এবং সংস্কৃতি, সভ্যতা ও সাহিত্য 15। অভ্যন্তরীণ মূল্যায়নে 20 নম্বর থাকে: পর্যায়ক্রমিক পরীক্ষা 10, খাতা (নোটবুক) 5, এবং শোনা ও বলা নিয়ে একটি বিষয়-সমৃদ্ধি কার্যক্রম (subject enrichment activity) 5। সব প্রশ্ন ও উত্তর স্প্যানিশে। CBSE-র 2026-27-এর কারিকুলাম নথিতেও স্প্যানিশের লিখিত পেপারে 80 এবং অভ্যন্তরীণ মূল্যায়নে 20 নম্বর দেখানো হয়েছে। সিলেবাসে R3 বা ত্রিভাষা ব্যবস্থার কোনো উল্লেখ নেই, এবং সার্কুলার বলছে 2026-27-এ ক্লাস IX, VII ও VIII-এর ছাত্রছাত্রীদের R3-এর মূল্যায়ন শুধু স্কুলই করে, তাই স্প্যানিশের মূল্যায়ন কীভাবে হয়, তা আপনার স্কুলকে জিজ্ঞাসা করুন।",
+  "How our classes can help your child":
+    "আমাদের ক্লাস কীভাবে আপনার সন্তানকে সাহায্য করতে পারে",
+  "Class days agreed with you":
+    "আপনার সঙ্গে ঠিক করা ক্লাসের দিন",
+  "We teach how Spanish works, with its sounds, patterns and structure, so students can build their own sentences and use the verbs and patterns they have learned.":
+    "আমরা শেখাই স্প্যানিশ ভাষা কীভাবে কাজ করে, এর ধ্বনি, প্যাটার্ন ও গঠনসহ, যাতে ছাত্রছাত্রীরা নিজেরাই বাক্য তৈরি করতে পারে এবং শেখা ক্রিয়া ও প্যাটার্নগুলি ব্যবহার করতে পারে।",
+  "Your school stays in charge":
+    "দায়িত্ব আপনার স্কুলেরই থাকে",
+  "Your child's school decides which languages it offers and runs the school-based assessments, within CBSE's rules, and we do not replace that. We teach Spanish in live classes, one-to-one or in small groups.":
+    "CBSE-র নিয়মের মধ্যে থেকে কোন ভাষাগুলি দেওয়া হবে, তা আপনার সন্তানের স্কুলই ঠিক করে এবং স্কুলভিত্তিক মূল্যায়ন পরিচালনা করে; আমরা তার বিকল্প নই। আমরা লাইভ ক্লাসে স্প্যানিশ পড়াই, ওয়ান-টু-ওয়ান বা ছোট গ্রুপে।",
+  "Can my child study Spanish as the third language in CBSE?":
+    "আমার সন্তান কি CBSE-তে তৃতীয় ভাষা হিসেবে স্প্যানিশ পড়তে পারে?",
+  "Under CBSE's circular Acad-49/2026 (10 July 2026), a non-native language can be a student's third language (R3), provided that the other two languages are Bhartiya Bhashas. The circular lists Spanish among its examples of non-native languages, and CBSE's list of subjects includes Spanish. The circular gives a relaxation to students who are in Classes VII to IX in 2026-27 and already study two non-native languages: they add one Bhartiya Bhasha. It also gives exemptions, for example to CBSE schools outside India and to foreign students returning to India. Whether your child's school offers Spanish, and in which combination of languages, is for the school to confirm.":
+    "CBSE-র সার্কুলার Acad-49/2026 (10 জুলাই 2026) অনুযায়ী, একটি অ-দেশীয় ভাষা কোনো ছাত্রছাত্রীর তৃতীয় ভাষা (R3) হতে পারে, তবে শর্ত হল বাকি দুটি ভাষা ভারতীয় ভাষা হতে হবে। সার্কুলারে অ-দেশীয় ভাষার উদাহরণের মধ্যে স্প্যানিশের নাম আছে, এবং CBSE-র বিষয়তালিকাতেও স্প্যানিশ আছে। যে ছাত্রছাত্রীরা 2026-27-এ ক্লাস VII থেকে IX-এ পড়ে এবং আগে থেকেই দুটি অ-দেশীয় ভাষা পড়ছে, সার্কুলার তাদের একটি ছাড় দিয়েছে: তারা একটি ভারতীয় ভাষা যোগ করবে। এতে কিছু অব্যাহতিও আছে, যেমন ভারতের বাইরের CBSE স্কুল এবং ভারতে ফিরে আসা বিদেশি ছাত্রছাত্রীদের জন্য। আপনার সন্তানের স্কুল স্প্যানিশ দেয় কি না, এবং কোন ভাষা-সমন্বয়ে, তা স্কুলই নিশ্চিত করবে।",
+  "My child studies English and Hindi. Can Spanish be the third language?":
+    "আমার সন্তান ইংরেজি ও হিন্দি পড়ে। স্প্যানিশ কি তৃতীয় ভাষা হতে পারে?",
+  "The circular's example for a student who studies one Bhartiya Bhasha and one non-native language (Tamil and English) says that they can choose any Bhartiya Bhasha as the third language (R3). It does not give Spanish as an R3 option in that example. CBSE's 2026-27 curriculum document says that schools may also offer a foreign language as a fourth additional language. Ask your school what it offers.":
+    "যে ছাত্রছাত্রী একটি ভারতীয় ভাষা ও একটি অ-দেশীয় ভাষা পড়ে (তামিল ও ইংরেজি), তার জন্য সার্কুলারের উদাহরণে বলা হয়েছে যে সে তৃতীয় ভাষা (R3) হিসেবে যেকোনো ভারতীয় ভাষা বেছে নিতে পারে। সেই উদাহরণে R3-এর বিকল্প হিসেবে স্প্যানিশের কথা বলা হয়নি। CBSE-র 2026-27-এর কারিকুলাম নথিতে বলা হয়েছে, স্কুলগুলি চতুর্থ অতিরিক্ত ভাষা হিসেবেও একটি বিদেশি ভাষা দিতে পারে। আপনার স্কুল কী দেয়, তা জিজ্ঞাসা করুন।",
+  "Is Spanish a Bhartiya Bhasha?":
+    "স্প্যানিশ কি একটি ভারতীয় ভাষা?",
+  "No. The circular lists Spanish among its examples of non-native languages, which include English, French, German and Arabic. Its examples of Bhartiya Bhashas include Hindi, Sanskrit, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Odia and Assamese.":
+    "না। সার্কুলারে স্প্যানিশকে অ-দেশীয় ভাষার উদাহরণগুলির মধ্যে রাখা হয়েছে, যার মধ্যে আছে ইংরেজি, ফরাসি, জার্মান ও আরবি। ভারতীয় ভাষার উদাহরণের মধ্যে আছে হিন্দি, সংস্কৃত, তামিল, তেলুগু, কন্নড়, মালয়ালম, মারাঠি, বাংলা, পাঞ্জাবি, গুজরাটি, ওড়িয়া ও অসমিয়া।",
+  "Does the three-language scheme apply to my child in Class X (Class 10) in 2026-27?":
+    "2026-27-এ ক্লাস X (ক্লাস 10)-এ পড়া আমার সন্তানের ক্ষেত্রে কি ত্রিভাষা ব্যবস্থা প্রযোজ্য?",
+  "The circular says there is no change for students in Class X during 2026-27. They continue with the old system of two languages, and no third language is required for that batch.":
+    "সার্কুলার বলছে, 2026-27-এ ক্লাস X-এর ছাত্রছাত্রীদের জন্য কোনো পরিবর্তন নেই। তারা দুটি ভাষার পুরোনো ব্যবস্থাতেই চলবে, এবং সেই ব্যাচের জন্য তৃতীয় ভাষার প্রয়োজন নেই।",
+  "Will CBSE hold a Board exam in the third language?":
+    "CBSE কি তৃতীয় ভাষায় বোর্ড পরীক্ষা নেবে?",
+  "For students who are in Classes IX, VII and VIII in 2026-27, the school assesses R3 through internal, school-based assessment only, and there is no CBSE Board examination in R3 when they reach Class X. They must still clear R3 in the school-based assessment to receive the pass certificate. The circular says that students who are in Class VI in 2026-27, and later batches, will take the Board examination of R3 when they reach Class X.":
+    "যে ছাত্রছাত্রীরা 2026-27-এ ক্লাস IX, VII ও VIII-এ পড়ে, তাদের ক্ষেত্রে স্কুল R3-এর মূল্যায়ন শুধু অভ্যন্তরীণ, স্কুলভিত্তিক মূল্যায়নের মাধ্যমে করে, এবং তারা ক্লাস X-এ পৌঁছলে R3-এ CBSE-র কোনো বোর্ড পরীক্ষা হয় না। তবু পাস সার্টিফিকেট পেতে তাদের স্কুলভিত্তিক মূল্যায়নে R3-এ উত্তীর্ণ হতে হবে। সার্কুলার বলছে, যে ছাত্রছাত্রীরা 2026-27-এ ক্লাস VI-এ পড়ে, তারা এবং পরবর্তী ব্যাচগুলি ক্লাস X-এ পৌঁছলে R3-এর বোর্ড পরীক্ষা দেবে।",
+  "What happens if my child does not qualify in the third language?":
+    "আমার সন্তান তৃতীয় ভাষায় উত্তীর্ণ না হলে কী হবে?",
+  "The circular says that a Class IX student who does not qualify in the school-based assessment of R3 is still promoted to Class X, but must clear the Class IX R3 assessment while studying in Class X. Students who are unable to qualify in R3 in Class X are reassessed by their school before the Class X result is declared. Students need to clear R3 to receive the CBSE Secondary School Examination pass certificate.":
+    "সার্কুলার বলছে, ক্লাস IX-এর কোনো ছাত্রছাত্রী R3-এর স্কুলভিত্তিক মূল্যায়নে উত্তীর্ণ না হলেও ক্লাস X-এ উঠবে, কিন্তু ক্লাস X-এ পড়ার সময় তাকে ক্লাস IX-এর R3 মূল্যায়নে উত্তীর্ণ হতে হবে। যে ছাত্রছাত্রীরা ক্লাস X-এ R3-এ উত্তীর্ণ হতে পারে না, ক্লাস X-এর ফল ঘোষণার আগে তাদের স্কুল আবার তাদের মূল্যায়ন করে। CBSE-র Secondary School Examination-এর পাস সার্টিফিকেট পেতে ছাত্রছাত্রীদের R3-এ উত্তীর্ণ হতে হবে।",
+  "Does CBSE have a Spanish syllabus? What is Code 096?":
+    "CBSE-র কি স্প্যানিশ সিলেবাস আছে? Code 096 কী?",
+  "Yes. CBSE publishes a Spanish syllabus (subject code 096) for Classes IX and X. The 2026-27 edition says that the course introduces the basic elements of the Spanish language and culture, so that students can respond in everyday situations at a basic level, and it has four parts: reading, writing, applied grammar, and culture, civilisation and literature. It names the Aula Internacional textbooks (levels 1 and 2), from the publisher Difusión, as its prescribed books, and says that relevant chapters may be used. The syllabus does not mention the July 2026 circular, so ask your school which books it uses, and how Spanish is offered and assessed for your child in 2026-27.":
+    "হ্যাঁ। CBSE ক্লাস IX ও X-এর জন্য একটি স্প্যানিশ সিলেবাস (বিষয় কোড 096) প্রকাশ করে। 2026-27 সংস্করণে বলা হয়েছে, কোর্সটি স্প্যানিশ ভাষা ও সংস্কৃতির মৌলিক উপাদানগুলির সঙ্গে পরিচয় করায়, যাতে ছাত্রছাত্রীরা দৈনন্দিন পরিস্থিতিতে প্রাথমিক স্তরে সাড়া দিতে পারে, এবং এর চারটি অংশ আছে: পড়া, লেখা, ফলিত ব্যাকরণ, এবং সংস্কৃতি, সভ্যতা ও সাহিত্য। নির্ধারিত বই হিসেবে এতে প্রকাশক Difusión-এর Aula Internacional পাঠ্যবইয়ের (স্তর 1 ও 2) নাম আছে, এবং বলা হয়েছে যে প্রাসঙ্গিক অধ্যায়গুলি ব্যবহার করা যেতে পারে। সিলেবাসে জুলাই 2026-এর সার্কুলারের কোনো উল্লেখ নেই, তাই আপনার স্কুল কোন বই ব্যবহার করে, এবং 2026-27-এ আপনার সন্তানের জন্য স্প্যানিশ কীভাবে দেওয়া ও মূল্যায়ন করা হয়, তা আপনার স্কুলকে জিজ্ঞাসা করুন।",
+  "How is the Spanish paper structured in the CBSE syllabus?":
+    "CBSE সিলেবাসে স্প্যানিশ পেপারের কাঠামো কেমন?",
+  "In the syllabus, the written paper for Classes IX and X carries 80 marks in four sections: reading comprehension 15, written expression 15, applied grammar 35, and culture, civilisation and literature 15. Internal assessment carries 20 marks: periodic tests 10, notebook 5, and a subject enrichment activity 5 that covers listening and speaking. All questions and answers are in Spanish. The syllabus does not mention R3 or the three-language scheme, so ask your school how Spanish is assessed for your child in 2026-27, especially if it is taught as the third language.":
+    "সিলেবাসে ক্লাস IX ও X-এর লিখিত পেপারে 80 নম্বর থাকে, চারটি অংশে: পড়ে বোঝা 15, লিখিত প্রকাশ 15, ফলিত ব্যাকরণ 35, এবং সংস্কৃতি, সভ্যতা ও সাহিত্য 15। অভ্যন্তরীণ মূল্যায়নে 20 নম্বর থাকে: পর্যায়ক্রমিক পরীক্ষা 10, খাতা (নোটবুক) 5, এবং শোনা ও বলা নিয়ে একটি বিষয়-সমৃদ্ধি কার্যক্রম 5। সব প্রশ্ন ও উত্তর স্প্যানিশে। সিলেবাসে R3 বা ত্রিভাষা ব্যবস্থার কোনো উল্লেখ নেই, তাই 2026-27-এ আপনার সন্তানের জন্য স্প্যানিশের মূল্যায়ন কীভাবে হয়, তা আপনার স্কুলকে জিজ্ঞাসা করুন, বিশেষ করে যদি এটি তৃতীয় ভাষা হিসেবে পড়ানো হয়।",
+  "Can my child learn Spanish outside school with Espanoria?":
+    "আমার সন্তান কি Espanoria-র সঙ্গে স্কুলের বাইরে স্প্যানিশ শিখতে পারে?",
+  "Yes. Espanoria teaches live online Spanish classes outside school, one-to-one or in small groups. Classes with us are separate from school: they do not change which languages your child's school requires, or how it assesses them. Tell us your child's class and what your school's Spanish course covers, and Astha will tell you honestly whether our lessons fit.":
+    "হ্যাঁ। Espanoria স্কুলের বাইরে লাইভ অনলাইন স্প্যানিশ ক্লাস নেয়, ওয়ান-টু-ওয়ান বা ছোট গ্রুপে। আমাদের ক্লাস স্কুল থেকে আলাদা: আপনার সন্তানের স্কুল কোন ভাষাগুলি বাধ্যতামূলক করে, বা সেগুলির মূল্যায়ন কীভাবে করে, তা এতে বদলায় না। আপনার সন্তান কোন ক্লাসে পড়ে এবং আপনার স্কুলের স্প্যানিশ কোর্সে কী কী আছে, তা আমাদের জানান, আর আমাদের ক্লাস উপযুক্ত কি না, আস্থা আপনাকে সৎভাবে জানাবেন।",
+  "Do you enter students for CBSE exams?":
+    "আপনারা কি CBSE পরীক্ষার জন্য ছাত্রছাত্রীদের নিবন্ধন করান?",
+  "No. Espanoria is not an exam centre and does not enter students for any exam. Ask your child's school how Spanish is assessed. We never use or predict real exam material, and nobody can honestly guarantee a grade.":
+    "না। Espanoria কোনো পরীক্ষাকেন্দ্র নয় এবং কোনো পরীক্ষার জন্য ছাত্রছাত্রীদের নিবন্ধন করায় না। স্প্যানিশের মূল্যায়ন কীভাবে হয়, তা আপনার সন্তানের স্কুলকে জিজ্ঞাসা করুন। আমরা কখনো আসল পরীক্ষার কোনো উপকরণ ব্যবহার করি না, পরীক্ষায় কী আসবে তা নিয়ে কোনো অনুমানও দিই না, আর সৎভাবে কেউই গ্রেডের গ্যারান্টি দিতে পারে না।",
+  "Is Espanoria connected to CBSE?":
+    "Espanoria কি CBSE-র সঙ্গে যুক্ত?",
+  "No. Espanoria Learning is an independent provider and is not affiliated with, authorised or endorsed by CBSE. CBSE's name is used only to say which board this page is about.":
+    "না। Espanoria Learning একটি স্বাধীন প্রতিষ্ঠান; এটি CBSE-র সঙ্গে যুক্ত নয়, এবং CBSE একে অনুমোদন বা সমর্থন করেনি। এই পেজটি কোন বোর্ড নিয়ে, শুধু তা বোঝাতেই CBSE-র নাম ব্যবহার করা হয়েছে।",
+  "Find the right Spanish class for your child":
+    "আপনার সন্তানের জন্য সঠিক স্প্যানিশ ক্লাসটি খুঁজে নিন",
+  "Tell us your child's class and what their school offers, and we will suggest the right way to start.":
+    "আপনার সন্তান কোন ক্লাসে পড়ে এবং তার স্কুল কী দেয়, তা আমাদের জানান, শুরু করার সঠিক উপায় সম্পর্কে আমরা পরামর্শ দেব।",
 };
 
 export default dictionary;
