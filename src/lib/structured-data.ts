@@ -15,6 +15,12 @@ import { absoluteUrl } from "./site-config";
 export type JsonLdNode = Record<string, unknown>;
 
 const organizationId = absoluteUrl("/#organization");
+
+/**
+ * Other ways people write the name, so search engines connect a search for
+ * "Espanoria" or "Españoria" (with or without "Learning") to this site.
+ */
+const brandAlternateNames = [brand.displayName, brand.shortName, "Espanoria"] as const;
 const founderId = absoluteUrl("/about#founder");
 
 export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): JsonLdNode {
@@ -22,7 +28,7 @@ export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): J
     "@type": "EducationalOrganization",
     "@id": organizationId,
     name: brand.name,
-    alternateName: brand.displayName,
+    alternateName: brandAlternateNames,
     url: absoluteUrl(localizeHref(locale, "/")),
     description: site.description,
     slogan: plainText(site.tagline),
@@ -48,7 +54,7 @@ export function websiteJsonLd(locale: Locale): JsonLdNode {
     "@type": "WebSite",
     "@id": `${home}#website`,
     name: brand.name,
-    alternateName: brand.displayName,
+    alternateName: brandAlternateNames,
     url: home,
     inLanguage: localeInfo[locale].htmlLang,
     publisher: { "@id": organizationId },
