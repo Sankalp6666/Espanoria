@@ -36,7 +36,10 @@ export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): J
     telephone: contact.phone.international,
     logo: absoluteUrl(brand.logo.src),
     founder: { "@id": founderId },
-    areaServed: { "@type": "Country", name: "India" },
+    areaServed: [
+      { "@type": "Country", name: "India" },
+      { "@type": "City", name: "Gurugram", alternateName: "Gurgaon" },
+    ],
     knowsLanguage: ["en", "es", "hi"],
     contactPoint: {
       "@type": "ContactPoint",

@@ -2040,6 +2040,58 @@ const dictionary: Dictionary = {
     "ನಿಮ್ಮ ಮಗುವಿಗೆ ಸರಿಯಾದ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಯನ್ನು ಕಂಡುಕೊಳ್ಳಿ",
   "Tell us your child's class and what their school offers, and we will suggest the right way to start.":
     "ನಿಮ್ಮ ಮಗುವಿನ ತರಗತಿ ಮತ್ತು ಅವರ ಶಾಲೆ ಏನನ್ನು ನೀಡುತ್ತದೆ ಎಂಬುದರ ಬಗ್ಗೆ ನಮಗೆ ತಿಳಿಸಿ; ಆರಂಭಿಸಲು ಸರಿಯಾದ ದಾರಿಯನ್ನು ನಾವು ಸೂಚಿಸುತ್ತೇವೆ.",
+  "Spanish in Gurugram":
+    "ಗುರುಗ್ರಾಮದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್",
+  "Spanish Classes in Gurugram (Gurgaon)":
+    "ಗುರುಗ್ರಾಮದಲ್ಲಿ (Gurgaon) ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು",
+  "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.":
+    "ಗುರುಗ್ರಾಮದ (Gurgaon) ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು: IB, IGCSE, ICSE ಮತ್ತು CBSE ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಲೈವ್ ಆನ್‌ಲೈನ್ ತರಗತಿಗಳು ಮತ್ತು ರಜಾ ಕ್ಯಾಂಪ್‌ಗಳು, ಜೊತೆಗೆ ಒಂದು ಉಚಿತ ಟ್ರಯಲ್ ತರಗತಿ.",
+  "Spanish classes in Gurugram":
+    "ಗುರುಗ್ರಾಮದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು",
+  "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.":
+    "ಗುರುಗ್ರಾಮದ (Gurgaon) ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಲೈವ್ ಆನ್‌ಲೈನ್ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು ಮತ್ತು ರಜಾ ಕ್ಯಾಂಪ್‌ಗಳು — ಗುರುಗ್ರಾಮದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುವ Astha Sachdeva ಅವರಿಂದ ಬೋಧನೆ. ಉಚಿತ ಟ್ರಯಲ್ ತರಗತಿಯೊಂದಿಗೆ ಆರಂಭಿಸಿ.",
+  "Spanish for your child's curriculum":
+    "ನಿಮ್ಮ ಮಗುವಿನ ಪಠ್ಯಕ್ರಮಕ್ಕಾಗಿ ಸ್ಪ್ಯಾನಿಷ್",
+  "Spanish classes for Gurugram families":
+    "ಗುರುಗ್ರಾಮದ ಕುಟುಂಬಗಳಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು",
+  "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.":
+    "Españoria Learning ಗುರುಗ್ರಾಮದ (Gurgaon) ಮತ್ತು ದೆಹಲಿ NCRನಾದ್ಯಂತದ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತದೆ. ಸಂಸ್ಥಾಪಕಿ Astha Sachdeva ಅವರು ಗುರುಗ್ರಾಮದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತಾರೆ ಮತ್ತು Instituto Cervantes ನೀಡುವ ಅಧಿಕೃತ ಸ್ಪ್ಯಾನಿಷ್ ಡಿಪ್ಲೊಮಾ ಆದ DELE C1 ಹೊಂದಿದ್ದಾರೆ. ಪ್ರತಿ ತರಗತಿಯನ್ನೂ ಅವರೇ ಸ್ವತಃ ಕಲಿಸುತ್ತಾರೆ.",
+  "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.":
+    "ನಿಯಮಿತ ತರಗತಿಗಳು {onlineClasses.platform}ನಲ್ಲಿ ಲೈವ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತವೆ, ಹೀಗಾಗಿ ನಿಮ್ಮ ಮಗು ನಗರದಾದ್ಯಂತ ಪ್ರಯಾಣಿಸದೆ ಮನೆಯಿಂದಲೇ ಸೇರುತ್ತದೆ. ನೀವು ಒನ್-ಟು-ಒನ್ ಪಾಠಗಳನ್ನು ಅಥವಾ ಗರಿಷ್ಠ 6 ವಿದ್ಯಾರ್ಥಿಗಳ ಸಣ್ಣ ಗುಂಪನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳಬಹುದು. ನಮ್ಮ ಸಮ್ಮರ್ ಮತ್ತು ವಿಂಟರ್ ಕ್ಯಾಂಪ್‌ಗಳು ಆಫ್‌ಲೈನ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ಎರಡೂ ರೀತಿಯಲ್ಲಿ ನಡೆಯುತ್ತವೆ; ಆಫ್‌ಲೈನ್ ಕ್ಯಾಂಪ್ ಎಲ್ಲಿ ನಡೆಯುತ್ತದೆ ಎಂದು ನಮ್ಮನ್ನು ಕೇಳಿ.",
+  "Gurugram families follow many curricula. Lessons are planned around the skills your child's curriculum assesses.":
+    "ಗುರುಗ್ರಾಮದ ಕುಟುಂಬಗಳು ಹಲವು ಪಠ್ಯಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸುತ್ತವೆ. ನಿಮ್ಮ ಮಗುವಿನ ಪಠ್ಯಕ್ರಮ ಮೌಲ್ಯಮಾಪನ ಮಾಡುವ ಕೌಶಲ್ಯಗಳ ಆಧಾರದ ಮೇಲೆ ಪಾಠಗಳನ್ನು ಯೋಜಿಸಲಾಗುತ್ತದೆ.",
+  "IB MYP and DP":
+    "IB MYP ಮತ್ತು DP",
+  "For MYP Spanish, DP Spanish B and Spanish ab initio, with practice in the IB's formats, including speaking.":
+    "MYP Spanish, DP Spanish B ಮತ್ತು Spanish ab initioಗಾಗಿ — ಮಾತನಾಡುವುದೂ ಸೇರಿದಂತೆ IBಯ ಸ್ವರೂಪಗಳಲ್ಲಿ ಅಭ್ಯಾಸದೊಂದಿಗೆ.",
+  "Cambridge IGCSE and OxfordAQA":
+    "Cambridge IGCSE ಮತ್ತು OxfordAQA",
+  "All four skills get regular practice: listening, reading, speaking and writing.":
+    "ಎಲ್ಲಾ ನಾಲ್ಕು ಕೌಶಲ್ಯಗಳಿಗೂ ನಿಯಮಿತ ಅಭ್ಯಾಸ ಸಿಗುತ್ತದೆ: ಆಲಿಸುವುದು, ಓದುವುದು, ಮಾತನಾಡುವುದು ಮತ್ತು ಬರೆಯುವುದು.",
+  "ICSE":
+    "ICSE",
+  "Practice for the written paper and for the school's internal assessments.":
+    "ಲಿಖಿತ ಪೇಪರ್‌ಗೆ ಮತ್ತು ಶಾಲೆಯ ಆಂತರಿಕ ಮೌಲ್ಯಮಾಪನಗಳಿಗೆ ಅಭ್ಯಾಸ.",
+  "CBSE":
+    "CBSE",
+  "CBSE's July 2026 circular sets out when Spanish can be a third language. Our CBSE guide explains the rules in plain words.":
+    "ಸ್ಪ್ಯಾನಿಷ್ ಯಾವಾಗ ಮೂರನೇ ಭಾಷೆಯಾಗಬಹುದು ಎಂಬುದನ್ನು CBSEಯ ಜುಲೈ 2026ರ ಸುತ್ತೋಲೆ ನಿಗದಿಪಡಿಸುತ್ತದೆ. ನಮ್ಮ CBSE ಮಾರ್ಗದರ್ಶಿ ಆ ನಿಯಮಗಳನ್ನು ಸರಳ ಮಾತುಗಳಲ್ಲಿ ವಿವರಿಸುತ್ತದೆ.",
+  "DELE":
+    "DELE",
+  "Preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, for students aged 14+.":
+    "14+ ವಯಸ್ಸಿನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ Instituto Cervantes ನೀಡುವ ಅಧಿಕೃತ ಸ್ಪ್ಯಾನಿಷ್ ಡಿಪ್ಲೊಮಾಗಳಾದ DELEಗೆ ತಯಾರಿ.",
+  "Do you teach Spanish in Gurugram?":
+    "ನೀವು ಗುರುಗ್ರಾಮದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತೀರಾ?",
+  "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.":
+    "ಹೌದು. Astha Sachdeva ಅವರು ಗುರುಗ್ರಾಮದಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ಕಲಿಸುತ್ತಾರೆ. ನಿಯಮಿತ ತರಗತಿಗಳು ಲೈವ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತವೆ, ಹೀಗಾಗಿ ಗುರುಗ್ರಾಮ ಅಥವಾ ದೆಹಲಿ NCRನ ಯಾವುದೇ ಭಾಗದಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮನೆಯಿಂದಲೇ ಸೇರಬಹುದು.",
+  "Are the classes in person or online?":
+    "ತರಗತಿಗಳು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿವೆಯೇ ಅಥವಾ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿವೆಯೇ?",
+  "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.":
+    "ನಿಯಮಿತ ತರಗತಿಗಳು {onlineClasses.platform}ನಲ್ಲಿ ಲೈವ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತವೆ. ನಮ್ಮ ಸಮ್ಮರ್ ಮತ್ತು ವಿಂಟರ್ ಕ್ಯಾಂಪ್‌ಗಳು ಆಫ್‌ಲೈನ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ಎರಡೂ ರೀತಿಯಲ್ಲಿ ನಡೆಯುತ್ತವೆ. ಆಫ್‌ಲೈನ್ ಕ್ಯಾಂಪ್ ಎಲ್ಲಿ ನಡೆಯುತ್ತದೆ ಎಂದು WhatsApp ಅಥವಾ ಇಮೇಲ್ ಮೂಲಕ ನಮ್ಮನ್ನು ಕೇಳಿ.",
+  "Can Spanish be my child's third language in a CBSE school?":
+    "CBSE ಶಾಲೆಯಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ನನ್ನ ಮಗುವಿನ ಮೂರನೇ ಭಾಷೆಯಾಗಬಹುದೇ?",
+  "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.":
+    "ಅದು ನಿಮ್ಮ ಮಗು ಓದುತ್ತಿರುವ ಉಳಿದ ಎರಡು ಭಾಷೆಗಳನ್ನು ಅವಲಂಬಿಸಿದೆ. CBSEಯ 10 ಜುಲೈ 2026ರ ಸುತ್ತೋಲೆಯು, ಉಳಿದ ಎರಡು ಭಾಷೆಗಳು ಭಾರತೀಯ ಭಾಷೆಗಳಾಗಿದ್ದರೆ, ಸ್ಪ್ಯಾನಿಷ್‌ನಂತಹ ಭಾರತೀಯೇತರ ಭಾಷೆಯನ್ನು ಮೂರನೇ ಭಾಷೆಯಾಗಿ (R3) ಅನುಮತಿಸುತ್ತದೆ; ಕೆಲವು ಸಡಿಲಿಕೆಗಳು ಮತ್ತು ವಿನಾಯಿತಿಗಳೂ ಇವೆ. ನಮ್ಮ CBSE ಮಾರ್ಗದರ್ಶಿ ನಿಯಮಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ, ಮತ್ತು ಏನನ್ನು ನೀಡಬೇಕು ಎಂಬುದನ್ನು ನಿಮ್ಮ ಮಗುವಿನ ಶಾಲೆಯೇ ನಿರ್ಧರಿಸುತ್ತದೆ.",
 };
 
 export default dictionary;

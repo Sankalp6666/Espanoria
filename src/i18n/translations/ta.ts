@@ -2040,6 +2040,58 @@ const dictionary: Dictionary = {
     "உங்கள் பிள்ளைக்கு ஏற்ற ஸ்பானிஷ் வகுப்பைக் கண்டறியுங்கள்",
   "Tell us your child's class and what their school offers, and we will suggest the right way to start.":
     "உங்கள் பிள்ளை படிக்கும் வகுப்பையும், அவரது பள்ளி என்ன வழங்குகிறது என்பதையும் எங்களிடம் சொல்லுங்கள்; தொடங்குவதற்கான சரியான வழியை நாங்கள் பரிந்துரைப்போம்.",
+  "Spanish in Gurugram":
+    "குருகிராமில் ஸ்பானிஷ்",
+  "Spanish Classes in Gurugram (Gurgaon)":
+    "குருகிராமில் (Gurgaon) ஸ்பானிஷ் வகுப்புகள்",
+  "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.":
+    "குருகிராம் (Gurgaon) பள்ளி மாணவர்களுக்கான ஸ்பானிஷ் வகுப்புகள்: IB, IGCSE, ICSE, CBSE மாணவர்களுக்கு லைவ் ஆன்லைன் வகுப்புகளும் விடுமுறைக் கேம்ப்களும், ஓர் இலவச டிரையல் வகுப்புடன்.",
+  "Spanish classes in Gurugram":
+    "குருகிராமில் ஸ்பானிஷ் வகுப்புகள்",
+  "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.":
+    "குருகிராம் (Gurgaon) பள்ளி மாணவர்களுக்கான லைவ் ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் மற்றும் விடுமுறைக் கேம்ப்கள் — கற்பிப்பவர்: குருகிராமில் ஸ்பானிஷ் கற்பிக்கும் Astha Sachdeva. இலவச டிரையல் வகுப்புடன் தொடங்குங்கள்.",
+  "Spanish for your child's curriculum":
+    "உங்கள் பிள்ளையின் பாடத்திட்டத்துக்கான ஸ்பானிஷ்",
+  "Spanish classes for Gurugram families":
+    "குருகிராம் குடும்பங்களுக்கான ஸ்பானிஷ் வகுப்புகள்",
+  "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.":
+    "Españoria Learning குருகிராமிலும் (Gurgaon) டெல்லி NCR முழுவதிலும் உள்ள பள்ளி மாணவர்களுக்கு ஸ்பானிஷ் கற்பிக்கிறது. நிறுவனரான Astha Sachdeva குருகிராமில் ஸ்பானிஷ் கற்பிக்கிறார்; Instituto Cervantes வழங்கும் அதிகாரப்பூர்வ ஸ்பானிஷ் டிப்ளோமாவான DELE C1-ஐ அவர் பெற்றுள்ளார். ஒவ்வொரு வகுப்பையும் அவரே கற்பிக்கிறார்.",
+  "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.":
+    "வழக்கமான வகுப்புகள் {onlineClasses.platform}-இல் லைவ் ஆன்லைனில் நடைபெறுகின்றன; எனவே உங்கள் பிள்ளை நகரத்தைக் கடந்து பயணம் செய்யாமல் வீட்டிலிருந்தே கலந்துகொள்கிறார். ஒருவருக்கு ஒருவர் பாடங்களையோ, 6 மாணவர்கள் வரை உள்ள சிறு குழுவையோ தேர்வு செய்யலாம். எங்கள் சம்மர், விண்டர் கேம்ப்கள் நேரடியாகவும் ஆன்லைனிலும் நடைபெறுகின்றன; நேரடி கேம்ப் எங்கு நடைபெறுகிறது என்று எங்களிடம் கேளுங்கள்.",
+  "Gurugram families follow many curricula. Lessons are planned around the skills your child's curriculum assesses.":
+    "குருகிராம் குடும்பங்கள் பல்வேறு பாடத்திட்டங்களைப் பின்பற்றுகின்றன. உங்கள் பிள்ளையின் பாடத்திட்டம் மதிப்பிடும் திறன்களை மையமாகக் கொண்டு பாடங்கள் திட்டமிடப்படுகின்றன.",
+  "IB MYP and DP":
+    "IB MYP மற்றும் DP",
+  "For MYP Spanish, DP Spanish B and Spanish ab initio, with practice in the IB's formats, including speaking.":
+    "MYP Spanish, DP Spanish B, Spanish ab initio ஆகியவற்றுக்கு — பேசுதல் உட்பட, IB-இன் வடிவங்களில் பயிற்சியுடன்.",
+  "Cambridge IGCSE and OxfordAQA":
+    "Cambridge IGCSE மற்றும் OxfordAQA",
+  "All four skills get regular practice: listening, reading, speaking and writing.":
+    "நான்கு திறன்களுக்கும் வழக்கமான பயிற்சி கிடைக்கிறது: கேட்டல், வாசித்தல், பேசுதல், எழுதுதல்.",
+  "ICSE":
+    "ICSE",
+  "Practice for the written paper and for the school's internal assessments.":
+    "எழுத்துத் தாளுக்கும் பள்ளியின் உள் மதிப்பீடுகளுக்குமான பயிற்சி.",
+  "CBSE":
+    "CBSE",
+  "CBSE's July 2026 circular sets out when Spanish can be a third language. Our CBSE guide explains the rules in plain words.":
+    "ஸ்பானிஷ் எப்போது மூன்றாம் மொழியாக இருக்கலாம் என்பதை CBSE-இன் ஜூலை 2026 சுற்றறிக்கை வரையறுக்கிறது. எங்கள் CBSE வழிகாட்டி அந்த விதிகளை எளிய சொற்களில் விளக்குகிறது.",
+  "DELE":
+    "DELE",
+  "Preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, for students aged 14+.":
+    "14+ வயது மாணவர்களுக்கு, Instituto Cervantes வழங்கும் அதிகாரப்பூர்வ ஸ்பானிஷ் டிப்ளோமாக்களான DELE-க்கான பயிற்சி.",
+  "Do you teach Spanish in Gurugram?":
+    "நீங்கள் குருகிராமில் ஸ்பானிஷ் கற்பிக்கிறீர்களா?",
+  "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.":
+    "ஆம். Astha Sachdeva குருகிராமில் ஸ்பானிஷ் கற்பிக்கிறார். வழக்கமான வகுப்புகள் லைவ் ஆன்லைனில் நடைபெறுவதால், குருகிராமிலோ டெல்லி NCR-இலோ எங்கிருக்கும் மாணவர்களும் வீட்டிலிருந்தே சேரலாம்.",
+  "Are the classes in person or online?":
+    "வகுப்புகள் நேரடியாக நடைபெறுகின்றனவா, ஆன்லைனிலா?",
+  "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.":
+    "வழக்கமான வகுப்புகள் {onlineClasses.platform}-இல் லைவ் ஆன்லைனில் நடைபெறுகின்றன. எங்கள் சம்மர், விண்டர் கேம்ப்கள் நேரடியாகவும் ஆன்லைனிலும் நடைபெறுகின்றன. நேரடி கேம்ப் எங்கு நடைபெறுகிறது என்று WhatsApp அல்லது மின்னஞ்சல் மூலம் எங்களிடம் கேளுங்கள்.",
+  "Can Spanish be my child's third language in a CBSE school?":
+    "CBSE பள்ளியில் என் பிள்ளையின் மூன்றாம் மொழியாக ஸ்பானிஷ் இருக்க முடியுமா?",
+  "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.":
+    "அது உங்கள் பிள்ளை படிக்கும் மற்ற இரண்டு மொழிகளைப் பொறுத்தது. மற்ற இரண்டும் இந்திய மொழிகளாக இருந்தால், ஸ்பானிஷ் போன்ற இந்தியப் பூர்வீகம் அல்லாத ஒரு மொழியை மூன்றாம் மொழியாக (R3) எடுக்க CBSE-இன் 10 ஜூலை 2026 சுற்றறிக்கை அனுமதிக்கிறது; சில தளர்வுகளும் விலக்குகளும் உண்டு. எங்கள் CBSE வழிகாட்டி விதிகளை விளக்குகிறது; எதை வழங்குவது என்பதை உங்கள் பிள்ளையின் பள்ளியே முடிவு செய்கிறது.",
 };
 
 export default dictionary;

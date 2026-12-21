@@ -18,6 +18,7 @@ export const pageDates = {
   "/cbse-spanish-classes": "2026-12-20",
   "/dele-exam-preparation": "2026-10-16",
   "/spanish-classes-for-kids": "2026-10-16",
+  "/spanish-classes-gurugram": "2026-12-21",
   "/about": "2026-10-16",
   "/contact": "2026-10-16",
   "/privacy": "2026-10-10",
