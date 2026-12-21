@@ -126,8 +126,8 @@ const dictionary: Dictionary = {
     "హోమ్ పేజీకి తిరిగి వెళ్లండి",
   "Popular pages":
     "ప్రముఖ పేజీలు",
-  "Spanish Classes for IB, IGCSE & ICSE | Espanoria Learning":
-    "IB, IGCSE & ICSE కోసం స్పానిష్ క్లాసులు | Espanoria Learning",
+  "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE":
+    "Espanoria Learning: IB, IGCSE & ICSE కోసం స్పానిష్ క్లాసులు",
   "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
     "భారతదేశంలోని IB, Cambridge IGCSE, OxfordAQA, ICSE విద్యార్థుల కోసం లైవ్ ఆన్‌లైన్ స్పానిష్ క్లాసులు, సమ్మర్, వింటర్ క్యాంప్‌లు. బట్టీ పట్టడం కాదు, అర్థం చేసుకునేలా బోధన.",
   "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":

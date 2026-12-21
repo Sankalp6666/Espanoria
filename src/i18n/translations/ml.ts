@@ -126,8 +126,8 @@ const dictionary: Dictionary = {
     "ഹോം പേജിലേക്ക് മടങ്ങുക",
   "Popular pages":
     "ജനപ്രിയ പേജുകൾ",
-  "Spanish Classes for IB, IGCSE & ICSE | Espanoria Learning":
-    "IB, IGCSE, ICSE എന്നിവയ്ക്കുള്ള സ്പാനിഷ് ക്ലാസുകൾ | Espanoria Learning",
+  "Espanoria Learning: Spanish Classes for IB, IGCSE & ICSE":
+    "Espanoria Learning: IB, IGCSE, ICSE എന്നിവയ്ക്കുള്ള സ്പാനിഷ് ക്ലാസുകൾ",
   "Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
     "ഇന്ത്യയിലെ IB, Cambridge IGCSE, OxfordAQA, ICSE വിദ്യാർത്ഥികൾക്കായി ലൈവ് ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകളും സമ്മർ, വിന്റർ ക്യാമ്പുകളും. കാണാപ്പാഠം പഠിക്കാനല്ല, മനസ്സിലാക്കാനാണ് പഠിപ്പിക്കുന്നത്.",
   "_¡Hola!_ Spanish for IB, IGCSE, OxfordAQA & ICSE students":
