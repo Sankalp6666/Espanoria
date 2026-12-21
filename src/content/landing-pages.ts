@@ -1,6 +1,7 @@
 /**
  * The "answer one question for one kind of family" pages: IB Spanish, IGCSE
- * Spanish, ICSE Spanish, CBSE Spanish, DELE preparation and Spanish for kids.
+ * Spanish, ICSE Spanish, CBSE Spanish, DELE preparation, Spanish for kids and
+ * Spanish classes in Gurugram.
  * They share one template.
  *
  * Every statement about an exam is taken from the exam board's or Instituto
@@ -1284,6 +1285,141 @@ const kids: LandingPageContent = {
   labels: labels("Spanish for kids"),
 };
 
-export const landingPages = { ib, igcse, icse, cbse, dele, kids } as const;
+// ─────────────────────────────────────────────────────────────────────────────
+// Spanish classes in Gurugram
+// ─────────────────────────────────────────────────────────────────────────────
+/**
+ * The owner confirmed on 2026-12-21 that Astha teaches Spanish in Gurugram.
+ * The in-person camp venue is not stated anywhere on the site, so this page
+ * does not name one either.
+ */
+const gurugram: LandingPageContent = {
+  id: "gurugram",
+  path: "/spanish-classes-gurugram",
+  shortName: "Spanish in Gurugram",
+  seo: {
+    title: "Spanish Classes in Gurugram (Gurgaon)",
+    description:
+      "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.",
+    keywords: [
+      "Spanish classes Gurugram",
+      "Spanish classes Gurgaon",
+      "Spanish tutor Gurgaon",
+      "Spanish tuition Gurugram",
+      "Spanish classes for kids Gurgaon",
+      "IB Spanish tutor Gurgaon",
+      "IGCSE Spanish Gurgaon",
+      "Spanish classes Delhi NCR",
+    ],
+    shareImage: {
+      title: "Spanish classes in Gurugram",
+      subtitle: "Live online classes and holiday camps for school students",
+      alt: "Spanish classes in Gurugram by Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Español en Gurugram_",
+    title: "Spanish classes in Gurugram",
+    lead: "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.",
+  },
+  explainerButton: "Spanish for your child's curriculum",
+  overview: {
+    title: "Spanish classes for Gurugram families",
+    paragraphs: [
+      "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.",
+      "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.",
+    ],
+    asideTitle: "At a glance",
+    aside: [
+      "Live online on {onlineClasses.platform}",
+      "One-to-one, or groups of 2 to 6",
+      "Taught in English or Hindi",
+      "A free trial class first",
+      "A parent–teacher meeting every month",
+    ],
+  },
+  explainer: {
+    eyebrow: "_Para cada currículo_",
+    title: "Spanish for your child's curriculum",
+    intro: "Gurugram families follow many curricula. Lessons are planned around the skills your child's curriculum assesses.",
+    columns: 3,
+    items: [
+      {
+        title: "IB MYP and DP",
+        text: "For MYP Spanish, DP Spanish B and Spanish ab initio, with practice in the IB's formats, including speaking.",
+      },
+      {
+        title: "Cambridge IGCSE and OxfordAQA",
+        text: "All four skills get regular practice: listening, reading, speaking and writing.",
+      },
+      {
+        title: "ICSE",
+        text: "Practice for the written paper and for the school's internal assessments.",
+      },
+      {
+        title: "CBSE",
+        text: "CBSE's July 2026 circular sets out when Spanish can be a third language. Our CBSE guide explains the rules in plain words.",
+      },
+      {
+        title: "DELE",
+        text: "Preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, for students aged 14+.",
+      },
+      {
+        title: "Beginners are welcome",
+        text: "Complete beginners are welcome. Levels follow the Common European Framework of Reference (CEFR), a widely used international scale that runs from A1 (beginner) to B2 (upper intermediate), and the free trial class shows where your child should start.",
+      },
+    ],
+  },
+  help: kids.help,
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "Do you teach Spanish in Gurugram?",
+      answer:
+        "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.",
+    },
+    {
+      question: "Are the classes in person or online?",
+      answer:
+        "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.",
+    },
+    {
+      question: "Can Spanish be my child's third language in a CBSE school?",
+      answer:
+        "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.",
+    },
+    {
+      question: "Can classes follow my child's school syllabus?",
+      answer:
+        "Yes. Lessons are planned around the skills each curriculum assesses: IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE.",
+    },
+    {
+      question: "Does my child need to know any Spanish already?",
+      answer: "No. Complete beginners are welcome. Levels start at A1, and the free trial class shows where to begin.",
+    },
+    languageFaq,
+    feesFaq,
+    trialFaq,
+    {
+      question: "Do you have holiday camps for children?",
+      answer:
+        "Yes. The Summer Camp is for students aged {summerCamp.ages} and the Winter Camp for students aged {winterCamp.ages}, both in person and online. See the camp pages for the details.",
+    },
+  ],
+  sources: {
+    title: "Sources",
+    intro: "The CBSE facts on this page come from CBSE's own circular. Rules can change, so ask your child's school how they apply.",
+    ids: ["cbseCircular2026"],
+  },
+  cta: {
+    eyebrow: "_¡Empecemos!_",
+    title: "Let your child try a free trial class",
+    text: "Tell us your child's age and their Spanish so far, and we will suggest the right way to start.",
+    primary: { label: "Book a free trial class", href: contactPath },
+  },
+  labels: labels("Spanish in Gurugram"),
+};
+
+export const landingPages = { ib, igcse, icse, cbse, dele, kids, gurugram } as const;
 
 export type LandingPageId = keyof typeof landingPages;

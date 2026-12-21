@@ -2040,6 +2040,58 @@ const dictionary: Dictionary = {
     "നിങ്ങളുടെ കുട്ടിക്ക് അനുയോജ്യമായ സ്പാനിഷ് ക്ലാസ് കണ്ടെത്തൂ",
   "Tell us your child's class and what their school offers, and we will suggest the right way to start.":
     "നിങ്ങളുടെ കുട്ടി പഠിക്കുന്ന ക്ലാസും സ്കൂൾ എന്തൊക്കെ നൽകുന്നു എന്നതും ഞങ്ങളോട് പറയൂ; തുടങ്ങാനുള്ള ശരിയായ വഴി ഞങ്ങൾ നിർദ്ദേശിക്കാം.",
+  "Spanish in Gurugram":
+    "ഗുരുഗ്രാമിൽ സ്പാനിഷ്",
+  "Spanish Classes in Gurugram (Gurgaon)":
+    "ഗുരുഗ്രാമിൽ (Gurgaon) സ്പാനിഷ് ക്ലാസുകൾ",
+  "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.":
+    "ഗുരുഗ്രാമിലെ (Gurgaon) സ്കൂൾ വിദ്യാർത്ഥികൾക്കായി സ്പാനിഷ് ക്ലാസുകൾ: IB, IGCSE, ICSE, CBSE വിദ്യാർത്ഥികൾക്കായി ലൈവ് ഓൺലൈൻ ക്ലാസുകളും അവധിക്കാല ക്യാമ്പുകളും, ഒപ്പം ഒരു സൗജന്യ ട്രയൽ ക്ലാസും.",
+  "Spanish classes in Gurugram":
+    "ഗുരുഗ്രാമിൽ സ്പാനിഷ് ക്ലാസുകൾ",
+  "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.":
+    "ഗുരുഗ്രാമിലെ (Gurgaon) സ്കൂൾ വിദ്യാർത്ഥികൾക്കായി ലൈവ് ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകളും അവധിക്കാല ക്യാമ്പുകളും — ഗുരുഗ്രാമിൽ സ്പാനിഷ് പഠിപ്പിക്കുന്ന Astha Sachdeva ആണ് പഠിപ്പിക്കുന്നത്. ഒരു സൗജന്യ ട്രയൽ ക്ലാസോടെ തുടങ്ങൂ.",
+  "Spanish for your child's curriculum":
+    "നിങ്ങളുടെ കുട്ടിയുടെ കരിക്കുലത്തിനുള്ള സ്പാനിഷ്",
+  "Spanish classes for Gurugram families":
+    "ഗുരുഗ്രാമിലെ കുടുംബങ്ങൾക്കായി സ്പാനിഷ് ക്ലാസുകൾ",
+  "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.":
+    "ഗുരുഗ്രാമിലും (Gurgaon) ഡൽഹി NCR-ലുടനീളവുമുള്ള സ്കൂൾ വിദ്യാർത്ഥികളെ Españoria Learning സ്പാനിഷ് പഠിപ്പിക്കുന്നു. സ്ഥാപകയായ Astha Sachdeva ഗുരുഗ്രാമിൽ സ്പാനിഷ് പഠിപ്പിക്കുന്നു; Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമയായ DELE C1 അവർ നേടിയിട്ടുണ്ട്. എല്ലാ ക്ലാസുകളും അവർ സ്വയം എടുക്കുന്നു.",
+  "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.":
+    "സാധാരണ ക്ലാസുകൾ {onlineClasses.platform}-ൽ ലൈവ് ഓൺലൈനായാണ് നടക്കുന്നത്, അതിനാൽ നഗരത്തിലൂടെ യാത്ര ചെയ്യാതെ നിങ്ങളുടെ കുട്ടി വീട്ടിലിരുന്ന് തന്നെ പങ്കുചേരുന്നു. വൺ-ടു-വൺ ക്ലാസുകളോ പരമാവധി 6 വിദ്യാർത്ഥികളുള്ള ഒരു ചെറിയ ഗ്രൂപ്പോ തിരഞ്ഞെടുക്കാം. ഞങ്ങളുടെ സമ്മർ, വിന്റർ ക്യാമ്പുകൾ നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു; നേരിട്ടുള്ള ക്യാമ്പ് എവിടെയാണ് നടക്കുന്നതെന്ന് ഞങ്ങളോട് ചോദിക്കൂ.",
+  "Gurugram families follow many curricula. Lessons are planned around the skills your child's curriculum assesses.":
+    "ഗുരുഗ്രാമിലെ കുടുംബങ്ങൾ പല കരിക്കുലങ്ങൾ പിന്തുടരുന്നു. നിങ്ങളുടെ കുട്ടിയുടെ കരിക്കുലം വിലയിരുത്തുന്ന കഴിവുകളെ അടിസ്ഥാനമാക്കിയാണ് പാഠങ്ങൾ ആസൂത്രണം ചെയ്യുന്നത്.",
+  "IB MYP and DP":
+    "IB MYP, DP",
+  "For MYP Spanish, DP Spanish B and Spanish ab initio, with practice in the IB's formats, including speaking.":
+    "MYP Spanish, DP Spanish B, Spanish ab initio എന്നിവയ്ക്ക് — സ്പീക്കിംഗ് ഉൾപ്പെടെ, IB-യുടെ ഫോർമാറ്റുകളിൽ പരിശീലനത്തോടെ.",
+  "Cambridge IGCSE and OxfordAQA":
+    "Cambridge IGCSE, OxfordAQA",
+  "All four skills get regular practice: listening, reading, speaking and writing.":
+    "നാല് കഴിവുകൾക്കും പതിവായി പരിശീലനം ലഭിക്കുന്നു: കേൾക്കൽ, വായന, സംസാരം, എഴുത്ത്.",
+  "ICSE":
+    "ICSE",
+  "Practice for the written paper and for the school's internal assessments.":
+    "എഴുത്ത് പേപ്പറിനും സ്കൂളിന്റെ ഇന്റേണൽ മൂല്യനിർണയങ്ങൾക്കുമുള്ള പരിശീലനം.",
+  "CBSE":
+    "CBSE",
+  "CBSE's July 2026 circular sets out when Spanish can be a third language. Our CBSE guide explains the rules in plain words.":
+    "സ്പാനിഷ് എപ്പോൾ മൂന്നാം ഭാഷയാകാം എന്ന് CBSE-യുടെ 2026 ജൂലൈയിലെ സർക്കുലർ വ്യക്തമാക്കുന്നു. ഞങ്ങളുടെ CBSE ഗൈഡ് ആ നിയമങ്ങൾ ലളിതമായ വാക്കുകളിൽ വിശദീകരിക്കുന്നു.",
+  "DELE":
+    "DELE",
+  "Preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, for students aged 14+.":
+    "14+ പ്രായമുള്ള വിദ്യാർത്ഥികൾക്കായി, Instituto Cervantes നൽകുന്ന ഔദ്യോഗിക സ്പാനിഷ് ഡിപ്ലോമകളായ DELE-യ്ക്കുള്ള തയ്യാറെടുപ്പ്.",
+  "Do you teach Spanish in Gurugram?":
+    "നിങ്ങൾ ഗുരുഗ്രാമിൽ സ്പാനിഷ് പഠിപ്പിക്കുന്നുണ്ടോ?",
+  "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.":
+    "അതെ. Astha Sachdeva ഗുരുഗ്രാമിൽ സ്പാനിഷ് പഠിപ്പിക്കുന്നു. സാധാരണ ക്ലാസുകൾ ലൈവ് ഓൺലൈനായതിനാൽ, ഗുരുഗ്രാമിലോ ഡൽഹി NCR-ലോ എവിടെയുമുള്ള വിദ്യാർത്ഥികൾക്ക് വീട്ടിലിരുന്ന് തന്നെ പങ്കുചേരാം.",
+  "Are the classes in person or online?":
+    "ക്ലാസുകൾ നേരിട്ടാണോ ഓൺലൈനായാണോ?",
+  "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.":
+    "സാധാരണ ക്ലാസുകൾ {onlineClasses.platform}-ൽ ലൈവ് ഓൺലൈനായാണ് നടക്കുന്നത്. ഞങ്ങളുടെ സമ്മർ, വിന്റർ ക്യാമ്പുകൾ നേരിട്ടും ഓൺലൈനായും നടക്കുന്നു. നേരിട്ടുള്ള ക്യാമ്പ് എവിടെയാണ് നടക്കുന്നതെന്ന് WhatsApp അല്ലെങ്കിൽ ഇമെയിൽ വഴി ഞങ്ങളോട് ചോദിക്കൂ.",
+  "Can Spanish be my child's third language in a CBSE school?":
+    "CBSE സ്കൂളിൽ സ്പാനിഷ് എന്റെ കുട്ടിയുടെ മൂന്നാം ഭാഷയാകാമോ?",
+  "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.":
+    "അത് നിങ്ങളുടെ കുട്ടി പഠിക്കുന്ന മറ്റ് രണ്ട് ഭാഷകളെ ആശ്രയിച്ചിരിക്കുന്നു. മറ്റ് രണ്ടെണ്ണം ഭാരതീയ ഭാഷകൾ ആണെങ്കിൽ, സ്പാനിഷ് പോലുള്ള, ഇന്ത്യയിൽ തദ്ദേശീയമല്ലാത്ത ഒരു ഭാഷയെ മൂന്നാം ഭാഷയായി (R3) CBSE-യുടെ 2026 ജൂലൈ 10-ലെ സർക്കുലർ അനുവദിക്കുന്നു; ചില ഇളവുകളും ഒഴിവാക്കലുകളും ഉണ്ട്. ഞങ്ങളുടെ CBSE ഗൈഡ് നിയമങ്ങൾ വിശദീകരിക്കുന്നു; എന്തൊക്കെ നൽകണമെന്ന് തീരുമാനിക്കുന്നത് നിങ്ങളുടെ കുട്ടിയുടെ സ്കൂളാണ്.",
 };
 
 export default dictionary;

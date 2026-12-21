@@ -2040,6 +2040,58 @@ const dictionary: Dictionary = {
     "আপনার সন্তানের জন্য সঠিক স্প্যানিশ ক্লাসটি খুঁজে নিন",
   "Tell us your child's class and what their school offers, and we will suggest the right way to start.":
     "আপনার সন্তান কোন ক্লাসে পড়ে এবং তার স্কুল কী দেয়, তা আমাদের জানান, শুরু করার সঠিক উপায় সম্পর্কে আমরা পরামর্শ দেব।",
+  "Spanish in Gurugram":
+    "গুরুগ্রামে স্প্যানিশ",
+  "Spanish Classes in Gurugram (Gurgaon)":
+    "গুরুগ্রাম (গুড়গাঁও)-এ স্প্যানিশ ক্লাস",
+  "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.":
+    "গুরুগ্রাম (গুড়গাঁও)-এর স্কুলের ছাত্রছাত্রীদের জন্য স্প্যানিশ ক্লাস: IB, IGCSE, ICSE ও CBSE ছাত্রছাত্রীদের জন্য লাইভ অনলাইন ক্লাস ও ছুটির ক্যাম্প, সঙ্গে একটি বিনামূল্যের ট্রায়াল ক্লাস।",
+  "Spanish classes in Gurugram":
+    "গুরুগ্রামে স্প্যানিশ ক্লাস",
+  "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.":
+    "গুরুগ্রাম (গুড়গাঁও)-এর স্কুলের ছাত্রছাত্রীদের জন্য লাইভ অনলাইন স্প্যানিশ ক্লাস ও ছুটির ক্যাম্প, পড়ান আস্থা সচদেবা, যিনি গুরুগ্রামে স্প্যানিশ পড়ান। শুরু করুন একটি বিনামূল্যের ট্রায়াল ক্লাস দিয়ে।",
+  "Spanish for your child's curriculum":
+    "আপনার সন্তানের কারিকুলামের জন্য স্প্যানিশ",
+  "Spanish classes for Gurugram families":
+    "গুরুগ্রামের পরিবারগুলির জন্য স্প্যানিশ ক্লাস",
+  "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.":
+    "Españoria Learning গুরুগ্রাম (গুড়গাঁও) ও গোটা দিল্লি NCR-এর স্কুলের ছাত্রছাত্রীদের স্প্যানিশ শেখায়। প্রতিষ্ঠাতা আস্থা সচদেবা গুরুগ্রামে স্প্যানিশ পড়ান এবং তিনি DELE C1 অর্জন করেছেন, যা Instituto Cervantes-এর একটি অফিশিয়াল স্প্যানিশ ডিপ্লোমা। প্রতিটি ক্লাস তিনি নিজেই পড়ান।",
+  "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.":
+    "নিয়মিত ক্লাসগুলি {onlineClasses.platform}-এ লাইভ অনলাইনে হয়, তাই আপনার সন্তান বাড়ি থেকেই যোগ দেয়, শহরের এক প্রান্ত থেকে অন্য প্রান্তে যাতায়াত করতে হয় না। আপনি বেছে নিতে পারেন ওয়ান-টু-ওয়ান ক্লাস, অথবা সর্বোচ্চ 6 জন ছাত্রছাত্রীর একটি ছোট গ্রুপ। আমাদের সামার ও উইন্টার ক্যাম্প অফলাইন ও অনলাইন দুইভাবেই হয়; অফলাইন ক্যাম্প কোথায় হয়, তা আমাদের জিজ্ঞেস করুন।",
+  "Gurugram families follow many curricula. Lessons are planned around the skills your child's curriculum assesses.":
+    "গুরুগ্রামের পরিবারগুলি নানা কারিকুলাম অনুসরণ করে। আপনার সন্তানের কারিকুলাম যে দক্ষতাগুলি মূল্যায়ন করে, সেগুলিকে ঘিরে ক্লাসের পরিকল্পনা করা হয়।",
+  "IB MYP and DP":
+    "IB MYP ও DP",
+  "For MYP Spanish, DP Spanish B and Spanish ab initio, with practice in the IB's formats, including speaking.":
+    "MYP স্প্যানিশ, DP Spanish B ও স্প্যানিশ ab initio-র জন্য, IB-র ফরম্যাটে অনুশীলন সহ, যার মধ্যে বলাও আছে।",
+  "Cambridge IGCSE and OxfordAQA":
+    "Cambridge IGCSE ও OxfordAQA",
+  "All four skills get regular practice: listening, reading, speaking and writing.":
+    "চারটি দক্ষতারই নিয়মিত অনুশীলন হয়: শোনা, পড়া, বলা ও লেখা।",
+  "ICSE":
+    "ICSE",
+  "Practice for the written paper and for the school's internal assessments.":
+    "লিখিত পেপার ও স্কুলের অভ্যন্তরীণ মূল্যায়নের জন্য অনুশীলন।",
+  "CBSE":
+    "CBSE",
+  "CBSE's July 2026 circular sets out when Spanish can be a third language. Our CBSE guide explains the rules in plain words.":
+    "CBSE-র জুলাই 2026-এর সার্কুলারে বলা আছে, কখন স্প্যানিশ তৃতীয় ভাষা হতে পারে। আমাদের CBSE গাইড সহজ ভাষায় নিয়মগুলি ব্যাখ্যা করে।",
+  "DELE":
+    "DELE",
+  "Preparation for the DELE, the official Spanish diplomas from Instituto Cervantes, for students aged 14+.":
+    "14+ বছর বয়সী ছাত্রছাত্রীদের জন্য DELE, অর্থাৎ Instituto Cervantes-এর অফিশিয়াল স্প্যানিশ ডিপ্লোমার প্রস্তুতি।",
+  "Do you teach Spanish in Gurugram?":
+    "আপনারা কি গুরুগ্রামে স্প্যানিশ পড়ান?",
+  "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.":
+    "হ্যাঁ। আস্থা সচদেবা গুরুগ্রামে স্প্যানিশ পড়ান। নিয়মিত ক্লাসগুলি লাইভ অনলাইনে হয়, তাই গুরুগ্রাম বা দিল্লি NCR-এর যেকোনো জায়গার ছাত্রছাত্রীরা বাড়ি থেকেই যোগ দিতে পারে।",
+  "Are the classes in person or online?":
+    "ক্লাসগুলি কি অফলাইনে হয়, না অনলাইনে?",
+  "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.":
+    "নিয়মিত ক্লাসগুলি {onlineClasses.platform}-এ লাইভ অনলাইনে হয়। আমাদের সামার ও উইন্টার ক্যাম্প অফলাইন ও অনলাইন দুইভাবেই হয়। অফলাইন ক্যাম্প কোথায় হয়, তা WhatsApp বা ইমেলে আমাদের জিজ্ঞেস করুন।",
+  "Can Spanish be my child's third language in a CBSE school?":
+    "CBSE স্কুলে স্প্যানিশ কি আমার সন্তানের তৃতীয় ভাষা হতে পারে?",
+  "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.":
+    "এটা নির্ভর করে আপনার সন্তান বাকি যে দুটি ভাষা পড়ে, তার ওপর। CBSE-র 10 জুলাই 2026-এর সার্কুলার স্প্যানিশের মতো একটি অ-দেশীয় ভাষাকে তৃতীয় ভাষা (R3) হিসেবে অনুমতি দেয়, তবে শর্ত হল বাকি দুটি ভাষা ভারতীয় ভাষা হতে হবে; এর সঙ্গে কিছু ছাড় ও অব্যাহতিও আছে। আমাদের CBSE গাইড নিয়মগুলি ব্যাখ্যা করে, আর আপনার সন্তানের স্কুল কী কী অফার করবে, তা স্কুলই ঠিক করে।",
 };
 
 export default dictionary;
