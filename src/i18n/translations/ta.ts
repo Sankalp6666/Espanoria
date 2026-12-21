@@ -2096,6 +2096,120 @@ const dictionary: Dictionary = {
     "Españoria-வா, Espanoria-வா — எது சரி?",
   "Both. We write it Españoria Learning, with the Spanish letter ñ, and you can also type it as Espanoria Learning, without the tilde. The name joins two Spanish words: español and memoria.":
     "இரண்டும்தான். ஸ்பானிஷ் எழுத்து ñ உடன் நாங்கள் இதை Españoria Learning என்று எழுதுகிறோம்; டில்ட் இல்லாமல் Espanoria Learning என்றும் நீங்கள் தட்டச்சு செய்யலாம். español, memoria என்ற இரண்டு ஸ்பானிஷ் சொற்களை இந்தப் பெயர் இணைக்கிறது.",
+  "Online Spanish tutor":
+    "ஆன்லைன் ஸ்பானிஷ் ஆசிரியர்",
+  "Online Spanish Tutor for School Students in India":
+    "இந்தியப் பள்ளி மாணவர்களுக்கான ஆன்லைன் ஸ்பானிஷ் ஆசிரியர்",
+  "A qualified online Spanish tutor for school students in India: live one-to-one lessons planned around your child's curriculum, level and pace. Book a free trial class.":
+    "இந்தியப் பள்ளி மாணவர்களுக்கான தகுதியான ஆன்லைன் ஸ்பானிஷ் ஆசிரியர்: உங்கள் குழந்தையின் பாடத்திட்டம், நிலை, வேகத்துக்கு ஏற்ப திட்டமிட்ட நேரலை ஒருவருக்கு ஒருவர் பாடங்கள். இலவச டிரையல் வகுப்பை முன்பதிவு செய்யுங்கள்.",
+  "An online Spanish tutor for your child":
+    "உங்கள் குழந்தைக்கு ஒரு ஆன்லைன் ஸ்பானிஷ் ஆசிரியர்",
+  "Live one-to-one Spanish lessons with Astha Sachdeva, a qualified Spanish teacher who holds the DELE C1. Lessons follow your child's curriculum, level and pace. Start with a free trial class.":
+    "DELE C1 பெற்ற தகுதியான ஸ்பானிஷ் ஆசிரியரான ஆஸ்தா சச்தேவாவுடன் நேரலை ஒருவருக்கு ஒருவர் ஸ்பானிஷ் பாடங்கள். பாடங்கள் உங்கள் குழந்தையின் பாடத்திட்டம், நிலை, வேகத்துக்கு ஏற்ப நடக்கின்றன. இலவச டிரையல் வகுப்புடன் தொடங்குங்கள்.",
+  "What one-to-one lessons cover":
+    "ஒருவருக்கு ஒருவர் பாடங்களில் என்ன இருக்கும்",
+  "One-to-one Spanish tutoring, live online":
+    "ஒருவருக்கு ஒருவர் ஸ்பானிஷ் பயிற்சி, நேரலை ஆன்லைன்",
+  "Españoria Learning gives school students across India live one-to-one Spanish lessons online. Astha Sachdeva, the founder, teaches every lesson herself. She holds the DELE C1, an official Spanish diploma from Instituto Cervantes, and has taught Spanish full-time at an IB school.":
+    "Españoria Learning இந்தியா முழுவதும் உள்ள பள்ளி மாணவர்களுக்கு ஆன்லைனில் நேரலை ஒருவருக்கு ஒருவர் ஸ்பானிஷ் பாடங்களை வழங்குகிறது. நிறுவனர் ஆஸ்தா சச்தேவா ஒவ்வொரு பாடத்தையும் தாமே கற்பிக்கிறார். அவர் Instituto Cervantes வழங்கும் அதிகாரப்பூர்வ ஸ்பானிஷ் டிப்ளோமாவான DELE C1 பெற்றவர், ஒரு IB பள்ளியில் முழுநேரமாக ஸ்பானிஷ் கற்பித்தவர்.",
+  "One-to-one lessons are planned around your child alone: their curriculum, their level, the mistakes they keep making and the tests coming up. If your child would rather learn with others, small groups of 2 to 6 are also available.":
+    "ஒருவருக்கு ஒருவர் பாடங்கள் உங்கள் குழந்தையை மட்டுமே மையமாகக் கொண்டு திட்டமிடப்படுகின்றன: அவர்களின் பாடத்திட்டம், நிலை, மீண்டும் மீண்டும் வரும் தவறுகள், வரவிருக்கும் தேர்வுகள். உங்கள் குழந்தை மற்றவர்களுடன் கற்க விரும்பினால், 2 முதல் 6 பேர் கொண்ட சிறு குழுக்களும் உண்டு.",
+  "School Spanish, explained":
+    "பள்ளி ஸ்பானிஷ், விளக்கமாக",
+  "Help with what your child is learning at school, from grammar to vocabulary, explained until it makes sense.":
+    "பள்ளியில் உங்கள் குழந்தை கற்றுக்கொள்வதில் உதவி, இலக்கணம் முதல் சொற்களஞ்சியம் வரை, புரியும் வரை விளக்கப்படும்.",
+  "Test and exam practice":
+    "தேர்வுப் பயிற்சி",
+  "Practice in the formats of the IB, Cambridge IGCSE, OxfordAQA and ICSE assessments, including speaking.":
+    "IB, Cambridge IGCSE, OxfordAQA, ICSE மதிப்பீடுகளின் வடிவங்களில் பயிற்சி, பேச்சுப் பயிற்சி உட்பட.",
+  "Speaking with confidence":
+    "நம்பிக்கையுடன் பேசுதல்",
+  "Plenty of time to speak in every lesson, with feedback on pronunciation and fluency.":
+    "ஒவ்வொரு பாடத்திலும் பேசுவதற்கு நிறைய நேரம், உச்சரிப்பு மற்றும் சரளம் பற்றிய கருத்துகளுடன்.",
+  "Do you offer one-to-one Spanish tutoring online?":
+    "ஆன்லைனில் ஒருவருக்கு ஒருவர் ஸ்பானிஷ் பயிற்சி தருகிறீர்களா?",
+  "Yes. One-to-one lessons are live online on {onlineClasses.platform} and fully personalised around your child's curriculum, goals and pace.":
+    "ஆம். ஒருவருக்கு ஒருவர் பாடங்கள் {onlineClasses.platform}-இல் நேரலை ஆன்லைனில் நடக்கின்றன; முழுக்க உங்கள் குழந்தையின் பாடத்திட்டம், இலக்குகள், வேகத்துக்கு ஏற்ப திட்டமிடப்படுகின்றன.",
+  "Who teaches the lessons?":
+    "பாடங்களை யார் கற்பிக்கிறார்கள்?",
+  "Astha Sachdeva teaches every lesson herself. She holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed., and has taught Spanish full-time at an IB school.":
+    "ஆஸ்தா சச்தேவா ஒவ்வொரு பாடத்தையும் தாமே கற்பிக்கிறார். அவர் Instituto Cervantes வழங்கும் DELE C1, B.Ed., M.Ed. பெற்றவர், ஒரு IB பள்ளியில் முழுநேரமாக ஸ்பானிஷ் கற்பித்தவர்.",
+  "Spanish for beginners":
+    "தொடக்கநிலை ஸ்பானிஷ்",
+  "Spanish Classes for Beginners, Online in India":
+    "தொடக்கநிலையினருக்கான ஸ்பானிஷ் வகுப்புகள், இந்தியாவில் ஆன்லைன்",
+  "Live online Spanish classes for school students who are complete beginners, starting at level A1. Your child speaks from the first lesson. One-to-one or small groups, with a free trial class.":
+    "முற்றிலும் புதிதாகத் தொடங்கும் பள்ளி மாணவர்களுக்கான நேரலை ஆன்லைன் ஸ்பானிஷ் வகுப்புகள், நிலை A1-இலிருந்து தொடக்கம். உங்கள் குழந்தை முதல் பாடத்திலிருந்தே பேசுகிறது. ஒருவருக்கு ஒருவர் அல்லது சிறு குழுக்களில், இலவச டிரையல் வகுப்புடன்.",
+  "Spanish classes for beginners":
+    "தொடக்கநிலையினருக்கான ஸ்பானிஷ் வகுப்புகள்",
+  "Never studied Spanish? Your child starts at level A1 and speaks from the very first lesson, in live online classes with Astha Sachdeva. Start with a free trial class.":
+    "ஸ்பானிஷ் இதுவரை படித்ததில்லையா? உங்கள் குழந்தை நிலை A1-இலிருந்து தொடங்கி, ஆஸ்தா சச்தேவாவின் நேரலை ஆன்லைன் வகுப்புகளில் முதல் பாடத்திலிருந்தே பேசுகிறது. இலவச டிரையல் வகுப்புடன் தொடங்குங்கள்.",
+  "What beginners learn first":
+    "தொடக்கநிலையினர் முதலில் கற்பவை",
+  "Starting Spanish from zero":
+    "பூஜ்ஜியத்திலிருந்து ஸ்பானிஷ்",
+  "Your child doesn't need to know any Spanish to start. Beginners start at A1, the first level of the Common European Framework of Reference (CEFR), and move on to A2, B1 and B2 as they progress.":
+    "தொடங்குவதற்கு உங்கள் குழந்தைக்கு ஸ்பானிஷ் தெரிந்திருக்க வேண்டியதில்லை. தொடக்கநிலையினர் A1-இலிருந்து தொடங்குகிறார்கள்; இது காமன் ஐரோப்பியன் ஃப்ரேம்வொர்க் ஆஃப் ரெஃபரன்ஸ் (CEFR)-இன் முதல் நிலை. முன்னேற முன்னேற A2, B1, B2-க்குச் செல்கிறார்கள்.",
+  "Beginners learn how Spanish works, not just lists of words, so they can build their own sentences early. Classes are one-to-one or in small groups of up to 6, live online on {onlineClasses.platform}.":
+    "தொடக்கநிலையினர் வெறும் சொல் பட்டியல்களை அல்ல, ஸ்பானிஷ் எப்படி இயங்குகிறது என்பதைக் கற்கிறார்கள்; அதனால் விரைவில் சொந்த வாக்கியங்களை உருவாக்க முடிகிறது. வகுப்புகள் ஒருவருக்கு ஒருவர் அல்லது 6 பேர் வரையிலான சிறு குழுக்களில், {onlineClasses.platform}-இல் நேரலை ஆன்லைனில் நடக்கின்றன.",
+  "The first lessons build the basics your child will use in every lesson after.":
+    "முதல் பாடங்கள், உங்கள் குழந்தை அடுத்து வரும் ஒவ்வொரு பாடத்திலும் பயன்படுத்தும் அடிப்படைகளை உருவாக்குகின்றன.",
+  "Sounds and reading":
+    "ஒலிகளும் வாசிப்பும்",
+  "Spanish is largely read as it is written, so beginners learn the sounds early and can read new words aloud.":
+    "ஸ்பானிஷ் பெரும்பாலும் எழுதியபடியே வாசிக்கப்படுவதால், தொடக்கநிலையினர் விரைவில் ஒலிகளைக் கற்று, புதிய சொற்களை உரக்க வாசிக்க முடிகிறது.",
+  "Everyday conversation":
+    "அன்றாட உரையாடல்",
+  "Greetings, introductions, numbers, family, school and hobbies, practised by speaking from the first lesson.":
+    "வாழ்த்துகள், அறிமுகங்கள், எண்கள், குடும்பம், பள்ளி, பொழுதுபோக்குகள், முதல் பாடத்திலிருந்தே பேசிப் பயிற்சி செய்யப்படுகின்றன.",
+  "How long does it take to learn Spanish?":
+    "ஸ்பானிஷ் கற்க எவ்வளவு காலம் ஆகும்?",
+  "There is no fixed time. It depends on how often your child has classes and practises between them. Astha follows progress through the CEFR levels, from A1 upwards, and you hear about it every month.":
+    "நிர்ணயிக்கப்பட்ட காலம் இல்லை. உங்கள் குழந்தைக்கு எவ்வளவு அடிக்கடி வகுப்புகள் நடக்கின்றன, இடையில் எவ்வளவு பயிற்சி செய்கிறது என்பதைப் பொறுத்தது. ஆஸ்தா CEFR நிலைகளின்படி, A1-இலிருந்து மேலே, முன்னேற்றத்தைக் கவனிக்கிறார்; ஒவ்வொரு மாதமும் அதைப் பற்றி உங்களுக்குத் தெரிவிக்கப்படும்.",
+  "Spanish Class Fees for Online Classes":
+    "ஆன்லைன் ஸ்பானிஷ் வகுப்புக் கட்டணம்",
+  "What live online Spanish classes cost at Espanoria Learning: fees for 16 classes, one-to-one or in small groups, including taxes, with a free trial class first.":
+    "Espanoria Learning-இல் நேரலை ஆன்லைன் ஸ்பானிஷ் வகுப்புகளின் கட்டணம்: 16 வகுப்புகளுக்கான கட்டணம், ஒருவருக்கு ஒருவர் அல்லது சிறு குழுக்களில், வரிகள் உட்பட, முதலில் ஒரு இலவச டிரையல் வகுப்புடன்.",
+  "Spanish class fees":
+    "ஸ்பானிஷ் வகுப்புக் கட்டணம்",
+  "Fees for live online Spanish classes are for 16 classes and include taxes. Your child takes a free trial class first, so you can decide after seeing a lesson.":
+    "நேரலை ஆன்லைன் ஸ்பானிஷ் வகுப்புகளின் கட்டணம் 16 வகுப்புகளுக்கானது, வரிகள் உட்பட. உங்கள் குழந்தை முதலில் ஒரு இலவச டிரையல் வகுப்பை எடுக்கிறது; ஒரு பாடத்தைப் பார்த்த பிறகு நீங்கள் முடிவு செய்யலாம்.",
+  "Fees by class type":
+    "வகுப்பு வகைப்படி கட்டணம்",
+  "What you pay, and what it includes":
+    "நீங்கள் செலுத்துவது, அதில் அடங்குவது",
+  "Every fee covers 16 live online classes on {onlineClasses.platform} and includes taxes. One-to-one classes cost {onlineClasses.oneToOneFees}. In a group, each student pays {onlineClasses.smallGroupFees} in a group of 2 or 3, or {onlineClasses.groupFees} in a group of 4 to 6.":
+    "ஒவ்வொரு கட்டணத்திலும் {onlineClasses.platform}-இல் 16 நேரலை ஆன்லைன் வகுப்புகளும் வரிகளும் அடங்கும். ஒருவருக்கு ஒருவர் வகுப்புகளின் கட்டணம் {onlineClasses.oneToOneFees}. குழுவில் ஒவ்வொரு மாணவரும் 2 அல்லது 3 பேர் கொண்ட குழுவில் {onlineClasses.smallGroupFees}, அல்லது 4 முதல் 6 பேர் கொண்ட குழுவில் {onlineClasses.groupFees} செலுத்துகிறார்.",
+  "Every class is taught by Astha Sachdeva herself, and you hear about your child's progress every month in a parent–teacher meeting. Our holiday camps are priced separately: {summerCamp.fees} per student for the Summer Camp and {winterCamp.fees} for the Winter Camp.":
+    "ஒவ்வொரு வகுப்பையும் ஆஸ்தா சச்தேவா தாமே கற்பிக்கிறார்; ஒவ்வொரு மாதமும் பெற்றோர்–ஆசிரியர் சந்திப்பில் உங்கள் குழந்தையின் முன்னேற்றம் பற்றி உங்களுக்குத் தெரிவிக்கப்படும். எங்கள் விடுமுறை முகாம்களுக்குத் தனிக் கட்டணம்: கோடை முகாமுக்கு ஒரு மாணவருக்கு {summerCamp.fees}, குளிர்கால முகாமுக்கு {winterCamp.fees}.",
+  "All fees are for 16 classes and include taxes.":
+    "எல்லாக் கட்டணங்களும் 16 வகுப்புகளுக்கானவை, வரிகள் உட்பட.",
+  "{onlineClasses.oneToOneFees} for 16 classes. Fully personalised lessons around your child's curriculum, goals and pace.":
+    "16 வகுப்புகளுக்கு {onlineClasses.oneToOneFees}. முழுக்க உங்கள் குழந்தையின் பாடத்திட்டம், இலக்குகள், வேகத்துக்கு ஏற்ப திட்டமிட்ட பாடங்கள்.",
+  "{onlineClasses.smallGroupFees} per student, for 16 classes. Close individual attention and plenty of speaking practice.":
+    "ஒரு மாணவருக்கு {onlineClasses.smallGroupFees}, 16 வகுப்புகளுக்கு. ஒவ்வொருவருக்கும் நெருக்கமான கவனம், நிறைய பேச்சுப் பயிற்சி.",
+  "{onlineClasses.groupFees} per student, for 16 classes. Learn with peers at a similar level, with plenty of pair and group speaking.":
+    "ஒரு மாணவருக்கு {onlineClasses.groupFees}, 16 வகுப்புகளுக்கு. ஒத்த நிலையில் உள்ள சக மாணவர்களுடன் கற்கலாம், இணையாகவும் குழுவாகவும் நிறைய பேச்சுப் பயிற்சியுடன்.",
+  "What every course includes":
+    "ஒவ்வொரு படிப்பிலும் அடங்குவது",
+  "A free trial class":
+    "ஒரு இலவச டிரையல் வகுப்பு",
+  "Before regular classes begin, so your child can try a lesson and Astha can find their level.":
+    "வழக்கமான வகுப்புகள் தொடங்கும் முன், உங்கள் குழந்தை ஒரு பாடத்தை முயன்று பார்க்கவும், ஆஸ்தா அவர்களின் நிலையை அறியவும்.",
+  "Monthly parent–teacher meetings":
+    "மாதந்தோறும் பெற்றோர்–ஆசிரியர் சந்திப்பு",
+  "You hear about your child's progress every month.":
+    "ஒவ்வொரு மாதமும் உங்கள் குழந்தையின் முன்னேற்றம் பற்றி உங்களுக்குத் தெரிவிக்கப்படும்.",
+  "Class days that suit you":
+    "உங்களுக்கு வசதியான வகுப்பு நாட்கள்",
+  "Class days are agreed between you and the teacher.":
+    "வகுப்பு நாட்களை நீங்களும் ஆசிரியரும் சேர்ந்து முடிவு செய்கிறீர்கள்.",
+  "Do the fees include taxes?":
+    "கட்டணத்தில் வரிகள் அடங்குமா?",
+  "Yes. Every fee on this page includes taxes.":
+    "ஆம். இந்தப் பக்கத்தில் உள்ள ஒவ்வொரு கட்டணத்திலும் வரிகள் அடங்கும்.",
+  "1 hour or 1½ hours. For groups of 6, classes last 1 hour 45 minutes to 2 hours.":
+    "1 மணி நேரம் அல்லது 1½ மணி நேரம். 6 பேர் கொண்ட குழுக்களுக்கு வகுப்பு 1 மணி 45 நிமிடம் முதல் 2 மணி நேரம் வரை நடக்கும்.",
 };
 
 export default dictionary;

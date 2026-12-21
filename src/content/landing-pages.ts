@@ -1,7 +1,8 @@
 /**
  * The "answer one question for one kind of family" pages: IB Spanish, IGCSE
  * Spanish, ICSE Spanish, CBSE Spanish, DELE preparation, Spanish for kids and
- * Spanish classes in Gurugram.
+ * Spanish classes in Gurugram, plus three pages for what parents search for: an
+ * online Spanish tutor, Spanish for beginners and class fees.
  * They share one template.
  *
  * Every statement about an exam is taken from the exam board's or Instituto
@@ -1420,6 +1421,299 @@ const gurugram: LandingPageContent = {
   labels: labels("Spanish in Gurugram"),
 };
 
-export const landingPages = { ib, igcse, icse, cbse, dele, kids, gurugram } as const;
+// ─────────────────────────────────────────────────────────────────────────────
+// Shared pieces for the tutor, beginners and fees pages (word for word the same
+// as on the Spanish for kids page, so they read the same everywhere).
+// ─────────────────────────────────────────────────────────────────────────────
+const sharedAside = kids.overview.aside;
+const kidsCard = (title: string): LandingCard => {
+  const card = kids.explainer.items.find((item) => item.title === title);
+  if (!card) throw new Error(`Spanish for kids card not found: ${title}`);
+  return card;
+};
+const kidsFaq = (question: string): FaqItem => {
+  const item = kids.faq.find((entry) => entry.question === question);
+  if (!item) throw new Error(`Spanish for kids question not found: ${question}`);
+  return item;
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Online Spanish tutor (searches such as "Spanish tutor online")
+// ─────────────────────────────────────────────────────────────────────────────
+const tutor: LandingPageContent = {
+  id: "tutor",
+  path: "/online-spanish-tutor",
+  shortName: "Online Spanish tutor",
+  seo: {
+    title: "Online Spanish Tutor for School Students in India",
+    description:
+      "A qualified online Spanish tutor for school students in India: live one-to-one lessons planned around your child's curriculum, level and pace. Book a free trial class.",
+    keywords: [
+      "online Spanish tutor",
+      "Spanish tutor online India",
+      "Spanish tutor for kids",
+      "private Spanish tutor",
+      "one-to-one Spanish lessons",
+      "Spanish tuition online",
+      "Spanish teacher online India",
+      "Spanish home tutor online",
+    ],
+    shareImage: {
+      title: "Online Spanish tutor",
+      subtitle: "One-to-one lessons around your child's curriculum",
+      alt: "Online Spanish tutor for school students, Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Tu profesora de español_",
+    title: "An online Spanish tutor for your child",
+    lead: "Live one-to-one Spanish lessons with Astha Sachdeva, a qualified Spanish teacher who holds the DELE C1. Lessons follow your child's curriculum, level and pace. Start with a free trial class.",
+  },
+  explainerButton: "What one-to-one lessons cover",
+  overview: {
+    title: "One-to-one Spanish tutoring, live online",
+    paragraphs: [
+      "Españoria Learning gives school students across India live one-to-one Spanish lessons online. Astha Sachdeva, the founder, teaches every lesson herself. She holds the DELE C1, an official Spanish diploma from Instituto Cervantes, and has taught Spanish full-time at an IB school.",
+      "One-to-one lessons are planned around your child alone: their curriculum, their level, the mistakes they keep making and the tests coming up. If your child would rather learn with others, small groups of 2 to 6 are also available.",
+    ],
+    asideTitle: "At a glance",
+    aside: sharedAside,
+  },
+  explainer: {
+    eyebrow: "_Clases individuales_",
+    title: "What one-to-one lessons cover",
+    intro: "Every class is live, so children speak, ask questions and get feedback in the moment.",
+    columns: 3,
+    items: [
+      {
+        title: "School Spanish, explained",
+        text: "Help with what your child is learning at school, from grammar to vocabulary, explained until it makes sense.",
+      },
+      {
+        title: "Test and exam practice",
+        text: "Practice in the formats of the IB, Cambridge IGCSE, OxfordAQA and ICSE assessments, including speaking.",
+      },
+      {
+        title: "Speaking with confidence",
+        text: "Plenty of time to speak in every lesson, with feedback on pronunciation and fluency.",
+      },
+      kidsCard("How Spanish works"),
+      kidsCard("Little and often"),
+      kidsCard("Beginners are welcome"),
+    ],
+  },
+  help: kids.help,
+  facts: onlineFacts,
+  faq: [
+    {
+      question: "Do you offer one-to-one Spanish tutoring online?",
+      answer:
+        "Yes. One-to-one lessons are live online on {onlineClasses.platform} and fully personalised around your child's curriculum, goals and pace.",
+    },
+    {
+      question: "Who teaches the lessons?",
+      answer:
+        "Astha Sachdeva teaches every lesson herself. She holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed., and has taught Spanish full-time at an IB school.",
+    },
+    kidsFaq("Should my child take one-to-one classes or join a group?"),
+    kidsFaq("Can classes follow my child's school syllabus?"),
+    kidsFaq("Does my child need to know any Spanish already?"),
+    kidsFaq("What do we need at home?"),
+    languageFaq,
+    kidsFaq("How will I know how my child is doing?"),
+    feesFaq,
+    trialFaq,
+  ],
+  sources: { title: "Sources", intro: "", ids: [] },
+  cta: kids.cta,
+  labels: labels("Online Spanish tutor"),
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Spanish classes for beginners (searches such as "Spanish classes for beginners")
+// ─────────────────────────────────────────────────────────────────────────────
+const beginners: LandingPageContent = {
+  id: "beginners",
+  path: "/spanish-classes-for-beginners",
+  shortName: "Spanish for beginners",
+  seo: {
+    title: "Spanish Classes for Beginners, Online in India",
+    description:
+      "Live online Spanish classes for school students who are complete beginners, starting at level A1. Your child speaks from the first lesson. One-to-one or small groups, with a free trial class.",
+    keywords: [
+      "Spanish classes for beginners",
+      "online Spanish classes for beginners",
+      "learn Spanish for beginners",
+      "beginner Spanish course India",
+      "Spanish A1 course online",
+      "learn Spanish for kids",
+    ],
+    shareImage: {
+      title: "Spanish classes for beginners",
+      subtitle: "Start at A1, live online",
+      alt: "Online Spanish classes for beginners, Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Desde cero_",
+    title: "Spanish classes for beginners",
+    lead: "Never studied Spanish? Your child starts at level A1 and speaks from the very first lesson, in live online classes with Astha Sachdeva. Start with a free trial class.",
+  },
+  explainerButton: "What beginners learn first",
+  overview: {
+    title: "Starting Spanish from zero",
+    paragraphs: [
+      "Your child doesn't need to know any Spanish to start. Beginners start at A1, the first level of the Common European Framework of Reference (CEFR), and move on to A2, B1 and B2 as they progress.",
+      "Beginners learn how Spanish works, not just lists of words, so they can build their own sentences early. Classes are one-to-one or in small groups of up to 6, live online on {onlineClasses.platform}.",
+    ],
+    asideTitle: "At a glance",
+    aside: sharedAside,
+  },
+  explainer: {
+    eyebrow: "_Los primeros pasos_",
+    title: "What beginners learn first",
+    intro: "The first lessons build the basics your child will use in every lesson after.",
+    columns: 3,
+    items: [
+      {
+        title: "Sounds and reading",
+        text: "Spanish is largely read as it is written, so beginners learn the sounds early and can read new words aloud.",
+      },
+      {
+        title: "Everyday conversation",
+        text: "Greetings, introductions, numbers, family, school and hobbies, practised by speaking from the first lesson.",
+      },
+      kidsCard("How Spanish works"),
+      kidsCard("A calm, warm classroom"),
+      kidsCard("Little and often"),
+      kidsCard("Speaking from day one"),
+    ],
+  },
+  evidence: kids.evidence,
+  help: kids.help,
+  facts: onlineFacts,
+  faq: [
+    kidsFaq("Does my child need to know any Spanish already?"),
+    {
+      question: "How long does it take to learn Spanish?",
+      answer:
+        "There is no fixed time. It depends on how often your child has classes and practises between them. Astha follows progress through the CEFR levels, from A1 upwards, and you hear about it every month.",
+    },
+    faqFromHome("Is my child too young — or too old — to start?"),
+    faqFromHome("My child gets nervous about speaking. Will that be a problem?"),
+    kidsFaq("Should my child take one-to-one classes or join a group?"),
+    languageFaq,
+    feesFaq,
+    trialFaq,
+  ],
+  sources: kids.sources,
+  cta: kids.cta,
+  labels: labels("Spanish for beginners"),
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Spanish class fees (searches such as "Spanish course fees")
+// ─────────────────────────────────────────────────────────────────────────────
+const fees: LandingPageContent = {
+  id: "fees",
+  path: "/spanish-class-fees",
+  shortName: "Fees",
+  seo: {
+    title: "Spanish Class Fees for Online Classes",
+    description:
+      "What live online Spanish classes cost at Espanoria Learning: fees for 16 classes, one-to-one or in small groups, including taxes, with a free trial class first.",
+    keywords: [
+      "Spanish class fees",
+      "Spanish course fees",
+      "online Spanish classes fees",
+      "Spanish tuition fees India",
+      "Spanish classes price",
+      "Spanish tutor fees",
+    ],
+    shareImage: {
+      title: "Spanish class fees",
+      subtitle: "Live online classes, fees including taxes",
+      alt: "Spanish class fees at Espanoria Learning",
+    },
+  },
+  hero: {
+    eyebrow: "_Precios_",
+    title: "Spanish class fees",
+    lead: "Fees for live online Spanish classes are for 16 classes and include taxes. Your child takes a free trial class first, so you can decide after seeing a lesson.",
+  },
+  explainerButton: "Fees by class type",
+  overview: {
+    title: "What you pay, and what it includes",
+    paragraphs: [
+      "Every fee covers 16 live online classes on {onlineClasses.platform} and includes taxes. One-to-one classes cost {onlineClasses.oneToOneFees}. In a group, each student pays {onlineClasses.smallGroupFees} in a group of 2 or 3, or {onlineClasses.groupFees} in a group of 4 to 6.",
+      "Every class is taught by Astha Sachdeva herself, and you hear about your child's progress every month in a parent–teacher meeting. Our holiday camps are priced separately: {summerCamp.fees} per student for the Summer Camp and {winterCamp.fees} for the Winter Camp.",
+    ],
+    asideTitle: "At a glance",
+    aside: sharedAside,
+  },
+  explainer: {
+    eyebrow: "_Precios por formato_",
+    title: "Fees by class type",
+    intro: "All fees are for 16 classes and include taxes.",
+    columns: 3,
+    items: [
+      {
+        title: "One-to-one classes",
+        text: "{onlineClasses.oneToOneFees} for 16 classes. Fully personalised lessons around your child's curriculum, goals and pace.",
+      },
+      {
+        title: "Groups of 2 or 3",
+        text: "{onlineClasses.smallGroupFees} per student, for 16 classes. Close individual attention and plenty of speaking practice.",
+      },
+      {
+        title: "Groups of 4 to 6",
+        text: "{onlineClasses.groupFees} per student, for 16 classes. Learn with peers at a similar level, with plenty of pair and group speaking.",
+      },
+    ],
+  },
+  help: {
+    eyebrow: "_Incluido_",
+    title: "What every course includes",
+    columns: 3,
+    items: [
+      {
+        eyebrow: "_Clase de prueba_",
+        title: "A free trial class",
+        text: "Before regular classes begin, so your child can try a lesson and Astha can find their level.",
+      },
+      {
+        eyebrow: "_Reuniones_",
+        title: "Monthly parent–teacher meetings",
+        text: "You hear about your child's progress every month.",
+      },
+      {
+        eyebrow: "_Horario_",
+        title: "Class days that suit you",
+        text: "Class days are agreed between you and the teacher.",
+      },
+    ],
+  },
+  facts: onlineFacts,
+  faq: [
+    feesFaq,
+    {
+      question: "Do the fees include taxes?",
+      answer: "Yes. Every fee on this page includes taxes.",
+    },
+    {
+      question: "How long is each class?",
+      answer: "1 hour or 1½ hours. For groups of 6, classes last 1 hour 45 minutes to 2 hours.",
+    },
+    trialFaq,
+    kidsFaq("Should my child take one-to-one classes or join a group?"),
+    languageFaq,
+    kidsFaq("Do you have holiday camps for children?"),
+  ],
+  sources: { title: "Sources", intro: "", ids: [] },
+  cta: kids.cta,
+  labels: labels("Fees"),
+};
+
+export const landingPages = { ib, igcse, icse, cbse, dele, kids, gurugram, tutor, beginners, fees } as const;
 
 export type LandingPageId = keyof typeof landingPages;
