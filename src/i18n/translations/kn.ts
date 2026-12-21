@@ -1720,14 +1720,14 @@ const dictionary: Dictionary = {
     "ಕೊನೆಯದಾಗಿ ಪರಿಷ್ಕರಿಸಿದ್ದು: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "ನಿಮ್ಮ ಡೇಟಾ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿವೆಯೇ? {email} ವಿಳಾಸಕ್ಕೆ ಇಮೇಲ್ ಮಾಡಿ ಅಥವಾ {phone} ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ.",
-  "10 October 2026":
-    "10 ಅಕ್ಟೋಬರ್ 2026",
+  "21 December 2026":
+    "21 ಡಿಸೆಂಬರ್ 2026",
   "What we collect":
     "ನಾವು ಏನನ್ನು ಸಂಗ್ರಹಿಸುತ್ತೇವೆ",
-  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
-    "ಈ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಯಾವುದೇ ಫಾರ್ಮ್‌ಗಳಿಲ್ಲ, ಮತ್ತು ಇದು ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ನೀವು ಇಮೇಲ್, ಫೋನ್ ಅಥವಾ WhatsApp ಮೂಲಕ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿದಾಗ, ನೀವು ನಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಲು ಆಯ್ಕೆ ಮಾಡುವುದನ್ನು ಮಾತ್ರ ನಾವು ಪಡೆಯುತ್ತೇವೆ — ಉದಾಹರಣೆಗೆ ನಿಮ್ಮ ಹೆಸರು, ಸಂಪರ್ಕ ವಿವರಗಳು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಯ ಬಗ್ಗೆ ಮಾಹಿತಿ.",
-  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "ಈ ವೆಬ್‌ಸೈಟ್ ಟ್ರ್ಯಾಕಿಂಗ್ ಅಥವಾ ಜಾಹೀರಾತಿಗಾಗಿ ಕುಕೀಗಳನ್ನು ಬಳಸುವುದಿಲ್ಲ, ಮತ್ತು ಯಾವುದೇ ಅನಾಲಿಟಿಕ್ಸ್ ಅಥವಾ ಜಾಹೀರಾತು ಟ್ರ್ಯಾಕರ್‌ಗಳನ್ನು ಚಲಾಯಿಸುವುದಿಲ್ಲ.",
+  "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "ಈ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಯಾವುದೇ ಫಾರ್ಮ್‌ಗಳಿಲ್ಲ, ಆದ್ದರಿಂದ ಇದು ಎಂದಿಗೂ ನಿಮ್ಮ ಹೆಸರು ಅಥವಾ ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ಕೇಳುವುದಿಲ್ಲ. ನೀವು ಇಮೇಲ್, ಫೋನ್ ಅಥವಾ WhatsApp ಮೂಲಕ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿದಾಗ, ನೀವು ನಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಲು ಆಯ್ಕೆ ಮಾಡುವುದನ್ನು ಮಾತ್ರ ನಾವು ಪಡೆಯುತ್ತೇವೆ — ಉದಾಹರಣೆಗೆ ನಿಮ್ಮ ಹೆಸರು, ಸಂಪರ್ಕ ವಿವರಗಳು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಯ ಬಗ್ಗೆ ಮಾಹಿತಿ.",
+  "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.":
+    "ಎಷ್ಟು ಜನರು ಭೇಟಿ ನೀಡುತ್ತಾರೆ ಮತ್ತು ಯಾವ ಪುಟಗಳನ್ನು ಓದಲಾಗುತ್ತದೆ ಎಂದು ತಿಳಿಯಲು ಈ ವೆಬ್‌ಸೈಟ್ Google Tag Manager ಮೂಲಕ Google Analytics ಅನ್ನು ಬಳಸುತ್ತದೆ. Google Analytics ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಕುಕೀಗಳನ್ನು ಇರಿಸುತ್ತದೆ ಮತ್ತು ನೀವು ನೋಡುವ ಪುಟಗಳು, ನಿಮ್ಮ ಅಂದಾಜು ಸ್ಥಳ ಹಾಗೂ ನಿಮ್ಮ ಸಾಧನ ಮತ್ತು ಬ್ರೌಸರ್‌ನ ವಿವರಗಳನ್ನು Google ಗೆ ಕಳುಹಿಸುತ್ತದೆ. ನಾವು ಈ ವರದಿಗಳನ್ನು ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಸುಧಾರಿಸಲು ಮಾತ್ರ ಬಳಸುತ್ತೇವೆ, ಮತ್ತು ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಯಾವುದೇ ಜಾಹೀರಾತುಗಳನ್ನು ತೋರಿಸುವುದಿಲ್ಲ. ನಿಮ್ಮ ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀವು ಈ ಕುಕೀಗಳನ್ನು ನಿರ್ಬಂಧಿಸಬಹುದು.",
   "How we use it":
     "ನಾವು ಅದನ್ನು ಹೇಗೆ ಬಳಸುತ್ತೇವೆ",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":

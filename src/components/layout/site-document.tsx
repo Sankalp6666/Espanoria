@@ -15,6 +15,7 @@ import { MotionProvider } from "@/components/motion/motion-provider";
 import { Footer } from "./footer";
 import { Header } from "./header";
 import { SkipLink } from "./skip-link";
+import { GoogleTagManager } from "./google-tag-manager";
 import { ThemeScript } from "./theme-script";
 import { TranslationNotice } from "./translation-notice";
 import { WhatsAppButton } from "./whatsapp-button";
@@ -77,6 +78,7 @@ export async function SiteDocument({ locale, children }: { locale: Locale; child
     >
       <body className="flex min-h-dvh flex-col bg-paper text-ink">
         <ThemeScript />
+        <GoogleTagManager />
         <MotionProvider>
         <SkipLink label={ui.skipLink} />
         <Header locale={locale} />

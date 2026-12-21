@@ -1720,14 +1720,14 @@ const dictionary: Dictionary = {
     "ਆਖ਼ਰੀ ਵਾਰ ਅੱਪਡੇਟ: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "ਆਪਣੇ ਡਾਟਾ ਬਾਰੇ ਕੋਈ ਸਵਾਲ ਹੈ? {email} 'ਤੇ ਈਮੇਲ ਕਰੋ ਜਾਂ {phone} 'ਤੇ ਫ਼ੋਨ ਕਰੋ।",
-  "10 October 2026":
-    "10 ਅਕਤੂਬਰ 2026",
+  "21 December 2026":
+    "21 ਦਸੰਬਰ 2026",
   "What we collect":
     "ਅਸੀਂ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਲੈਂਦੇ ਹਾਂ",
-  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
-    "ਇਸ ਵੈੱਬਸਾਈਟ 'ਤੇ ਕੋਈ ਫ਼ਾਰਮ ਨਹੀਂ ਹਨ ਅਤੇ ਇਹ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਨਹੀਂ ਕਰਦੀ। ਜਦੋਂ ਤੁਸੀਂ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਰਾਹੀਂ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹੋ, ਤਾਂ ਸਾਨੂੰ ਸਿਰਫ਼ ਉਹੀ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ ਜੋ ਤੁਸੀਂ ਸਾਡੇ ਨਾਲ ਸਾਂਝੀ ਕਰਨਾ ਚੁਣਦੇ ਹੋ, ਜਿਵੇਂ ਤੁਹਾਡਾ ਨਾਂ, ਸੰਪਰਕ ਵੇਰਵੇ ਅਤੇ ਵਿਦਿਆਰਥੀ ਬਾਰੇ ਜਾਣਕਾਰੀ।",
-  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "ਇਹ ਵੈੱਬਸਾਈਟ ਟ੍ਰੈਕਿੰਗ ਜਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਲਈ ਕੁਕੀਜ਼ ਨਹੀਂ ਵਰਤਦੀ, ਅਤੇ ਨਾ ਹੀ ਇਸ 'ਤੇ ਕੋਈ ਐਨਾਲਿਟਿਕਸ ਜਾਂ ਇਸ਼ਤਿਹਾਰੀ ਟ੍ਰੈਕਰ ਚੱਲਦੇ ਹਨ।",
+  "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "ਇਸ ਵੈੱਬਸਾਈਟ 'ਤੇ ਕੋਈ ਫ਼ਾਰਮ ਨਹੀਂ ਹਨ, ਇਸ ਲਈ ਇਹ ਕਦੇ ਵੀ ਤੁਹਾਡਾ ਨਾਂ ਜਾਂ ਸੰਪਰਕ ਵੇਰਵੇ ਨਹੀਂ ਮੰਗਦੀ। ਜਦੋਂ ਤੁਸੀਂ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਰਾਹੀਂ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹੋ, ਤਾਂ ਸਾਨੂੰ ਸਿਰਫ਼ ਉਹੀ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ ਜੋ ਤੁਸੀਂ ਸਾਡੇ ਨਾਲ ਸਾਂਝੀ ਕਰਨਾ ਚੁਣਦੇ ਹੋ, ਜਿਵੇਂ ਤੁਹਾਡਾ ਨਾਂ, ਸੰਪਰਕ ਵੇਰਵੇ ਅਤੇ ਵਿਦਿਆਰਥੀ ਬਾਰੇ ਜਾਣਕਾਰੀ।",
+  "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.":
+    "ਇਹ ਵੈੱਬਸਾਈਟ Google Tag Manager ਰਾਹੀਂ Google Analytics ਵਰਤਦੀ ਹੈ, ਤਾਂ ਜੋ ਅਸੀਂ ਦੇਖ ਸਕੀਏ ਕਿ ਕਿੰਨੇ ਲੋਕ ਆਉਂਦੇ ਹਨ ਅਤੇ ਕਿਹੜੇ ਪੰਨੇ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ। Google Analytics ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਕੂਕੀਜ਼ ਰੱਖਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਦੇਖੇ ਪੰਨੇ, ਤੁਹਾਡੀ ਅੰਦਾਜ਼ਨ ਥਾਂ ਅਤੇ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਤੇ ਬ੍ਰਾਊਜ਼ਰ ਦੇ ਵੇਰਵੇ Google ਨੂੰ ਭੇਜਦਾ ਹੈ। ਅਸੀਂ ਇਹ ਰਿਪੋਰਟਾਂ ਸਿਰਫ਼ ਵੈੱਬਸਾਈਟ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਲਈ ਵਰਤਦੇ ਹਾਂ, ਅਤੇ ਵੈੱਬਸਾਈਟ 'ਤੇ ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਦਿਖਾਏ ਜਾਂਦੇ। ਤੁਸੀਂ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਹ ਕੂਕੀਜ਼ ਬਲੌਕ ਕਰ ਸਕਦੇ ਹੋ।",
   "How we use it":
     "ਅਸੀਂ ਇਸ ਨੂੰ ਕਿਵੇਂ ਵਰਤਦੇ ਹਾਂ",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":

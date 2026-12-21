@@ -1720,14 +1720,14 @@ const dictionary: Dictionary = {
     "கடைசியாகப் புதுப்பிக்கப்பட்டது: {date}",
   "Questions about your data? Email {email} or call {phone}.":
     "உங்கள் தரவு பற்றிக் கேள்விகள் உள்ளனவா? {email} என்ற முகவரிக்கு மின்னஞ்சல் அனுப்புங்கள் அல்லது {phone} என்ற எண்ணில் அழையுங்கள்.",
-  "10 October 2026":
-    "10 அக்டோபர் 2026",
+  "21 December 2026":
+    "21 டிசம்பர் 2026",
   "What we collect":
     "நாங்கள் எதைச் சேகரிக்கிறோம்",
-  "This website has no forms and does not collect your details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
-    "இந்த இணையதளத்தில் எந்தப் படிவமும் இல்லை; இது உங்கள் விவரங்களைச் சேகரிப்பதில்லை. நீங்கள் மின்னஞ்சல், தொலைபேசி அல்லது WhatsApp மூலம் எங்களைத் தொடர்புகொள்ளும்போது, உங்கள் பெயர், தொடர்பு விவரங்கள், மாணவர் பற்றிய தகவல்கள் போன்று, நீங்கள் எங்களுடன் பகிரத் தேர்ந்தெடுப்பவை மட்டுமே எங்களுக்குக் கிடைக்கும்.",
-  "The website does not use cookies for tracking or advertising, and it does not run analytics or advertising trackers.":
-    "இந்த இணையதளம் கண்காணிப்பு அல்லது விளம்பரத்துக்காகக் குக்கீகளைப் பயன்படுத்துவதில்லை; அனலிட்டிக்ஸ் அல்லது விளம்பர டிராக்கர்களையும் இயக்குவதில்லை.",
+  "This website has no forms, so it never asks for your name or contact details. When you contact us by email, phone or WhatsApp, we receive only what you choose to share with us, such as your name, contact details and information about the student.":
+    "இந்த இணையதளத்தில் எந்தப் படிவமும் இல்லை; எனவே இது உங்கள் பெயரையோ தொடர்பு விவரங்களையோ ஒருபோதும் கேட்பதில்லை. நீங்கள் மின்னஞ்சல், தொலைபேசி அல்லது WhatsApp மூலம் எங்களைத் தொடர்புகொள்ளும்போது, உங்கள் பெயர், தொடர்பு விவரங்கள், மாணவர் பற்றிய தகவல்கள் போன்று, நீங்கள் எங்களுடன் பகிரத் தேர்ந்தெடுப்பவை மட்டுமே எங்களுக்குக் கிடைக்கும்.",
+  "This website uses Google Analytics, through Google Tag Manager, to count visits and see which pages are read. Google Analytics sets cookies in your browser and sends Google the pages you visit, your approximate location and details of your device and browser. We use these reports only to improve the website, and the website shows no ads. You can block these cookies in your browser settings.":
+    "எத்தனை பேர் வருகிறார்கள், எந்தப் பக்கங்கள் படிக்கப்படுகின்றன என்பதை அறிய இந்த இணையதளம் Google Tag Manager மூலம் Google Analytics-ஐப் பயன்படுத்துகிறது. Google Analytics உங்கள் உலாவியில் குக்கீகளை வைக்கிறது; நீங்கள் பார்க்கும் பக்கங்கள், உங்கள் தோராயமான இருப்பிடம், உங்கள் சாதனம் மற்றும் உலாவியின் விவரங்கள் ஆகியவற்றை Google-க்கு அனுப்புகிறது. இந்த அறிக்கைகளை இணையதளத்தை மேம்படுத்த மட்டுமே நாங்கள் பயன்படுத்துகிறோம்; இணையதளத்தில் எந்த விளம்பரமும் காட்டப்படுவதில்லை. உங்கள் உலாவி அமைப்புகளில் இந்தக் குக்கீகளைத் தடுக்கலாம்.",
   "How we use it":
     "நாங்கள் அதை எப்படிப் பயன்படுத்துகிறோம்",
   "We use your details only to reply to your enquiry and, if you choose to join a camp or class, to arrange it with you. We do not sell your details or share them for marketing.":
