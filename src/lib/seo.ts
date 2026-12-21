@@ -56,7 +56,7 @@ export function pageMetadata({ locale, path, seo, absoluteTitle = false }: PageM
   return {
     title: absoluteTitle ? { absolute: seo.title } : seo.title,
     description: seo.description,
-    keywords: [...seo.keywords, brand.name, "Espanoria", "Españoria"],
+    keywords: [...seo.keywords, brand.name, brand.displayName, "Espanoria", "Españoria"],
     alternates: { canonical: url, languages: languageAlternates(path) },
     openGraph: {
       type: "website",
