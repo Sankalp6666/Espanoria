@@ -8,7 +8,7 @@
  * worse than none, and search engines learn to ignore dates that are not true.
  */
 export const pageDates = {
-  "/": "2026-10-16",
+  "/": "2026-12-21",
   "/online-spanish-classes": "2026-10-16",
   "/spanish-summer-camp": "2026-10-16",
   "/spanish-winter-camp": "2026-10-16",

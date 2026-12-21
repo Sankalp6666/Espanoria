@@ -387,6 +387,11 @@ const parentQuestions = {
       answer:
         "That is exactly what we design against. A study of 733 people who had learned Spanish at school, tested up to 50 years later, found that much of what had been learned thoroughly was still remembered decades on (Bahrick, 1984). How well it is learned in the first place is what counts, and it is what our lessons are built for.",
     },
+    {
+      question: "Is it Españoria or Espanoria?",
+      answer:
+        "Both. We write it Españoria Learning, with the Spanish letter ñ, and you can also type it as Espanoria Learning, without the tilde. The name joins two Spanish words: español and memoria.",
+    },
   ] satisfies readonly FaqItem[],
   sources: ["horwitz1986", "hartshorne2018", "munoz2006", "bahrick1984"] satisfies readonly ReferenceId[],
 } as const;

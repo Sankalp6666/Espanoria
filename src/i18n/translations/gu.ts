@@ -2092,6 +2092,10 @@ const dictionary: Dictionary = {
     "શું CBSE શાળામાં સ્પેનિશ મારા બાળકની ત્રીજી ભાષા બની શકે?",
   "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.":
     "તે આપનું બાળક બીજી કઈ બે ભાષાઓ ભણે છે તેના પર આધાર રાખે છે. CBSE નો 10 જુલાઈ 2026 નો પરિપત્ર સ્પેનિશ જેવી બિન-ભારતીય ભાષાને ત્રીજી ભાષા (R3) તરીકે મંજૂરી આપે છે, શરત એ કે બાકીની બે ભાષાઓ ભારતીય ભાષાઓ હોય; તેમાં કેટલીક છૂટછાટો અને મુક્તિઓ પણ છે. અમારી CBSE ગાઇડ નિયમો સમજાવે છે, અને આપના બાળકની શાળા નક્કી કરે છે કે તે શું ઓફર કરે છે.",
+  "Is it Españoria or Espanoria?":
+    "Españoria કે Espanoria — સાચું નામ કયું?",
+  "Both. We write it Españoria Learning, with the Spanish letter ñ, and you can also type it as Espanoria Learning, without the tilde. The name joins two Spanish words: español and memoria.":
+    "બંને. અમે તેને સ્પેનિશ અક્ષર ñ સાથે Españoria Learning લખીએ છીએ, અને આપ તેને ટિલ્ડ વગર Espanoria Learning તરીકે પણ ટાઇપ કરી શકો છો. આ નામ બે સ્પેનિશ શબ્દોને જોડે છે: español અને memoria.",
 };
 
 export default dictionary;
