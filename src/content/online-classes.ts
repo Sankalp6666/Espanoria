@@ -9,7 +9,7 @@ import type { CardContent, FaqItem, SeoContent } from "./types";
 const onlineClassesPath: Route = "/online-spanish-classes";
 
 const onlineSeo: SeoContent = {
-  title: "Online Spanish Classes: IB, IGCSE, ICSE",
+  title: "Online Spanish Classes in India: IB, IGCSE, ICSE",
   description:
     "Live online Spanish classes for IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE students in India. One-to-one or small groups, A1 to B2, with a free trial class.",
   keywords: [
