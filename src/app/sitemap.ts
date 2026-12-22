@@ -37,17 +37,21 @@ const pages: readonly SitemapPage[] = [
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!allowIndexing) return [];
-  return pages.flatMap((page) => {
-    const languages = Object.fromEntries(
-      Object.entries(languageAlternates(page.path)).map(([language, href]) => [language, absoluteUrl(href)]),
-    );
-    const modified = pageDate(page.path);
-    return locales.map((locale) => ({
-      url: absoluteUrl(localizeHref(locale, page.path)),
-      ...(modified ? { lastModified: modified } : {}),
-      changeFrequency: page.changeFrequency,
-      priority: page.priority,
-      alternates: { languages },
-    }));
-  });
+  // English pages first (the pages parents search for), then each other
+  // language in turn, so a crawler reading from the top reaches them first.
+  return locales.flatMap((locale) =>
+    pages.map((page) => {
+      const languages = Object.fromEntries(
+        Object.entries(languageAlternates(page.path)).map(([language, href]) => [language, absoluteUrl(href)]),
+      );
+      const modified = pageDate(page.path);
+      return {
+        url: absoluteUrl(localizeHref(locale, page.path)),
+        ...(modified ? { lastModified: modified } : {}),
+        changeFrequency: page.changeFrequency,
+        priority: page.priority,
+        alternates: { languages },
+      };
+    }),
+  );
 }

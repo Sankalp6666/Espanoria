@@ -55,7 +55,21 @@ const nextConfig: NextConfig = {
     },
   },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // The same deployment also answers on Vercel's other addresses for it
+      // (preview and team aliases). Keep those out of search results so only
+      // the site's own address competes in Google.
+      ...(allowIndexing
+        ? [
+            {
+              source: "/:path*",
+              missing: [{ type: "host" as const, value: siteUrl.hostname }],
+              headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+            },
+          ]
+        : []),
+    ];
   },
 };
 

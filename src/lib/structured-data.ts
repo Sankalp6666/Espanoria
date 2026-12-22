@@ -140,6 +140,7 @@ function offerJsonLd(path: Route, { name, amount }: OfferInput): JsonLdNode {
     url: absoluteUrl(path),
     price,
     priceCurrency: "INR",
+    category: "Paid",
     priceSpecification: {
       "@type": "PriceSpecification",
       price,
