@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "गुड़गांव में स्पैनिश क्लासेज़, ट्यूशन और फ़ीस",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "गुड़गांव के परिवारों के लिए स्पैनिश क्लासेज़, वन-टू-वन ऑनलाइन स्पैनिश ट्यूटर, बिल्कुल शुरुआत करने वालों के लिए क्लासेज़, और क्लासेज़ की फ़ीस।",
+  "Can students in Delhi, Noida or other cities join?":
+    "क्या दिल्ली, नोएडा या दूसरे शहरों के छात्र जुड़ सकते हैं?",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "हाँ। क्लासेज़ लाइव ऑनलाइन होती हैं, इसलिए छात्र दिल्ली, गुड़गांव, नोएडा या भारत में कहीं से भी जुड़ते हैं। आस्था ने अपने DELE डिप्लोमा Instituto Cervantes, नई दिल्ली से हासिल किए हैं।",
+  "Are there online Spanish classes for teenagers?":
+    "क्या टीनएजर्स के लिए ऑनलाइन स्पैनिश क्लासेज़ हैं?",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "हाँ। क्लासेज़ स्कूली छात्रों के लिए हैं, जिनमें IB, IGCSE, ICSE या CBSE परीक्षाओं की तैयारी कर रहे टीनएजर्स भी शामिल हैं। 14 साल और उससे ज़्यादा उम्र के छात्र DELE की तैयारी भी कर सकते हैं।",
+  "Do students get a certificate?":
+    "क्या छात्रों को सर्टिफ़िकेट मिलता है?",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "स्पैनिश का आधिकारिक सर्टिफ़िकेट Instituto Cervantes का DELE डिप्लोमा है। हम 14 साल और उससे ज़्यादा उम्र के छात्रों को DELE परीक्षाओं की तैयारी कराते हैं, और परीक्षा पास करने वाले छात्रों को डिप्लोमा Instituto Cervantes देता है।",
+  "Are there free Spanish classes?":
+    "क्या फ़्री स्पैनिश क्लासेज़ हैं?",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "पहली ट्रायल क्लास फ़्री है। नियमित क्लासेज़ पेड हैं: फ़ीस 16 क्लासेज़ के लिए है, टैक्स सहित है और प्रति छात्र {onlineClasses.groupFees} से शुरू होती है।",
+  "Are there Spanish classes near me in Gurgaon?":
+    "क्या गुड़गांव में मेरे पास स्पैनिश क्लासेज़ हैं?",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "हमारी नियमित स्पैनिश क्लासेज़ लाइव ऑनलाइन होती हैं, इसलिए आपका बच्चा गुड़गांव में कहीं भी घर से, एक योग्य स्पैनिश ट्यूटर के साथ, बिना आने-जाने के सीखता है। एक फ़्री ट्रायल क्लास से शुरुआत करें।",
 };
 
 export default dictionary;

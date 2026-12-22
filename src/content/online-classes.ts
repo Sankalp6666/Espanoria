@@ -234,6 +234,28 @@ const onlineFaq: readonly FaqItem[] = [
     question: "How will I know how my child is doing?",
     answer: "Every month, you hear about your child's progress in a parent–teacher meeting (PTM) and in conversations with Astha.",
   },
+  {
+    question: "Can students in Delhi, Noida or other cities join?",
+    answer:
+      "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.",
+  },
+  {
+    question: "Are there online Spanish classes for teenagers?",
+    answer:
+      "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.",
+  },
+  {
+    question: "Do students get a certificate?",
+    answer:
+      "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.",
+    href: "/dele-exam-preparation",
+  },
+  {
+    question: "Are there free Spanish classes?",
+    answer:
+      "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.",
+    href: "/spanish-class-fees",
+  },
 ];
 
 const onlineCta = {

@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "குர்காவில் ஸ்பானிஷ் வகுப்புகள், டியூஷன், கட்டணம்",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "குர்கா குடும்பங்களுக்கான ஸ்பானிஷ் வகுப்புகள், ஒருவருக்கு ஒருவர் ஆன்லைன் ஸ்பானிஷ் டியூட்டர், முற்றிலும் புதியவர்களுக்கான வகுப்புகள், வகுப்புக் கட்டணம்.",
+  "Can students in Delhi, Noida or other cities join?":
+    "டெல்லி, நொய்டா அல்லது பிற நகரங்களைச் சேர்ந்த மாணவர்கள் சேரலாமா?",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "ஆம். வகுப்புகள் லைவ் ஆன்லைனில் நடைபெறுவதால், மாணவர்கள் டெல்லி, குர்கா, நொய்டா அல்லது இந்தியாவின் எந்தப் பகுதியிலிருந்தும் சேர்கிறார்கள். Astha தனது DELE டிப்ளோமாக்களை Instituto Cervantes, புது டெல்லியில் பெற்றார்.",
+  "Are there online Spanish classes for teenagers?":
+    "பதின்வயதினருக்கு ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் உள்ளனவா?",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "ஆம். வகுப்புகள் பள்ளி மாணவர்களுக்கானவை; IB, IGCSE, ICSE அல்லது CBSE தேர்வுகளுக்குத் தயாராகும் பதின்வயதினரும் இதில் அடங்குவர். 14 வயது மற்றும் அதற்கு மேற்பட்ட மாணவர்கள் DELE-க்கும் தயாராகலாம்.",
+  "Do students get a certificate?":
+    "மாணவர்களுக்குச் சான்றிதழ் கிடைக்குமா?",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "ஸ்பானிஷுக்கான அதிகாரப்பூர்வச் சான்றிதழ் Instituto Cervantes வழங்கும் DELE டிப்ளோமா ஆகும். 14 வயது மற்றும் அதற்கு மேற்பட்ட மாணவர்களை நாங்கள் DELE தேர்வுகளுக்குத் தயார்படுத்துகிறோம்; தேர்ச்சி பெறும் மாணவர்களுக்கு Instituto Cervantes டிப்ளோமா வழங்குகிறது.",
+  "Are there free Spanish classes?":
+    "இலவச ஸ்பானிஷ் வகுப்புகள் உள்ளனவா?",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "முதல் டிரையல் வகுப்பு இலவசம். வழக்கமான வகுப்புகள் கட்டணத்துடன்: கட்டணம் 16 வகுப்புகளுக்கானது, வரிகள் உட்பட, ஒரு மாணவருக்கு {onlineClasses.groupFees} முதல் தொடங்குகிறது.",
+  "Are there Spanish classes near me in Gurgaon?":
+    "குர்காவில் எனக்கு அருகில் ஸ்பானிஷ் வகுப்புகள் உள்ளனவா?",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "எங்கள் வழக்கமான ஸ்பானிஷ் வகுப்புகள் லைவ் ஆன்லைனில் நடைபெறுகின்றன; எனவே உங்கள் குழந்தை குர்காவில் எங்கிருந்தாலும் வீட்டிலிருந்தே, தகுதியான ஸ்பானிஷ் டியூட்டருடன், பயணம் இல்லாமல் கற்கிறது. இலவச டிரையல் வகுப்புடன் தொடங்குங்கள்.",
 };
 
 export default dictionary;

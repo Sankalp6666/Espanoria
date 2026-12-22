@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "గుర్గావ్‌లో స్పానిష్ క్లాసులు, ట్యూషన్, ఫీజులు",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "గుర్గావ్ కుటుంబాల కోసం స్పానిష్ క్లాసులు, వన్-టు-వన్ ఆన్‌లైన్ స్పానిష్ ట్యూటర్, పూర్తిగా కొత్తవారి కోసం క్లాసులు, క్లాసుల ఫీజులు.",
+  "Can students in Delhi, Noida or other cities join?":
+    "ఢిల్లీ, నోయిడా లేదా ఇతర నగరాల విద్యార్థులు చేరవచ్చా?",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "అవును. క్లాసులు లైవ్ ఆన్‌లైన్‌లో జరుగుతాయి, కాబట్టి విద్యార్థులు ఢిల్లీ, గుర్గావ్, నోయిడా లేదా భారతదేశంలో ఎక్కడి నుంచైనా చేరతారు. Astha తన DELE డిప్లొమాలను Instituto Cervantes, న్యూఢిల్లీలో పొందారు.",
+  "Are there online Spanish classes for teenagers?":
+    "టీనేజర్ల కోసం ఆన్‌లైన్ స్పానిష్ క్లాసులు ఉన్నాయా?",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "అవును. క్లాసులు స్కూల్ విద్యార్థుల కోసం, IB, IGCSE, ICSE లేదా CBSE పరీక్షలకు సిద్ధమవుతున్న టీనేజర్లతో సహా. 14 ఏళ్లు, అంతకంటే ఎక్కువ వయసున్న విద్యార్థులు DELEకి కూడా సిద్ధం కావచ్చు.",
+  "Do students get a certificate?":
+    "విద్యార్థులకు సర్టిఫికెట్ ఇస్తారా?",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "స్పానిష్‌కు అధికారిక సర్టిఫికెట్ Instituto Cervantes అందించే DELE డిప్లొమా. 14 ఏళ్లు, అంతకంటే ఎక్కువ వయసున్న విద్యార్థులను మేము DELE పరీక్షలకు సిద్ధం చేస్తాం, పాసైన విద్యార్థులకు Instituto Cervantes డిప్లొమా ఇస్తుంది.",
+  "Are there free Spanish classes?":
+    "ఉచిత స్పానిష్ క్లాసులు ఉన్నాయా?",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "మొదటి ట్రయల్ క్లాస్ ఉచితం. రెగ్యులర్ క్లాసులకు ఫీజు ఉంటుంది: ఫీజు 16 క్లాసులకు, పన్నులతో కలిపి, ఒక్కో విద్యార్థికి {onlineClasses.groupFees} నుంచి మొదలవుతుంది.",
+  "Are there Spanish classes near me in Gurgaon?":
+    "గుర్గావ్‌లో నా దగ్గర స్పానిష్ క్లాసులు ఉన్నాయా?",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "మా రెగ్యులర్ స్పానిష్ క్లాసులు లైవ్ ఆన్‌లైన్‌లో జరుగుతాయి, కాబట్టి మీ పిల్లలు గుర్గావ్‌లో ఎక్కడ ఉన్నా ఇంటి నుంచే, అర్హత ఉన్న స్పానిష్ ట్యూటర్ దగ్గర, ప్రయాణం లేకుండా నేర్చుకుంటారు. ఉచిత ట్రయల్ క్లాస్‌తో మొదలుపెట్టండి.",
 };
 
 export default dictionary;

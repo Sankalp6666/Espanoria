@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "گڑگاؤں میں ہسپانوی کلاسز، ٹیوشن اور فیس",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "گڑگاؤں کے خاندانوں کے لیے ہسپانوی کلاسز، ون ٹو ون آن لائن ہسپانوی ٹیوٹر، بالکل نئے سیکھنے والوں کے لیے کلاسز، اور کلاسز کی فیس۔",
+  "Can students in Delhi, Noida or other cities join?":
+    "کیا دہلی، نوئیڈا یا دوسرے شہروں کے طلبہ شامل ہو سکتے ہیں؟",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "جی ہاں۔ کلاسز لائیو آن لائن ہوتی ہیں، اس لیے طلبہ دہلی، گڑگاؤں، نوئیڈا یا ہندوستان میں کہیں سے بھی شامل ہوتے ہیں۔ آستھا نے اپنے DELE ڈپلومے Instituto Cervantes، نئی دہلی سے حاصل کیے ہیں۔",
+  "Are there online Spanish classes for teenagers?":
+    "کیا نوعمروں کے لیے آن لائن ہسپانوی کلاسز ہیں؟",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "جی ہاں۔ کلاسز اسکول کے طلبہ کے لیے ہیں، جن میں IB، IGCSE، ICSE یا CBSE امتحانات کی تیاری کرنے والے نوعمر بھی شامل ہیں۔ 14 سال اور اس سے زیادہ عمر کے طلبہ DELE کی تیاری بھی کر سکتے ہیں۔",
+  "Do students get a certificate?":
+    "کیا طلبہ کو سرٹیفکیٹ ملتا ہے؟",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "ہسپانوی کا باضابطہ سرٹیفکیٹ Instituto Cervantes کا DELE ڈپلومہ ہے۔ ہم 14 سال اور اس سے زیادہ عمر کے طلبہ کو DELE امتحانات کی تیاری کرواتے ہیں، اور کامیاب ہونے والے طلبہ کو ڈپلومہ Instituto Cervantes دیتا ہے۔",
+  "Are there free Spanish classes?":
+    "کیا مفت ہسپانوی کلاسز ہیں؟",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "پہلی ٹرائل کلاس مفت ہے۔ باقاعدہ کلاسز کی فیس ہے: فیس 16 کلاسز کے لیے ہے، ٹیکس سمیت ہے اور فی طالب علم {onlineClasses.groupFees} سے شروع ہوتی ہے۔",
+  "Are there Spanish classes near me in Gurgaon?":
+    "کیا گڑگاؤں میں میرے قریب ہسپانوی کلاسز ہیں؟",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "ہماری باقاعدہ ہسپانوی کلاسز لائیو آن لائن ہوتی ہیں، اس لیے آپ کا بچہ گڑگاؤں میں کہیں سے بھی گھر بیٹھے، ایک اہل ہسپانوی ٹیوٹر کے ساتھ، آنے جانے کے بغیر سیکھتا ہے۔ ایک مفت ٹرائل کلاس سے آغاز کریں۔",
 };
 
 export default dictionary;
