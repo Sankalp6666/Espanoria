@@ -23,6 +23,36 @@ const organizationId = absoluteUrl("/#organization");
 const brandAlternateNames = [brand.displayName, brand.shortName, "Espanoria"] as const;
 const founderId = absoluteUrl("/about#founder");
 
+/** What the organisation teaches, for search engines (machine-readable, kept in English). */
+const organizationTopics = [
+  "Spanish language",
+  "IB MYP Spanish",
+  "IB Diploma Spanish B",
+  "IB Spanish ab initio",
+  "Cambridge IGCSE Spanish (0530)",
+  "OxfordAQA International GCSE Spanish (9269)",
+  "ICSE Spanish",
+  "CBSE Spanish (third language)",
+  "DELE exam preparation",
+  "Spanish for children",
+] as const;
+
+/** Every course page, so search engines can list the courses with the organisation. */
+const catalogCourses: readonly { name: string; path: Route }[] = [
+  { name: "Online Spanish classes", path: "/online-spanish-classes" },
+  { name: "IB Spanish classes", path: "/ib-spanish-classes" },
+  { name: "IGCSE Spanish classes", path: "/igcse-spanish-classes" },
+  { name: "ICSE Spanish classes", path: "/icse-spanish-classes" },
+  { name: "CBSE Spanish classes", path: "/cbse-spanish-classes" },
+  { name: "DELE exam preparation", path: "/dele-exam-preparation" },
+  { name: "Spanish classes for kids", path: "/spanish-classes-for-kids" },
+  { name: "Spanish classes for beginners", path: "/spanish-classes-for-beginners" },
+  { name: "One-to-one online Spanish tutor", path: "/online-spanish-tutor" },
+  { name: "Spanish classes in Gurgaon (Gurugram)", path: "/spanish-classes-gurugram" },
+  { name: "Spanish Summer Camp", path: "/spanish-summer-camp" },
+  { name: "Spanish Winter Camp", path: "/spanish-winter-camp" },
+];
+
 export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): JsonLdNode {
   return {
     "@type": "EducationalOrganization",
@@ -41,6 +71,20 @@ export function organizationJsonLd(locale: Locale, site: SiteContent["site"]): J
       { "@type": "City", name: "Gurugram", alternateName: "Gurgaon" },
     ],
     knowsLanguage: ["en", "es", "hi"],
+    knowsAbout: organizationTopics,
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Spanish classes and camps",
+      itemListElement: catalogCourses.map(({ name, path }) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Course",
+          name,
+          url: absoluteUrl(localizeHref(locale, path)),
+          provider: { "@id": organizationId },
+        },
+      })),
+    },
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "enquiries",
