@@ -1380,6 +1380,11 @@ const gurugram: LandingPageContent = {
         "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.",
     },
     {
+      question: "Are there Spanish classes near me in Gurgaon?",
+      answer:
+        "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.",
+    },
+    {
       question: "Are the classes offline (in person) or online?",
       answer:
         "Regular classes are live online on {onlineClasses.platform}, so there is no travel across Gurgaon. Our Summer and Winter Camps run offline (in person) and online. Ask us on WhatsApp or by email where the in-person camp is held.",

@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "ഗുഡ്ഗാവിൽ സ്പാനിഷ് ക്ലാസുകൾ, ട്യൂഷൻ, ഫീസ്",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "ഗുഡ്ഗാവിലെ കുടുംബങ്ങൾക്കായി സ്പാനിഷ് ക്ലാസുകൾ, വൺ-ടു-വൺ ഓൺലൈൻ സ്പാനിഷ് ട്യൂട്ടർ, തീർത്തും തുടക്കക്കാർക്കുള്ള ക്ലാസുകൾ, ക്ലാസുകളുടെ ഫീസ്.",
+  "Can students in Delhi, Noida or other cities join?":
+    "ഡൽഹി, നോയിഡ അല്ലെങ്കിൽ മറ്റ് നഗരങ്ങളിലെ വിദ്യാർത്ഥികൾക്ക് ചേരാമോ?",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "ഉവ്വ്. ക്ലാസുകൾ ലൈവ് ഓൺലൈനായതിനാൽ ഡൽഹി, ഗുഡ്ഗാവ്, നോയിഡ അല്ലെങ്കിൽ ഇന്ത്യയിൽ എവിടെ നിന്നും വിദ്യാർത്ഥികൾ ചേരുന്നു. Astha തന്റെ DELE ഡിപ്ലോമകൾ Instituto Cervantes, ന്യൂഡൽഹിയിൽ നിന്നാണ് നേടിയത്.",
+  "Are there online Spanish classes for teenagers?":
+    "കൗമാരക്കാർക്കായി ഓൺലൈൻ സ്പാനിഷ് ക്ലാസുകളുണ്ടോ?",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "ഉവ്വ്. ക്ലാസുകൾ സ്കൂൾ വിദ്യാർത്ഥികൾക്കുള്ളതാണ്, IB, IGCSE, ICSE അല്ലെങ്കിൽ CBSE പരീക്ഷകൾക്ക് തയ്യാറെടുക്കുന്ന കൗമാരക്കാർ ഉൾപ്പെടെ. 14 വയസ്സും അതിനു മുകളിലുമുള്ള വിദ്യാർത്ഥികൾക്ക് DELE-നും തയ്യാറെടുക്കാം.",
+  "Do students get a certificate?":
+    "വിദ്യാർത്ഥികൾക്ക് സർട്ടിഫിക്കറ്റ് ലഭിക്കുമോ?",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "സ്പാനിഷിനുള്ള ഔദ്യോഗിക സർട്ടിഫിക്കറ്റ് Instituto Cervantes നൽകുന്ന DELE ഡിപ്ലോമയാണ്. 14 വയസ്സും അതിനു മുകളിലുമുള്ള വിദ്യാർത്ഥികളെ ഞങ്ങൾ DELE പരീക്ഷകൾക്ക് തയ്യാറാക്കുന്നു; വിജയിക്കുന്ന വിദ്യാർത്ഥികൾക്ക് Instituto Cervantes ഡിപ്ലോമ നൽകുന്നു.",
+  "Are there free Spanish classes?":
+    "സൗജന്യ സ്പാനിഷ് ക്ലാസുകളുണ്ടോ?",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "ആദ്യത്തെ ട്രയൽ ക്ലാസ് സൗജന്യമാണ്. സാധാരണ ക്ലാസുകൾക്ക് ഫീസുണ്ട്: ഫീസ് 16 ക്ലാസുകൾക്കുള്ളതാണ്, നികുതി ഉൾപ്പെടെ, ഓരോ വിദ്യാർത്ഥിക്കും {onlineClasses.groupFees} മുതൽ.",
+  "Are there Spanish classes near me in Gurgaon?":
+    "ഗുഡ്ഗാവിൽ എന്റെ അടുത്ത് സ്പാനിഷ് ക്ലാസുകളുണ്ടോ?",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "ഞങ്ങളുടെ സാധാരണ സ്പാനിഷ് ക്ലാസുകൾ ലൈവ് ഓൺലൈനായാണ് നടക്കുന്നത്, അതിനാൽ ഗുഡ്ഗാവിൽ എവിടെയായാലും നിങ്ങളുടെ കുട്ടി വീട്ടിലിരുന്ന്, യോഗ്യതയുള്ള ഒരു സ്പാനിഷ് ട്യൂട്ടറോടൊപ്പം, യാത്രയില്ലാതെ പഠിക്കുന്നു. ഒരു സൗജന്യ ട്രയൽ ക്ലാസോടെ തുടങ്ങൂ.",
 };
 
 export default dictionary;

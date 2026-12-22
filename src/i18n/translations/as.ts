@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "গুৰগাঁওত স্পেনিছ ক্লাছ, টিউচন আৰু মাচুল",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "গুৰগাঁৱৰ পৰিয়ালৰ বাবে স্পেনিছ ক্লাছ, ৱান-টু-ৱান অনলাইন স্পেনিছ টিউটৰ, একেবাৰে নতুন শিকাৰুৰ বাবে ক্লাছ, আৰু ক্লাছৰ মাচুল।",
+  "Can students in Delhi, Noida or other cities join?":
+    "দিল্লী, নইডা বা আন চহৰৰ শিক্ষাৰ্থীসকলে যোগদান কৰিব পাৰেনে?",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "হয়। ক্লাছ লাইভ অনলাইনত হয়, গতিকে শিক্ষাৰ্থীসকলে দিল্লী, গুৰগাঁও, নইডা বা ভাৰতৰ যিকোনো ঠাইৰ পৰা যোগদান কৰে। আস্থাই তেওঁৰ DELE ডিপ্লমাসমূহ Instituto Cervantes, নতুন দিল্লীৰ পৰা অৰ্জন কৰিছে।",
+  "Are there online Spanish classes for teenagers?":
+    "কিশোৰ-কিশোৰীৰ বাবে অনলাইন স্পেনিছ ক্লাছ আছেনে?",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "হয়। ক্লাছসমূহ স্কুলৰ শিক্ষাৰ্থীৰ বাবে, IB, IGCSE, ICSE বা CBSE পৰীক্ষাৰ বাবে প্ৰস্তুতি লোৱা কিশোৰ-কিশোৰীসকলকো ধৰি। 14 বছৰ আৰু তাতকৈ অধিক বয়সৰ শিক্ষাৰ্থীসকলে DELE-ৰ বাবেও প্ৰস্তুতি ল'ব পাৰে।",
+  "Do students get a certificate?":
+    "শিক্ষাৰ্থীসকলে প্ৰমাণপত্ৰ পায়নে?",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "স্পেনিছৰ আনুষ্ঠানিক প্ৰমাণপত্ৰ হ'ল Instituto Cervantes-ৰ DELE ডিপ্লমা। আমি 14 বছৰ আৰু তাতকৈ অধিক বয়সৰ শিক্ষাৰ্থীসকলক DELE পৰীক্ষাৰ বাবে প্ৰস্তুত কৰোঁ, আৰু উত্তীৰ্ণ হোৱা শিক্ষাৰ্থীসকলক Instituto Cervantes-এ ডিপ্লমা দিয়ে।",
+  "Are there free Spanish classes?":
+    "বিনামূলীয়া স্পেনিছ ক্লাছ আছেনে?",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "প্ৰথম ট্ৰায়েল ক্লাছটো বিনামূলীয়া। নিয়মীয়া ক্লাছৰ বাবে মাচুল লাগে: মাচুল 16টা ক্লাছৰ বাবে, কৰসহ, আৰু প্ৰতিজন শিক্ষাৰ্থীৰ বাবে {onlineClasses.groupFees}ৰ পৰা আৰম্ভ।",
+  "Are there Spanish classes near me in Gurgaon?":
+    "গুৰগাঁওত মোৰ ওচৰত স্পেনিছ ক্লাছ আছেনে?",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "আমাৰ নিয়মীয়া স্পেনিছ ক্লাছ লাইভ অনলাইনত হয়, গতিকে আপোনাৰ সন্তানে গুৰগাঁৱৰ যিকোনো ঠাইৰ পৰা ঘৰতে, এগৰাকী যোগ্য স্পেনিছ টিউটৰৰ ওচৰত, যাতায়ত নকৰাকৈ শিকে। এটা বিনামূলীয়া ট্ৰায়েল ক্লাছেৰে আৰম্ভ কৰক।",
 };
 
 export default dictionary;

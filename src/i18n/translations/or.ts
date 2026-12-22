@@ -2226,6 +2226,26 @@ const dictionary: Dictionary = {
     "ଗୁଡ଼ଗାଁରେ ସ୍ପାନିଶ କ୍ଲାସ, ଟିଉସନ ଓ ଫି",
   "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
     "ଗୁଡ଼ଗାଁର ପରିବାରଙ୍କ ପାଇଁ ସ୍ପାନିଶ କ୍ଲାସ, ୱାନ-ଟୁ-ୱାନ ଅନଲାଇନ ସ୍ପାନିଶ ଟିଉଟର, ସମ୍ପୂର୍ଣ୍ଣ ନୂଆ ଆରମ୍ଭକାରୀଙ୍କ ପାଇଁ କ୍ଲାସ, ଏବଂ କ୍ଲାସର ଫି।",
+  "Can students in Delhi, Noida or other cities join?":
+    "ଦିଲ୍ଲୀ, ନୋଏଡା କିମ୍ବା ଅନ୍ୟ ସହରର ଛାତ୍ରଛାତ୍ରୀ ଯୋଗ ଦେଇପାରିବେ କି?",
+  "Yes. Classes are live online, so students join from Delhi, Gurgaon, Noida or anywhere in India. Astha earned her DELE diplomas at Instituto Cervantes, New Delhi.":
+    "ହଁ। କ୍ଲାସ ଲାଇଭ ଅନଲାଇନ ହୁଏ, ତେଣୁ ଛାତ୍ରଛାତ୍ରୀ ଦିଲ୍ଲୀ, ଗୁଡ଼ଗାଁ, ନୋଏଡା କିମ୍ବା ଭାରତର ଯେକୌଣସି ସ୍ଥାନରୁ ଯୋଗ ଦିଅନ୍ତି। ଆସ୍ଥା ତାଙ୍କ DELE ଡିପ୍ଲୋମା Instituto Cervantes, ନୂଆଦିଲ୍ଲୀରୁ ହାସଲ କରିଛନ୍ତି।",
+  "Are there online Spanish classes for teenagers?":
+    "କିଶୋରକିଶୋରୀଙ୍କ ପାଇଁ ଅନଲାଇନ ସ୍ପାନିଶ କ୍ଲାସ ଅଛି କି?",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "ହଁ। କ୍ଲାସଗୁଡ଼ିକ ସ୍କୁଲ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ, IB, IGCSE, ICSE କିମ୍ବା CBSE ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଥିବା କିଶୋରକିଶୋରୀଙ୍କୁ ମିଶାଇ। 14 ବର୍ଷ ଓ ତଦୂର୍ଦ୍ଧ୍ୱ ବୟସର ଛାତ୍ରଛାତ୍ରୀ DELE ପାଇଁ ମଧ୍ୟ ପ୍ରସ୍ତୁତ ହୋଇପାରିବେ।",
+  "Do students get a certificate?":
+    "ଛାତ୍ରଛାତ୍ରୀ ସାର୍ଟିଫିକେଟ ପାଆନ୍ତି କି?",
+  "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
+    "ସ୍ପାନିଶ ପାଇଁ ଆଧିକାରିକ ସାର୍ଟିଫିକେଟ ହେଉଛି Instituto Cervantesର DELE ଡିପ୍ଲୋମା। ଆମେ 14 ବର୍ଷ ଓ ତଦୂର୍ଦ୍ଧ୍ୱ ବୟସର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ DELE ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ କରାଉ, ଏବଂ ଉତ୍ତୀର୍ଣ୍ଣ ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ Instituto Cervantes ଡିପ୍ଲୋମା ଦିଏ।",
+  "Are there free Spanish classes?":
+    "ମାଗଣା ସ୍ପାନିଶ କ୍ଲାସ ଅଛି କି?",
+  "The first trial class is free. Regular classes are paid: fees are for 16 classes, include taxes and start at {onlineClasses.groupFees} per student.":
+    "ପ୍ରଥମ ଟ୍ରାଏଲ କ୍ଲାସ ମାଗଣା। ନିୟମିତ କ୍ଲାସ ପାଇଁ ଫି ଲାଗେ: ଫି 16ଟି କ୍ଲାସ ପାଇଁ, ଟିକସ ସହିତ, ଏବଂ ପ୍ରତି ଛାତ୍ରଛାତ୍ରୀ {onlineClasses.groupFees}ରୁ ଆରମ୍ଭ।",
+  "Are there Spanish classes near me in Gurgaon?":
+    "ଗୁଡ଼ଗାଁରେ ମୋ ପାଖରେ ସ୍ପାନିଶ କ୍ଲାସ ଅଛି କି?",
+  "Our regular Spanish classes are live online, so your child learns from home anywhere in Gurgaon, with a qualified Spanish tutor and no travel. Start with a free trial class.":
+    "ଆମର ନିୟମିତ ସ୍ପାନିଶ କ୍ଲାସ ଲାଇଭ ଅନଲାଇନ ହୁଏ, ତେଣୁ ଆପଣଙ୍କ ପିଲା ଗୁଡ଼ଗାଁର ଯେକୌଣସି ସ୍ଥାନରେ ଘରୁ ହିଁ, ଜଣେ ଯୋଗ୍ୟ ସ୍ପାନିଶ ଟିଉଟରଙ୍କ ସହ, ଯିବାଆସିବା ବିନା ଶିଖେ। ଏକ ମାଗଣା ଟ୍ରାଏଲ କ୍ଲାସରୁ ଆରମ୍ଭ କରନ୍ତୁ।",
 };
 
 export default dictionary;
