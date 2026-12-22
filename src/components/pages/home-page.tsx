@@ -29,6 +29,7 @@ import { courseListJsonLd, faqJsonLd } from "@/lib/structured-data";
 
 /** The pages for each exam and age group, linked from the home page. */
 const examKeys = ["ib", "igcse", "icse", "cbse", "dele", "kids"] as const;
+const startKeys = ["gurugram", "tutor", "beginners", "fees"] as const;
 
 export async function homeMetadata(locale: Locale): Promise<Metadata> {
   const { home } = await getContent(locale);
@@ -87,6 +88,22 @@ export async function HomePage({ locale }: { locale: Locale }) {
               <RelatedPages
                 locale={locale}
                 pages={examKeys.map((key) => relatedPageFor(t, key))}
+                linkLabel={ui.related.linkLabel}
+              />
+            </div>
+          </div>
+
+          <div className="mt-20">
+            <SectionHeading
+              id="start-title"
+              eyebrow={home.startSection.eyebrow}
+              title={home.startSection.title}
+              intro={home.startSection.intro}
+            />
+            <div className="mt-10">
+              <RelatedPages
+                locale={locale}
+                pages={startKeys.map((key) => relatedPageFor(t, key))}
                 linkLabel={ui.related.linkLabel}
               />
             </div>
