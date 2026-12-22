@@ -34,6 +34,9 @@ const relatedPages: Record<LandingPageId, readonly RelatedKey[]> = {
   dele: ["online", "ib", "igcse", "icse"],
   kids: ["online", "summer", "winter", "gurugram"],
   gurugram: ["online", "summer", "winter", "cbse"],
+  tutor: ["online", "beginners", "fees", "kids"],
+  beginners: ["online", "kids", "tutor", "fees"],
+  fees: ["online", "tutor", "beginners", "summer"],
 };
 
 /** The title, summary and address of any page that can be linked to as a related page. */
@@ -205,7 +208,9 @@ export async function LandingPage({ locale, id }: { locale: Locale; id: LandingP
         </Container>
       </Section>
 
-      <ReferenceList ids={page.sources.ids} title={page.sources.title} intro={page.sources.intro} newTab={t.ui.newTab} />
+      {page.sources.ids.length > 0 ? (
+        <ReferenceList ids={page.sources.ids} title={page.sources.title} intro={page.sources.intro} newTab={t.ui.newTab} />
+      ) : null}
 
       <CtaBanner
         id="landing-cta-title"

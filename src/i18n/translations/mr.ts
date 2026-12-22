@@ -2096,6 +2096,120 @@ const dictionary: Dictionary = {
     "Españoria की Espanoria — योग्य नाव कोणते?",
   "Both. We write it Españoria Learning, with the Spanish letter ñ, and you can also type it as Espanoria Learning, without the tilde. The name joins two Spanish words: español and memoria.":
     "दोन्ही. आम्ही ते स्पॅनिश अक्षर ñ सह Españoria Learning असे लिहितो, आणि तुम्ही ते टिल्डशिवाय Espanoria Learning असेही टाइप करू शकता. हे नाव español आणि memoria या दोन स्पॅनिश शब्दांना जोडते.",
+  "Online Spanish tutor":
+    "ऑनलाइन स्पॅनिश ट्यूटर",
+  "Online Spanish Tutor for School Students in India":
+    "भारतातील शालेय विद्यार्थ्यांसाठी ऑनलाइन स्पॅनिश ट्यूटर",
+  "A qualified online Spanish tutor for school students in India: live one-to-one lessons planned around your child's curriculum, level and pace. Book a free trial class.":
+    "भारतातील शालेय विद्यार्थ्यांसाठी पात्र ऑनलाइन स्पॅनिश ट्यूटर: तुमच्या मुलाच्या अभ्यासक्रम, स्तर आणि वेगानुसार आखलेले लाइव्ह वन-टू-वन धडे. मोफत ट्रायल क्लास बुक करा.",
+  "An online Spanish tutor for your child":
+    "तुमच्या मुलासाठी ऑनलाइन स्पॅनिश ट्यूटर",
+  "Live one-to-one Spanish lessons with Astha Sachdeva, a qualified Spanish teacher who holds the DELE C1. Lessons follow your child's curriculum, level and pace. Start with a free trial class.":
+    "आस्था सचदेवा यांच्यासोबत लाइव्ह वन-टू-वन स्पॅनिश धडे; त्या DELE C1 असलेल्या पात्र स्पॅनिश शिक्षिका आहेत. धडे तुमच्या मुलाच्या अभ्यासक्रम, स्तर आणि वेगानुसार चालतात. सुरुवात मोफत ट्रायल क्लासने करा.",
+  "What one-to-one lessons cover":
+    "वन-टू-वन धड्यांमध्ये काय शिकवले जाते",
+  "One-to-one Spanish tutoring, live online":
+    "वन-टू-वन स्पॅनिश शिकवणी, लाइव्ह ऑनलाइन",
+  "Españoria Learning gives school students across India live one-to-one Spanish lessons online. Astha Sachdeva, the founder, teaches every lesson herself. She holds the DELE C1, an official Spanish diploma from Instituto Cervantes, and has taught Spanish full-time at an IB school.":
+    "Españoria Learning संपूर्ण भारतातील शालेय विद्यार्थ्यांना ऑनलाइन लाइव्ह वन-टू-वन स्पॅनिश धडे देते. संस्थापक आस्था सचदेवा प्रत्येक धडा स्वतः शिकवतात. त्यांच्याकडे DELE C1 आहे, जो Instituto Cervantes चा अधिकृत स्पॅनिश डिप्लोमा आहे, आणि त्यांनी एका IB शाळेत पूर्णवेळ स्पॅनिश शिकवले आहे.",
+  "One-to-one lessons are planned around your child alone: their curriculum, their level, the mistakes they keep making and the tests coming up. If your child would rather learn with others, small groups of 2 to 6 are also available.":
+    "वन-टू-वन धडे फक्त तुमच्या मुलासाठी आखले जातात: त्याचा अभ्यासक्रम, त्याचा स्तर, वारंवार होणाऱ्या चुका आणि येणाऱ्या चाचण्या. तुमच्या मुलाला इतरांसोबत शिकायचे असल्यास 2 ते 6 विद्यार्थ्यांचे छोटे गटही उपलब्ध आहेत.",
+  "School Spanish, explained":
+    "शाळेतील स्पॅनिश, समजावून",
+  "Help with what your child is learning at school, from grammar to vocabulary, explained until it makes sense.":
+    "तुमचे मूल शाळेत जे शिकत आहे त्यात मदत, व्याकरणापासून शब्दसंग्रहापर्यंत, समजेपर्यंत समजावून सांगितले जाते.",
+  "Test and exam practice":
+    "चाचणी आणि परीक्षेचा सराव",
+  "Practice in the formats of the IB, Cambridge IGCSE, OxfordAQA and ICSE assessments, including speaking.":
+    "IB, Cambridge IGCSE, OxfordAQA आणि ICSE मूल्यमापनांच्या स्वरूपात सराव, बोलण्याच्या सरावासह.",
+  "Speaking with confidence":
+    "आत्मविश्वासाने बोलणे",
+  "Plenty of time to speak in every lesson, with feedback on pronunciation and fluency.":
+    "प्रत्येक धड्यात बोलण्यासाठी भरपूर वेळ, उच्चार आणि ओघवतेपणावर अभिप्रायासह.",
+  "Do you offer one-to-one Spanish tutoring online?":
+    "तुम्ही ऑनलाइन वन-टू-वन स्पॅनिश शिकवणी देता का?",
+  "Yes. One-to-one lessons are live online on {onlineClasses.platform} and fully personalised around your child's curriculum, goals and pace.":
+    "हो. वन-टू-वन धडे {onlineClasses.platform} वर लाइव्ह ऑनलाइन होतात आणि पूर्णपणे तुमच्या मुलाच्या अभ्यासक्रम, उद्दिष्टे आणि वेगानुसार आखलेले असतात.",
+  "Who teaches the lessons?":
+    "धडे कोण शिकवते?",
+  "Astha Sachdeva teaches every lesson herself. She holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed., and has taught Spanish full-time at an IB school.":
+    "आस्था सचदेवा प्रत्येक धडा स्वतः शिकवतात. त्यांच्याकडे Instituto Cervantes चा DELE C1, B.Ed. आणि M.Ed. आहे, आणि त्यांनी एका IB शाळेत पूर्णवेळ स्पॅनिश शिकवले आहे.",
+  "Spanish for beginners":
+    "नवशिक्यांसाठी स्पॅनिश",
+  "Spanish Classes for Beginners, Online in India":
+    "नवशिक्यांसाठी स्पॅनिश क्लासेस, भारतात ऑनलाइन",
+  "Live online Spanish classes for school students who are complete beginners, starting at level A1. Your child speaks from the first lesson. One-to-one or small groups, with a free trial class.":
+    "पूर्णपणे नवशिक्या असलेल्या शालेय विद्यार्थ्यांसाठी लाइव्ह ऑनलाइन स्पॅनिश क्लासेस, स्तर A1 पासून सुरुवात. तुमचे मूल पहिल्याच धड्यापासून बोलते. वन-टू-वन किंवा छोट्या गटात, मोफत ट्रायल क्लाससह.",
+  "Spanish classes for beginners":
+    "नवशिक्यांसाठी स्पॅनिश क्लासेस",
+  "Never studied Spanish? Your child starts at level A1 and speaks from the very first lesson, in live online classes with Astha Sachdeva. Start with a free trial class.":
+    "कधी स्पॅनिश शिकलेले नाही? तुमचे मूल स्तर A1 पासून सुरुवात करते आणि आस्था सचदेवा यांच्यासोबत लाइव्ह ऑनलाइन क्लासेसमध्ये पहिल्याच धड्यापासून बोलते. सुरुवात मोफत ट्रायल क्लासने करा.",
+  "What beginners learn first":
+    "नवशिके सर्वात आधी काय शिकतात",
+  "Starting Spanish from zero":
+    "शून्यापासून स्पॅनिशची सुरुवात",
+  "Your child doesn't need to know any Spanish to start. Beginners start at A1, the first level of the Common European Framework of Reference (CEFR), and move on to A2, B1 and B2 as they progress.":
+    "सुरुवात करण्यासाठी तुमच्या मुलाला स्पॅनिश येणे आवश्यक नाही. नवशिके A1 पासून सुरुवात करतात, जो कॉमन युरोपियन फ्रेमवर्क ऑफ रेफरन्स (CEFR) चा पहिला स्तर आहे, आणि प्रगतीनुसार A2, B1 आणि B2 कडे जातात.",
+  "Beginners learn how Spanish works, not just lists of words, so they can build their own sentences early. Classes are one-to-one or in small groups of up to 6, live online on {onlineClasses.platform}.":
+    "नवशिके फक्त शब्दांच्या याद्या नाही, तर स्पॅनिश कशी चालते हे शिकतात, म्हणजे ते लवकरच स्वतःची वाक्ये बनवू शकतात. क्लासेस वन-टू-वन किंवा 6 पर्यंत विद्यार्थ्यांच्या छोट्या गटात {onlineClasses.platform} वर लाइव्ह ऑनलाइन होतात.",
+  "The first lessons build the basics your child will use in every lesson after.":
+    "पहिले धडे असा पाया घालतात जो तुमचे मूल पुढच्या प्रत्येक धड्यात वापरेल.",
+  "Sounds and reading":
+    "उच्चार आणि वाचन",
+  "Spanish is largely read as it is written, so beginners learn the sounds early and can read new words aloud.":
+    "स्पॅनिश बहुतांशी जशी लिहिली जाते तशीच वाचली जाते, त्यामुळे नवशिके लवकरच उच्चार शिकतात आणि नवे शब्द मोठ्याने वाचू शकतात.",
+  "Everyday conversation":
+    "रोजचे संभाषण",
+  "Greetings, introductions, numbers, family, school and hobbies, practised by speaking from the first lesson.":
+    "अभिवादन, ओळख, संख्या, कुटुंब, शाळा आणि छंद, पहिल्याच धड्यापासून बोलून सराव केला जातो.",
+  "How long does it take to learn Spanish?":
+    "स्पॅनिश शिकायला किती वेळ लागतो?",
+  "There is no fixed time. It depends on how often your child has classes and practises between them. Astha follows progress through the CEFR levels, from A1 upwards, and you hear about it every month.":
+    "याला ठरलेला वेळ नाही. तुमच्या मुलाचे क्लासेस किती वेळा होतात आणि मधल्या काळात ते किती सराव करते यावर ते अवलंबून आहे. आस्था CEFR स्तरांनुसार, A1 पासून पुढे, प्रगतीवर लक्ष ठेवतात आणि दर महिन्याला तुम्हाला त्याबद्दल कळते.",
+  "Spanish Class Fees for Online Classes":
+    "ऑनलाइन स्पॅनिश क्लासेसची फी",
+  "What live online Spanish classes cost at Espanoria Learning: fees for 16 classes, one-to-one or in small groups, including taxes, with a free trial class first.":
+    "Espanoria Learning मधील लाइव्ह ऑनलाइन स्पॅनिश क्लासेसची फी: 16 क्लासेसची फी, वन-टू-वन किंवा छोट्या गटात, करांसह, आणि आधी एक मोफत ट्रायल क्लास.",
+  "Spanish class fees":
+    "स्पॅनिश क्लासची फी",
+  "Fees for live online Spanish classes are for 16 classes and include taxes. Your child takes a free trial class first, so you can decide after seeing a lesson.":
+    "लाइव्ह ऑनलाइन स्पॅनिश क्लासेसची फी 16 क्लासेससाठी आहे आणि त्यात कर समाविष्ट आहेत. तुमचे मूल आधी एक मोफत ट्रायल क्लास घेते, म्हणजे एक धडा पाहून तुम्ही निर्णय घेऊ शकता.",
+  "Fees by class type":
+    "क्लासच्या प्रकारानुसार फी",
+  "What you pay, and what it includes":
+    "तुम्ही काय भरता आणि त्यात काय समाविष्ट आहे",
+  "Every fee covers 16 live online classes on {onlineClasses.platform} and includes taxes. One-to-one classes cost {onlineClasses.oneToOneFees}. In a group, each student pays {onlineClasses.smallGroupFees} in a group of 2 or 3, or {onlineClasses.groupFees} in a group of 4 to 6.":
+    "प्रत्येक फीमध्ये {onlineClasses.platform} वरील 16 लाइव्ह ऑनलाइन क्लासेस आणि कर समाविष्ट आहेत. वन-टू-वन क्लासेसची फी {onlineClasses.oneToOneFees} आहे. गटात प्रत्येक विद्यार्थी 2 किंवा 3 च्या गटात {onlineClasses.smallGroupFees}, किंवा 4 ते 6 च्या गटात {onlineClasses.groupFees} भरतो.",
+  "Every class is taught by Astha Sachdeva herself, and you hear about your child's progress every month in a parent–teacher meeting. Our holiday camps are priced separately: {summerCamp.fees} per student for the Summer Camp and {winterCamp.fees} for the Winter Camp.":
+    "प्रत्येक क्लास आस्था सचदेवा स्वतः शिकवतात, आणि दर महिन्याला पालक–शिक्षक सभेत तुम्हाला तुमच्या मुलाच्या प्रगतीबद्दल सांगितले जाते. आमच्या सुट्टीतील कॅम्पची फी वेगळी आहे: समर कॅम्पसाठी प्रति विद्यार्थी {summerCamp.fees} आणि विंटर कॅम्पसाठी {winterCamp.fees}.",
+  "All fees are for 16 classes and include taxes.":
+    "सर्व फी 16 क्लासेससाठी आहेत आणि त्यात कर समाविष्ट आहेत.",
+  "{onlineClasses.oneToOneFees} for 16 classes. Fully personalised lessons around your child's curriculum, goals and pace.":
+    "16 क्लासेससाठी {onlineClasses.oneToOneFees}. पूर्णपणे तुमच्या मुलाच्या अभ्यासक्रम, उद्दिष्टे आणि वेगानुसार आखलेले धडे.",
+  "{onlineClasses.smallGroupFees} per student, for 16 classes. Close individual attention and plenty of speaking practice.":
+    "प्रति विद्यार्थी {onlineClasses.smallGroupFees}, 16 क्लासेससाठी. प्रत्येकाकडे जवळून लक्ष आणि बोलण्याचा भरपूर सराव.",
+  "{onlineClasses.groupFees} per student, for 16 classes. Learn with peers at a similar level, with plenty of pair and group speaking.":
+    "प्रति विद्यार्थी {onlineClasses.groupFees}, 16 क्लासेससाठी. समान स्तरावरील सोबत्यांसोबत शिका, जोडीने आणि गटात बोलण्याच्या भरपूर सरावासह.",
+  "What every course includes":
+    "प्रत्येक कोर्समध्ये काय समाविष्ट आहे",
+  "A free trial class":
+    "एक मोफत ट्रायल क्लास",
+  "Before regular classes begin, so your child can try a lesson and Astha can find their level.":
+    "नियमित क्लासेस सुरू होण्यापूर्वी, म्हणजे तुमचे मूल एक धडा अनुभवू शकेल आणि आस्था त्याचा स्तर जाणून घेऊ शकतील.",
+  "Monthly parent–teacher meetings":
+    "दर महिन्याला पालक–शिक्षक सभा",
+  "You hear about your child's progress every month.":
+    "दर महिन्याला तुम्हाला तुमच्या मुलाच्या प्रगतीबद्दल सांगितले जाते.",
+  "Class days that suit you":
+    "तुमच्या सोयीचे क्लासचे दिवस",
+  "Class days are agreed between you and the teacher.":
+    "क्लासचे दिवस तुम्ही आणि शिक्षक मिळून ठरवता.",
+  "Do the fees include taxes?":
+    "फीमध्ये कर समाविष्ट आहेत का?",
+  "Yes. Every fee on this page includes taxes.":
+    "हो. या पानावरील प्रत्येक फीमध्ये कर समाविष्ट आहेत.",
+  "1 hour or 1½ hours. For groups of 6, classes last 1 hour 45 minutes to 2 hours.":
+    "1 तास किंवा 1½ तास. 6 विद्यार्थ्यांच्या गटासाठी क्लास 1 तास 45 मिनिटे ते 2 तास चालतो.",
 };
 
 export default dictionary;

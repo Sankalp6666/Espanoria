@@ -2096,6 +2096,120 @@ const dictionary: Dictionary = {
     "Españoria లేదా Espanoria — ఏది సరైనది?",
   "Both. We write it Españoria Learning, with the Spanish letter ñ, and you can also type it as Espanoria Learning, without the tilde. The name joins two Spanish words: español and memoria.":
     "రెండూ. మేము దీన్ని స్పానిష్ అక్షరం ñ తో Españoria Learning అని రాస్తాము; టిల్డ్ లేకుండా Espanoria Learning అని కూడా మీరు టైప్ చేయవచ్చు. ఈ పేరు español, memoria అనే రెండు స్పానిష్ పదాలను కలుపుతుంది.",
+  "Online Spanish tutor":
+    "ఆన్‌లైన్ స్పానిష్ ట్యూటర్",
+  "Online Spanish Tutor for School Students in India":
+    "భారతదేశంలోని పాఠశాల విద్యార్థుల కోసం ఆన్‌లైన్ స్పానిష్ ట్యూటర్",
+  "A qualified online Spanish tutor for school students in India: live one-to-one lessons planned around your child's curriculum, level and pace. Book a free trial class.":
+    "భారతదేశంలోని పాఠశాల విద్యార్థుల కోసం అర్హత కలిగిన ఆన్‌లైన్ స్పానిష్ ట్యూటర్: మీ పిల్లల పాఠ్యప్రణాళిక, స్థాయి, వేగానికి తగ్గట్టు రూపొందించిన లైవ్ వన్-టు-వన్ పాఠాలు. ఉచిత ట్రయల్ క్లాస్ బుక్ చేసుకోండి.",
+  "An online Spanish tutor for your child":
+    "మీ పిల్లల కోసం ఒక ఆన్‌లైన్ స్పానిష్ ట్యూటర్",
+  "Live one-to-one Spanish lessons with Astha Sachdeva, a qualified Spanish teacher who holds the DELE C1. Lessons follow your child's curriculum, level and pace. Start with a free trial class.":
+    "DELE C1 ఉన్న అర్హత కలిగిన స్పానిష్ టీచర్ ఆస్థా సచ్‌దేవాతో లైవ్ వన్-టు-వన్ స్పానిష్ పాఠాలు. పాఠాలు మీ పిల్లల పాఠ్యప్రణాళిక, స్థాయి, వేగానికి తగ్గట్టు సాగుతాయి. ఉచిత ట్రయల్ క్లాస్‌తో ప్రారంభించండి.",
+  "What one-to-one lessons cover":
+    "వన్-టు-వన్ పాఠాల్లో ఏముంటాయి",
+  "One-to-one Spanish tutoring, live online":
+    "వన్-టు-వన్ స్పానిష్ ట్యూషన్, లైవ్ ఆన్‌లైన్",
+  "Españoria Learning gives school students across India live one-to-one Spanish lessons online. Astha Sachdeva, the founder, teaches every lesson herself. She holds the DELE C1, an official Spanish diploma from Instituto Cervantes, and has taught Spanish full-time at an IB school.":
+    "Españoria Learning భారతదేశమంతటా ఉన్న పాఠశాల విద్యార్థులకు ఆన్‌లైన్‌లో లైవ్ వన్-టు-వన్ స్పానిష్ పాఠాలు అందిస్తుంది. వ్యవస్థాపకురాలు ఆస్థా సచ్‌దేవా ప్రతి పాఠాన్నీ స్వయంగా బోధిస్తారు. ఆమె Instituto Cervantes అందించే అధికారిక స్పానిష్ డిప్లొమా అయిన DELE C1 పొందారు, ఒక IB పాఠశాలలో పూర్తిసమయం స్పానిష్ బోధించారు.",
+  "One-to-one lessons are planned around your child alone: their curriculum, their level, the mistakes they keep making and the tests coming up. If your child would rather learn with others, small groups of 2 to 6 are also available.":
+    "వన్-టు-వన్ పాఠాలు మీ పిల్లల కోసమే రూపొందుతాయి: వారి పాఠ్యప్రణాళిక, స్థాయి, మళ్లీ మళ్లీ చేసే తప్పులు, రాబోయే పరీక్షలు. మీ పిల్లలు ఇతరులతో కలిసి నేర్చుకోవాలనుకుంటే, 2 నుంచి 6 మంది ఉండే చిన్న గ్రూపులు కూడా ఉన్నాయి.",
+  "School Spanish, explained":
+    "స్కూల్ స్పానిష్, వివరంగా",
+  "Help with what your child is learning at school, from grammar to vocabulary, explained until it makes sense.":
+    "స్కూల్‌లో మీ పిల్లలు నేర్చుకుంటున్న దానిలో సహాయం, వ్యాకరణం నుంచి పదజాలం వరకు, అర్థమయ్యే వరకు వివరిస్తారు.",
+  "Test and exam practice":
+    "టెస్ట్‌లు, పరీక్షల ప్రాక్టీస్",
+  "Practice in the formats of the IB, Cambridge IGCSE, OxfordAQA and ICSE assessments, including speaking.":
+    "IB, Cambridge IGCSE, OxfordAQA, ICSE మూల్యాంకనాల ఫార్మాట్లలో ప్రాక్టీస్, మాట్లాడే ప్రాక్టీస్‌తో సహా.",
+  "Speaking with confidence":
+    "ఆత్మవిశ్వాసంతో మాట్లాడటం",
+  "Plenty of time to speak in every lesson, with feedback on pronunciation and fluency.":
+    "ప్రతి పాఠంలో మాట్లాడటానికి చాలా సమయం, ఉచ్చారణ, ధారాళంపై ఫీడ్‌బ్యాక్‌తో.",
+  "Do you offer one-to-one Spanish tutoring online?":
+    "మీరు ఆన్‌లైన్‌లో వన్-టు-వన్ స్పానిష్ ట్యూషన్ ఇస్తారా?",
+  "Yes. One-to-one lessons are live online on {onlineClasses.platform} and fully personalised around your child's curriculum, goals and pace.":
+    "అవును. వన్-టు-వన్ పాఠాలు {onlineClasses.platform}లో లైవ్ ఆన్‌లైన్‌లో జరుగుతాయి, పూర్తిగా మీ పిల్లల పాఠ్యప్రణాళిక, లక్ష్యాలు, వేగానికి తగ్గట్టు రూపొందుతాయి.",
+  "Who teaches the lessons?":
+    "పాఠాలు ఎవరు బోధిస్తారు?",
+  "Astha Sachdeva teaches every lesson herself. She holds the DELE C1 from Instituto Cervantes, a B.Ed. and an M.Ed., and has taught Spanish full-time at an IB school.":
+    "ఆస్థా సచ్‌దేవా ప్రతి పాఠాన్నీ స్వయంగా బోధిస్తారు. ఆమెకు Instituto Cervantes నుంచి DELE C1, B.Ed., M.Ed. ఉన్నాయి, ఒక IB పాఠశాలలో పూర్తిసమయం స్పానిష్ బోధించారు.",
+  "Spanish for beginners":
+    "ప్రారంభకులకు స్పానిష్",
+  "Spanish Classes for Beginners, Online in India":
+    "ప్రారంభకులకు స్పానిష్ క్లాసులు, భారతదేశంలో ఆన్‌లైన్",
+  "Live online Spanish classes for school students who are complete beginners, starting at level A1. Your child speaks from the first lesson. One-to-one or small groups, with a free trial class.":
+    "పూర్తిగా కొత్తగా మొదలుపెట్టే పాఠశాల విద్యార్థుల కోసం లైవ్ ఆన్‌లైన్ స్పానిష్ క్లాసులు, స్థాయి A1 నుంచి ప్రారంభం. మీ పిల్లలు మొదటి పాఠం నుంచే మాట్లాడతారు. వన్-టు-వన్ లేదా చిన్న గ్రూపుల్లో, ఉచిత ట్రయల్ క్లాస్‌తో.",
+  "Spanish classes for beginners":
+    "ప్రారంభకులకు స్పానిష్ క్లాసులు",
+  "Never studied Spanish? Your child starts at level A1 and speaks from the very first lesson, in live online classes with Astha Sachdeva. Start with a free trial class.":
+    "ఎప్పుడూ స్పానిష్ చదవలేదా? మీ పిల్లలు స్థాయి A1 నుంచి మొదలుపెట్టి, ఆస్థా సచ్‌దేవా లైవ్ ఆన్‌లైన్ క్లాసుల్లో మొదటి పాఠం నుంచే మాట్లాడతారు. ఉచిత ట్రయల్ క్లాస్‌తో ప్రారంభించండి.",
+  "What beginners learn first":
+    "ప్రారంభకులు మొదట నేర్చుకునేవి",
+  "Starting Spanish from zero":
+    "సున్నా నుంచి స్పానిష్",
+  "Your child doesn't need to know any Spanish to start. Beginners start at A1, the first level of the Common European Framework of Reference (CEFR), and move on to A2, B1 and B2 as they progress.":
+    "మొదలుపెట్టడానికి మీ పిల్లలకు స్పానిష్ రావాల్సిన అవసరం లేదు. ప్రారంభకులు A1 నుంచి మొదలుపెడతారు, ఇది కామన్ యూరోపియన్ ఫ్రేమ్‌వర్క్ ఆఫ్ రెఫరెన్స్ (CEFR)లో మొదటి స్థాయి; ముందుకు సాగుతూ A2, B1, B2కి వెళ్తారు.",
+  "Beginners learn how Spanish works, not just lists of words, so they can build their own sentences early. Classes are one-to-one or in small groups of up to 6, live online on {onlineClasses.platform}.":
+    "ప్రారంభకులు కేవలం పదాల జాబితాలు కాకుండా, స్పానిష్ ఎలా పనిచేస్తుందో నేర్చుకుంటారు, దాంతో త్వరగా సొంత వాక్యాలు రూపొందించగలుగుతారు. క్లాసులు వన్-టు-వన్ లేదా 6 మంది వరకు ఉండే చిన్న గ్రూపుల్లో {onlineClasses.platform}లో లైవ్ ఆన్‌లైన్‌లో జరుగుతాయి.",
+  "The first lessons build the basics your child will use in every lesson after.":
+    "మొదటి పాఠాలు, మీ పిల్లలు తర్వాతి ప్రతి పాఠంలో ఉపయోగించే పునాదిని వేస్తాయి.",
+  "Sounds and reading":
+    "శబ్దాలు, చదవడం",
+  "Spanish is largely read as it is written, so beginners learn the sounds early and can read new words aloud.":
+    "స్పానిష్ చాలావరకు రాసినట్టే చదువుతారు, అందుకే ప్రారంభకులు త్వరగా శబ్దాలు నేర్చుకుని కొత్త పదాలను బిగ్గరగా చదవగలుగుతారు.",
+  "Everyday conversation":
+    "రోజువారీ సంభాషణ",
+  "Greetings, introductions, numbers, family, school and hobbies, practised by speaking from the first lesson.":
+    "పలకరింపులు, పరిచయాలు, సంఖ్యలు, కుటుంబం, స్కూల్, అభిరుచులు, మొదటి పాఠం నుంచే మాట్లాడుతూ ప్రాక్టీస్ చేస్తారు.",
+  "How long does it take to learn Spanish?":
+    "స్పానిష్ నేర్చుకోవడానికి ఎంత సమయం పడుతుంది?",
+  "There is no fixed time. It depends on how often your child has classes and practises between them. Astha follows progress through the CEFR levels, from A1 upwards, and you hear about it every month.":
+    "నిర్ణీత సమయం లేదు. మీ పిల్లలకు క్లాసులు ఎంత తరచుగా జరుగుతాయి, మధ్యలో ఎంత ప్రాక్టీస్ చేస్తారు అనే దానిపై ఆధారపడుతుంది. ఆస్థా CEFR స్థాయుల ప్రకారం, A1 నుంచి పైకి, పురోగతిని గమనిస్తారు; ప్రతి నెలా దాని గురించి మీకు తెలియజేస్తారు.",
+  "Spanish Class Fees for Online Classes":
+    "ఆన్‌లైన్ స్పానిష్ క్లాసుల ఫీజు",
+  "What live online Spanish classes cost at Espanoria Learning: fees for 16 classes, one-to-one or in small groups, including taxes, with a free trial class first.":
+    "Espanoria Learningలో లైవ్ ఆన్‌లైన్ స్పానిష్ క్లాసుల ఖర్చు: 16 క్లాసుల ఫీజు, వన్-టు-వన్ లేదా చిన్న గ్రూపుల్లో, పన్నులతో సహా, ముందుగా ఒక ఉచిత ట్రయల్ క్లాస్‌తో.",
+  "Spanish class fees":
+    "స్పానిష్ క్లాస్ ఫీజు",
+  "Fees for live online Spanish classes are for 16 classes and include taxes. Your child takes a free trial class first, so you can decide after seeing a lesson.":
+    "లైవ్ ఆన్‌లైన్ స్పానిష్ క్లాసుల ఫీజు 16 క్లాసులకు, పన్నులతో సహా. మీ పిల్లలు ముందుగా ఒక ఉచిత ట్రయల్ క్లాస్ తీసుకుంటారు, ఒక పాఠం చూశాకే మీరు నిర్ణయించుకోవచ్చు.",
+  "Fees by class type":
+    "క్లాస్ రకాన్ని బట్టి ఫీజు",
+  "What you pay, and what it includes":
+    "మీరు చెల్లించేది, అందులో ఉండేది",
+  "Every fee covers 16 live online classes on {onlineClasses.platform} and includes taxes. One-to-one classes cost {onlineClasses.oneToOneFees}. In a group, each student pays {onlineClasses.smallGroupFees} in a group of 2 or 3, or {onlineClasses.groupFees} in a group of 4 to 6.":
+    "ప్రతి ఫీజులో {onlineClasses.platform}లో 16 లైవ్ ఆన్‌లైన్ క్లాసులు, పన్నులు ఉంటాయి. వన్-టు-వన్ క్లాసుల ఫీజు {onlineClasses.oneToOneFees}. గ్రూపులో ప్రతి విద్యార్థి 2 లేదా 3 మంది గ్రూపులో {onlineClasses.smallGroupFees}, లేదా 4 నుంచి 6 మంది గ్రూపులో {onlineClasses.groupFees} చెల్లిస్తారు.",
+  "Every class is taught by Astha Sachdeva herself, and you hear about your child's progress every month in a parent–teacher meeting. Our holiday camps are priced separately: {summerCamp.fees} per student for the Summer Camp and {winterCamp.fees} for the Winter Camp.":
+    "ప్రతి క్లాసునూ ఆస్థా సచ్‌దేవా స్వయంగా బోధిస్తారు; ప్రతి నెలా పేరెంట్–టీచర్ మీటింగ్‌లో మీ పిల్లల పురోగతి గురించి మీకు తెలియజేస్తారు. మా సెలవుల క్యాంపుల ఫీజు వేరు: సమ్మర్ క్యాంప్‌కు ఒక్కో విద్యార్థికి {summerCamp.fees}, వింటర్ క్యాంప్‌కు {winterCamp.fees}.",
+  "All fees are for 16 classes and include taxes.":
+    "అన్ని ఫీజులు 16 క్లాసులకు, పన్నులతో సహా.",
+  "{onlineClasses.oneToOneFees} for 16 classes. Fully personalised lessons around your child's curriculum, goals and pace.":
+    "16 క్లాసులకు {onlineClasses.oneToOneFees}. పూర్తిగా మీ పిల్లల పాఠ్యప్రణాళిక, లక్ష్యాలు, వేగానికి తగ్గట్టు రూపొందించిన పాఠాలు.",
+  "{onlineClasses.smallGroupFees} per student, for 16 classes. Close individual attention and plenty of speaking practice.":
+    "ఒక్కో విద్యార్థికి {onlineClasses.smallGroupFees}, 16 క్లాసులకు. ప్రతి ఒక్కరిపై దగ్గరి శ్రద్ధ, మాట్లాడే ప్రాక్టీస్ పుష్కలంగా.",
+  "{onlineClasses.groupFees} per student, for 16 classes. Learn with peers at a similar level, with plenty of pair and group speaking.":
+    "ఒక్కో విద్యార్థికి {onlineClasses.groupFees}, 16 క్లాసులకు. ఒకే స్థాయిలోని తోటివారితో నేర్చుకోండి, జంటగా, గ్రూపుగా మాట్లాడే ప్రాక్టీస్ పుష్కలంగా.",
+  "What every course includes":
+    "ప్రతి కోర్సులో ఉండేవి",
+  "A free trial class":
+    "ఒక ఉచిత ట్రయల్ క్లాస్",
+  "Before regular classes begin, so your child can try a lesson and Astha can find their level.":
+    "సాధారణ క్లాసులు మొదలయ్యే ముందు, మీ పిల్లలు ఒక పాఠాన్ని ప్రయత్నించడానికి, ఆస్థా వారి స్థాయిని తెలుసుకోవడానికి.",
+  "Monthly parent–teacher meetings":
+    "ప్రతి నెలా పేరెంట్–టీచర్ మీటింగ్",
+  "You hear about your child's progress every month.":
+    "ప్రతి నెలా మీ పిల్లల పురోగతి గురించి మీకు తెలియజేస్తారు.",
+  "Class days that suit you":
+    "మీకు అనుకూలమైన క్లాస్ రోజులు",
+  "Class days are agreed between you and the teacher.":
+    "క్లాస్ రోజులను మీరు, టీచర్ కలిసి నిర్ణయిస్తారు.",
+  "Do the fees include taxes?":
+    "ఫీజులో పన్నులు ఉన్నాయా?",
+  "Yes. Every fee on this page includes taxes.":
+    "అవును. ఈ పేజీలోని ప్రతి ఫీజులో పన్నులు ఉన్నాయి.",
+  "1 hour or 1½ hours. For groups of 6, classes last 1 hour 45 minutes to 2 hours.":
+    "1 గంట లేదా 1½ గంటలు. 6 మంది గ్రూపులకు క్లాస్ 1 గంట 45 నిమిషాల నుంచి 2 గంటల వరకు జరుగుతుంది.",
 };
 
 export default dictionary;

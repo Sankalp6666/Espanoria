@@ -17,6 +17,9 @@ const topics: Readonly<Record<string, string>> = {
   "/dele-exam-preparation": "DELE exam preparation",
   "/spanish-classes-for-kids": "Spanish classes for kids",
   "/spanish-classes-gurugram": "Spanish classes in Gurugram",
+  "/online-spanish-tutor": "an online Spanish tutor",
+  "/spanish-classes-for-beginners": "Spanish classes for beginners",
+  "/spanish-class-fees": "Spanish class fees",
 };
 
 /** "/hi/spanish-winter-camp" becomes "/spanish-winter-camp"; the home page is "/". */
