@@ -2222,6 +2222,10 @@ const dictionary: Dictionary = {
     "Españoria Learning (Espanoria): IB, IGCSE ಮತ್ತು ICSEಗಾಗಿ ಆನ್‌ಲೈನ್ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು",
   "Online Spanish Classes in India: IB, IGCSE, ICSE":
     "ಭಾರತದಲ್ಲಿ ಆನ್‌ಲೈನ್ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು: IB, IGCSE, ICSE",
+  "Spanish classes in Gurgaon, tutoring and fees":
+    "ಗುರ್ಗಾಂವ್‌ನಲ್ಲಿ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು, ಟ್ಯೂಷನ್ ಮತ್ತು ಶುಲ್ಕ",
+  "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.":
+    "ಗುರ್ಗಾಂವ್ ಕುಟುಂಬಗಳಿಗಾಗಿ ಸ್ಪ್ಯಾನಿಷ್ ತರಗತಿಗಳು, ಒನ್-ಟು-ಒನ್ ಆನ್‌ಲೈನ್ ಸ್ಪ್ಯಾನಿಷ್ ಟ್ಯೂಟರ್, ಸಂಪೂರ್ಣ ಆರಂಭಿಕರಿಗಾಗಿ ತರಗತಿಗಳು, ಮತ್ತು ತರಗತಿಗಳ ಶುಲ್ಕ.",
 };
 
 export default dictionary;

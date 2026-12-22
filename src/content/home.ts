@@ -334,6 +334,13 @@ const examsSection = {
   intro: "Find the page for your child's course, with plain-English guides to what each exam involves.",
 } as const;
 
+/** Links from the home page to the pages for Gurgaon families, a tutor, beginners and fees. */
+const startSection = {
+  eyebrow: "_Para empezar_",
+  title: "Spanish classes in Gurgaon, tutoring and fees",
+  intro: "Spanish classes for Gurgaon families, a one-to-one online Spanish tutor, classes for complete beginners, and what the classes cost.",
+} as const;
+
 const teacher = {
   eyebrow: "_Tu profesora_",
   title: "Meet your teacher",
@@ -424,6 +431,7 @@ export const home = {
   whySpanish,
   programmesSection,
   examsSection,
+  startSection,
   teacher,
   parentQuestions,
   referencesSection,
