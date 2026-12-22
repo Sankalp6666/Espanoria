@@ -1599,8 +1599,7 @@ const beginners: LandingPageContent = {
       answer:
         "There is no fixed time. It depends on how often your child has classes and practises between them. Astha follows progress through the CEFR levels, from A1 upwards, and you hear about it every month.",
     },
-    faqFromHome("Is my child too young — or too old — to start?"),
-    faqFromHome("My child gets nervous about speaking. Will that be a problem?"),
+    kidsFaq("Do online Spanish classes work for children?"),
     kidsFaq("Should my child take one-to-one classes or join a group?"),
     languageFaq,
     feesFaq,
