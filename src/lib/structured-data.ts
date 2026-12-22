@@ -32,7 +32,7 @@ const organizationTopics = [
   "Cambridge IGCSE Spanish (0530)",
   "OxfordAQA International GCSE Spanish (9269)",
   "ICSE Spanish",
-  "CBSE Spanish (third language)",
+  "Spanish as a third language in CBSE",
   "DELE exam preparation",
   "Spanish for children",
 ] as const;
