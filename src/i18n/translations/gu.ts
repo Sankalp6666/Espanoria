@@ -126,8 +126,6 @@ const dictionary: Dictionary = {
     "હોમ પેજ પર પાછા જાઓ",
   "Popular pages":
     "લોકપ્રિય પેજ",
-  "Españoria Learning (Espanoria): Spanish Classes for IB, IGCSE & ICSE":
-    "Españoria Learning (Espanoria): IB, IGCSE અને ICSE માટે સ્પેનિશ ક્લાસ",
   "Españoria Learning (Espanoria Learning): Live online Spanish classes and summer and winter camps for IB, Cambridge IGCSE, OxfordAQA and ICSE students in India. Taught for understanding, not rote learning.":
     "Españoria Learning (Espanoria Learning): ભારતના IB, Cambridge IGCSE, OxfordAQA અને ICSE વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ તેમજ સમર અને વિન્ટર કેમ્પ. ગોખણપટ્ટી માટે નહીં, સમજ માટે શીખવવામાં આવે છે.",
   "Españoria Learning · Spanish for IB, IGCSE, OxfordAQA & ICSE students":
@@ -728,8 +726,6 @@ const dictionary: Dictionary = {
     "વિન્ટર કેમ્પ માટે નોંધણી ટૂંક સમયમાં શરૂ થશે",
   "Enquire about Winter Camp":
     "વિન્ટર કેમ્પ વિશે પૂછપરછ કરો",
-  "Online Spanish Classes: IB, IGCSE, ICSE":
-    "ઑનલાઇન સ્પેનિશ ક્લાસ: IB, IGCSE, ICSE",
   "Live online Spanish classes for IB MYP and DP, Cambridge IGCSE, OxfordAQA and ICSE students in India. One-to-one or small groups, A1 to B2, with a free trial class.":
     "ભારતના IB MYP અને DP, Cambridge IGCSE, OxfordAQA અને ICSE વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ. વન-ટુ-વન કે નાનાં ગ્રુપમાં, A1 થી B2 સુધી, અને એક મફત ટ્રાયલ ક્લાસ.",
   "Class details & fees":
@@ -922,14 +918,8 @@ const dictionary: Dictionary = {
     "વેકેશન કેમ્પ",
   "IB Spanish":
     "IB સ્પેનિશ",
-  "IB Spanish Tutor Online India (MYP, DP)":
-    "IB સ્પેનિશ ઑનલાઇન ટ્યુટર, ભારત (MYP, DP)",
-  "IB Spanish tutor online in India for MYP, DP Spanish B (SL, HL) and ab initio. A clear course guide, one-to-one or small groups, and a free trial class.":
-    "ભારતમાં IB સ્પેનિશ ઑનલાઇન ટ્યુટર: MYP, DP Spanish B (SL, HL) અને ab initio માટે. સ્પષ્ટ કોર્સ ગાઇડ, વન-ટુ-વન કે નાનાં ગ્રુપમાં, અને એક મફત ટ્રાયલ ક્લાસ.",
   "IB Spanish classes online":
     "ઑનલાઇન IB સ્પેનિશ ક્લાસ",
-  "Live online Spanish classes for IB students anywhere in India, from the Middle Years Programme (MYP) to Diploma Spanish B and ab initio. Your child learns with Astha Sachdeva, who has taught Spanish full-time at an IB school.":
-    "ભારતમાં ગમે ત્યાંથી IB વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ, Middle Years Programme (MYP) થી લઈને Diploma Spanish B અને ab initio સુધી. આપનું બાળક આસ્થા સચદેવા પાસે શીખે છે, જેમણે એક IB શાળામાં ફુલ-ટાઇમ સ્પેનિશ ભણાવ્યું છે.",
   "How the IB courses work":
     "IB કોર્સ કેવી રીતે કામ કરે છે",
   "Spanish in the IB, in plain words":
@@ -1080,14 +1070,8 @@ const dictionary: Dictionary = {
     "અમને આપના બાળકનો IB અભ્યાસક્રમ અને સ્તર જણાવો, અને અમે શરૂઆત કરવાની યોગ્ય રીત સૂચવીશું.",
   "IGCSE Spanish":
     "IGCSE સ્પેનિશ",
-  "IGCSE Spanish Classes Online in India":
-    "ભારતમાં ઑનલાઇન IGCSE સ્પેનિશ ક્લાસ",
-  "Live online IGCSE Spanish classes in India for Cambridge (0530) and OxfordAQA International GCSE (9269). One-to-one or small groups, with a free trial class.":
-    "Cambridge (0530) અને OxfordAQA International GCSE (9269) માટે ભારતમાં લાઇવ ઑનલાઇન IGCSE સ્પેનિશ ક્લાસ. વન-ટુ-વન કે નાનાં ગ્રુપમાં, અને એક મફત ટ્રાયલ ક્લાસ.",
   "IGCSE Spanish classes online":
     "ઑનલાઇન IGCSE સ્પેનિશ ક્લાસ",
-  "Live online Spanish classes in India for students taking Cambridge IGCSE Spanish or OxfordAQA International GCSE Spanish. Every lesson is built around the four skills the exam tests: listening, speaking, reading and writing.":
-    "Cambridge IGCSE સ્પેનિશ કે OxfordAQA International GCSE સ્પેનિશ ભણતા વિદ્યાર્થીઓ માટે ભારતમાં લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ. દરેક પાઠ પરીક્ષામાં ચકાસાતાં ચાર કૌશલ્યોની આસપાસ ગોઠવાયેલો છે: સાંભળવું, બોલવું, વાંચવું અને લખવું.",
   "How the two exams work":
     "બંને પરીક્ષાઓ કેવી રીતે કામ કરે છે",
   "Cambridge IGCSE and OxfordAQA Spanish: two exams, four skills":
@@ -1196,14 +1180,8 @@ const dictionary: Dictionary = {
     "આપના બાળક માટે યોગ્ય IGCSE સ્પેનિશ ક્લાસ શોધો",
   "Tell us which exam your child is taking and their level, and we will suggest the right way to start.":
     "આપનું બાળક કઈ પરીક્ષા આપે છે અને તેનું સ્તર કયું છે, તે અમને જણાવો, અને શરૂઆત કરવાનો યોગ્ય માર્ગ અમે સૂચવીશું.",
-  "ICSE Spanish Classes Online in India":
-    "ભારતમાં ઑનલાઇન ICSE સ્પેનિશ ક્લાસ",
-  "Live online ICSE Spanish classes in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.":
-    "ભારતમાં લાઇવ ઑનલાઇન ICSE સ્પેનિશ ક્લાસ, મફત ટ્રાયલ ક્લાસ સાથે. 2027 અને 2028 ની પરીક્ષાઓ માટેના CISCE સ્પેનિશ સિલેબસની સરળ ભાષામાં માર્ગદર્શિકા.",
   "ICSE Spanish classes online":
     "ઑનલાઇન ICSE સ્પેનિશ ક્લાસ",
-  "Live online Spanish classes in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.":
-    "ધોરણ X ના અંતે લેવાતી CISCE ની પરીક્ષા ICSE માટે સ્પેનિશ લેતા વિદ્યાર્થીઓ માટે ભારતમાં લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ. દરેક ક્લાસ સિલેબસમાં જે કૌશલ્યોનું મૂલ્યાંકન થાય છે તેની આસપાસ ગોઠવાયેલો છે.",
   "How ICSE Spanish works":
     "ICSE સ્પેનિશ કેવી રીતે કામ કરે છે",
   "ICSE Spanish in plain words":
@@ -1434,8 +1412,6 @@ const dictionary: Dictionary = {
     "અમને આપના બાળકની ઉંમર, અત્યાર સુધીનું તેમનું સ્પેનિશ અને તેમના મનમાં જે DELE સ્તર છે તે જણાવો, અને અમે શરૂઆત કરવાની યોગ્ય રીત સૂચવીશું.",
   "Spanish for kids":
     "બાળકો માટે સ્પેનિશ",
-  "Spanish Classes for Kids Online, India":
-    "બાળકો માટે ઑનલાઇન સ્પેનિશ ક્લાસ, ભારત",
   "Live online Spanish classes for kids in India. Children speak from the first lesson, one-to-one or in small groups of up to 6. Book a free trial class.":
     "ભારતમાં બાળકો માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ. બાળકો પહેલા પાઠથી બોલે છે, વન-ટુ-વન અથવા વધુમાં વધુ 6 જણનાં નાનાં ગ્રુપમાં. મફત ટ્રાયલ ક્લાસ બુક કરો.",
   "Spanish classes for kids, online":
@@ -2042,22 +2018,10 @@ const dictionary: Dictionary = {
     "અમને આપના બાળકનું ધોરણ અને તેમની શાળા શું ઉપલબ્ધ કરાવે છે તે જણાવો, અને શરૂઆત કરવાની યોગ્ય રીત અમે સૂચવીશું.",
   "Spanish in Gurugram":
     "ગુરુગ્રામમાં સ્પેનિશ",
-  "Spanish Classes in Gurugram (Gurgaon)":
-    "ગુરુગ્રામ (ગુડગાંવ) માં સ્પેનિશ ક્લાસ",
-  "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.":
-    "ગુરુગ્રામ (ગુડગાંવ) માં શાળાના વિદ્યાર્થીઓ માટે સ્પેનિશ ક્લાસ: IB, IGCSE, ICSE અને CBSE વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન ક્લાસ અને વેકેશન કેમ્પ, મફત ટ્રાયલ ક્લાસ સાથે.",
-  "Spanish classes in Gurugram":
-    "ગુરુગ્રામમાં સ્પેનિશ ક્લાસ",
-  "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.":
-    "ગુરુગ્રામ (ગુડગાંવ) માં શાળાના વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ અને વેકેશન કેમ્પ, જે ગુરુગ્રામમાં સ્પેનિશ ભણાવતાં આસ્થા સચદેવા દ્વારા શીખવવામાં આવે છે. મફત ટ્રાયલ ક્લાસથી શરૂઆત કરો.",
   "Spanish for your child's curriculum":
     "આપના બાળકના અભ્યાસક્રમ માટે સ્પેનિશ",
   "Spanish classes for Gurugram families":
     "ગુરુગ્રામના પરિવારો માટે સ્પેનિશ ક્લાસ",
-  "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.":
-    "Españoria Learning ગુરુગ્રામ (ગુડગાંવ) અને સમગ્ર દિલ્હી એનસીઆરમાં શાળાના વિદ્યાર્થીઓને સ્પેનિશ શીખવે છે. સ્થાપક આસ્થા સચદેવા ગુરુગ્રામમાં સ્પેનિશ ભણાવે છે અને તેમની પાસે DELE C1 છે, જે Instituto Cervantes તરફથી મળતો સત્તાવાર સ્પેનિશ ડિપ્લોમા છે. દરેક ક્લાસ તેઓ જાતે ભણાવે છે.",
-  "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.":
-    "નિયમિત ક્લાસ {onlineClasses.platform} પર લાઇવ ઑનલાઇન થાય છે, એટલે આપનું બાળક ઘરેથી જોડાય છે અને શહેરમાં ક્યાંય આવવા-જવાની જરૂર પડતી નથી. આપ વન-ટુ-વન ક્લાસ અથવા વધુમાં વધુ 6 વિદ્યાર્થીઓનું નાનું ગ્રુપ પસંદ કરી શકો છો. અમારા સમર અને વિન્ટર કેમ્પ ઑફલાઇન અને ઑનલાઇન બંને રીતે થાય છે; ઑફલાઇન કેમ્પ ક્યાં યોજાય છે તે અમને પૂછો.",
   "Gurugram families follow many curricula. Lessons are planned around the skills your child's curriculum assesses.":
     "ગુરુગ્રામના પરિવારો અનેક અલગ-અલગ અભ્યાસક્રમો અનુસરે છે. આપના બાળકનો અભ્યાસક્રમ જે કૌશલ્યોનું મૂલ્યાંકન કરે છે, તેની આસપાસ પાઠનું આયોજન કરવામાં આવે છે.",
   "IB MYP and DP":
@@ -2084,10 +2048,6 @@ const dictionary: Dictionary = {
     "શું આપ ગુરુગ્રામમાં સ્પેનિશ ભણાવો છો?",
   "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.":
     "હા. આસ્થા સચદેવા ગુરુગ્રામમાં સ્પેનિશ ભણાવે છે. નિયમિત ક્લાસ લાઇવ ઑનલાઇન થાય છે, એટલે ગુરુગ્રામ કે દિલ્હી એનસીઆરમાં ગમે ત્યાં રહેતા વિદ્યાર્થીઓ ઘરેથી જોડાઈ શકે છે.",
-  "Are the classes in person or online?":
-    "ક્લાસ ઑફલાઇન થાય છે કે ઑનલાઇન?",
-  "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.":
-    "નિયમિત ક્લાસ {onlineClasses.platform} પર લાઇવ ઑનલાઇન થાય છે. અમારા સમર અને વિન્ટર કેમ્પ ઑફલાઇન અને ઑનલાઇન બંને રીતે થાય છે. ઑફલાઇન કેમ્પ ક્યાં યોજાય છે તે અમને WhatsApp અથવા ઇમેઇલ દ્વારા પૂછો.",
   "Can Spanish be my child's third language in a CBSE school?":
     "શું CBSE શાળામાં સ્પેનિશ મારા બાળકની ત્રીજી ભાષા બની શકે?",
   "It depends on the other two languages your child studies. CBSE's circular of 10 July 2026 allows a non-native language such as Spanish as the third language (R3) provided the other two are Bhartiya Bhashas, with some relaxations and exemptions. Our CBSE guide explains the rules, and your child's school decides what it offers.":
@@ -2166,8 +2126,6 @@ const dictionary: Dictionary = {
     "સ્પેનિશ શીખતાં કેટલો સમય લાગે?",
   "There is no fixed time. It depends on how often your child has classes and practises between them. Astha follows progress through the CEFR levels, from A1 upwards, and you hear about it every month.":
     "તેનો કોઈ નક્કી સમય નથી. આપના બાળકના ક્લાસ કેટલી વાર થાય છે અને વચ્ચે તે કેટલો અભ્યાસ કરે છે તેના પર આધાર છે. આસ્થા CEFR સ્તરો મુજબ, A1થી આગળ, પ્રગતિ પર નજર રાખે છે, અને દર મહિને આપને તેની જાણ થાય છે.",
-  "Spanish Class Fees for Online Classes":
-    "ઑનલાઇન સ્પેનિશ ક્લાસની ફી",
   "What live online Spanish classes cost at Espanoria Learning: fees for 16 classes, one-to-one or in small groups, including taxes, with a free trial class first.":
     "Espanoria Learningમાં લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસનો ખર્ચ: 16 ક્લાસની ફી, વન-ટુ-વન કે નાનાં ગ્રુપમાં, કર સહિત, અને પહેલાં એક મફત ટ્રાયલ ક્લાસ.",
   "Spanish class fees":
@@ -2210,6 +2168,60 @@ const dictionary: Dictionary = {
     "હા. આ પેજ પરની દરેક ફીમાં કર સામેલ છે.",
   "1 hour or 1½ hours. For groups of 6, classes last 1 hour 45 minutes to 2 hours.":
     "1 કલાક અથવા 1½ કલાક. 6 વિદ્યાર્થીઓના ગ્રુપ માટે ક્લાસ 1 કલાક 45 મિનિટથી 2 કલાક ચાલે છે.",
+  "IB Spanish classes":
+    "IB સ્પેનિશ ક્લાસ",
+  "IGCSE Spanish classes":
+    "IGCSE સ્પેનિશ ક્લાસ",
+  "ICSE Spanish classes":
+    "ICSE સ્પેનિશ ક્લાસ",
+  "CBSE Spanish classes":
+    "CBSE સ્પેનિશ ક્લાસ",
+  "Spanish classes for kids":
+    "બાળકો માટે સ્પેનિશ ક્લાસ",
+  "Spanish classes in Gurgaon":
+    "ગુડગાંવમાં સ્પેનિશ ક્લાસ",
+  "IB Spanish Classes & Tutor Online in India (MYP, DP)":
+    "ભારતમાં ઑનલાઇન IB સ્પેનિશ ક્લાસ અને ટ્યુટર (MYP, DP)",
+  "IB Spanish classes and tuition online in India for MYP, DP Spanish B (SL, HL) and ab initio. A clear course guide, one-to-one or small groups, and a free trial class.":
+    "ભારતમાં MYP, DP Spanish B (SL, HL) અને ab initio માટે ઑનલાઇન IB સ્પેનિશ ક્લાસ અને ટ્યુશન. સ્પષ્ટ કોર્સ ગાઇડ, વન-ટુ-વન કે નાનાં ગ્રુપમાં, અને એક મફત ટ્રાયલ ક્લાસ.",
+  "IGCSE Spanish Classes & Tuition Online in India":
+    "ભારતમાં ઑનલાઇન IGCSE સ્પેનિશ ક્લાસ અને ટ્યુશન",
+  "Live online IGCSE Spanish classes and tuition in India for Cambridge (0530) and OxfordAQA International GCSE (9269). One-to-one or small groups, with a free trial class.":
+    "Cambridge (0530) અને OxfordAQA International GCSE (9269) માટે ભારતમાં લાઇવ ઑનલાઇન IGCSE સ્પેનિશ ક્લાસ અને ટ્યુશન. વન-ટુ-વન કે નાનાં ગ્રુપમાં, અને એક મફત ટ્રાયલ ક્લાસ.",
+  "ICSE Spanish Classes & Tuition Online in India":
+    "ભારતમાં ઑનલાઇન ICSE સ્પેનિશ ક્લાસ અને ટ્યુશન",
+  "Live online ICSE Spanish classes and tuition in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.":
+    "ભારતમાં લાઇવ ઑનલાઇન ICSE સ્પેનિશ ક્લાસ અને ટ્યુશન, મફત ટ્રાયલ ક્લાસ સાથે. 2027 અને 2028 ની પરીક્ષાઓ માટેના CISCE સ્પેનિશ સિલેબસની સરળ ભાષામાં માર્ગદર્શિકા.",
+  "Spanish Classes for Kids Online in India":
+    "ભારતમાં બાળકો માટે ઑનલાઇન સ્પેનિશ ક્લાસ",
+  "Spanish Classes in Gurgaon (Gurugram): Course & Tutor":
+    "ગુડગાંવ (ગુરુગ્રામ) માં સ્પેનિશ ક્લાસ: કોર્સ અને ટ્યુટર",
+  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE, ICSE and CBSE students.":
+    "શાળાના વિદ્યાર્થીઓ માટે ગુડગાંવ (ગુરુગ્રામ) માં સ્પેનિશ ક્લાસ: IB, IGCSE, ICSE અને CBSE વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ કોર્સ અને ટ્યુટર, સાથે ઑફલાઇન વેકેશન કેમ્પ.",
+  "Spanish classes in Gurgaon (Gurugram)":
+    "ગુડગાંવ (ગુરુગ્રામ) માં સ્પેનિશ ક્લાસ",
+  "Spanish Class & Tuition Fees for Online Classes":
+    "ઑનલાઇન ક્લાસ માટે સ્પેનિશ ક્લાસ અને ટ્યુશન ફી",
+  "Live online Spanish classes and tuition for IB students anywhere in India, from the Middle Years Programme (MYP) to Diploma Spanish B and ab initio. Your child learns with Astha Sachdeva, who has taught Spanish full-time at an IB school.":
+    "ભારતમાં ગમે ત્યાંથી IB વિદ્યાર્થીઓ માટે લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ અને ટ્યુશન, Middle Years Programme (MYP) થી લઈને Diploma Spanish B અને ab initio સુધી. આપનું બાળક આસ્થા સચદેવા પાસે શીખે છે, જેમણે એક IB શાળામાં ફુલ-ટાઇમ સ્પેનિશ ભણાવ્યું છે.",
+  "Live online Spanish classes and tuition in India for students taking Cambridge IGCSE Spanish or OxfordAQA International GCSE Spanish. Every lesson is built around the four skills the exam tests: listening, speaking, reading and writing.":
+    "Cambridge IGCSE સ્પેનિશ કે OxfordAQA International GCSE સ્પેનિશ ભણતા વિદ્યાર્થીઓ માટે ભારતમાં લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ અને ટ્યુશન. દરેક પાઠ પરીક્ષામાં ચકાસાતાં ચાર કૌશલ્યોની આસપાસ ગોઠવાયેલો છે: સાંભળવું, બોલવું, વાંચવું અને લખવું.",
+  "Live online Spanish classes and tuition in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.":
+    "ધોરણ X ના અંતે લેવાતી CISCE ની પરીક્ષા ICSE માટે સ્પેનિશ લેતા વિદ્યાર્થીઓ માટે ભારતમાં લાઇવ ઑનલાઇન સ્પેનિશ ક્લાસ અને ટ્યુશન. દરેક ક્લાસ સિલેબસમાં જે કૌશલ્યોનું મૂલ્યાંકન થાય છે તેની આસપાસ ગોઠવાયેલો છે.",
+  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and holiday camps, taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.":
+    "શાળાના વિદ્યાર્થીઓ માટે ગુડગાંવ (ગુરુગ્રામ) માં સ્પેનિશ ક્લાસ: લાઇવ ઑનલાઇન સ્પેનિશ કોર્સ અને વેકેશન કેમ્પ, જે ગુરુગ્રામમાં સ્પેનિશ ભણાવતાં આસ્થા સચદેવા દ્વારા શીખવવામાં આવે છે. મફત ટ્રાયલ ક્લાસથી શરૂઆત કરો.",
+  "Españoria Learning teaches Spanish to school students in Gurgaon (Gurugram) and across Delhi NCR, so families who want to learn Spanish in Gurgaon have a qualified Spanish tutor without the commute. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.":
+    "Españoria Learning ગુડગાંવ (ગુરુગ્રામ) અને સમગ્ર દિલ્હી એનસીઆરમાં શાળાના વિદ્યાર્થીઓને સ્પેનિશ શીખવે છે, જેથી ગુડગાંવમાં સ્પેનિશ શીખવા માગતા પરિવારોને આવવા-જવાની તકલીફ વગર એક લાયક સ્પેનિશ ટ્યુટર મળે. સ્થાપક આસ્થા સચદેવા ગુરુગ્રામમાં સ્પેનિશ ભણાવે છે અને તેમની પાસે DELE C1 છે, જે Instituto Cervantes તરફથી મળતો સત્તાવાર સ્પેનિશ ડિપ્લોમા છે. દરેક ક્લાસ તેઓ જાતે ભણાવે છે.",
+  "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run offline (in person) and online; ask us where the in-person camp is held.":
+    "નિયમિત ક્લાસ {onlineClasses.platform} પર લાઇવ ઑનલાઇન થાય છે, એટલે આપનું બાળક ઘરેથી જોડાય છે અને શહેરમાં ક્યાંય આવવા-જવાની જરૂર પડતી નથી. આપ વન-ટુ-વન ક્લાસ અથવા વધુમાં વધુ 6 વિદ્યાર્થીઓનું નાનું ગ્રુપ પસંદ કરી શકો છો. અમારા સમર અને વિન્ટર કેમ્પ ઑફલાઇન અને ઑનલાઇન બંને રીતે થાય છે; ઑફલાઇન કેમ્પ ક્યાં યોજાય છે તે અમને પૂછો.",
+  "Are the classes offline (in person) or online?":
+    "ક્લાસ ઑફલાઇન થાય છે કે ઑનલાઇન?",
+  "Regular classes are live online on {onlineClasses.platform}, so there is no travel across Gurgaon. Our Summer and Winter Camps run offline (in person) and online. Ask us on WhatsApp or by email where the in-person camp is held.":
+    "નિયમિત ક્લાસ {onlineClasses.platform} પર લાઇવ ઑનલાઇન થાય છે, એટલે ગુડગાંવમાં ક્યાંય આવવા-જવાની જરૂર પડતી નથી. અમારા સમર અને વિન્ટર કેમ્પ ઑફલાઇન અને ઑનલાઇન બંને રીતે થાય છે. ઑફલાઇન કેમ્પ ક્યાં યોજાય છે તે અમને WhatsApp અથવા ઇમેઇલ દ્વારા પૂછો.",
+  "Españoria Learning (Espanoria): Online Spanish Classes for IB, IGCSE & ICSE":
+    "Españoria Learning (Espanoria): IB, IGCSE અને ICSE માટે ઑનલાઇન સ્પેનિશ ક્લાસ",
+  "Online Spanish Classes in India: IB, IGCSE, ICSE":
+    "ભારતમાં ઑનલાઇન સ્પેનિશ ક્લાસ: IB, IGCSE, ICSE",
 };
 
 export default dictionary;

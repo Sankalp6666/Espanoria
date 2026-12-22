@@ -73,11 +73,11 @@ const labels = (breadcrumb: string) => ({ breadcrumb, faqEyebrow: "_Preguntas fr
 const ib: LandingPageContent = {
   id: "ib",
   path: "/ib-spanish-classes",
-  shortName: "IB Spanish",
+  shortName: "IB Spanish classes",
   seo: {
-    title: "IB Spanish Tutor Online India (MYP, DP)",
+    title: "IB Spanish Classes & Tutor Online in India (MYP, DP)",
     description:
-      "IB Spanish tutor online in India for MYP, DP Spanish B (SL, HL) and ab initio. A clear course guide, one-to-one or small groups, and a free trial class.",
+      "IB Spanish classes and tuition online in India for MYP, DP Spanish B (SL, HL) and ab initio. A clear course guide, one-to-one or small groups, and a free trial class.",
     keywords: [
       "IB Spanish classes online",
       "IB Spanish tutor",
@@ -98,7 +98,7 @@ const ib: LandingPageContent = {
   hero: {
     eyebrow: "_Español en el IB_",
     title: "IB Spanish classes online",
-    lead: "Live online Spanish classes for IB students anywhere in India, from the Middle Years Programme (MYP) to Diploma Spanish B and ab initio. Your child learns with Astha Sachdeva, who has taught Spanish full-time at an IB school.",
+    lead: "Live online Spanish classes and tuition for IB students anywhere in India, from the Middle Years Programme (MYP) to Diploma Spanish B and ab initio. Your child learns with Astha Sachdeva, who has taught Spanish full-time at an IB school.",
   },
   explainerButton: "How the IB courses work",
   overview: {
@@ -288,11 +288,11 @@ const ib: LandingPageContent = {
 const igcse: LandingPageContent = {
   id: "igcse",
   path: "/igcse-spanish-classes",
-  shortName: "IGCSE Spanish",
+  shortName: "IGCSE Spanish classes",
   seo: {
-    title: "IGCSE Spanish Classes Online in India",
+    title: "IGCSE Spanish Classes & Tuition Online in India",
     description:
-      "Live online IGCSE Spanish classes in India for Cambridge (0530) and OxfordAQA International GCSE (9269). One-to-one or small groups, with a free trial class.",
+      "Live online IGCSE Spanish classes and tuition in India for Cambridge (0530) and OxfordAQA International GCSE (9269). One-to-one or small groups, with a free trial class.",
     keywords: [
       "IGCSE Spanish classes online",
       "IGCSE Spanish tutor",
@@ -311,7 +311,7 @@ const igcse: LandingPageContent = {
   hero: {
     eyebrow: "_Español para el IGCSE_",
     title: "IGCSE Spanish classes online",
-    lead: "Live online Spanish classes in India for students taking Cambridge IGCSE Spanish or OxfordAQA International GCSE Spanish. Every lesson is built around the four skills the exam tests: listening, speaking, reading and writing.",
+    lead: "Live online Spanish classes and tuition in India for students taking Cambridge IGCSE Spanish or OxfordAQA International GCSE Spanish. Every lesson is built around the four skills the exam tests: listening, speaking, reading and writing.",
   },
   explainerButton: "How the two exams work",
   overview: {
@@ -491,11 +491,11 @@ const igcse: LandingPageContent = {
 const icse: LandingPageContent = {
   id: "icse",
   path: "/icse-spanish-classes",
-  shortName: "ICSE Spanish",
+  shortName: "ICSE Spanish classes",
   seo: {
-    title: "ICSE Spanish Classes Online in India",
+    title: "ICSE Spanish Classes & Tuition Online in India",
     description:
-      "Live online ICSE Spanish classes in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.",
+      "Live online ICSE Spanish classes and tuition in India, with a free trial class. A plain-English guide to the CISCE Spanish syllabus for the 2027 and 2028 exams.",
     keywords: [
       "ICSE Spanish classes online",
       "ICSE Spanish tutor",
@@ -515,7 +515,7 @@ const icse: LandingPageContent = {
   hero: {
     eyebrow: "_Español para el ICSE_",
     title: "ICSE Spanish classes online",
-    lead: "Live online Spanish classes in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.",
+    lead: "Live online Spanish classes and tuition in India for students who take Spanish for the ICSE, the CISCE examination at the end of Class X. Every class is planned around the skills the syllabus assesses.",
   },
   explainerButton: "How ICSE Spanish works",
   overview: {
@@ -698,7 +698,7 @@ const icse: LandingPageContent = {
 const cbse: LandingPageContent = {
   id: "cbse",
   path: "/cbse-spanish-classes",
-  shortName: "Spanish and CBSE",
+  shortName: "CBSE Spanish classes",
   seo: {
     title: "CBSE Spanish Third Language: Rules and Classes",
     description:
@@ -920,7 +920,7 @@ const cbse: LandingPageContent = {
 const dele: LandingPageContent = {
   id: "dele",
   path: "/dele-exam-preparation",
-  shortName: "DELE preparation",
+  shortName: "DELE exam preparation",
   seo: {
     title: "DELE Exam Preparation Online India (14+)",
     description:
@@ -1117,9 +1117,9 @@ const dele: LandingPageContent = {
 const kids: LandingPageContent = {
   id: "kids",
   path: "/spanish-classes-for-kids",
-  shortName: "Spanish for kids",
+  shortName: "Spanish classes for kids",
   seo: {
-    title: "Spanish Classes for Kids Online, India",
+    title: "Spanish Classes for Kids Online in India",
     description:
       "Live online Spanish classes for kids in India. Children speak from the first lesson, one-to-one or in small groups of up to 6. Book a free trial class.",
     keywords: [
@@ -1297,11 +1297,11 @@ const kids: LandingPageContent = {
 const gurugram: LandingPageContent = {
   id: "gurugram",
   path: "/spanish-classes-gurugram",
-  shortName: "Spanish in Gurugram",
+  shortName: "Spanish classes in Gurgaon",
   seo: {
-    title: "Spanish Classes in Gurugram (Gurgaon)",
+    title: "Spanish Classes in Gurgaon (Gurugram): Course & Tutor",
     description:
-      "Spanish classes for school students in Gurugram (Gurgaon): live online classes and holiday camps for IB, IGCSE, ICSE and CBSE students, with a free trial class.",
+      "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE, ICSE and CBSE students.",
     keywords: [
       "Spanish classes Gurugram",
       "Spanish classes Gurgaon",
@@ -1313,22 +1313,22 @@ const gurugram: LandingPageContent = {
       "Spanish classes Delhi NCR",
     ],
     shareImage: {
-      title: "Spanish classes in Gurugram",
+      title: "Spanish classes in Gurgaon (Gurugram)",
       subtitle: "Live online classes and holiday camps for school students",
       alt: "Spanish classes in Gurugram by Espanoria Learning",
     },
   },
   hero: {
     eyebrow: "_Español en Gurugram_",
-    title: "Spanish classes in Gurugram",
-    lead: "Live online Spanish classes and holiday camps for school students in Gurugram (Gurgaon), taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.",
+    title: "Spanish classes in Gurgaon (Gurugram)",
+    lead: "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and holiday camps, taught by Astha Sachdeva, who teaches Spanish in Gurugram. Start with a free trial class.",
   },
   explainerButton: "Spanish for your child's curriculum",
   overview: {
     title: "Spanish classes for Gurugram families",
     paragraphs: [
-      "Españoria Learning teaches Spanish to school students in Gurugram (Gurgaon) and across Delhi NCR. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.",
-      "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run in person and online; ask us where the in-person camp is held.",
+      "Españoria Learning teaches Spanish to school students in Gurgaon (Gurugram) and across Delhi NCR, so families who want to learn Spanish in Gurgaon have a qualified Spanish tutor without the commute. Astha Sachdeva, the founder, teaches Spanish in Gurugram and holds the DELE C1, an official Spanish diploma from Instituto Cervantes. She teaches every class herself.",
+      "Regular classes are live online on {onlineClasses.platform}, so your child joins from home, with no travel across the city. You can choose one-to-one lessons or a small group of up to 6 students. Our Summer and Winter Camps run offline (in person) and online; ask us where the in-person camp is held.",
     ],
     asideTitle: "At a glance",
     aside: [
@@ -1380,9 +1380,9 @@ const gurugram: LandingPageContent = {
         "Yes. Astha Sachdeva teaches Spanish in Gurugram. Regular classes are live online, so students anywhere in Gurugram or Delhi NCR can join from home.",
     },
     {
-      question: "Are the classes in person or online?",
+      question: "Are the classes offline (in person) or online?",
       answer:
-        "Regular classes are live online on {onlineClasses.platform}. Our Summer and Winter Camps run in person and online. Ask us on WhatsApp or by email where the in-person camp is held.",
+        "Regular classes are live online on {onlineClasses.platform}, so there is no travel across Gurgaon. Our Summer and Winter Camps run offline (in person) and online. Ask us on WhatsApp or by email where the in-person camp is held.",
     },
     {
       question: "Can Spanish be my child's third language in a CBSE school?",
@@ -1535,7 +1535,7 @@ const tutor: LandingPageContent = {
 const beginners: LandingPageContent = {
   id: "beginners",
   path: "/spanish-classes-for-beginners",
-  shortName: "Spanish for beginners",
+  shortName: "Spanish classes for beginners",
   seo: {
     title: "Spanish Classes for Beginners, Online in India",
     description:
@@ -1616,9 +1616,9 @@ const beginners: LandingPageContent = {
 const fees: LandingPageContent = {
   id: "fees",
   path: "/spanish-class-fees",
-  shortName: "Fees",
+  shortName: "Spanish class fees",
   seo: {
-    title: "Spanish Class Fees for Online Classes",
+    title: "Spanish Class & Tuition Fees for Online Classes",
     description:
       "What live online Spanish classes cost at Espanoria Learning: fees for 16 classes, one-to-one or in small groups, including taxes, with a free trial class first.",
     keywords: [
