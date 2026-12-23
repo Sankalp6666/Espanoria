@@ -242,7 +242,7 @@ const onlineFaq: readonly FaqItem[] = [
   {
     question: "Are there online Spanish classes for teenagers?",
     answer:
-      "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.",
+      "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE or ICSE exams. Students aged 14 and above can also prepare for the DELE.",
   },
   {
     question: "Do students get a certificate?",
