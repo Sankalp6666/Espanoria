@@ -698,7 +698,7 @@ const icse: LandingPageContent = {
 const cbse: LandingPageContent = {
   id: "cbse",
   path: "/cbse-spanish-classes",
-  shortName: "CBSE Spanish classes",
+  shortName: "Spanish classes for IB, CBSE, IGCSE, ICSE and OxfordAQA",
   seo: {
     title: "CBSE Spanish Third Language: Rules and Classes",
     description:

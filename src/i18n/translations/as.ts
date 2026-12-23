@@ -2174,8 +2174,8 @@ const dictionary: Dictionary = {
     "IGCSE স্পেনিছ ক্লাছ",
   "ICSE Spanish classes":
     "ICSE স্পেনিছ ক্লাছ",
-  "CBSE Spanish classes":
-    "CBSE স্পেনিছ ক্লাছ",
+  "Spanish classes for IB, CBSE, IGCSE, ICSE and OxfordAQA":
+    "IB, CBSE, IGCSE, ICSE আৰু OxfordAQA-ৰ বাবে স্পেনিছ ক্লাছ",
   "Spanish classes for kids":
     "শিশুৰ বাবে স্পেনিছ ক্লাছ",
   "Spanish classes in Gurgaon":
