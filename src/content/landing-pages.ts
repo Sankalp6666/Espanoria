@@ -1301,7 +1301,7 @@ const gurugram: LandingPageContent = {
   seo: {
     title: "Spanish Classes in Gurgaon (Gurugram): Course & Tutor",
     description:
-      "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE, ICSE and CBSE students.",
+      "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE and ICSE students.",
     keywords: [
       "Spanish classes Gurugram",
       "Spanish classes Gurgaon",

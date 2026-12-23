@@ -2196,8 +2196,8 @@ const dictionary: Dictionary = {
     "भारत में बच्चों के लिए ऑनलाइन स्पैनिश क्लासेज़",
   "Spanish Classes in Gurgaon (Gurugram): Course & Tutor":
     "गुड़गांव (गुरुग्राम) में स्पैनिश क्लासेज़: कोर्स और ट्यूटर",
-  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE, ICSE and CBSE students.":
-    "स्कूली छात्रों के लिए गुड़गांव (गुरुग्राम) में स्पैनिश क्लासेज़: IB, IGCSE, ICSE और CBSE छात्रों के लिए लाइव ऑनलाइन स्पैनिश कोर्स और ट्यूटर, साथ में ऑफ़लाइन छुट्टियों के कैंप।",
+  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE and ICSE students.":
+    "स्कूली छात्रों के लिए गुड़गांव (गुरुग्राम) में स्पैनिश क्लासेज़: IB, IGCSE और ICSE छात्रों के लिए लाइव ऑनलाइन स्पैनिश कोर्स और ट्यूटर, साथ में ऑफ़लाइन छुट्टियों के कैंप।",
   "Spanish classes in Gurgaon (Gurugram)":
     "गुड़गांव (गुरुग्राम) में स्पैनिश क्लासेज़",
   "Spanish Class & Tuition Fees for Online Classes":
@@ -2232,8 +2232,8 @@ const dictionary: Dictionary = {
     "हाँ। क्लासेज़ लाइव ऑनलाइन होती हैं, इसलिए छात्र दिल्ली, गुड़गांव, नोएडा या भारत में कहीं से भी जुड़ते हैं। आस्था ने अपने DELE डिप्लोमा Instituto Cervantes, नई दिल्ली से हासिल किए हैं।",
   "Are there online Spanish classes for teenagers?":
     "क्या टीनएजर्स के लिए ऑनलाइन स्पैनिश क्लासेज़ हैं?",
-  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
-    "हाँ। क्लासेज़ स्कूली छात्रों के लिए हैं, जिनमें IB, IGCSE, ICSE या CBSE परीक्षाओं की तैयारी कर रहे टीनएजर्स भी शामिल हैं। 14 साल और उससे ज़्यादा उम्र के छात्र DELE की तैयारी भी कर सकते हैं।",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE or ICSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "हाँ। क्लासेज़ स्कूली छात्रों के लिए हैं, जिनमें IB, IGCSE या ICSE परीक्षाओं की तैयारी कर रहे टीनएजर्स भी शामिल हैं। 14 साल और उससे ज़्यादा उम्र के छात्र DELE की तैयारी भी कर सकते हैं।",
   "Do students get a certificate?":
     "क्या छात्रों को सर्टिफ़िकेट मिलता है?",
   "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":

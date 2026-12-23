@@ -2196,8 +2196,8 @@ const dictionary: Dictionary = {
     "இந்தியாவில் குழந்தைகளுக்கான ஆன்லைன் ஸ்பானிஷ் வகுப்புகள்",
   "Spanish Classes in Gurgaon (Gurugram): Course & Tutor":
     "குர்காவில் (குருகிராம்) ஸ்பானிஷ் வகுப்புகள்: கோர்ஸ், டியூட்டர்",
-  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE, ICSE and CBSE students.":
-    "பள்ளி மாணவர்களுக்கு குர்காவில் (குருகிராம்) ஸ்பானிஷ் வகுப்புகள்: IB, IGCSE, ICSE, CBSE மாணவர்களுக்கு லைவ் ஆன்லைன் ஸ்பானிஷ் கோர்ஸ், டியூட்டர், மேலும் நேரடி (ஆஃப்லைன்) விடுமுறைக் கேம்ப்கள்.",
+  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE and ICSE students.":
+    "பள்ளி மாணவர்களுக்கு குர்காவில் (குருகிராம்) ஸ்பானிஷ் வகுப்புகள்: IB, IGCSE, ICSE மாணவர்களுக்கு லைவ் ஆன்லைன் ஸ்பானிஷ் கோர்ஸ், டியூட்டர், மேலும் நேரடி (ஆஃப்லைன்) விடுமுறைக் கேம்ப்கள்.",
   "Spanish classes in Gurgaon (Gurugram)":
     "குர்காவில் (குருகிராம்) ஸ்பானிஷ் வகுப்புகள்",
   "Spanish Class & Tuition Fees for Online Classes":
@@ -2232,8 +2232,8 @@ const dictionary: Dictionary = {
     "ஆம். வகுப்புகள் லைவ் ஆன்லைனில் நடைபெறுவதால், மாணவர்கள் டெல்லி, குர்கா, நொய்டா அல்லது இந்தியாவின் எந்தப் பகுதியிலிருந்தும் சேர்கிறார்கள். Astha தனது DELE டிப்ளோமாக்களை Instituto Cervantes, புது டெல்லியில் பெற்றார்.",
   "Are there online Spanish classes for teenagers?":
     "பதின்வயதினருக்கு ஆன்லைன் ஸ்பானிஷ் வகுப்புகள் உள்ளனவா?",
-  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
-    "ஆம். வகுப்புகள் பள்ளி மாணவர்களுக்கானவை; IB, IGCSE, ICSE அல்லது CBSE தேர்வுகளுக்குத் தயாராகும் பதின்வயதினரும் இதில் அடங்குவர். 14 வயது மற்றும் அதற்கு மேற்பட்ட மாணவர்கள் DELE-க்கும் தயாராகலாம்.",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE or ICSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "ஆம். வகுப்புகள் பள்ளி மாணவர்களுக்கானவை; IB, IGCSE அல்லது ICSE தேர்வுகளுக்குத் தயாராகும் பதின்வயதினரும் இதில் அடங்குவர். 14 வயது மற்றும் அதற்கு மேற்பட்ட மாணவர்கள் DELE-க்கும் தயாராகலாம்.",
   "Do students get a certificate?":
     "மாணவர்களுக்குச் சான்றிதழ் கிடைக்குமா?",
   "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":

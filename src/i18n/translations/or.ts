@@ -2196,8 +2196,8 @@ const dictionary: Dictionary = {
     "ଭାରତରେ ପିଲାଙ୍କ ପାଇଁ ଅନଲାଇନ ସ୍ପାନିଶ କ୍ଲାସ",
   "Spanish Classes in Gurgaon (Gurugram): Course & Tutor":
     "ଗୁଡ଼ଗାଁ (ଗୁରୁଗ୍ରାମ)ରେ ସ୍ପାନିଶ କ୍ଲାସ: କୋର୍ସ ଓ ଟିଉଟର",
-  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE, ICSE and CBSE students.":
-    "ସ୍କୁଲ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଗୁଡ଼ଗାଁ (ଗୁରୁଗ୍ରାମ)ରେ ସ୍ପାନିଶ କ୍ଲାସ: IB, IGCSE, ICSE ଓ CBSE ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଲାଇଭ ଅନଲାଇନ ସ୍ପାନିଶ କୋର୍ସ ଓ ଟିଉଟର, ସହିତ ଅଫଲାଇନ ଛୁଟି କ୍ୟାମ୍ପ।",
+  "Spanish classes in Gurgaon (Gurugram) for school students: a live online Spanish course and tutor, plus holiday camps in person, for IB, IGCSE and ICSE students.":
+    "ସ୍କୁଲ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଗୁଡ଼ଗାଁ (ଗୁରୁଗ୍ରାମ)ରେ ସ୍ପାନିଶ କ୍ଲାସ: IB, IGCSE ଓ ICSE ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଲାଇଭ ଅନଲାଇନ ସ୍ପାନିଶ କୋର୍ସ ଓ ଟିଉଟର, ସହିତ ଅଫଲାଇନ ଛୁଟି କ୍ୟାମ୍ପ।",
   "Spanish classes in Gurgaon (Gurugram)":
     "ଗୁଡ଼ଗାଁ (ଗୁରୁଗ୍ରାମ)ରେ ସ୍ପାନିଶ କ୍ଲାସ",
   "Spanish Class & Tuition Fees for Online Classes":
@@ -2232,8 +2232,8 @@ const dictionary: Dictionary = {
     "ହଁ। କ୍ଲାସ ଲାଇଭ ଅନଲାଇନ ହୁଏ, ତେଣୁ ଛାତ୍ରଛାତ୍ରୀ ଦିଲ୍ଲୀ, ଗୁଡ଼ଗାଁ, ନୋଏଡା କିମ୍ବା ଭାରତର ଯେକୌଣସି ସ୍ଥାନରୁ ଯୋଗ ଦିଅନ୍ତି। ଆସ୍ଥା ତାଙ୍କ DELE ଡିପ୍ଲୋମା Instituto Cervantes, ନୂଆଦିଲ୍ଲୀରୁ ହାସଲ କରିଛନ୍ତି।",
   "Are there online Spanish classes for teenagers?":
     "କିଶୋରକିଶୋରୀଙ୍କ ପାଇଁ ଅନଲାଇନ ସ୍ପାନିଶ କ୍ଲାସ ଅଛି କି?",
-  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE, ICSE or CBSE exams. Students aged 14 and above can also prepare for the DELE.":
-    "ହଁ। କ୍ଲାସଗୁଡ଼ିକ ସ୍କୁଲ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ, IB, IGCSE, ICSE କିମ୍ବା CBSE ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଥିବା କିଶୋରକିଶୋରୀଙ୍କୁ ମିଶାଇ। 14 ବର୍ଷ ଓ ତଦୂର୍ଦ୍ଧ୍ୱ ବୟସର ଛାତ୍ରଛାତ୍ରୀ DELE ପାଇଁ ମଧ୍ୟ ପ୍ରସ୍ତୁତ ହୋଇପାରିବେ।",
+  "Yes. Classes are for school students, including teenagers preparing for IB, IGCSE or ICSE exams. Students aged 14 and above can also prepare for the DELE.":
+    "ହଁ। କ୍ଲାସଗୁଡ଼ିକ ସ୍କୁଲ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ, IB, IGCSE କିମ୍ବା ICSE ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଥିବା କିଶୋରକିଶୋରୀଙ୍କୁ ମିଶାଇ। 14 ବର୍ଷ ଓ ତଦୂର୍ଦ୍ଧ୍ୱ ବୟସର ଛାତ୍ରଛାତ୍ରୀ DELE ପାଇଁ ମଧ୍ୟ ପ୍ରସ୍ତୁତ ହୋଇପାରିବେ।",
   "Do students get a certificate?":
     "ଛାତ୍ରଛାତ୍ରୀ ସାର୍ଟିଫିକେଟ ପାଆନ୍ତି କି?",
   "The official certificate for Spanish is the DELE diploma from Instituto Cervantes. We prepare students aged 14 and above for the DELE exams, and Instituto Cervantes awards the diploma to students who pass.":
